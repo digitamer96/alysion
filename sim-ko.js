@@ -1668,7 +1668,7 @@ ${logLines(40000)}`;
     const sc = openSheet(`<div class="help"><h3>처음이라면 이것만</h3>
 <h4>이기는 법</h4><p>상대 시큐리티(노란 칸 5개)를 공격으로 0장까지 줄이고, 그다음 한 번 더 공격이 통하면 이겨요.</p>
 <h4>내 턴 순서</h4><ul><li><b>육성 단계</b>: 디지타마 부화, 또는 육성 칸의 디지몬을 싸우는 칸으로 이동, 또는 넘기기.</li><li><b>메인 단계</b>: 카드 내기·진화·공격. 다 했으면 <b>턴 종료</b>.</li></ul>
-<h4>메모리 (가운데 숫자 줄)</h4><p>카드를 내면 코스트만큼 숫자가 왼쪽(AI 쪽)으로 움직여요. 0을 넘어가면 그 즉시 내 턴이 끝나고, 넘어간 만큼 AI가 써요. 그래서 큰 카드는 마지막에 쓰는 게 좋아요.</p>
+<h4>메모리 (가운데 숫자 줄)</h4><p>카드를 내면 코스트만큼 표시가 오른쪽(AI 쪽)으로 움직여요. 실제 게임 화면과 같은 방향이에요. 0을 넘어가면 그 즉시 내 턴이 끝나고, 넘어간 만큼 AI가 써요. 그래서 큰 카드는 마지막에 쓰는 게 좋아요.</p>
 <h4>진화</h4><p>Lv3 위에 같은 색 Lv4처럼 한 단계 높은 카드를 겹쳐요. 새로 내는 것보다 싸고 카드 1장을 더 뽑아요. 진화해도 그 턴에 공격할 수 있어요. 새로 낸 디지몬은 그 턴에 공격 못 해요.</p>
 <h4>첫 턴</h4><p>먼저 하는 사람(선공)은 첫 턴에 카드를 뽑지 않고, 공격도 할 수 없어요.</p>
 <h4>공격과 배틀</h4><p>세워진(액티브) 디지몬을 눌러 공격해요. 공격하면 눕혀져요(레스트). 상대 시큐리티를 치거나, 눕혀진 상대 디지몬을 칠 수 있어요. 배틀은 DP가 높은 쪽이 이기고 진 쪽은 소멸해요.</p>
@@ -1696,7 +1696,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
       return `<div class="zone ${mine ? "me" : "cl"}">${mine ? field + sub + who : who + sub + field}</div>`;
     };
     let memCells = "";
-    for (let v = -10; v <= 10; v++) { // 왼쪽 = AI 쪽, 오른쪽 = 내 쪽
+    for (let v = 10; v >= -10; v--) { // 알리시온 실제 화면과 같게: 왼쪽 = 내 쪽, 오른쪽 = 상대(AI) 쪽. 코스트를 내면 오른쪽으로 이동
       const on = v === m; const cls = v < 0 ? "c" : v > 0 ? "m" : "z";
       memCells += `<i class="${cls}${on ? " on" : ""}">${on || v === 0 || Math.abs(v) === 10 ? Math.abs(v) : ""}</i>`;
     }
@@ -1710,7 +1710,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
     const keepEls = [...root.children].filter(n => n.matches(".sc,.zoom,.toast"));
     const keepTa = (root.querySelector(".sc .chin") || {}).value, keepFocus = document.activeElement && document.activeElement.classList.contains("chin");
     root.innerHTML = `<div class="topb"><button type="button" class="tb" data-x="quit">${IC.back}나가기</button><div class="t">턴 ${G.turn} · ${G.cur === HUMAN ? "내 차례" : "AI 차례"}<small>${esc(Pm.deckName)} vs ${esc(Pc.deckName)}</small></div><button type="button" class="tb ic" data-x="help" aria-label="규칙 도움말·질문">${IC.help}</button>${sndBtn()}<button type="button" class="tb ic" data-x="log" aria-label="대전 기록">${IC.list}</button></div>
-<div class="board">${zone(Pc, false)}<div class="mem" aria-label="메모리 ${m}"><div class="memb">${memCells}</div><div class="meml"><span>← AI 쪽</span><span>내 메모리 <b>${m}</b></span><span>내 쪽 →</span></div></div>${zone(Pm, true)}<div class="feed" aria-live="polite">${feed}</div>
+<div class="board">${zone(Pc, false)}<div class="mem" aria-label="메모리 ${m}"><div class="memb">${memCells}</div><div class="meml"><span>← 내 쪽</span><span>내 메모리 <b>${m}</b></span><span>AI 쪽 →</span></div></div>${zone(Pm, true)}<div class="feed" aria-live="polite">${feed}</div>
 <div class="hand" aria-label="내 패 ${Pm.hand.length}장">${Pm.hand.map(c => `<button type="button" class="slot${canIds.has(c.uid) ? " can" : ""}" data-hand="${c.uid}" aria-label="${esc(krName(c))}">${cardFace(c, C(c).type === "digimon" ? `<span class="lv">Lv${C(c).lv}</span><span class="cst" title="등장 코스트">${C(c).cost}</span>` : (C(c).cost != null ? `<span class="cst" title="코스트">${C(c).cost}</span>` : ""))}</button>`).join("") || `<span class="empty">패 없음</span>`}</div>${bottom}</div>`;
     for (const n of keepEls) root.appendChild(n);
     if (keepFocus) { const ta = root.querySelector(".sc .chin"); if (ta) { if (keepTa !== undefined) ta.value = keepTa; ta.focus(); } }

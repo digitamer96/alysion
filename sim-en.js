@@ -1665,7 +1665,7 @@ ${logLines(40000)}`;
     const sc = openSheet(`<div class="help"><h3>New here? Just read this</h3>
 <h4>How to win</h4><p>Attack to bring your opponent’s security (the 5 yellow slots) down to 0, then land one more attack to win.</p>
 <h4>Your turn, step by step</h4><ul><li><b>Breeding phase</b>: hatch a Digi-Egg, move the Digimon in the breeding area to the battle area, or skip.</li><li><b>Main phase</b>: play cards, digivolve, attack. When you’re done, <b>End turn</b>.</li></ul>
-<h4>Memory (the row of numbers in the middle)</h4><p>Playing a card moves the marker left (toward the AI) by its cost. Once it passes 0, your turn ends right away and the AI gets to use the amount it passed. So it’s best to play big cards last.</p>
+<h4>Memory (the row of numbers in the middle)</h4><p>Playing a card moves the marker right (toward the AI) by its cost, the same direction as the real game screen. Once it passes 0, your turn ends right away and the AI gets to use the amount it passed. So it’s best to play big cards last.</p>
 <h4>Digivolve</h4><p>Stack a card one level higher on top, like a Lv4 of the same color on a Lv3. It’s cheaper than playing it fresh, and you draw 1 extra card. A digivolved Digimon can still attack that turn; a newly played one can’t.</p>
 <h4>First turn</h4><p>The player who goes first doesn’t draw on their first turn and can’t attack.</p>
 <h4>Attacks and battles</h4><p>Tap an upright (unsuspended) Digimon to attack. Attacking turns it sideways (suspended). You can hit your opponent’s security or a suspended opponent’s Digimon. In a battle, higher DP wins and the loser is deleted.</p>
@@ -1693,7 +1693,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
       return `<div class="zone ${mine ? "me" : "cl"}">${mine ? field + sub + who : who + sub + field}</div>`;
     };
     let memCells = "";
-    for (let v = -10; v <= 10; v++) {
+    for (let v = 10; v >= -10; v--) {
       const on = v === m; const cls = v < 0 ? "c" : v > 0 ? "m" : "z";
       memCells += `<i class="${cls}${on ? " on" : ""}">${on || v === 0 || Math.abs(v) === 10 ? Math.abs(v) : ""}</i>`;
     }
@@ -1707,7 +1707,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
     const keepEls = [...root.children].filter(n => n.matches(".sc,.zoom,.toast"));
     const keepTa = (root.querySelector(".sc .chin") || {}).value, keepFocus = document.activeElement && document.activeElement.classList.contains("chin");
     root.innerHTML = `<div class="topb"><button type="button" class="tb" data-x="quit">${IC.back}Exit</button><div class="t">Turn ${G.turn} · ${G.cur === HUMAN ? "Your turn" : "AI’s turn"}<small>${esc(Pm.deckName)} vs ${esc(Pc.deckName)}</small></div><button type="button" class="tb ic" data-x="help" aria-label="Rules help">${IC.help}</button>${sndBtn()}<button type="button" class="tb ic" data-x="log" aria-label="Battle log">${IC.list}</button></div>
-<div class="board">${zone(Pc, false)}<div class="mem" aria-label="Memory ${m}"><div class="memb">${memCells}</div><div class="meml"><span>← AI side</span><span>Your memory <b>${m}</b></span><span>Your side →</span></div></div>${zone(Pm, true)}<div class="feed" aria-live="polite">${feed}</div>
+<div class="board">${zone(Pc, false)}<div class="mem" aria-label="Memory ${m}"><div class="memb">${memCells}</div><div class="meml"><span>← Your side</span><span>Your memory <b>${m}</b></span><span>AI side →</span></div></div>${zone(Pm, true)}<div class="feed" aria-live="polite">${feed}</div>
 <div class="hand" aria-label="Your hand ${Pm.hand.length} cards">${Pm.hand.map(c => `<button type="button" class="slot${canIds.has(c.uid) ? " can" : ""}" data-hand="${c.uid}" aria-label="${esc(krName(c))}">${cardFace(c, C(c).type === "digimon" ? `<span class="lv">Lv${C(c).lv}</span><span class="cst" title="Play Cost">${C(c).cost}</span>` : (C(c).cost != null ? `<span class="cst" title="cost">${C(c).cost}</span>` : ""))}</button>`).join("") || `<span class="empty">No cards in hand</span>`}</div>${bottom}</div>`;
     for (const n of keepEls) root.appendChild(n);
     if (keepFocus) { const ta = root.querySelector(".sc .chin"); if (ta) { if (keepTa !== undefined) ta.value = keepTa; ta.focus(); } }

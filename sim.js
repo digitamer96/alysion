@@ -1665,7 +1665,7 @@ ${logLines(40000)}`;
     const sc = openSheet(`<div class="help"><h3>初めてならこれだけ</h3>
 <h4>勝ち方</h4><p>相手のセキュリティ(黄色い枠5つ)をアタックで0枚まで減らし、そのあともう一度アタックが通れば勝ちです。</p>
 <h4>自分のターンの流れ</h4><ul><li><b>育成フェイズ</b>: デジタマを孵化、育成エリアのデジモンをバトルエリアに移動、またはスキップ。</li><li><b>メインフェイズ</b>: カードを出す・進化・アタック。終わったら <b>ターン終了</b>.</li></ul>
-<h4>メモリー (中央の数字の列)</h4><p>カードを出すとコストの分だけ数字が左(AI側)に動きます。0を越えるとその瞬間に自分のターンが終わり、越えた分をAIが使います。だから大きいカードは最後に使うのがおすすめです。</p>
+<h4>メモリー (中央の数字の列)</h4><p>カードを出すとコストの分だけマーカーが右(AI側)に動きます。実際のゲーム画面と同じ向きです。0を越えるとその瞬間に自分のターンが終わり、越えた分をAIが使います。だから大きいカードは最後に使うのがおすすめです。</p>
 <h4>進化</h4><p>Lv3の上に同じ色のLv4のように、1段階高いカードを重ねます。新しく出すより安く、カードを1枚多く引けます。進化してもそのターンにアタックできます。新しく出したデジモンはそのターンにアタックできません。</p>
 <h4>最初のターン</h4><p>先に始める人(先攻)は最初のターンにカードを引かず、アタックもできません。</p>
 <h4>アタックとバトル</h4><p>縦向き(アクティブ)のデジモンを押してアタックします。アタックすると横向き(レスト)になります。相手のセキュリティか、レストした相手のデジモンを攻撃できます。バトルはDPが高い方が勝ち、負けた方は消滅します。</p>
@@ -1693,7 +1693,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
       return `<div class="zone ${mine ? "me" : "cl"}">${mine ? field + sub + who : who + sub + field}</div>`;
     };
     let memCells = "";
-    for (let v = -10; v <= 10; v++) {
+    for (let v = 10; v >= -10; v--) {
       const on = v === m; const cls = v < 0 ? "c" : v > 0 ? "m" : "z";
       memCells += `<i class="${cls}${on ? " on" : ""}">${on || v === 0 || Math.abs(v) === 10 ? Math.abs(v) : ""}</i>`;
     }
@@ -1707,7 +1707,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
     const keepEls = [...root.children].filter(n => n.matches(".sc,.zoom,.toast"));
     const keepTa = (root.querySelector(".sc .chin") || {}).value, keepFocus = document.activeElement && document.activeElement.classList.contains("chin");
     root.innerHTML = `<div class="topb"><button type="button" class="tb" data-x="quit">${IC.back}やめる</button><div class="t">ターン ${G.turn} · ${G.cur === HUMAN ? "自分の番" : "AIの番"}<small>${esc(Pm.deckName)} vs ${esc(Pc.deckName)}</small></div><button type="button" class="tb ic" data-x="help" aria-label="ルールヘルプ">${IC.help}</button>${sndBtn()}<button type="button" class="tb ic" data-x="log" aria-label="対戦記録">${IC.list}</button></div>
-<div class="board">${zone(Pc, false)}<div class="mem" aria-label="メモリー ${m}"><div class="memb">${memCells}</div><div class="meml"><span>← AI側</span><span>自分のメモリー <b>${m}</b></span><span>自分側 →</span></div></div>${zone(Pm, true)}<div class="feed" aria-live="polite">${feed}</div>
+<div class="board">${zone(Pc, false)}<div class="mem" aria-label="メモリー ${m}"><div class="memb">${memCells}</div><div class="meml"><span>← 自分側</span><span>自分のメモリー <b>${m}</b></span><span>AI側 →</span></div></div>${zone(Pm, true)}<div class="feed" aria-live="polite">${feed}</div>
 <div class="hand" aria-label="自分の手札 ${Pm.hand.length}枚">${Pm.hand.map(c => `<button type="button" class="slot${canIds.has(c.uid) ? " can" : ""}" data-hand="${c.uid}" aria-label="${esc(krName(c))}">${cardFace(c, C(c).type === "digimon" ? `<span class="lv">Lv${C(c).lv}</span><span class="cst" title="登場コスト">${C(c).cost}</span>` : (C(c).cost != null ? `<span class="cst" title="コスト">${C(c).cost}</span>` : ""))}</button>`).join("") || `<span class="empty">手札なし</span>`}</div>${bottom}</div>`;
     for (const n of keepEls) root.appendChild(n);
     if (keepFocus) { const ta = root.querySelector(".sc .chin"); if (ta) { if (keepTa !== undefined) ta.value = keepTa; ta.focus(); } }
