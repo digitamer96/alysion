@@ -17,6 +17,9 @@
 - カード画像は Game8 (game8.jp) 掲載の画像を非営利目的で使用しています。公式ロゴは使用していません。攻略内容は公開されている攻略サイトを照合して独自に要約し、出典リンクを付けています。
   Card images are from Game8 (game8.jp), used for non-commercial purposes; no official logos are used. Guide content is our own summary of public strategy sites, with source links.
   카드 이미지는 Game8(game8.jp) 게재 이미지를 비상업 목적으로 쓰며, 공식 로고는 쓰지 않습니다. 공략 내용은 공개 공략 사이트를 교차 확인해 직접 요약하고 출처 링크를 달았습니다.
+- アクセス数のみを数える統計（GoatCounter、Cookie不使用）を利用しています。
+  This site counts visits only (GoatCounter, no cookies).
+  방문 수만 세는 통계(GoatCounter, 쿠키 없음)를 씁니다.
 
 ## ファイル / Files / 파일
 
