@@ -565,6 +565,72 @@ html[lang="en"] .nw{grid-template-columns:104px 1fr}
 .udsub{min-height:48px;font-size:15.5px;justify-content:center}
 @media (min-width:900px){.udform{grid-template-columns:1fr 1fr}.udform .wide{grid-column:1/-1}}
 @media (max-width:480px){.udstat{padding:7px 10px;font-size:13px;gap:4px 10px}.udstat b{font-size:15px}.udstat .btn{padding:5px 10px;font-size:12px}}
+/* ===== UI polish v2 (2026-12-11): spacing, shadows, tabs, filters ===== */
+:root{--radius:12px;--shadow-s:0 1px 2px rgba(15,23,42,.05);--line:#e4e7ee}
+:root[data-theme="dark"]{--line:#262e3e;--shadow-s:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--line:#262e3e;--shadow-s:none}}
+body{font-size:15px;letter-spacing:-.003em}
+main.wrap{gap:36px;padding-top:20px}
+section.sec{gap:12px}
+.sh{align-items:baseline}
+.sh h2{font-size:clamp(20px,3.2vw,23px);font-weight:800}
+.sh small{font-size:12px}
+.lede{font-size:14px;line-height:1.7}
+/* hero: shorter */
+.fan{height:clamp(110px,30vw,150px)}
+.htx{padding-bottom:18px;gap:5px}
+.hero h1{font-size:clamp(25px,5vw,38px)}
+@media (min-width:860px){.hgrid{min-height:280px}.fan{height:250px}.htx{padding:20px 0 34px}}
+@media (max-width:480px){.fan{height:108px}.hstats span:nth-child(n+3){display:none}.hsub{font-size:13px;line-height:1.6}}
+/* tab bar */
+.snav{background:color-mix(in srgb,var(--bg) 90%,transparent)}
+.snav .wrap{gap:4px;padding-top:8px;padding-bottom:8px}
+.snav a{padding:7px 12px;font-size:13.5px;color:var(--muted)}
+.snav a.on{background:var(--accent);color:#fff}
+.snav a.on svg{opacity:1}
+/* filters: one scrolling row on phones */
+.chip{padding:5px 12px;font-size:13px;min-height:34px}
+.chip[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+@media (max-width:640px){
+  .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 12px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to right,transparent 0,#000 12px,#000 calc(100% - 24px),transparent)}
+  .filters::-webkit-scrollbar{display:none}
+  .filters>*{flex:none}
+}
+/* tiers: header row on every screen */
+.tiers{gap:22px}
+.tier{grid-template-columns:1fr;gap:10px}
+.tiers .tl{flex-direction:row;justify-content:flex-start;align-items:center;gap:10px;min-height:0;padding:0 0 0 2px;background:none!important;font-size:22px;border-radius:0}
+.tiers .tl small{font-size:13px;font-weight:700;color:var(--muted);opacity:1;padding:0}
+.tiers .tl em{font-style:normal;font-family:var(--f-body);font-size:12px;font-weight:600;color:var(--faint);margin-left:auto}
+.tiers .tl::before{content:"";width:4px;height:20px;border-radius:2px;background:currentColor;margin-right:-2px}
+.tiles{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.tile{box-shadow:none}
+.tile:hover{box-shadow:var(--shadow);}
+.tile .art{height:100px}
+.tile .nm{font-size:14.5px}
+@media (max-width:640px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tile .art{height:84px}.tile .nm{font-size:13.5px}.tiers .tl{font-size:20px}}
+/* flat cards */
+.panel,details.fold,.nw,.by,.mu-det,.mu-scroll,.udi,.sbox,.cta button,.cta a{box-shadow:none}
+details.fold.mini{border-style:solid;background:var(--surface-2);border-color:transparent}
+details.fold.mini>summary{color:var(--fg);font-weight:600}
+.btn{min-height:36px}
+.btn.pri{box-shadow:0 1px 2px rgba(47,91,234,.25)}
+.notice{border-radius:10px}
+.hint{font-size:12.5px}
+/* news: readable long text */
+.nw{gap:10px 14px;padding:14px 16px}
+.nw p{font-size:14px;line-height:1.75;max-width:70ch}
+/* user decks: same look */
+.udtop .seg2{background:var(--surface);border:1px solid var(--line);padding:3px}
+.udtop .seg2 button{min-height:36px;padding:6px 16px;font-size:13.5px}
+.udtop .seg2 button[aria-pressed="true"]{background:var(--accent);color:#fff;box-shadow:none}
+.udi:hover{border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.udc{border-top-style:solid}
+.udstat{border-radius:10px}
+.udempty{background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius)}
+
+:root[data-theme="dark"] .snav a.on,:root[data-theme="dark"] .udtop .seg2 button[aria-pressed="true"]{color:#0c111b}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .snav a.on,:root:not([data-theme="light"]) .udtop .seg2 button[aria-pressed="true"]{color:#0c111b}}
 </style>
 </head>
 <body>
@@ -744,6 +810,8 @@ function linkTerms(html){
 const plain=s=>String(s||"").replace(/\{\{|\}\}/g,"");
 const srcA=s=>s.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ");
 
+/* long news text: start each circled number on a new line */
+const brNum=h=>h.replace(/\s+(?=[\u2460-\u2473])/g,"<br>");
 /* ---------- tier history helpers ---------- */
 const last=HIST[HIST.length-1],prev=HIST.length>1?HIST[HIST.length-2]:null;
 function change(id){
@@ -811,7 +879,7 @@ function renderTiers(){
   $("#tiers").innerHTML=TIERS.map(t=>{
     const ds=DECKS.filter(d=>d.tier===t&&(!filter||d.colors.includes(filter)));
     if(!ds.length)return "";
-    return `<div class="tier"><div class="tl ${t}">${t}<small>${esc(T("tier_"+t))}</small></div><div class="tiles">`+
+    return `<div class="tier"><div class="tl ${t}">${t}<small>${esc(T("tier_"+t))}</small><em>${ds.length}</em></div><div class="tiles">`+
       ds.map(d=>{const al=aliasOf(d.id).map(a=>a).join(" / ");
         return `<button type="button" class="tile" data-id="${esc(d.id)}">${img(d.key)?`<span class="art"><img src="${img(d.key)}" alt="" loading="lazy" decoding="async">${chgHtml(d.id)}</span>`:""}<span class="bd"><span class="row"><span class="dots">${d.colors.map(dot).join("")}</span><span class="nm">${esc(d.name)}</span></span>${al?`<span class="al">${esc(al)}</span>`:""}<span class="sum">${esc(plain(d.summary))}</span><span class="meta"><span class="tag">${esc(d.type)}</span><span class="trust ${esc(d.trust)}">${esc(T("trust_"+d.trust))}</span>${!img(d.key)?chgHtml(d.id):""}</span></span></button>`;}).join("")+
       `</div></div>`;
@@ -964,7 +1032,7 @@ function renderStatic(){
   const P=META.patch,SP=META.spend;
   if(P){
     $("#patch-chk").textContent=T("checked",{d:P.checked});$("#patch-note").textContent=P.note||"";
-    $("#patch-now").innerHTML=P.now.map(([k,t,b,s],i)=>`<li class="nw k-${esc(S.patchKind[k]||"base")}"><span class="nk">${esc(k)}</span><details class="nd"${i===0?" open":""}><summary><b>${esc(t)}</b></summary><p>${linkTerms(esc(b))}</p>${s.length?`<small>${esc(T("src_label"))} ${srcA(s)}</small>`:""}</details></li>`).join("");
+    $("#patch-now").innerHTML=P.now.map(([k,t,b,s],i)=>`<li class="nw k-${esc(S.patchKind[k]||"base")}"><span class="nk">${esc(k)}</span><details class="nd"${i===0?" open":""}><summary><b>${esc(t)}</b></summary><p>${brNum(linkTerms(esc(b)))}</p>${s.length?`<small>${esc(T("src_label"))} ${srcA(s)}</small>`:""}</details></li>`).join("");
     $("#t-patch-pastn").textContent=T("n_items",{n:P.log.length});
     $("#patch-log").innerHTML=P.log.map(([d,t,b,s])=>`<li class="nw"><span class="nk">${esc(d)}</span><div><b>${esc(t)}</b><p>${esc(b)}</p>${s.length?`<small>${esc(T("src_label"))} ${srcA(s)}</small>`:""}</div></li>`).join("");
   }else $("#patch").hidden=true;
