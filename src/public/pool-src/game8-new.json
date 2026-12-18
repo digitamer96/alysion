@@ -1,0 +1,218 @@
+{
+"BD1-001": {
+"t": "egg",
+"en": "Tokomon"
+},
+"BD2-001": {
+"t": "egg",
+"en": "Viximon"
+},
+"BD3-001": {
+"t": "egg",
+"en": "Fluffymon"
+},
+"BD4-001": {
+"t": "egg",
+"en": "Frimon"
+},
+"SD1-01": {
+"t": "egg",
+"en": "Tokomon"
+},
+"SD2-01": {
+"t": "egg",
+"en": "Viximon"
+},
+"BD1-002": {
+"t": "digimon",
+"en": "Gemmon"
+},
+"BD1-003": {
+"t": "digimon",
+"en": "Liskmon"
+},
+"BD1-004": {
+"t": "digimon",
+"en": "Greymon"
+},
+"BD1-005": {
+"t": "digimon",
+"en": "Reptilimon"
+},
+"BD1-006": {
+"t": "digimon",
+"en": "Rubeusdramon"
+},
+"BD1-007": {
+"t": "digimon",
+"en": "Mikemon"
+},
+"BD1-008": {
+"t": "digimon",
+"en": "MagnaAngemon"
+},
+"BD1-009": {
+"t": "digimon",
+"en": "Lillymon"
+},
+"BD2-002": {
+"t": "digimon",
+"en": "Renamon"
+},
+"BD2-003": {
+"t": "digimon",
+"en": "Tenkomon"
+},
+"BD2-004": {
+"t": "digimon",
+"en": "Sekkamon"
+},
+"BD2-005": {
+"t": "digimon",
+"en": "Yukinamon"
+},
+"BD2-006": {
+"t": "digimon",
+"en": "Andromon"
+},
+"BD2-007": {
+"t": "digimon",
+"en": "Myotismon"
+},
+"BD3-002": {
+"t": "digimon",
+"en": "MetalGreymon: Alterous Mode"
+},
+"BD3-003": {
+"t": "digimon",
+"en": "Pteromon"
+},
+"BD3-004": {
+"t": "digimon",
+"en": "Galemon"
+},
+"BD3-005": {
+"t": "digimon",
+"en": "GrandGalemon"
+},
+"BD3-006": {
+"t": "digimon",
+"en": "WereGarurumon: Sagittarius Mode"
+},
+"BD3-007": {
+"t": "digimon",
+"en": "Zephagamon"
+},
+"BD4-002": {
+"t": "digimon",
+"en": "Garudamon"
+},
+"BD4-003": {
+"t": "digimon",
+"en": "Liollmon"
+},
+"BD4-004": {
+"t": "digimon",
+"en": "Leomon"
+},
+"BD4-005": {
+"t": "digimon",
+"en": "GrapLeomon"
+},
+"BD4-006": {
+"t": "digimon",
+"en": "BanchoLeomon"
+},
+"BD4-007": {
+"t": "digimon",
+"en": "Digitamamon"
+},
+"SD1-02": {
+"t": "digimon",
+"en": "Gemmon"
+},
+"SD1-03": {
+"t": "digimon",
+"en": "Liskmon"
+},
+"SD1-04": {
+"t": "digimon",
+"en": "Reptilimon"
+},
+"SD1-05": {
+"t": "digimon",
+"en": "Rubeusdramon"
+},
+"SD2-02": {
+"t": "digimon",
+"en": "Renamon"
+},
+"SD2-03": {
+"t": "digimon",
+"en": "Tenkomon"
+},
+"SD2-04": {
+"t": "digimon",
+"en": "Sekkamon"
+},
+"SD2-05": {
+"t": "digimon",
+"en": "Yukinamon"
+},
+"BD2-009": {
+"t": "option",
+"en": "Giant Shadow of Rust"
+},
+"BD2-010": {
+"t": "option",
+"en": "Spreading Despair"
+},
+"BD3-009": {
+"t": "option",
+"en": "Black Wind Armor"
+},
+"BD3-010": {
+"t": "option",
+"en": "Immortal Vampire"
+},
+"BD4-009": {
+"t": "option",
+"en": "Bancho's Pride"
+},
+"BD4-010": {
+"t": "option",
+"en": "Dark Retribution"
+},
+"SD1-07": {
+"t": "option",
+"en": "Crimson Impale"
+},
+"SD2-07": {
+"t": "option",
+"en": "Pale Death"
+},
+"BD1-010": {
+"t": "tamer",
+"en": "Kanata Hondo"
+},
+"BD2-008": {
+"t": "tamer",
+"en": "Valner Dragnogh"
+},
+"BD3-008": {
+"t": "tamer",
+"en": "Shoto Kazama (Black)"
+},
+"BD4-008": {
+"t": "tamer",
+"en": "Shishiko Sakigake"
+},
+"SD1-06": {
+"t": "tamer",
+"en": "Kanata Hondo"
+},
+"SD2-06": {
+"t": "tamer",
+"en": "Valner Dragnogh"
+}
+}

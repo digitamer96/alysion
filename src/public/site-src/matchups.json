@@ -1,0 +1,385 @@
+{
+ "_note": "상성표. 키 'a|b' = a 덱 입장의 상성. r: 2 유리, 1 약간 유리, 0 반반, -1 약간 불리, -2 불리. ev: S=공략 사이트 언급, C=카드 분석. 반대 방향은 자동으로 -r. 덱 id는 board/decks.json 기준. 문장은 a 덱 기준으로 쓴다(ja·en·ko).",
+ "decks": [
+  "wargreymon",
+  "zephagamon",
+  "nidhogg",
+  "yukinamon",
+  "aggro",
+  "rubius",
+  "imperialdramon",
+  "metalgaruru-pluto",
+  "metalgaruru",
+  "ultimate"
+ ],
+ "short": {
+  "wargreymon": {
+   "ja": "ウォーグレ",
+   "en": "WarGrey",
+   "ko": "워그"
+  },
+  "zephagamon": {
+   "ja": "ゼファー",
+   "en": "Zepha",
+   "ko": "제퍼"
+  },
+  "nidhogg": {
+   "ja": "ニーズ",
+   "en": "Nidhogg",
+   "ko": "니즈헤그"
+  },
+  "yukinamon": {
+   "ja": "ユキナ",
+   "en": "Yukina",
+   "ko": "유키나"
+  },
+  "aggro": {
+   "ja": "青緑アグロ",
+   "en": "Aggro",
+   "ko": "어그로"
+  },
+  "rubius": {
+   "ja": "ルビウス",
+   "en": "Rubeus",
+   "ko": "루비우스"
+  },
+  "imperialdramon": {
+   "ja": "インペリ",
+   "en": "Imperial",
+   "ko": "임페리얼"
+  },
+  "metalgaruru-pluto": {
+   "ja": "プルート",
+   "en": "Pluto",
+   "ko": "플루토"
+  },
+  "metalgaruru": {
+   "ja": "メタガル",
+   "en": "MetalGaru",
+   "ko": "메탈가루"
+  },
+  "ultimate": {
+   "ja": "究極体",
+   "en": "Ultimate",
+   "ko": "궁극체"
+  }
+ },
+ "checked": "2026-12-02",
+ "pairs": {
+  "wargreymon|zephagamon": {
+   "r": -1,
+   "ev": "S",
+   "ja": "ゼファーガモン側がブロッカーを複数並べると、ウォーグレイモンの連続アタックが止められます。先にブロッカーを除去する手段が少なく、やや不利です。",
+   "en": "Zephagamon's wall of Blockers soaks up WarGreymon's chain of attacks, and Yellow has few ways to clear Blockers first. Slightly unfavored.",
+   "ko": "제퍼가몬 쪽에 블로커가 여러 장 서면 워그레이몬의 연속 공격이 막힙니다. 블로커를 먼저 지울 수단이 적어 약간 불리합니다."
+  },
+  "wargreymon|nidhogg": {
+   "r": 0,
+   "ev": "C",
+   "ja": "ニーズヘッグモンのレスト・デッキ下送りはDP5000以下にしか届かないため、ウォーグレイモン本体は残ります。ただし序盤の小型はまとめて流されやすく、五分です。",
+   "en": "Nidhoggmon's suspend-and-bottom-deck effect only reaches DP 5000 or less, so WarGreymon itself survives, but your early small Digimon can be swept all at once. Even.",
+   "ko": "니즈헤그몬의 레스트·덱 아래 보내기는 DP 5000 이하에만 닿아 워그레이몬 본체는 버팁니다. 대신 초반에 깐 작은 디지몬은 한 번에 쓸리기 쉬워 반반입니다."
+  },
+  "wargreymon|yukinamon": {
+   "r": 0,
+   "ev": "C",
+   "ja": "ウォーグレイモンのDPマイナスでセッカモン（DP6000）は処理しやすい一方、ユキナモンは進化元の枚数でバトルに勝つため、DP勝負が通りにくく五分です。",
+   "en": "WarGreymon's DP reduction handles Sekkamon (DP 6000) well, but Yukinamon wins battles by digivolution-card count, so DP alone won't settle it. Even.",
+   "ko": "워그레이몬의 DP 감소로 셋카몬(DP 6000)은 잘 잡지만, 유키나몬은 진화원 수로 배틀을 이겨 DP 싸움이 잘 통하지 않습니다. 반반입니다."
+  },
+  "wargreymon|aggro": {
+   "r": 1,
+   "ev": "S",
+   "ja": "黄のリカバリーとブロッカーでセキュリティを積み直されると、アグロは打点が足りなくなります。ただし初手が噛み合わないと、そのまま押し切られます。",
+   "en": "Yellow's Recovery and Blockers rebuild security faster than Aggro can chip it away. If your opening hand stumbles, though, you can still get run over.",
+   "ko": "노랑의 리커버리와 블로커로 시큐리티가 다시 늘면 어그로는 공격 횟수가 모자랍니다. 다만 초반 패가 꼬이면 그대로 밀리니 방심은 금물입니다."
+  },
+  "wargreymon|rubius": {
+   "r": -1,
+   "ev": "S",
+   "ja": "ルビウスドラモン側はブロッカーを除去しつつ、複数枚チェックで先にセキュリティを削ってきます。攻略サイトでもウォーグレイモンに強い相手とされています。",
+   "en": "Rubeusdramon removes Blockers and checks several security cards per attack, racing WarGreymon down first. Guide sites also name it as a good answer to WarGreymon.",
+   "ko": "루비우스드라몬 쪽은 블로커를 지우면서 여러 장 체크로 먼저 시큐리티를 깎습니다. 공략 사이트들도 워그레이몬에 강한 상대로 꼽습니다."
+  },
+  "wargreymon|imperialdramon": {
+   "r": -1,
+   "ev": "S",
+   "ja": "インペリアルドラモンのデッキ作者（note）は、ウォーグレイモン戦をインペリアル側やや有利と見ています。ジャミング持ちがセキュリティバトルで残り、早く決着がつくためです。",
+   "en": "The author of the Imperialdramon list (note) rates this as slightly favored for Imperialdramon: its Jamming Digimon survive security battles and close the game quickly.",
+   "ko": "황제드라몬 덱 작성자(note)는 이 대결을 황제드라몬 쪽 약간 유리로 봅니다. 재밍 디지몬이 시큐리티 배틀에서 살아남아 승부가 빨리 나기 때문입니다."
+  },
+  "wargreymon|metalgaruru-pluto": {
+   "r": 1,
+   "ev": "C",
+   "ja": "紫はトラッシュが溜まる前の序盤の圧力に弱いデッキです。ウォーグレイモンの連続アタックで準備前にセキュリティを削れれば、やや有利です。",
+   "en": "Purple is weak to pressure before its trash fills up. If WarGreymon's chain attacks strip its security before it sets up, you're slightly favored.",
+   "ko": "보라 덱은 트래시가 쌓이기 전 초반 압박에 약합니다. 워그레이몬의 연속 공격으로 준비 전에 시큐리티를 깎으면 약간 유리합니다."
+  },
+  "wargreymon|metalgaruru": {
+   "r": 1,
+   "ev": "C",
+   "ja": "メタルガルルモンは進化元を2枚破棄して初めて紫のオプションを無料で使え、復活させるデジモンもトラッシュに溜まっている必要があります。その前に連続アタックで押し込めば、やや有利です。",
+   "en": "MetalGarurumon has to trash 2 digivolution cards to cast a purple Option for free, and it needs Digimon in the trash to revive. Push hard before that and you're slightly favored.",
+   "ko": "메탈가루몬은 진화원 2장을 버려야 보라 옵션을 공짜로 쓰고, 되살릴 디지몬도 트래시에 쌓여 있어야 합니다. 그 전에 연속 공격으로 밀어붙이면 약간 유리합니다."
+  },
+  "wargreymon|ultimate": {
+   "r": 0,
+   "ev": "C",
+   "ja": "究極体コントロールは序盤が遅い反面、ホーリードラモンでセキュリティを2枚回復し、セキュリティにはガイアフォースも入っています。回復される前に削り切れるかの勝負で、五分です。",
+   "en": "Ultimate Control starts slowly, but Magnadramon recovers 2 security cards and Gaia Force waits in its security. It comes down to finishing before the Recovery lands. Even.",
+   "ko": "궁극체 컨트롤은 초반이 느린 대신 홀리드라몬으로 시큐리티를 2장 회복하고, 시큐리티에 가이아 포스도 들어 있습니다. 회복 전에 끝낼 수 있느냐의 싸움이라 반반입니다."
+  },
+  "zephagamon|nidhogg": {
+   "r": 0,
+   "ev": "S",
+   "ja": "ニーズヘッグモンはDP6000以上のブロッカーに触れませんが、クレニアムモンの耐性が効かない「デッキ下送り」を使います。互いに弱点を突けるため五分です。",
+   "en": "Nidhoggmon can't touch Blockers with DP 6000 or more, but its bottom-deck removal gets around Craniamon's protection. Each side can hit the other's weak spot. Even.",
+   "ko": "니즈헤그몬은 DP 6000 이상 블로커를 건드리지 못하지만, 크레니엄몬 보호가 막지 못하는 '덱 아래로 보내기'를 씁니다. 서로 약점을 찌를 수 있어 반반입니다."
+  },
+  "zephagamon|yukinamon": {
+   "r": 0,
+   "ev": "C",
+   "ja": "ユキナモンは進化元の枚数でバトルに勝つため、ブロックしてもブロッカーを失います。一方でゼファーガモンのブロッカーの物量は、ユキナモン1体では捌き切れません。五分です。",
+   "en": "Yukinamon wins battles by digivolution-card count, so blocking it costs you the Blocker. On the other hand, a single Yukinamon can't clear Zephagamon's whole wall. Even.",
+   "ko": "유키나몬은 진화원 수로 배틀을 이겨 블로커로 막아도 블로커만 잃습니다. 반대로 제퍼가몬의 블로커 물량은 유키나몬 한 마리로 다 치우기 어렵습니다. 반반입니다."
+  },
+  "zephagamon|aggro": {
+   "r": 2,
+   "ev": "S",
+   "ja": "アグロはDP6000以上のブロッカーや複数のブロッカーに止められる、というのが攻略サイト共通の評価です。ゼファーガモンが立つと、アタックがほぼ通りません。",
+   "en": "Guide sites agree that Aggro stalls against multiple Blockers, especially DP 6000 and up. Once Zephagamon lands, Aggro's attacks barely get through.",
+   "ko": "어그로는 DP 6000 이상 블로커나 블로커 여러 장에 막힌다는 게 공략 사이트들의 공통 평가입니다. 제퍼가몬이 서면 공격이 거의 통하지 않습니다."
+  },
+  "zephagamon|rubius": {
+   "r": -1,
+   "ev": "C",
+   "ja": "ルビウスドラモンのラインはアタック時・進化時にDP4000～6000以下（本堂カナタや進化元でさらに上がる）を消滅させ、ゼファーガモンデッキのブロッカー（ほとんどがDP5000～7000）を1体ずつはがします。やや不利です。",
+   "en": "The Rubeusdramon line deletes DP 4000–6000 or less when attacking or digivolving (Kanata Hondo and digivolution cards raise that cap), peeling off Zephagamon's Blockers (mostly DP 5000–7000) one by one. Slightly unfavored.",
+   "ko": "루비우스드라몬 라인은 공격·진화 때 DP 4000~6000 이하(혼도 카나타·진화원으로 더 늘어남)를 지워, 제퍼가몬 덱의 블로커(대부분 DP 5000~7000)를 하나씩 벗겨냅니다. 약간 불리합니다."
+  },
+  "zephagamon|imperialdramon": {
+   "r": 1,
+   "ev": "S",
+   "ja": "インペリアルドラモンのデッキ作者（note）も、ゼファーガモン戦をインペリアル側やや不利と見ています。ブロッカーが多いと、小型アタッカーの連続アタック回数が大きく減ります。",
+   "en": "The author of the Imperialdramon list (note) also rates this as slightly unfavored for Imperialdramon: lots of Blockers sharply cut how many times its small attackers can swing.",
+   "ko": "황제드라몬 덱 작성자(note)도 이 대결을 황제드라몬 쪽 약간 불리로 봅니다. 블로커가 많으면 작은 공격수의 연속 공격 횟수가 크게 줄어듭니다."
+  },
+  "zephagamon|metalgaruru-pluto": {
+   "r": 0,
+   "ev": "C",
+   "ja": "どちらも遅いコントロールなので長期戦になります。紫の道連れ（デビモン）とブロッカーが相打ちになりやすく、五分です。",
+   "en": "Both are slow control decks, so expect a long game. Purple's Retaliation (Devimon) tends to trade one-for-one with Blockers. Even.",
+   "ko": "둘 다 느린 컨트롤이라 장기전이 됩니다. 보라의 길동무(데블몬)와 블로커가 맞교환되기 쉬워 반반입니다."
+  },
+  "zephagamon|metalgaruru": {
+   "r": 0,
+   "ev": "C",
+   "ja": "メタルガルルモンはトラッシュからデジモンを復活させ、ブロッカーと消耗戦をします。先に盤面を整えた側が勝ちやすく、五分です。",
+   "en": "MetalGarurumon revives Digimon from the trash and grinds against Blockers. Whichever side sets up its board first usually wins. Even.",
+   "ko": "메탈가루몬은 트래시에서 디지몬을 되살려 블로커와 소모전을 벌입니다. 먼저 필드를 갖춘 쪽이 이기기 쉬워 반반입니다."
+  },
+  "zephagamon|ultimate": {
+   "r": -1,
+   "ev": "C",
+   "ja": "究極体コントロールのLv6・7はDP10000以上で、ブロッカーをバトルで倒せます。クレニアムモンの耐性もバトルでの消滅は防げないため、やや不利です。",
+   "en": "Ultimate Control's Level 6 and 7 Digimon have DP 10000 or more and beat Blockers in battle, and Craniamon's protection doesn't stop deletion in battle. Slightly unfavored.",
+   "ko": "궁극체 컨트롤의 Lv6·7은 DP 10000 이상이라 블로커를 배틀로 이깁니다. 크레니엄몬 보호도 배틀 소멸은 막지 못해 약간 불리합니다."
+  },
+  "nidhogg|yukinamon": {
+   "r": -1,
+   "ev": "C",
+   "ja": "ユキナモンはDP10000以上でニーズヘッグモンの範囲（DP5000以下）の外にいるうえ、進化元破棄で緑の進化の流れも崩してきます。やや不利です。",
+   "en": "Yukinamon sits at DP 10000 or more, outside Nidhoggmon's DP 5000 range, and its digivolution-card trashing disrupts Green's evolution chains. Slightly unfavored.",
+   "ko": "유키나몬은 DP 10000 이상이라 니즈헤그몬의 범위(DP 5000 이하) 밖이고, 진화원 폐기로 초록의 진화 흐름도 끊습니다. 약간 불리합니다."
+  },
+  "nidhogg|aggro": {
+   "r": 2,
+   "ev": "S",
+   "ja": "攻略サイトがアグロの天敵に挙げる組み合わせです。ニーズヘッグモンがDP5000以下をまとめてレストさせ、デッキの下に送って一掃します。",
+   "en": "Guide sites call this Aggro's natural predator: Nidhoggmon suspends everything at DP 5000 or less and sends it all to the bottom of the deck.",
+   "ko": "공략 사이트들이 어그로의 천적으로 꼽는 조합입니다. 니즈헤그몬이 DP 5000 이하를 전부 레스트시키고 덱 아래로 보내 한 번에 정리합니다."
+  },
+  "nidhogg|rubius": {
+   "r": 0,
+   "ev": "C",
+   "ja": "ルビウスドラモン本体（DP11000〜12000）には触れませんが、そこへ至るLv3〜4のラインはニーズヘッグモンで流せます。進化が先か一掃が先かの勝負で、五分です。",
+   "en": "Nidhoggmon can't touch Rubeusdramon itself (DP 11000–12000), but it can sweep the Level 3–4 line leading up to it. A race between evolution and the sweep. Even.",
+   "ko": "루비우스드라몬 본체(DP 11000~12000)는 못 건드리지만, 거기까지 가는 Lv3~4 라인은 니즈헤그몬으로 쓸 수 있습니다. 진화가 먼저냐 정리가 먼저냐의 싸움이라 반반입니다."
+  },
+  "nidhogg|imperialdramon": {
+   "r": 1,
+   "ev": "S",
+   "ja": "インペリアルドラモンのデッキ作者（note）は、ニーズヘッグモン戦をインペリアル側やや不利と見ています。小型のジャミング持ちを横に並べるため、一掃に弱いからです。",
+   "en": "The author of the Imperialdramon list (note) rates this as slightly unfavored for Imperialdramon: it spreads small Jamming Digimon wide, which a mass sweep punishes.",
+   "ko": "황제드라몬 덱 작성자(note)는 이 대결을 황제드라몬 쪽 약간 불리로 봅니다. 작은 재밍 디지몬을 넓게 까는 덱이라 일괄 정리에 약하기 때문입니다."
+  },
+  "nidhogg|metalgaruru-pluto": {
+   "r": 1,
+   "ev": "S",
+   "ja": "紫は消滅ではない「デッキ下送り」に弱いデッキです。トラッシュにも消滅時効果にもつながらないため、復活の流れが止まります。",
+   "en": "Purple is weak to bottom-deck removal: it skips both the trash and on-deletion effects, so the revival plan never gets going.",
+   "ko": "보라 덱은 소멸이 아닌 '덱 아래로 보내기'에 약합니다. 트래시에도 안 가고 소멸 시 효과도 안 나와 부활 흐름이 멈춥니다."
+  },
+  "nidhogg|metalgaruru": {
+   "r": 1,
+   "ev": "S",
+   "ja": "メタルガルルモンもデッキ下送りの除去に弱いと攻略サイトで指摘されており、ニーズヘッグモンはその代表格です。",
+   "en": "Guide sites also point out that MetalGarurumon struggles against bottom-deck removal, and Nidhoggmon is the textbook example.",
+   "ko": "메탈가루몬 덱도 덱 아래로 보내는 제거에 약하다고 공략 사이트들이 지적합니다. 니즈헤그몬이 대표적인 상대입니다."
+  },
+  "nidhogg|ultimate": {
+   "r": -1,
+   "ev": "C",
+   "ja": "究極体コントロールはLv6を手札から直接出し、DP10000以上から始まります。ニーズヘッグモンの範囲（DP5000以下）の外なので、やや不利です。",
+   "en": "Ultimate Control drops Level 6 Digimon straight from hand at DP 10000 or more, outside Nidhoggmon's DP 5000 range. Slightly unfavored.",
+   "ko": "궁극체 컨트롤은 Lv6를 패에서 바로 내 DP 10000 이상으로 시작합니다. 니즈헤그몬의 범위(DP 5000 이하) 밖이라 약간 불리합니다."
+  },
+  "yukinamon|aggro": {
+   "r": -1,
+   "ev": "S",
+   "ja": "アグロは進化元の少ないLv3を直接並べるため、ユキナモンの進化元破棄が刺さりにくい相手です。攻略サイトでも、ユキナモンが出る前に速く攻めるのが対策とされています。",
+   "en": "Aggro plays Level 3s straight onto the field with few digivolution cards, so Yukinamon's trashing has little to hit. Guide sites list fast pressure before Yukinamon lands as the way to beat it.",
+   "ko": "어그로는 진화원이 적은 Lv3를 바로 까는 덱이라 유키나몬의 진화원 폐기가 잘 안 통합니다. 공략 사이트들도 유키나몬이 나오기 전 빠른 압박을 대처법으로 꼽습니다."
+  },
+  "yukinamon|rubius": {
+   "r": 1,
+   "ev": "S",
+   "ja": "ルビウスドラモンは進化元を失うと、DPもチェック枚数も下がります。攻略サイトでも、青の進化元破棄がよく刺さる相手とされています。",
+   "en": "Rubeusdramon loses DP and extra checks along with its digivolution cards, and guide sites note that Blue's source removal is very effective against it.",
+   "ko": "루비우스드라몬은 진화원을 잃으면 DP와 체크 수가 같이 떨어집니다. 공략 사이트들도 파랑의 진화원 제거가 아주 잘 듣는 상대로 봅니다."
+  },
+  "yukinamon|imperialdramon": {
+   "r": 0,
+   "ev": "S",
+   "ja": "インペリアルドラモンのデッキ作者（note）の評価は五分です。進化元の削り合いと、ジャミングの粘り合いになります。",
+   "en": "The author of the Imperialdramon list (note) calls it 50:50: a tug-of-war between trashing digivolution cards and Jamming attackers.",
+   "ko": "황제드라몬 덱 작성자(note)의 평가는 5:5입니다. 진화원 깎기와 재밍 공격수의 버티기 싸움이 됩니다."
+  },
+  "yukinamon|metalgaruru-pluto": {
+   "r": 1,
+   "ev": "C",
+   "ja": "メタルガルルモンは進化元を2枚破棄して（デジバースト2）初めてオプションを無料で使えます。ユキナモン側の進化元破棄がその条件をすぐに崩すので、やや有利です。",
+   "en": "MetalGarurumon has to trash 2 digivolution cards (Digi-Burst 2) to cast an Option for free. Yukinamon's digivolution-card trashing breaks that condition right away, so you're slightly favored.",
+   "ko": "메탈가루몬은 진화원 2장을 버려야(디지버스트 2) 옵션을 공짜로 씁니다. 유키나몬 쪽 진화원 폐기가 그 조건을 바로 무너뜨려 약간 유리합니다."
+  },
+  "yukinamon|metalgaruru": {
+   "r": 1,
+   "ev": "C",
+   "ja": "メタルガルルモンの効果（デジバースト2）に必要な進化元を、ユキナモンやレナモンで剥がせるので、やや有利です。",
+   "en": "Yukinamon and Renamon can strip the digivolution cards MetalGarurumon needs for its Digi-Burst 2, so you're slightly favored.",
+   "ko": "메탈가루몬 효과(디지버스트 2)에 필요한 진화원을 유키나몬·레나몬으로 벗겨낼 수 있어 약간 유리합니다."
+  },
+  "yukinamon|ultimate": {
+   "r": 1,
+   "ev": "C",
+   "ja": "究極体コントロールはLv6を手札から直接出すため、進化元がほとんどありません。進化元の枚数でバトルに勝つユキナモンには戦いやすい相手です。ただしヴォルケニックドラモンなど、バトル外の除去には注意しましょう。",
+   "en": "Ultimate Control plays Level 6s straight from hand, so they carry almost no digivolution cards, which is exactly what Yukinamon, which wins battles by source count, wants. Watch out for removal outside battle, such as Volcanicdramon.",
+   "ko": "궁극체 컨트롤은 Lv6를 패에서 바로 내 진화원이 거의 없습니다. 진화원 수로 배틀을 이기는 유키나몬에게는 상대하기 쉬운 덱입니다. 다만 볼케닉드라몬 같은 배틀 밖 제거는 조심하세요."
+  },
+  "aggro|rubius": {
+   "r": 1,
+   "ev": "C",
+   "ja": "ルビウスドラモンは進化ラインが長く、毎ターン複数並ぶアグロを1体ずつ消していても追いつきません。やや有利です。",
+   "en": "Rubeusdramon's evolution line is long, and deleting one Digimon at a time can't keep up with Aggro flooding several each turn. Slightly favored.",
+   "ko": "루비우스드라몬은 진화 라인이 길어, 매 턴 여러 마리를 까는 어그로를 한 마리씩 지워서는 따라잡지 못합니다. 약간 유리합니다."
+  },
+  "aggro|imperialdramon": {
+   "r": 0,
+   "ev": "C",
+   "ja": "どちらもジャミング持ちのブイモン系を使う速い青緑デッキで、先攻と初手に大きく左右されます。五分です。",
+   "en": "Both are fast blue-green decks built on Jamming Veemon lines, so going first and the opening hand decide a lot. Even.",
+   "ko": "둘 다 재밍 브이몬 계열을 쓰는 빠른 청록 덱이라 선공과 초반 패에 크게 좌우됩니다. 반반입니다."
+  },
+  "aggro|metalgaruru-pluto": {
+   "r": 1,
+   "ev": "S",
+   "ja": "紫は準備が整う前の序盤の圧力に弱い、というのが攻略サイトの評価です。ただし、デビモンの道連れによる相打ちは覚悟しておきましょう。",
+   "en": "Guide sites agree Purple is weak to early pressure before it sets up. Expect a few even trades from Devimon's Retaliation, though.",
+   "ko": "보라 덱은 준비가 끝나기 전 초반 압박에 약하다는 게 공략 사이트들의 평가입니다. 다만 데블몬의 길동무로 맞교환당하는 건 각오해야 합니다."
+  },
+  "aggro|metalgaruru": {
+   "r": 1,
+   "ev": "S",
+   "ja": "メタルガルルモンも準備前の圧力に弱いデッキです。トラッシュが溜まる前にセキュリティを削り切るのが目標です。",
+   "en": "MetalGarurumon is also weak to pressure before it sets up. The goal is to clear its security before the trash fills up.",
+   "ko": "메탈가루몬 덱도 셋업 전 압박에 약합니다. 트래시가 쌓이기 전에 시큐리티를 다 깎는 게 목표입니다."
+  },
+  "aggro|ultimate": {
+   "r": 2,
+   "ev": "S",
+   "ja": "究極体コントロールは登場コスト10〜15のカードがほとんどで、ブロッカーもほぼいないため、速いアグロに弱いデッキです。攻略サイトでも青緑アグロが対策に挙げられています。ただしヴォルケニックドラモン（DP4000以下をすべて消滅）に備え、一度に並べすぎないこと。",
+   "en": "Most of Ultimate Control's cards cost 10–15 to play and it runs almost no Blockers, so fast Aggro punishes it; guide sites name Blue-Green Aggro as a counter. Don't overextend into Volcanicdramon, which deletes everything at DP 4000 or less.",
+   "ko": "궁극체 컨트롤은 등장 코스트 10~15짜리가 대부분이고 블로커도 거의 없어 빠른 어그로에 약합니다. 공략 사이트도 청록 어그로를 대처 덱으로 꼽습니다. 단, 볼케닉드라몬(DP 4000 이하 전부 소멸)에 대비해 한 번에 다 깔지 마세요."
+  },
+  "rubius|imperialdramon": {
+   "r": 1,
+   "ev": "C",
+   "ja": "インペリアルドラモンのジャミング持ちは多くがDP4000以下で、ルビウスドラモンのラインの消滅効果にそのまま引っかかります。やや有利です。",
+   "en": "Most of Imperialdramon's Jamming Digimon are DP 4000 or less, right in range of the Rubeusdramon line's deletion effects. Slightly favored.",
+   "ko": "황제드라몬 덱의 재밍 디지몬은 대부분 DP 4000 이하라 루비우스드라몬 라인의 소멸 효과에 그대로 걸립니다. 약간 유리합니다."
+  },
+  "rubius|metalgaruru-pluto": {
+   "r": -1,
+   "ev": "C",
+   "ja": "ルビウスドラモンの除去はすべて「消滅」なので、紫の消滅時効果やトラッシュからの復活をむしろ後押ししてしまいます。やや不利です。",
+   "en": "All of Rubeusdramon's removal is deletion, which actually feeds Purple's on-deletion effects and revival from the trash. Slightly unfavored.",
+   "ko": "루비우스드라몬의 제거는 전부 '소멸'이라 보라 덱의 소멸 시 효과와 트래시 부활을 오히려 돕습니다. 약간 불리합니다."
+  },
+  "rubius|metalgaruru": {
+   "r": -1,
+   "ev": "C",
+   "ja": "消滅でしか除去できない赤は、メタルガルルモン側のトラッシュを肥やしてしまいます。復活の連鎖が回る前にセキュリティを削る必要があり、やや不利です。",
+   "en": "Red removes only by deletion, which fills MetalGarurumon's trash. You need to take its security before the revival chain gets rolling. Slightly unfavored.",
+   "ko": "소멸로만 제거하는 빨강은 메탈가루몬 쪽 트래시를 채워 줍니다. 부활 연쇄가 돌기 전에 시큐리티를 깎아야 해서 약간 불리합니다."
+  },
+  "rubius|ultimate": {
+   "r": 0,
+   "ev": "C",
+   "ja": "ルビウスドラモンの消滅効果は基本DP4000～6000以下なので（本堂カナタや進化元で上げても）、究極体コントロールのLv6・7にはなかなか届きません。そのかわり相手が遅い間に複数枚チェックで先に削れるので、五分です。",
+   "en": "Rubeusdramon's delete effects start at DP 4000–6000 or less, so even with Kanata Hondo and digivolution cards raising the cap they rarely reach Ultimate Control's Level 6s and 7s. On the other hand, multi-card checks can chip security while that deck is slow, so it's even.",
+   "ko": "루비우스드라몬의 소멸 효과는 기본 DP 4000~6000 이하라(혼도 카나타·진화원으로 늘려도) 궁극체 컨트롤의 Lv6·7에는 잘 닿지 않습니다. 대신 상대가 느린 사이 여러 장 체크로 먼저 깎을 수 있어 반반입니다."
+  },
+  "imperialdramon|metalgaruru-pluto": {
+   "r": 1,
+   "ev": "C",
+   "ja": "ジャミング持ちで序盤からセキュリティを攻められるため、準備の遅い紫にはやや有利です。",
+   "en": "Jamming Digimon can hit security from the early turns, which gives an edge against Purple's slow setup. Slightly favored.",
+   "ko": "재밍 디지몬으로 초반부터 시큐리티를 칠 수 있어, 준비가 느린 보라 덱을 상대로 약간 유리합니다."
+  },
+  "imperialdramon|metalgaruru": {
+   "r": 1,
+   "ev": "C",
+   "ja": "メタルガルルモンが揃う前に、ジャミングの連続アタックで決着をつけられるため、やや有利です。",
+   "en": "Jamming chain attacks can end the game before MetalGarurumon comes together. Slightly favored.",
+   "ko": "메탈가루몬이 갖춰지기 전에 재밍 연속 공격으로 끝낼 수 있어 약간 유리합니다."
+  },
+  "imperialdramon|ultimate": {
+   "r": 1,
+   "ev": "C",
+   "ja": "究極体コントロールはブロッカーがほぼおらず、ジャミングの連続アタックを止めにくいデッキです。ヴォルケニックドラモンの一掃にだけ注意すれば、やや有利です。",
+   "en": "Ultimate Control has almost no Blockers to stop Jamming chain attacks. Play around Volcanicdramon's sweep and you're slightly favored.",
+   "ko": "궁극체 컨트롤은 블로커가 거의 없어 재밍 연속 공격을 막기 어렵습니다. 볼케닉드라몬의 일괄 소멸만 조심하면 약간 유리합니다."
+  },
+  "metalgaruru-pluto|metalgaruru": {
+   "r": 0,
+   "ev": "C",
+   "ja": "同じ紫の復活系同士で、先にトラッシュを肥やして主力を出した側が勝ちます。五分です。",
+   "en": "Two takes on the same Purple revival plan: whoever fills the trash and lands their key card first wins. Even.",
+   "ko": "같은 보라 부활 계열끼리라 먼저 트래시를 채우고 핵심 카드를 내는 쪽이 이깁니다. 반반입니다."
+  },
+  "metalgaruru-pluto|ultimate": {
+   "r": 0,
+   "ev": "C",
+   "ja": "どちらも遅いデッキで長期戦になります。究極体の高いDPと紫の復活の物量がぶつかり、五分です。",
+   "en": "Both decks are slow, so the game goes long: Ultimate's big DP against Purple's steady revivals. Even.",
+   "ko": "둘 다 느린 덱이라 장기전이 됩니다. 궁극체의 큰 DP와 보라의 부활 물량이 맞서 반반입니다."
+  },
+  "metalgaruru|ultimate": {
+   "r": 0,
+   "ev": "C",
+   "ja": "遅いデッキ同士の長期戦です。メタルガルルモンが高コストのオプションを無償で使う力と、究極体の高いDPがぶつかり、五分です。",
+   "en": "A long game between slow decks: MetalGarurumon casting expensive Options for free against Ultimate's big DP. Even.",
+   "ko": "느린 덱끼리의 장기전입니다. 메탈가루몬이 비싼 옵션을 공짜로 쓰는 힘과 궁극체의 큰 DP가 맞서 반반입니다."
+  }
+ }
+}

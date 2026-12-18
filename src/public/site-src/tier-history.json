@@ -1,0 +1,1185 @@
+{
+ "_note": "티어 변동 기록. make-public.js 가 빌드 때 오늘 티어가 마지막 기록과 다르면 덧붙인다(같은 날이면 덮어씀). 손으로 고쳐도 된다.",
+ "entries": [
+  {
+   "date": "2026-11-30",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "A",
+    "rubius": "A",
+    "metalgaruru-pluto": "A",
+    "shinegreymon": "A",
+    "imperialdramon": "A",
+    "diaboromon": "B",
+    "metalgaruru": "B",
+    "leomon": "B",
+    "hercules": "B",
+    "aggro": "B",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "S",
+    "rubius": "A",
+    "metalgaruru-pluto": "A",
+    "shinegreymon": "B",
+    "imperialdramon": "A",
+    "diaboromon": "C",
+    "metalgaruru": "A",
+    "leomon": "B",
+    "hercules": "B",
+    "aggro": "A",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "S",
+    "aggro": "S",
+    "rubius": "A",
+    "metalgaruru-pluto": "A",
+    "shinegreymon": "B",
+    "imperialdramon": "A",
+    "diaboromon": "C",
+    "metalgaruru": "A",
+    "ultimate": "A",
+    "leomon": "B",
+    "hercules": "B",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "ultimate": {
+     "ja": "多色究極体コントロール",
+     "en": "Multicolor Mega Control",
+     "ko": "다색 궁극체 컨트롤"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "A",
+    "aggro": "S",
+    "rubius": "A",
+    "metalgaruru-pluto": "B",
+    "shinegreymon": "B",
+    "imperialdramon": "A",
+    "diaboromon": "C",
+    "metalgaruru": "A",
+    "ultimate": "A",
+    "leomon": "B",
+    "hercules": "B",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "ultimate": {
+     "ja": "多色究極体コントロール",
+     "en": "Multicolor Mega Control",
+     "ko": "다색 궁극체 컨트롤"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "A",
+    "aggro": "S",
+    "rubius": "A",
+    "metalgaruru-pluto": "B",
+    "shinegreymon": "B",
+    "imperialdramon": "A",
+    "diaboromon": "C",
+    "metalgaruru": "B",
+    "ultimate": "A",
+    "leomon": "B",
+    "hercules": "B",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "ultimate": {
+     "ja": "多色究極体コントロール",
+     "en": "Multicolor Mega Control",
+     "ko": "다색 궁극체 컨트롤"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    }
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "A",
+    "aggro": "S",
+    "rubius": "A",
+    "metalgaruru-pluto": "B",
+    "shinegreymon": "B",
+    "imperialdramon": "A",
+    "diaboromon": "C",
+    "metalgaruru": "B",
+    "ultimate": "A",
+    "lilithmon": "A",
+    "leomon": "B",
+    "hercules": "B",
+    "alphorce": "B",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "ultimate": {
+     "ja": "多色究極体コントロール",
+     "en": "Multicolor Mega Control",
+     "ko": "다색 궁극체 컨트롤"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    },
+    "lilithmon": {
+     "ja": "紫リリスモン",
+     "en": "Purple Lilithmon",
+     "ko": "보라 리리스몬"
+    },
+    "alphorce": {
+     "ja": "青アルフォースブイドラモン",
+     "en": "Blue UlforceVeedramon",
+     "ko": "파랑 알포스브이드라몬"
+    }
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "A",
+    "aggro": "S",
+    "rubius": "A",
+    "metalgaruru-pluto": "B",
+    "shinegreymon": "B",
+    "imperialdramon": "A",
+    "diaboromon": "C",
+    "metalgaruru": "B",
+    "ultimate": "A",
+    "lilithmon": "A",
+    "leomon": "B",
+    "hercules": "B",
+    "alphorce": "B",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C",
+    "dbrigade": "B"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "ultimate": {
+     "ja": "多色究極体コントロール",
+     "en": "Multicolor Mega Control",
+     "ko": "다색 궁극체 컨트롤"
+    },
+    "lilithmon": {
+     "ja": "紫リリスモン",
+     "en": "Purple Lilithmon",
+     "ko": "보라 리리스몬"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "alphorce": {
+     "ja": "青アルフォースブイドラモン",
+     "en": "Blue UlforceVeedramon",
+     "ko": "파랑 알포스브이드라몬"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    },
+    "dbrigade": {
+     "ja": "黒Dブリガード",
+     "en": "Black D-Brigade",
+     "ko": "검정 D브리가드"
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "A",
+    "aggro": "S",
+    "rubius": "A",
+    "metalgaruru-pluto": "B",
+    "shinegreymon": "B",
+    "imperialdramon": "A",
+    "diaboromon": "C",
+    "metalgaruru": "B",
+    "ultimate": "A",
+    "lilithmon": "A",
+    "leomon": "B",
+    "hercules": "B",
+    "alphorce": "B",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C",
+    "dbrigade": "B",
+    "seccon": "B"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "ultimate": {
+     "ja": "多色究極体コントロール",
+     "en": "Multicolor Mega Control",
+     "ko": "다색 궁극체 컨트롤"
+    },
+    "lilithmon": {
+     "ja": "紫リリスモン",
+     "en": "Purple Lilithmon",
+     "ko": "보라 리리스몬"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "alphorce": {
+     "ja": "青アルフォースブイドラモン",
+     "en": "Blue UlforceVeedramon",
+     "ko": "파랑 알포스브이드라몬"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    },
+    "dbrigade": {
+     "ja": "黒Dブリガード",
+     "en": "Black D-Brigade",
+     "ko": "검정 D브리가드"
+    },
+    "seccon": {
+     "ja": "黄赤セキュリティコントロール（セキュコン）",
+     "en": "Yellow-Red Security Control (SecCon)",
+     "ko": "노랑·빨강 시큐리티 컨트롤 (시큐컨)"
+    }
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "A",
+    "aggro": "S",
+    "rubius": "A",
+    "metalgaruru-pluto": "B",
+    "shinegreymon": "B",
+    "imperialdramon": "B",
+    "diaboromon": "C",
+    "metalgaruru": "C",
+    "ultimate": "S",
+    "lilithmon": "A",
+    "leomon": "B",
+    "hercules": "C",
+    "alphorce": "B",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C",
+    "dbrigade": "C",
+    "seccon": "A"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "ultimate": {
+     "ja": "多色究極体コントロール",
+     "en": "Multicolor Mega Control",
+     "ko": "다색 궁극체 컨트롤"
+    },
+    "lilithmon": {
+     "ja": "紫リリスモン",
+     "en": "Purple Lilithmon",
+     "ko": "보라 리리스몬"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "alphorce": {
+     "ja": "青アルフォースブイドラモン",
+     "en": "Blue UlforceVeedramon",
+     "ko": "파랑 알포스브이드라몬"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    },
+    "dbrigade": {
+     "ja": "黒Dブリガード",
+     "en": "Black D-Brigade",
+     "ko": "검정 D브리가드"
+    },
+    "seccon": {
+     "ja": "黄赤セキュリティコントロール（セキュコン）",
+     "en": "Yellow-Red Security Control (SecCon)",
+     "ko": "노랑·빨강 시큐리티 컨트롤 (시큐컨)"
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "tiers": {
+    "wargreymon": "S",
+    "zephagamon": "S",
+    "nidhogg": "S",
+    "yukinamon": "A",
+    "aggro": "S",
+    "rubius": "A",
+    "metalgaruru-pluto": "B",
+    "shinegreymon": "B",
+    "imperialdramon": "A",
+    "diaboromon": "C",
+    "metalgaruru": "C",
+    "ultimate": "S",
+    "lilithmon": "A",
+    "leomon": "B",
+    "hercules": "C",
+    "alphorce": "B",
+    "omegamon-red": "C",
+    "omegamon-blue": "C",
+    "ancientgaruru": "C",
+    "dbrigade": "C",
+    "seccon": "A"
+   },
+   "names": {
+    "wargreymon": {
+     "ja": "黄ウォーグレイモン",
+     "en": "Yellow WarGreymon",
+     "ko": "노랑 워그레이몬"
+    },
+    "zephagamon": {
+     "ja": "黒ゼファーガモン",
+     "en": "Black Zephagamon",
+     "ko": "검정 제퍼가몬"
+    },
+    "nidhogg": {
+     "ja": "緑ニーズヘッグモン",
+     "en": "Green Nidhoggmon",
+     "ko": "초록 니즈헤그몬"
+    },
+    "yukinamon": {
+     "ja": "青ユキナモン",
+     "en": "Blue Yukinamon",
+     "ko": "파랑 유키나몬"
+    },
+    "aggro": {
+     "ja": "青緑アグロ（ルーキーラッシュ）",
+     "en": "Blue-Green Aggro (Rookie Rush)",
+     "ko": "청록 어그로 (루키 러시)"
+    },
+    "rubius": {
+     "ja": "赤ルビウスドラモン",
+     "en": "Red Rubeusdramon",
+     "ko": "빨강 루비우스드라몬"
+    },
+    "metalgaruru-pluto": {
+     "ja": "紫メタルガルルモン＆プルートモン",
+     "en": "Purple MetalGarurumon & Plutomon",
+     "ko": "보라 메탈가루몬 & 플루토몬"
+    },
+    "shinegreymon": {
+     "ja": "黄シャイングレイモン",
+     "en": "Yellow ShineGreymon",
+     "ko": "노랑 샤인그레이몬"
+    },
+    "imperialdramon": {
+     "ja": "青緑インペリアルドラモン",
+     "en": "Blue-Green Imperialdramon",
+     "ko": "청록 황제드라몬"
+    },
+    "diaboromon": {
+     "ja": "黒ディアボロモン",
+     "en": "Black Diaboromon",
+     "ko": "검정 디아블로몬"
+    },
+    "metalgaruru": {
+     "ja": "紫メタルガルルモン",
+     "en": "Purple MetalGarurumon",
+     "ko": "보라 메탈가루몬"
+    },
+    "ultimate": {
+     "ja": "多色究極体コントロール",
+     "en": "Multicolor Mega Control",
+     "ko": "다색 궁극체 컨트롤"
+    },
+    "lilithmon": {
+     "ja": "紫リリスモン",
+     "en": "Purple Lilithmon",
+     "ko": "보라 리리스몬"
+    },
+    "leomon": {
+     "ja": "緑レオモン（バンチョーレオモン）",
+     "en": "Green Leomon (BanchoLeomon)",
+     "ko": "초록 레오몬 (반쵸레오몬)"
+    },
+    "hercules": {
+     "ja": "緑ヘラクルカブテリモン",
+     "en": "Green HerculesKabuterimon",
+     "ko": "초록 헤라클레스캅테리몬"
+    },
+    "alphorce": {
+     "ja": "青アルフォースブイドラモン",
+     "en": "Blue UlforceVeedramon",
+     "ko": "파랑 알포스브이드라몬"
+    },
+    "omegamon-red": {
+     "ja": "赤オメガモン",
+     "en": "Red Omnimon",
+     "ko": "빨강 오메가몬"
+    },
+    "omegamon-blue": {
+     "ja": "青オメガモン",
+     "en": "Blue Omnimon",
+     "ko": "파랑 오메가몬"
+    },
+    "ancientgaruru": {
+     "ja": "青エンシェントガルルモン",
+     "en": "Blue AncientGarurumon",
+     "ko": "파랑 에이션트가루몬"
+    },
+    "dbrigade": {
+     "ja": "黒Dブリガード",
+     "en": "Black D-Brigade",
+     "ko": "검정 D브리가드"
+    },
+    "seccon": {
+     "ja": "黄赤セキュリティコントロール（セキュコン）",
+     "en": "Yellow-Red Security Control (SecCon)",
+     "ko": "노랑·빨강 시큐리티 컨트롤 (시큐컨)"
+    }
+   }
+  }
+ ]
+}

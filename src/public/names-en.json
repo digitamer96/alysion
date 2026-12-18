@@ -1,0 +1,1232 @@
+{
+ "BD1-001": {
+  "jp": "トコモン",
+  "kr": "토코몬",
+  "en": "Tokomon",
+  "en_src": "game8.co"
+ },
+ "BD1-002": {
+  "jp": "ジェムモン",
+  "kr": "젬몬",
+  "en": "Gemmon",
+  "en_src": "game8.co"
+ },
+ "BD1-003": {
+  "jp": "リスクモン",
+  "kr": "리스크몬",
+  "en": "Liskmon",
+  "en_src": "game8.co"
+ },
+ "BD1-005": {
+  "jp": "レプティリモン",
+  "kr": "렙틸리몬",
+  "en": "Reptilimon",
+  "en_src": "game8.co"
+ },
+ "BD1-006": {
+  "jp": "ルビウスドラモン",
+  "kr": "루비우스드라몬",
+  "en": "Rubeusdramon",
+  "en_src": "game8.co"
+ },
+ "BD1-009": {
+  "jp": "リリモン",
+  "kr": "릴리몬",
+  "en": "Lillymon",
+  "en_src": "game8.co"
+ },
+ "BD2-001": {
+  "jp": "ポコモン",
+  "kr": "포코몬",
+  "en": "Viximon",
+  "en_src": "game8.co"
+ },
+ "BD2-002": {
+  "jp": "レナモン",
+  "kr": "레나몬",
+  "en": "Renamon",
+  "en_src": "game8.co"
+ },
+ "BD2-003": {
+  "jp": "テンコモン",
+  "kr": "텐코몬",
+  "en": "Tenkomon",
+  "en_src": "game8.co"
+ },
+ "BD2-004": {
+  "jp": "セッカモン",
+  "kr": "셋카몬",
+  "en": "Sekkamon",
+  "en_src": "game8.co"
+ },
+ "BD2-005": {
+  "jp": "ユキナモン",
+  "kr": "유키나몬",
+  "en": "Yukinamon",
+  "en_src": "game8.co"
+ },
+ "BD2-006": {
+  "jp": "アンドロモン",
+  "kr": "안드로몬",
+  "en": "Andromon",
+  "en_src": "game8.co"
+ },
+ "BD2-008": {
+  "jp": "ヴァルナー・ドラグノフ",
+  "kr": "발너 드라그노프",
+  "en": "Valner Dragnogh",
+  "en_src": "game8.co"
+ },
+ "BD2-010": {
+  "jp": "増殖する絶望",
+  "kr": "증식하는 절망",
+  "en": "Spreading Despair",
+  "en_src": "game8.co"
+ },
+ "BD3-001": {
+  "jp": "フラフィモン",
+  "kr": "플러피몬",
+  "en": "Fluffymon",
+  "en_src": "game8.co"
+ },
+ "BD3-003": {
+  "jp": "プテロモン",
+  "kr": "프테로몬",
+  "en": "Pteromon",
+  "en_src": "game8.co"
+ },
+ "BD3-004": {
+  "jp": "ゲイルモン",
+  "kr": "게일몬",
+  "en": "Galemon",
+  "en_src": "game8.co"
+ },
+ "BD3-005": {
+  "jp": "グランゲイルモン",
+  "kr": "그랑게일몬",
+  "en": "GrandGalemon",
+  "en_src": "game8.co"
+ },
+ "BD3-006": {
+  "jp": "ワーガルルモン：サジタリウスモード",
+  "kr": "워가루몬: 사지타리우스 모드",
+  "en": "WereGarurumon: Sagittarius Mode",
+  "en_src": "game8.co"
+ },
+ "BD3-007": {
+  "jp": "ゼファーガモン",
+  "kr": "제퍼가몬",
+  "en": "Zephagamon",
+  "en_src": "game8.co"
+ },
+ "BD3-008": {
+  "jp": "風真照人（黒）",
+  "kr": "카자마 쇼토(검정)",
+  "en": "Shoto Kazama (Black)",
+  "en_src": "game8.co"
+ },
+ "BD4-001": {
+  "jp": "フリモン",
+  "kr": "프리몬",
+  "en": "Frimon",
+  "en_src": "game8.co"
+ },
+ "BD4-003": {
+  "jp": "レオルモン",
+  "kr": "레오르몬",
+  "en": "Liollmon",
+  "en_src": "game8.co"
+ },
+ "BD4-004": {
+  "jp": "レオモン",
+  "kr": "레오몬",
+  "en": "Leomon",
+  "en_src": "game8.co"
+ },
+ "BD4-005": {
+  "jp": "グラップレオモン",
+  "kr": "아이언레오몬",
+  "en": "GrapLeomon",
+  "en_src": "game8.co"
+ },
+ "BD4-006": {
+  "jp": "バンチョーレオモン",
+  "kr": "반쵸레오몬",
+  "en": "BanchoLeomon",
+  "en_src": "game8.co"
+ },
+ "BD4-008": {
+  "jp": "魁シシコ",
+  "kr": "사키가케 시시코",
+  "en": "Shishiko Sakigake",
+  "en_src": "game8.co"
+ },
+ "BD4-009": {
+  "jp": "バンチョーの意地",
+  "kr": "반쵸의 근성",
+  "en": "Bancho's Pride",
+  "en_src": "game8.co"
+ },
+ "BT1-003": {
+  "jp": "ウパモン",
+  "kr": "우파몬",
+  "en": "Upamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-009": {
+  "jp": "モノドラモン",
+  "kr": "모노드라몬",
+  "en": "Monodramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-019": {
+  "jp": "ダークティラノモン",
+  "kr": "다크티라노몬",
+  "en": "DarkTyrannomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-020": {
+  "jp": "グラウンドラモン",
+  "kr": "그라운드라몬",
+  "en": "Groundramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-023": {
+  "jp": "スカルグレイモン",
+  "kr": "스컬그레이몬",
+  "en": "SkullGreymon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-026": {
+  "jp": "ブレイクドラモン",
+  "kr": "브레이크드라몬",
+  "en": "Breakdramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-028": {
+  "jp": "エレキモン",
+  "kr": "에렉몬",
+  "en": "Elecmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-029": {
+  "jp": "ガブモン",
+  "kr": "파피몬",
+  "en": "Gabumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-032": {
+  "jp": "ユキダルモン",
+  "kr": "프리지몬",
+  "en": "Frigimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-037": {
+  "jp": "ゴリモン",
+  "kr": "고릴라몬",
+  "en": "Gorillamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-038": {
+  "jp": "もんざえモン",
+  "kr": "퍼펫몬",
+  "en": "Monzaemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-040": {
+  "jp": "ワーガルルモン",
+  "kr": "워가루몬",
+  "en": "WereGarurumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-044": {
+  "jp": "メタルガルルモン",
+  "kr": "메탈가루몬",
+  "en": "MetalGarurumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-045": {
+  "jp": "ツカイモン",
+  "kr": "츠카이몬",
+  "en": "Tsukaimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-049": {
+  "jp": "ラブラモン",
+  "kr": "래브라몬",
+  "en": "Labramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-051": {
+  "jp": "レッパモン",
+  "kr": "레파몬",
+  "en": "Reppamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-057": {
+  "jp": "セイレーンモン",
+  "kr": "세이렌몬",
+  "en": "Sirenmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-062": {
+  "jp": "スラッシュエンジェモン",
+  "kr": "슬래쉬엔젤몬",
+  "en": "SlashAngemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-064": {
+  "jp": "ゴブリモン",
+  "kr": "고부리몬",
+  "en": "Goblimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-071": {
+  "jp": "ベジーモン",
+  "kr": "베지몬",
+  "en": "Vegiemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-074": {
+  "jp": "トゲモン",
+  "kr": "니드몬",
+  "en": "Togemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-076": {
+  "jp": "アトラーカブテリモン",
+  "kr": "아트라캅테리몬",
+  "en": "MegaKabuterimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-077": {
+  "jp": "オオクワモン",
+  "kr": "왕쿠가몬",
+  "en": "Okuwamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-084": {
+  "jp": "オメガモン",
+  "kr": "오메가몬",
+  "en": "Omnimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-086": {
+  "jp": "石田ヤマト",
+  "kr": "매튜",
+  "en": "Matt Ishida",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-087": {
+  "jp": "高石タケル",
+  "kr": "리키",
+  "en": "T.K. Takaishi",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-089": {
+  "jp": "太刀川ミミ",
+  "kr": "이미나",
+  "en": "Mimi Tachikawa",
+  "en_src": "digimoncard.io"
+ },
+ "BT1-115": {
+  "jp": "ブイドラモン",
+  "kr": "브이드라몬",
+  "en": "Veedramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-001": {
+  "jp": "ギギモン",
+  "kr": "기기몬",
+  "en": "Gigimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-002": {
+  "jp": "チビモン",
+  "kr": "꼬마몬",
+  "en": "DemiVeemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-003": {
+  "jp": "ニャロモン",
+  "kr": "야옹몬",
+  "en": "Nyaromon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-004": {
+  "jp": "アルゴモン",
+  "kr": "아르고몬",
+  "en": "Argomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-006": {
+  "jp": "ツメモン",
+  "kr": "츠메몬",
+  "en": "Tsumemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-007": {
+  "jp": "パグモン",
+  "kr": "퍼그몬",
+  "en": "Pagumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-009": {
+  "jp": "ギルモン",
+  "kr": "길몬",
+  "en": "Guilmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-010": {
+  "jp": "ピヨモン",
+  "kr": "피요몬",
+  "en": "Biyomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-016": {
+  "jp": "ラヴォガリータモン",
+  "kr": "라보가리타몬",
+  "en": "Lavogaritamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-018": {
+  "jp": "ヴォルケニックドラモン",
+  "kr": "볼케닉드라몬",
+  "en": "Volcanicdramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-021": {
+  "jp": "ブイモン",
+  "kr": "브이몬",
+  "en": "Veemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-033": {
+  "jp": "アグモン",
+  "kr": "아구몬",
+  "en": "Agumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-034": {
+  "jp": "プロットモン",
+  "kr": "플롯트몬",
+  "en": "Salamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-035": {
+  "jp": "ジオグレイモン",
+  "kr": "지오그레이몬",
+  "en": "GeoGreymon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-038": {
+  "jp": "ライズグレイモン",
+  "kr": "라이즈그레이몬",
+  "en": "RizeGreymon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-041": {
+  "jp": "シャイングレイモン",
+  "kr": "샤인그레이몬",
+  "en": "ShineGreymon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-042": {
+  "jp": "アルゴモン",
+  "kr": "아르고몬",
+  "en": "Argomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-047": {
+  "jp": "アルゴモン",
+  "kr": "아르고몬",
+  "en": "Argomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-048": {
+  "jp": "ジュレイモン",
+  "kr": "쥬레이몬",
+  "en": "Cherrymon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-049": {
+  "jp": "ピノッキモン",
+  "kr": "피노키몬",
+  "en": "Puppetmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-052": {
+  "jp": "ハグルモン",
+  "kr": "톱니몬",
+  "en": "Hagurumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-053": {
+  "jp": "ケラモン",
+  "kr": "케라몬",
+  "en": "Keramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-054": {
+  "jp": "ゴツモン",
+  "kr": "울퉁몬",
+  "en": "Gotsumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-055": {
+  "jp": "トイアグモン",
+  "kr": "토이아구몬",
+  "en": "ToyAgumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-056": {
+  "jp": "ヌメモン",
+  "kr": "워매몬",
+  "en": "Numemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-058": {
+  "jp": "ガードロモン",
+  "kr": "가드로몬",
+  "en": "Guardromon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-059": {
+  "jp": "クリサリモン",
+  "kr": "크리사리몬",
+  "en": "Kurisarimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-062": {
+  "jp": "インフェルモン",
+  "kr": "인펠몬",
+  "en": "Infermon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-066": {
+  "jp": "ムゲンドラモン",
+  "kr": "파워드라몬",
+  "en": "Machinedramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-067": {
+  "jp": "ピコデビモン",
+  "kr": "피코데블몬",
+  "en": "DemiDevimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-069": {
+  "jp": "ガブモン",
+  "kr": "파피몬",
+  "en": "Gabumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-070": {
+  "jp": "バクモン",
+  "kr": "테이파몬",
+  "en": "Tapirmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-073": {
+  "jp": "ガルルモン",
+  "kr": "가루몬",
+  "en": "Garurumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-074": {
+  "jp": "デビモン",
+  "kr": "데블몬",
+  "en": "Devimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-082": {
+  "jp": "ディアボロモン",
+  "kr": "디아블로몬",
+  "en": "Diaboromon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-083": {
+  "jp": "ミレニアモン",
+  "kr": "밀레니엄몬",
+  "en": "Millenniummon",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-087": {
+  "jp": "八神ヒカリ",
+  "kr": "신나리",
+  "en": "Kari Kamiya",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-090": {
+  "jp": "石田ヤマト",
+  "kr": "매튜",
+  "en": "Matt Ishida",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-095": {
+  "jp": "アルティメットストリーム",
+  "kr": "얼티메이트 스트림",
+  "en": "River of Power",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-096": {
+  "jp": "シャイニングVフォース",
+  "kr": "샤이닝 V 포스",
+  "en": "The Ray of Victory",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-099": {
+  "jp": "グロリアスバースト",
+  "kr": "글로리어스 버스트",
+  "en": "Glorious Burst",
+  "en_src": "digimoncard.io"
+ },
+ "BT2-110": {
+  "jp": "トランプ・ソード",
+  "kr": "트럼프검",
+  "en": "Trump Sword",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-002": {
+  "jp": "チビモン",
+  "kr": "꼬마몬",
+  "en": "DemiVeemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-003": {
+  "jp": "ウパモン",
+  "kr": "우파몬",
+  "en": "Upamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-004": {
+  "jp": "ミノモン",
+  "kr": "데롱몬",
+  "en": "Minomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-006": {
+  "jp": "プチメラモン",
+  "kr": "푸치메라몬",
+  "en": "DemiMeramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-021": {
+  "jp": "ブイモン",
+  "kr": "브이몬",
+  "en": "Veemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-025": {
+  "jp": "エクスブイモン",
+  "kr": "엑스브이몬",
+  "en": "ExVeemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-027": {
+  "jp": "パイルドラモン",
+  "kr": "파일드라몬",
+  "en": "Paildramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-031": {
+  "jp": "インペリアルドラモン：ドラゴンモード",
+  "kr": "황제드라몬: 드래곤 모드",
+  "en": "Imperialdramon Dragon Mode",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-033": {
+  "jp": "プロットモン",
+  "kr": "플롯트몬",
+  "en": "Salamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-034": {
+  "jp": "ロップモン",
+  "kr": "로프몬",
+  "en": "Lopmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-037": {
+  "jp": "トゥルイエモン",
+  "kr": "토리에몬",
+  "en": "Turuiemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-039": {
+  "jp": "エンジェウーモン",
+  "kr": "엔젤우몬",
+  "en": "Angewomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-044": {
+  "jp": "アルラウモン",
+  "kr": "알라우몬",
+  "en": "Aruraumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-046": {
+  "jp": "テリアモン",
+  "kr": "테리어몬",
+  "en": "Terriermon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-048": {
+  "jp": "ガルゴモン",
+  "kr": "가르고몬",
+  "en": "Gargomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-050": {
+  "jp": "スティングモン",
+  "kr": "스팅몬",
+  "en": "Stingmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-054": {
+  "jp": "ブロッサモン",
+  "kr": "브롯사몬",
+  "en": "Blossomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-055": {
+  "jp": "ディノビーモン",
+  "kr": "다이노몬",
+  "en": "Dinobeemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-057": {
+  "jp": "セントガルゴモン",
+  "kr": "세인트가르고몬",
+  "en": "MegaGargomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-058": {
+  "jp": "バンチョースティングモン",
+  "kr": "반쵸스팅몬",
+  "en": "BanchoStingmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-067": {
+  "jp": "タンクモン",
+  "kr": "탱크몬",
+  "en": "Tankmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-075": {
+  "jp": "クレニアムモン",
+  "kr": "크레니엄몬",
+  "en": "Craniamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-079": {
+  "jp": "ツカイモン",
+  "kr": "츠카이몬",
+  "en": "Tsukaimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-083": {
+  "jp": "メラモン",
+  "kr": "메라몬",
+  "en": "Meramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-085": {
+  "jp": "デスメラモン",
+  "kr": "데드메라몬",
+  "en": "SkullMeramon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-088": {
+  "jp": "レディーデビモン",
+  "kr": "레이디데블몬",
+  "en": "LadyDevimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-093": {
+  "jp": "本宮大輔",
+  "kr": "최산해",
+  "en": "Davis Motomiya",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-103": {
+  "jp": "秘めたる力の発現！！",
+  "kr": "숨겨진 힘의 발현!!",
+  "en": "Hidden Potential Discovered!",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-106": {
+  "jp": "獣狼大回転",
+  "kr": "수랑대회전",
+  "en": "Beast Cyclone",
+  "en_src": "digimoncard.io"
+ },
+ "BT3-112": {
+  "jp": "オメガモンAlter-S",
+  "kr": "오메가몬 Alter-S",
+  "en": "Omnimon Alter-S",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-002": {
+  "jp": "プカモン",
+  "kr": "둥실몬",
+  "en": "Bukamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-003": {
+  "jp": "コロモン",
+  "kr": "코로몬",
+  "en": "Koromon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-007": {
+  "jp": "オタマモン",
+  "kr": "올챙몬",
+  "en": "Otamamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-009": {
+  "jp": "フレイモン",
+  "kr": "화염몬",
+  "en": "Flamemon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-011": {
+  "jp": "アグニモン",
+  "kr": "아그니몬",
+  "en": "Agunimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-017": {
+  "jp": "ライズグレイモン",
+  "kr": "라이즈그레이몬",
+  "en": "RizeGreymon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-021": {
+  "jp": "ガオモン",
+  "kr": "가오몬",
+  "en": "Gaomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-023": {
+  "jp": "ストラビモン",
+  "kr": "스트라비몬",
+  "en": "Strabimon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-025": {
+  "jp": "ヴォルフモン",
+  "kr": "볼프몬",
+  "en": "Lobomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-030": {
+  "jp": "ベオウルフモン",
+  "kr": "베오울프몬",
+  "en": "Beowolfmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-032": {
+  "jp": "マッハガオガモン",
+  "kr": "마하가오가몬",
+  "en": "MachGaogamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-033": {
+  "jp": "ズィードガルルモン",
+  "kr": "지드가루몬",
+  "en": "ZeedGarurumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-036": {
+  "jp": "ファルコモン",
+  "kr": "팔코몬",
+  "en": "Falcomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-042": {
+  "jp": "ピッドモン",
+  "kr": "피드몬",
+  "en": "Piddomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-046": {
+  "jp": "メガログラウモン",
+  "kr": "메가로그라우몬",
+  "en": "WarGrowlmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-048": {
+  "jp": "ウォーグレイモン",
+  "kr": "워그레이몬",
+  "en": "WarGreymon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-050": {
+  "jp": "レオルモン",
+  "kr": "레오르몬",
+  "en": "Liollmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-052": {
+  "jp": "ララモン",
+  "kr": "라라몬",
+  "en": "Lalamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-053": {
+  "jp": "ゴキモン",
+  "kr": "고키몬",
+  "en": "Roachmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-055": {
+  "jp": "レオモン",
+  "kr": "레오몬",
+  "en": "Leomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-057": {
+  "jp": "グラップレオモン",
+  "kr": "아이언레오몬",
+  "en": "GrapLeomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-059": {
+  "jp": "ライラモン",
+  "kr": "라일라몬",
+  "en": "Lilamon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-062": {
+  "jp": "ニーズヘッグモン",
+  "kr": "니즈헤그몬",
+  "en": "Nidhoggmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-087": {
+  "jp": "アヌビモン",
+  "kr": "아누비스몬",
+  "en": "Anubismon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-089": {
+  "jp": "プルートモン",
+  "kr": "플루토몬",
+  "en": "Plutomon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-090": {
+  "jp": "カオスモン",
+  "kr": "카오스몬",
+  "en": "Chaosmon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-091": {
+  "jp": "カオスモン：ヴァロドゥルアーム",
+  "kr": "카오스몬: 발두르 암",
+  "en": "Chaosmon: Valdur Arm",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-094": {
+  "jp": "八神太一",
+  "kr": "신태일",
+  "en": "Tai Kamiya",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-096": {
+  "jp": "泉光子郎",
+  "kr": "장한솔",
+  "en": "Izzy Izumi",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-102": {
+  "jp": "アクア・バイパー",
+  "kr": "아쿠아 ･ 바이퍼",
+  "en": "Aqua Viper",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-104": {
+  "jp": "絶光衝",
+  "kr": "절광충",
+  "en": "Blinding Ray",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-112": {
+  "jp": "ヘルズゲート",
+  "kr": "헬즈 게이트",
+  "en": "Hell's Gate",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-114": {
+  "jp": "エンシェントガルルモン",
+  "kr": "에이션트가루몬",
+  "en": "AncientGarurumon",
+  "en_src": "digimoncard.io"
+ },
+ "BT4-115": {
+  "jp": "ルーチェモン",
+  "kr": "루체몬",
+  "en": "Lucemon",
+  "en_src": "digimoncard.io"
+ },
+ "P-004": {
+  "jp": "ゴマモン",
+  "kr": "쉬라몬",
+  "en": "Gomamon",
+  "en_src": "digimoncard.io"
+ },
+ "P-007": {
+  "jp": "ガルルモン",
+  "kr": "가루몬",
+  "en": "Garurumon",
+  "en_src": "digimoncard.io"
+ },
+ "P-008": {
+  "jp": "ワーガルルモン",
+  "kr": "워가루몬",
+  "en": "WereGarurumon",
+  "en_src": "digimoncard.io"
+ },
+ "P-013": {
+  "jp": "ケラモン",
+  "kr": "케라몬",
+  "en": "Keramon",
+  "en_src": "digimoncard.io"
+ },
+ "P-014": {
+  "jp": "クリサリモン",
+  "kr": "크리사리몬",
+  "en": "Kurisarimon",
+  "en_src": "digimoncard.io"
+ },
+ "P-016": {
+  "jp": "ディアボロモン",
+  "kr": "디아블로몬",
+  "en": "Diaboromon",
+  "en_src": "digimoncard.io"
+ },
+ "P-027": {
+  "jp": "メタルガルルモン",
+  "kr": "메탈가루몬",
+  "en": "MetalGarurumon",
+  "en_src": "digimoncard.io"
+ },
+ "SD1-02": {
+  "jp": "ジェムモン",
+  "kr": "젬몬",
+  "en": "Gemmon",
+  "en_src": "game8.co"
+ },
+ "SD1-03": {
+  "jp": "リスクモン",
+  "kr": "리스크몬",
+  "en": "Liskmon",
+  "en_src": "game8.co"
+ },
+ "SD1-04": {
+  "jp": "レプティリモン",
+  "kr": "렙틸리몬",
+  "en": "Reptilimon",
+  "en_src": "game8.co"
+ },
+ "SD1-05": {
+  "jp": "ルビウスドラモン",
+  "kr": "루비우스드라몬",
+  "en": "Rubeusdramon",
+  "en_src": "game8.co"
+ },
+ "SD1-06": {
+  "jp": "本堂カナタ",
+  "kr": "혼도 카나타",
+  "en": "Kanata Hondo",
+  "en_src": "game8.co"
+ },
+ "SD1-07": {
+  "jp": "クリムゾンインペイル",
+  "kr": "크림슨 임페일",
+  "en": "Crimson Impale",
+  "en_src": "game8.co"
+ },
+ "SD2-02": {
+  "jp": "レナモン",
+  "kr": "레나몬",
+  "en": "Renamon",
+  "en_src": "game8.co"
+ },
+ "SD2-03": {
+  "jp": "テンコモン",
+  "kr": "텐코몬",
+  "en": "Tenkomon",
+  "en_src": "game8.co"
+ },
+ "SD2-04": {
+  "jp": "セッカモン",
+  "kr": "셋카몬",
+  "en": "Sekkamon",
+  "en_src": "game8.co"
+ },
+ "SD2-05": {
+  "jp": "ユキナモン",
+  "kr": "유키나몬",
+  "en": "Yukinamon",
+  "en_src": "game8.co"
+ },
+ "SD2-06": {
+  "jp": "ヴァルナー・ドラグノフ",
+  "kr": "발너 드라그노프",
+  "en": "Valner Dragnogh",
+  "en_src": "game8.co"
+ },
+ "ST1-02": {
+  "jp": "ピヨモン",
+  "kr": "피요몬",
+  "en": "Biyomon",
+  "en_src": "digimoncard.io"
+ },
+ "ST1-03": {
+  "jp": "アグモン",
+  "kr": "아구몬",
+  "en": "Agumon",
+  "en_src": "digimoncard.io"
+ },
+ "ST1-06": {
+  "jp": "コアドラモン",
+  "kr": "코어드라몬",
+  "en": "Coredramon",
+  "en_src": "digimoncard.io"
+ },
+ "ST1-07": {
+  "jp": "グレイモン",
+  "kr": "그레이몬",
+  "en": "Greymon",
+  "en_src": "digimoncard.io"
+ },
+ "ST1-10": {
+  "jp": "ホウオウモン",
+  "kr": "페닉스몬",
+  "en": "Phoenixmon",
+  "en_src": "digimoncard.io"
+ },
+ "ST1-16": {
+  "jp": "ガイアフォース",
+  "kr": "가이아 포스",
+  "en": "Gaia Force",
+  "en_src": "digimoncard.io"
+ },
+ "ST2-02": {
+  "jp": "ゴマモン",
+  "kr": "쉬라몬",
+  "en": "Gomamon",
+  "en_src": "digimoncard.io"
+ },
+ "ST2-07": {
+  "jp": "グリズモン",
+  "kr": "그리즈몬",
+  "en": "Grizzlymon",
+  "en_src": "digimoncard.io"
+ },
+ "ST2-13": {
+  "jp": "ハンマースパーク",
+  "kr": "해머 스파크",
+  "en": "Hammer Spark",
+  "en_src": "digimoncard.io"
+ },
+ "ST2-16": {
+  "jp": "コキュートスブレス",
+  "kr": "코큐토스 브레스",
+  "en": "Cocytus Breath",
+  "en_src": "digimoncard.io"
+ },
+ "ST3-02": {
+  "jp": "プロットモン",
+  "kr": "플롯트몬",
+  "en": "Salamon",
+  "en_src": "digimoncard.io"
+ },
+ "ST3-07": {
+  "jp": "ユニモン",
+  "kr": "유니몬",
+  "en": "Unimon",
+  "en_src": "digimoncard.io"
+ },
+ "ST3-09": {
+  "jp": "エンジェウーモン",
+  "kr": "엔젤우몬",
+  "en": "Angewomon",
+  "en_src": "digimoncard.io"
+ },
+ "ST4-03": {
+  "jp": "テントモン",
+  "kr": "텐타몬",
+  "en": "Tentomon",
+  "en_src": "digimoncard.io"
+ },
+ "ST4-04": {
+  "jp": "パルモン",
+  "kr": "팔몬",
+  "en": "Palmon",
+  "en_src": "digimoncard.io"
+ },
+ "ST4-08": {
+  "jp": "カブテリモン",
+  "kr": "캅테리몬",
+  "en": "Kabuterimon",
+  "en_src": "digimoncard.io"
+ },
+ "ST4-11": {
+  "jp": "アトラーカブテリモン",
+  "kr": "아트라캅테리몬",
+  "en": "MegaKabuterimon",
+  "en_src": "digimoncard.io"
+ },
+ "ST4-13": {
+  "jp": "ヘラクルカブテリモン",
+  "kr": "헤라클레스캅테리몬",
+  "en": "HerculesKabuterimon",
+  "en_src": "digimoncard.io"
+ },
+ "ST4-15": {
+  "jp": "チクチクバンバン",
+  "kr": "바늘 뿜기",
+  "en": "Needle Spray",
+  "en_src": "digimoncard.io"
+ },
+ "ST5-08": {
+  "jp": "ダークティラノモン",
+  "kr": "다크티라노몬",
+  "en": "DarkTyrannomon",
+  "en_src": "digimoncard.io"
+ },
+ "ST6-03": {
+  "jp": "ガブモン",
+  "kr": "파피몬",
+  "en": "Gabumon",
+  "en_src": "digimoncard.io"
+ },
+ "ST6-04": {
+  "jp": "ドラクモン",
+  "kr": "드라큐몬",
+  "en": "Dracmon",
+  "en_src": "digimoncard.io"
+ },
+ "ST6-08": {
+  "jp": "デビモン",
+  "kr": "데블몬",
+  "en": "Devimon",
+  "en_src": "digimoncard.io"
+ },
+ "ST6-15": {
+  "jp": "デスクロウ",
+  "kr": "데스 클로",
+  "en": "Death Claw",
+  "en_src": "digimoncard.io"
+ },
+ "ST6-16": {
+  "jp": "ネイルボーン",
+  "kr": "어둠의 저주",
+  "en": "Nail Bone",
+  "en_src": "digimoncard.io"
+ }
+}

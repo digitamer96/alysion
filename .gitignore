@@ -1,0 +1,22 @@
+# 빌드 중간 산출물 (src/build-site.sh 가 만듦)
+src/board/cards/
+src/board/alysion-board.html
+src/public/cards/
+src/public/deck/
+src/public/preview/
+src/public/pool-src/img/
+src/public/index.html
+src/public/en.html
+src/public/ko.html
+src/public/sim.js
+src/public/sim-en.js
+src/public/sim-ko.js
+src/public/og.jpg
+src/public/sitemap.xml
+src/public/i18n/_missing.txt
+*.backup-*
+summary.md
+# AI 도구 설정·자격 증명
+.gemini/
+gha-creds-*.json
+.env

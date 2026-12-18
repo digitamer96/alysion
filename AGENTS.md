@@ -1,0 +1,109 @@
+# AGENTS.md — 알리시온 공략 사이트 작업 안내 (모든 AI 공통)
+
+이 파일은 ChatGPT·Codex·Gemini·Cursor·Copilot·Claude 등 **어떤 AI든** 이 저장소에서 같은 방식으로 일하도록 만든 안내서입니다.
+처음 작업하기 전에 이 파일 전체와 `docs/ai-handoff/` 를 읽으세요. (작성 2026-12-18, Claude)
+
+## 1. 무엇을 만드는가
+
+- **DIGIMON ALYSION**(반다이 남코 모바일 디지몬 카드 게임) 랭크전 공략 사이트. 비공식·비상업 팬 도구.
+- 공개 주소: https://digitamer96.github.io/alysion/ (일본어 기본) · `en.html` · `ko.html`. GitHub Pages(`main` 브랜치 루트)로 배포.
+- 내용: 티어표(S·A·B·C), 덱 21개 레시피·운영법·약점·상성, 덱별 정적 페이지(`deck/`), 패치노트·이벤트, 과금 가이드, 랭크 가이드, 용어집, 대전 연습 시뮬레이터(`sim*.js`), 유저 자작덱 게시판(Supabase).
+- 운영자: GitHub `digitamer96`, X `@digitamer96`. 운영자는 한국어로 소통합니다.
+
+## 2. 저장소 구조
+
+```
+/ (저장소 맨 위 = 공개 사이트. 전부 빌드 결과물이라 직접 고치지 말 것)
+  index.html en.html ko.html  deck/  sim.js sim-en.js sim-ko.js  cards/(카드 이미지 631장)
+  pool.json sitemap.xml 404.html og.jpg .nojekyll README.md
+src/  (원본. 고칠 곳은 여기)
+  board/            한국어 원본 데이터 (매일 갱신 대상)
+    decks.json        덱 데이터: tier, votes(출처별 평가), eggs/main 레시피, variants(견본), code(덱 코드), 설명 필드
+    meta.json         갱신 시각·환경 메모·log(변동 기록)·tierSources·tierBasis·patch(패치노트)·spend(과금)
+    glossary.json     용어 사전            kr-official-names.json  카드 번호→한국어판 공식 이름
+    card-images.json  카드 번호→Game8 이미지 주소   fetch-images.js  이미지 받기
+    verify-decks.js   레시피·문구 자동 검수(빌드 전에 자동 실행, 오류면 빌드 중단)
+    sim.js, sim-src/  대전 연습 엔진(규칙 AI)
+  public/           공개 사이트 생성기 (3개 국어)
+    make-public.js    빌드 본체: board(한국어) + i18n(번역) + site-src(템플릿) → 일·영·한 페이지
+    i18n-remap.js     원본 배열이 밀렸을 때 번역 키 재정렬
+    i18n/             번역 사전. 형식 { "한국어 원문 또는 경로": ["영어", "일본어"] }  ← 배열 순서 주의 [en, ja]
+      decks/*.json      덱 문구(00-02 … 12-20 = 덱 번호 구간)   meta.tr.json  메타·패치·과금
+      glossary.tr.json  ui-template.tr.json  cardnames-en.json  swapnames.json  sim/*.json
+      ko-fix.json       한국어 문장 다듬기 {경로: [원문, 새 문장]} (원문은 매일 바뀌므로 직접 안 고침)
+      _base/            마지막 성공 빌드의 원본 사본(재정렬 기준, 빌드가 자동 갱신)
+    site-src/         template.html(화면), deck.html(덱 페이지), ui.json(화면 문구 {키:{ja,en,ko}}),
+                      extra.json(별칭·공식 덱 코드·커뮤니티 덱 등), matchups.json(상성표), popup.json,
+                      sim-matrix.json, tier-history.json, pool.json(카드풀 631장), 404.html, og.jpg
+    pool-build.js, pool-src/  카드풀 만들기(digimoncard.io API·Game8)
+  userdecks/        Supabase 게시판 SQL (관리 토큰 값은 저장소에 없음)
+  stats/gc-fetch.py GoatCounter 방문 통계 읽기
+  research-notes.md 조사 원자료·날짜별 티어 점수표·검수 불일치 기록
+  build-site.sh     저장소 안에서 사이트 빌드
+  publish.sh, export-src.sh  (Claude 쪽 공유 폴더용 스크립트. 참고만)
+  .export-manifest  마지막 내보내기 해시(지우지 말 것, 동기화 기준)
+docs/ai-handoff/    자동 갱신 절차·채팅 AI용 지시문·Claude 없이 돌리는 방법
+```
+
+## 3. 빌드
+
+```sh
+# Node.js 18 이상. 저장소 맨 위에서
+sh src/build-site.sh
+```
+- 빌드 전 `verify-decks.js` 가 자동으로 돕니다. 오류가 나면 고친 뒤 다시(`SKIP_VERIFY=1` 은 쓰지 말 것).
+- **"번역 없음 N건 → i18n/_missing.txt"** 로 멈추면: `src/public/i18n/_missing.txt` 를 열어 새 한국어 문구의 영어·일본어 번역을 i18n 파일에 기존 형식대로 추가하고 다시 빌드. `ja\tdata\t<경로>` 줄의 3번째 칸이 정확한 경로입니다(meta 키 → `meta.tr.json`, 덱 i → `decks/` 해당 구간 파일). 자세한 요령은 `docs/ai-handoff/build-tips.md`.
+- 카드 이름 오류: "영어 카드명 없음" → `cardnames-en.json`, "대체 카드 이름 없음" → `swapnames.json` (`"일본어명": ["영어", "일본어"]`).
+- 빌드 1회 약 1~3분. 결과는 저장소 맨 위에 덮어써집니다. 커밋 전 `git diff --stat` 로 확인.
+
+## 4. 운영자 규칙 (반드시 지킬 것)
+
+**문구·언어**
+1. 3개 국어를 나열할 때는 항상 **일본어 → 영어 → 한국어** 순서(언어 버튼, 고지, README, X 글 모두).
+2. **가독성 최우선**: 일·영·한 모두 압축·띄어쓰기·줄바꿈 등 모든 수단으로 다듬는다. 번역투 금지, 문장은 짧게.
+3. 디지몬·카드 이름은 지역 공식명: 일본어 = 원어, 영어 = 공식 영어 카드명(digimoncard.io API), 한국어 = `kr-official-names.json`. 옛 표기(니드호그몬·디아볼로몬·메탈가루루몬·임페리얼드라몬 등)로 되돌리지 않는다. 지어내지 않는다.
+4. 다른 사이트 문장은 옮기지 말고 **요약 + 출처 링크**.
+
+**정확성**
+5. 올리기 전 철저히 검수: 카드 효과는 원문(일본어)과 하나하나 대조. 원문 출처는 Game8 카드 목록 https://game8.jp/digimonalysion/727885 (631장 효과가 한 페이지에 있음). 과거 실수 예: 「ターンに1回」인데 '何度も攻撃'이라 씀. 숫자·덱 코드·링크·글자 수·이미지 안 글자까지 확인하고 **검수 결과도 함께 보고**.
+6. 자주 틀린 사실: 워그레이몬 BT4-048은 턴에 1번(최대 2회 공격), 홀리드라몬 BT2-039 리커버리는 등장 시만, 아르고몬 BT2-047 레스트 효과 없음, 제한 카드 BT2-047·BT3-103(1장).
+7. 덱 규칙: 메인 정확히 50장, 디지타마 0~5장, 같은 번호 4장까지. 출처에 없는 카드·수치·덱 코드는 만들지 않는다.
+
+**화면 결정 (되돌리지 말 것)**
+8. 티어표의 S/A/B/C 옆 설명 문구('환경 최상위' 등)는 화면에 표시하지 않음(낭독용 `.vh` 만).
+9. 티어 머리줄에 덱 수 숫자를 표시하지 않음(S·A·B 글자만).
+10. 공식 로고·공식 이미지 사용 금지(카드 이미지는 Game8 이미지, 비상업, 권리사 요청 시 `WITH_IMAGES=false` 로 즉시 삭제). 광고·후원 버튼 없음(보류 결정).
+11. 권리 표기·비공식 고지·X 링크·#デジモンアリシオン·X 공유 버튼은 `make-public.js` 가 넣는다. 손대지 않는다.
+
+**일하는 방식**
+12. 운영자가 "적용해"라고 하면 다음 자동 갱신을 기다리지 말고 **바로 병합·배포**까지 한다.
+13. 공개하면 **확인할 페이지 주소(바뀐 페이지 링크)** 를 항상 같이 알려 준다. 예: https://digitamer96.github.io/alysion/ko.html#tier
+14. 운영자에게는 한국어 존댓말, 핵심 먼저 짧게, 문제는 직설적으로 + 대안. 작업 요청엔 예상 소요 시간을 짧게(과대 추정 금지). "얼마나 남았어"엔 진행률 %·남은 시간·남은 단계.
+15. 승인이 필요한 것(되돌릴 수 없는 작업, 외부 게시)은 먼저 묻는다. 질문은 한 번에 하나, 보기와 추천안을 함께.
+
+## 5. 비밀 정보
+
+- 저장소는 **공개**입니다. 비밀 키·토큰·개인 정보를 커밋하지 마세요.
+- 공개해도 되는 것: Supabase 주소와 publishable 키(`make-public.js` 의 `UD`), Google 인증 meta 태그.
+- 저장소에 없는 것(운영자에게 따로 받을 것): 게시판 관리 토큰(`mod-token.txt`), Supabase secret 키(받지 않는 것이 원칙), X·레딧 계정.
+
+## 6. 매일 자동 갱신 (현재 Claude 예약 작업이 수행)
+
+| 시각(KST) | 작업 | 자세한 절차 |
+|---|---|---|
+| 07:43 | 원본 갱신: 4개 출처 티어 점수 계산, 레시피 교차 검수, 패치노트·과금, 덱 코드 | `docs/ai-handoff/daily-1-board-update.md` |
+| 08:27 | 공개 사이트 반영: 번역 추가 → 빌드 → `main` 푸시 → Pages 배포 확인 | `docs/ai-handoff/daily-2-publish.md` |
+| 08:44 | 유저 자작덱 게시판 1차 관리(문제 글 숨기기만, 삭제는 운영자) | `docs/ai-handoff/daily-3-moderation.md` |
+| 09:13 | 방문 통계(GoatCounter) 수집 | `docs/ai-handoff/daily-4-stats.md` |
+
+- **충돌 주의**: 지금은 Claude 쪽 공유 폴더가 원본이고, 매일 08:27에 저장소를 그 내용으로 맞춥니다. 다른 AI가 `src/` 를 고쳐 `main` 에 올리면, 다음 날 07:43·08:27 작업이 `import-from-repo.py` 로 먼저 가져옵니다(양쪽 다 바뀐 파일은 충돌로 남기고 손대지 않음). 그러니 **같은 날 같은 파일(특히 decks.json·meta.json)을 양쪽에서 고치지 마세요.** 다른 AI는 `src/` 만 고치고, 맨 위 빌드 결과물은 빌드로만 바꾸세요.
+- 매일 갱신을 다른 AI로 옮기는 방법·비용: `docs/ai-handoff/run-without-claude.md`.
+
+## 7. 작업 순서 체크리스트
+
+1. `git pull` → 이 파일과 관련 docs 읽기.
+2. `src/` 에서 수정 (한국어 원본 → 번역 사전 → 템플릿 순으로 생각).
+3. `sh src/build-site.sh` → 오류·번역 누락 0건.
+4. 브라우저로 `index.html`·`en.html`·`ko.html`·바뀐 `deck/` 페이지를 데스크톱·폰 폭(390px)에서 확인: 콘솔 오류, 깨진 이미지, 가로 스크롤, 한국어가 일·영 페이지에 남았는지.
+5. 검수(규칙 5~7) 두 번 → 커밋(작성자 `digitamer96 <363517865+digitamer96@users.noreply.github.com>`) → PR 또는 운영자가 허락하면 `main` 푸시.
+6. 1~2분 뒤 Actions의 "pages build and deployment" 성공 확인 → 운영자에게 바뀐 페이지 링크 + 검수 결과 보고.
