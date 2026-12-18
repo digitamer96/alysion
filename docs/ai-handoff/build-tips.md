@@ -17,3 +17,4 @@
 - 적 알리시온 = Red Ali / 赤アリシオン, 루비우스드라몬 = Rubeusdramon / ルビウスドラモン, 젬몬 = ジェムモン, 메가로그라우몬 = WarGrowlmon, 라이즈그레이몬 = RiseGreymon, BD4-010 = Dark Retribution / 暗闇の冥罰(Game8 덱 표기는 暗黒の冥罰).
 - 영어 카드명 확인: `curl -sL "https://digimoncard.io/api-public/search.php?card=번호"`. 알리시온 신규(BD) 카드는 https://game8.co/games/Digimon-Alysion/archives/638381 (List of New Cards).
 - 표기 통일: ja DCinside·"N件中M件"·Lv5(점 없음), ko "디지타마"·"급하지 않음", en suspend(rest 아님).
+- `대체 카드 이름 없음: <일본어명> <번호>` 로 빌드가 멈추면: `public/pool.json` 에서 그 번호의 en 이름을 찾아 `i18n/swapnames.json` 에 `"일본어명": ["English", "日本語"]` 를 추가(카드풀 표기 기준, 예: 暗闇の冥罰 = Dark Retribution). 일본어 덱 문구의 카드명도 카드풀 표기와 맞출 것.
