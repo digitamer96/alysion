@@ -1,0 +1,406 @@
+{
+"디아블로몬 토큰": [
+"Diaboromon Token",
+"ディアボロモントークン"
+],
+"빨강": [
+"Red",
+"赤"
+],
+"파랑": [
+"Blue",
+"青"
+],
+"노랑": [
+"Yellow",
+"黄"
+],
+"초록": [
+"Green",
+"緑"
+],
+"검정": [
+"Black",
+"黒"
+],
+"보라": [
+"Purple",
+"紫"
+],
+"하양": [
+"White",
+"白"
+],
+"상대 디지몬 1체를 고르세요": [
+"Choose 1 of your opponent's Digimon",
+"相手のデジモン1体を選んでください"
+],
+"내 디지몬 1체를 고르세요": [
+"Choose 1 of your Digimon",
+"自分のデジモン1体を選んでください"
+],
+"장 드로우": [
+"-card draw",
+"枚ドロー"
+],
+"나": [
+"You",
+"自分"
+],
+"테리어몬 효과로": [
+"Terriermon's effect:",
+"テリアモンの効果:"
+],
+"메모리 +": [
+"memory +",
+"メモリー+"
+],
+"무효": [
+"negated",
+"無効"
+],
+"메모리": [
+"Memory",
+"メモリー"
+],
+"테이머 효과로 메모리 3": [
+"memory set to 3 (Tamer effect)",
+"テイマーの効果でメモリー3"
+],
+"DP 0 → 소멸": [
+"DP 0 → deleted",
+"DP0 → 消滅"
+],
+"레스트": [
+"suspended",
+"レスト"
+],
+"효과": [
+"effect",
+"効果"
+],
+"는 이번에 액티브가 되지 않음": [
+" doesn't unsuspend this time",
+"は今回アクティブにならない"
+],
+"액티브": [
+"unsuspended",
+"アクティブ"
+],
+"패로 되돌림 (진화원": [
+"returned to hand (trashed",
+"手札に戻った（進化元"
+],
+"장 폐기)": [
+" digivolution cards)",
+"枚破棄）"
+],
+"덱 아래로 (진화원 폐기)": [
+"to the bottom of the deck (digivolution cards trashed)",
+"デッキの下へ（進化元は破棄）"
+],
+"진화원": [
+"digivolution cards",
+"進化元"
+],
+"장 폐기": [
+" trashed",
+"枚破棄"
+],
+"(으)로 퇴화": [
+" ← De-Digivolve",
+"に退化"
+],
+"리커버리 +": [
+"Recovery +",
+"リカバリー+"
+],
+"(시큐리티": [
+"(security",
+"(セキュリティ"
+],
+"패에서 버릴 카드를 고르세요 (": [
+"Choose a card in your hand to trash (",
+"手札から捨てるカードを選んでください ("
+],
+"버림": [
+"trashed from hand",
+"を捨てた"
+],
+"덱 위": [
+"revealed the top",
+"デッキの上から"
+],
+"장 공개:": [
+" cards:",
+"枚オープン:"
+],
+"패에 넣을 카드를 고르세요": [
+"Choose a card to add to your hand",
+"手札に加えるカードを選んでください"
+],
+"패에 추가": [
+"added to hand",
+"手札に加えた"
+],
+"등장": [
+"played",
+"登場"
+],
+"(코스트 없이)": [
+"(without paying the cost)",
+"(コストを支払わずに)"
+],
+"· 레스트": [
+"· suspended",
+"· レスト"
+],
+"테이머": [
+"Tamer",
+"テイマー"
+],
+"옵션": [
+"Option",
+"オプション"
+],
+"코스트 없이 사용": [
+"used without paying the cost",
+"コストを支払わずに使用"
+],
+"크레니엄몬 효과로": [
+"Craniamon's effect:",
+"クレニアムモンの効果:"
+],
+"는 소멸하지 않음": [
+" isn't deleted",
+"は消滅しない"
+],
+"의": [
+" ·",
+"の"
+],
+"소멸": [
+"deleted",
+"消滅"
+],
+"효과로 레스트 상태로 다시 등장": [
+"returns to play suspended (effect)",
+"効果でレスト状態で再登場"
+],
+"디지타마 부화": [
+"Hatch a Digi-Egg",
+"デジタマを孵化"
+],
+"배틀 에어리어로 이동": [
+"→ move to the battle area",
+"バトルエリアに移動"
+],
+"육성 단계 넘기기": [
+"Skip the breeding phase",
+"育成フェイズをスキップ"
+],
+"등장 (코스트": [
+"play (cost",
+"登場 (コスト"
+],
+"→ 메모리": [
+"→ memory",
+"→ メモリー"
+],
+"사용 (코스트": [
+"use (cost",
+"使用 (コスト"
+],
+"육성": [
+"breeding",
+"育成"
+],
+"배틀": [
+"battle",
+"バトル"
+],
+"진화 (코스트": [
+"digivolve (cost",
+"進化 (コスト"
+],
+"흡수 진화 (디지몬 1체 레스트, 코스트": [
+"Digisorption (suspend 1 Digimon, cost",
+"吸収進化 (デジモン1体をレスト、コスト"
+],
+"진화 (숨겨진 힘: 디지몬 1체 레스트, 코스트": [
+"digivolve (Hidden Potential: suspend 1 Digimon, cost",
+"進化 (秘めたる力: デジモン1体をレスト、コスト"
+],
+") → 상대 시큐리티 공격 (체크": [
+") → attack opponent's security (checks",
+") → 相手のセキュリティにアタック (チェック"
+],
+") 공격": [
+") attack",
+") にアタック"
+],
+"디지버스트": [
+"Digi-Burst",
+"デジバースト"
+],
+"턴 종료 (패스: 상대 메모리 3에서 시작)": [
+"End turn (pass: opponent starts at memory 3)",
+"ターン終了 (パス: 相手はメモリー3から開始)"
+],
+"부화": [
+"hatched",
+"孵化"
+],
+"턴 종료(패스)": [
+"ended the turn (pass)",
+"ターン終了(パス)"
+],
+"사용 (메모리": [
+"used (memory",
+"使用 (メモリー"
+],
+"레스트할 내 디지몬을 고르세요(코스트 감소)": [
+"Choose a Digimon of yours to suspend (cost reduction)",
+"レストする自分のデジモンを選んでください(コスト軽減)"
+],
+"숨겨진 힘": [
+"Hidden Potential",
+"秘めたる力"
+],
+"흡수 진화": [
+"Digisorption",
+"吸収進化"
+],
+"를": [
+" →",
+"を"
+],
+"(으)로 진화": [
+" (digivolved)",
+"に進化"
+],
+"진화 (메모리": [
+"digivolved (memory",
+"進化 (メモリー"
+],
+"진화 보너스": [
+"digivolve bonus",
+"進化ボーナス"
+],
+"디지버스트: 폐기할 진화원": [
+"Digi-Burst: digivolution cards to trash:",
+"デジバースト: 破棄する進化元"
+],
+"장": [
+" cards",
+"枚"
+],
+"패로 돌아옴": [
+"returned to hand",
+"手札に戻った"
+],
+"메모리가 상대 쪽(": [
+"Memory moved to the opponent's side (",
+"メモリーが相手側("
+],
+")으로 넘어가 턴 종료": [
+") → turn ends",
+")に移りターン終了"
+],
+")로": [
+") →",
+")で"
+],
+"시큐리티": [
+"Security",
+"セキュリティ"
+],
+"공격": [
+"attack",
+"アタック"
+],
+"공격 대상이 사라져 공격 종료": [
+"The attack target is gone, so the attack ends",
+"アタック対象がいなくなったためアタック終了"
+],
+")로 블록!": [
+") blocks!",
+")でブロック!"
+],
+"진화원 장수": [
+"digivolution card count",
+"進化元の枚数"
+],
+"배틀:": [
+"Battle:",
+"バトル:"
+],
+"길동무 발동": [
+"Retaliation activates",
+"道連れ発動"
+],
+"관통! 시큐리티 체크": [
+"Piercing! Security check",
+"貫通! セキュリティチェック"
+],
+"대신 소멸시킬 디아블로몬": [
+"Diaboromon to delete instead",
+"代わりに消滅させるディアボロモン"
+],
+"디아블로몬 효과:": [
+"Diaboromon's effect:",
+"ディアボロモンの効果:"
+],
+"를 대신 소멸": [
+" deleted instead",
+"を代わりに消滅"
+],
+"다이렉트 어택": [
+"direct attack",
+"ダイレクトアタック"
+],
+"승리": [
+"— victory",
+"勝利"
+],
+"시큐리티 체크": [
+"Security check",
+"セキュリティチェック"
+],
+"시큐리티 배틀:": [
+"Security battle:",
+"セキュリティバトル:"
+],
+"재밍으로 살아남음": [
+"survives with Jamming",
+"ジャミングで生き残った"
+],
+"시큐리티 효과 발동": [
+"Security effect activates",
+"セキュリティ効果発動"
+],
+"── 턴": [
+"── Turn",
+"── ターン"
+],
+"차례 (메모리": [
+" to play (memory",
+"の番 (メモリー"
+],
+"는 액티브가 되지 않음": [
+" doesn't unsuspend",
+"はアクティブにならない"
+],
+"재기동으로 액티브": [
+"unsuspends with Reboot",
+"再起動でアクティブ"
+],
+"의 덱이 바닥남": [
+" ran out of cards",
+"のデッキ切れ"
+],
+"(레스트)": [
+"(suspended)",
+"(レスト)"
+]
+}

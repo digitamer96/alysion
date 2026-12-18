@@ -1,0 +1,1762 @@
+{
+ "_note": {
+  "ja": "公開サイトの画面文言。順番は日本語・英語・韓国語。{x} は差し込み。",
+  "en": "",
+  "ko": "공개 사이트 화면 문구. {x}는 값이 들어가는 자리."
+ },
+ "page_title": {
+  "ja": "デジモンアリシオン ティア表・最強デッキレシピ【最新環境・毎日更新】",
+  "en": "Digimon Alysion Tier List, Best Decks & Deck Recipes (Updated Daily)",
+  "ko": "디지몬 알리시온 티어표·덱 추천·덱 레시피 (매일 갱신)"
+ },
+ "page_desc": {
+  "ja": "デジモンアリシオン（DIGIMON ALYSION）の最新環境ティア表と最強デッキレシピ。ランク戦で使えるデッキのデッキコード・回し方・相性表を毎朝更新しています。カード検索やAIとの対戦練習もできる非公式・非商用のファンツールです。",
+  "en": "Digimon Alysion (DIGIMON ALYSION) tier list for the current ranked meta, with the best deck recipes, deck codes, how to play each deck and a matchup chart, updated every morning. Also card search and battle practice against an AI. An unofficial, non-commercial fan tool.",
+  "ko": "디지몬 알리시온(DIGIMON ALYSION) 최신 랭크 환경 티어표와 덱 추천. 덱마다 레시피·덱 코드·운영법·상성표를 매일 아침 갱신합니다. 카드 검색과 AI 대전 연습도 할 수 있는 비공식·비상업 팬 도구입니다."
+ },
+ "brand": {
+  "ja": "ALYSION GUIDE",
+  "en": "ALYSION GUIDE",
+  "ko": "ALYSION GUIDE"
+ },
+ "eyebrow": {
+  "ja": "DIGIMON ALYSION · ランク環境",
+  "en": "DIGIMON ALYSION · Ranked meta",
+  "ko": "DIGIMON ALYSION · 랭크 환경"
+ },
+ "title": {
+  "ja": "デジモンアリシオン攻略ガイド",
+  "en": "Digimon Alysion Guide",
+  "ko": "디지몬 알리시온 공략집"
+ },
+ "subtitle": {
+  "ja": "ティア表、デッキ攻略、相性表、カード検索、AIとの対戦練習。いくつもの攻略サイトを見比べて、毎朝まとめ直しています。",
+  "en": "Tier list, deck guides, matchups, card search and battle practice. Rebuilt every morning by cross-checking several strategy sites.",
+  "ko": "티어표, 덱 공략, 상성표, 카드 검색, AI 대전 연습까지. 여러 공략 사이트를 비교해 매일 아침 다시 정리합니다."
+ },
+ "stat_upd": {
+  "ja": "最終確認 {d}",
+  "en": "Last checked {d}",
+  "ko": "마지막 확인 {d}"
+ },
+ "stat_decks": {
+  "ja": "{n}デッキ",
+  "en": "{n} decks",
+  "ko": "덱 {n}개"
+ },
+ "stat_s": {
+  "ja": "Sティア {n}",
+  "en": "{n} in S tier",
+  "ko": "S티어 {n}"
+ },
+ "stat_cards": {
+  "ja": "カード {n}枚",
+  "en": "{n} cards",
+  "ko": "카드 {n}장"
+ },
+ "nav_tier": {
+  "ja": "ティア表",
+  "en": "Tiers",
+  "ko": "티어표"
+ },
+ "nav_mu": {
+  "ja": "相性表",
+  "en": "Matchups",
+  "ko": "상성표"
+ },
+ "nav_start": {
+  "ja": "初心者向け",
+  "en": "New players",
+  "ko": "입문 추천"
+ },
+ "nav_com": {
+  "ja": "話題のデッキ",
+  "en": "Community decks",
+  "ko": "화제의 덱"
+ },
+ "nav_hist": {
+  "ja": "ティアの変化",
+  "en": "Tier changes",
+  "ko": "티어 변동"
+ },
+ "nav_fut": {
+  "ja": "5弾対策",
+  "en": "Pack 5 prep",
+  "ko": "5탄 대비"
+ },
+ "nav_cards": {
+  "ja": "カード検索",
+  "en": "Card search",
+  "ko": "카드 검색"
+ },
+ "nav_patch": {
+  "ja": "パッチ",
+  "en": "Patches",
+  "ko": "패치"
+ },
+ "nav_spend": {
+  "ja": "課金",
+  "en": "Spending",
+  "ko": "과금"
+ },
+ "nav_more": {
+  "ja": "資料",
+  "en": "More",
+  "ko": "자료"
+ },
+ "cta_sim": {
+  "ja": "対戦練習",
+  "en": "Battle practice",
+  "ko": "대전 연습"
+ },
+ "cta_sim_s": {
+  "ja": "デッキを2つ選んで、実際のルールでAIと対戦",
+  "en": "Pick two decks and play the AI under the real rules",
+  "ko": "덱 두 개를 골라 실제 규칙으로 AI와 대전"
+ },
+ "cta_mu": {
+  "ja": "相性表",
+  "en": "Matchup chart",
+  "ko": "상성표"
+ },
+ "cta_mu_s": {
+  "ja": "上位10デッキの有利・不利と、その理由",
+  "en": "Who beats whom among the top 10, and why",
+  "ko": "상위 10덱의 유불리와 그 이유"
+ },
+ "cta_cards": {
+  "ja": "カード検索",
+  "en": "Card search",
+  "ko": "카드 검색"
+ },
+ "cta_cards_s": {
+  "ja": "日本語・英語・韓国語の名前や効果で探せます",
+  "en": "Search by name or effect in Japanese, English or Korean",
+  "ko": "일본어·영어·한국어 이름이나 효과로 찾기"
+ },
+ "notice": {
+  "ja": "<b>非公式ファンツール</b> · バンダイナムコなどの権利者とは関係のない個人が作った、非商用の攻略ページです。権利者からご要望があれば、すぐに取り下げます。",
+  "en": "<b>Unofficial fan tool</b> · A non-commercial strategy page made by an individual with no connection to Bandai Namco or other rights holders. It will be taken down right away at a rights holder's request.",
+  "ko": "<b>비공식 팬 도구</b> · 반다이 남코 등 권리사와 관계없는 개인이 만든 비상업 공략 페이지입니다. 권리사의 요청이 있으면 바로 내리겠습니다."
+ },
+ "sec_tier": {
+  "ja": "ティア表",
+  "en": "Tier list",
+  "ko": "티어표"
+ },
+ "sec_mu": {
+  "ja": "相性表",
+  "en": "Matchup chart",
+  "ko": "상성표"
+ },
+ "sec_start": {
+  "ja": "はじめての1デッキ",
+  "en": "Your first deck",
+  "ko": "처음 만들 덱"
+ },
+ "sec_com": {
+  "ja": "話題のデッキ名",
+  "en": "Decks people talk about",
+  "ko": "자주 보이는 덱 이름"
+ },
+ "sec_hist": {
+  "ja": "ティアの変化",
+  "en": "Tier changes",
+  "ko": "티어 변동 기록"
+ },
+ "sec_fut": {
+  "ja": "5弾 BD-05 対策と6弾予想",
+  "en": "BD-05 prep & Pack 6 forecast",
+  "ko": "5탄 BD-05 대비·6탄 예상"
+ },
+ "sec_cards": {
+  "ja": "カード検索",
+  "en": "Card search",
+  "ko": "카드 검색"
+ },
+ "sec_patch": {
+  "ja": "パッチノート・イベント",
+  "en": "Patch notes & events",
+  "ko": "패치 노트·이벤트"
+ },
+ "sec_spend": {
+  "ja": "課金ガイド",
+  "en": "Spending guide",
+  "ko": "과금 가이드"
+ },
+ "sec_more": {
+  "ja": "用語集と出典",
+  "en": "Glossary & sources",
+  "ko": "용어 사전과 출처"
+ },
+ "filter_label": {
+  "ja": "色で絞り込む",
+  "en": "Filter by color",
+  "ko": "색으로 거르기"
+ },
+ "all": {
+  "ja": "すべて",
+  "en": "All",
+  "ko": "전체"
+ },
+ "c_red": {
+  "ja": "赤",
+  "en": "Red",
+  "ko": "빨강"
+ },
+ "c_blue": {
+  "ja": "青",
+  "en": "Blue",
+  "ko": "파랑"
+ },
+ "c_yellow": {
+  "ja": "黄",
+  "en": "Yellow",
+  "ko": "노랑"
+ },
+ "c_green": {
+  "ja": "緑",
+  "en": "Green",
+  "ko": "초록"
+ },
+ "c_black": {
+  "ja": "黒",
+  "en": "Black",
+  "ko": "검정"
+ },
+ "c_purple": {
+  "ja": "紫",
+  "en": "Purple",
+  "ko": "보라"
+ },
+ "c_white": {
+  "ja": "白",
+  "en": "White",
+  "ko": "흰색"
+ },
+ "tier_S": {
+  "ja": "環境トップ",
+  "en": "Top of the meta",
+  "ko": "환경 최상위"
+ },
+ "tier_A": {
+  "ja": "上位",
+  "en": "Strong",
+  "ko": "상위권"
+ },
+ "tier_B": {
+  "ja": "中堅",
+  "en": "Viable",
+  "ko": "중위권"
+ },
+ "tier_C": {
+  "ja": "下位・入門",
+  "en": "Niche / starter",
+  "ko": "하위·입문"
+ },
+ "tier_badge": {
+  "ja": "{t}ティア",
+  "en": "Tier {t}",
+  "ko": "{t}티어"
+ },
+ "trust_high": {
+  "ja": "レシピ照合済み",
+  "en": "Recipe cross-checked",
+  "ko": "레시피 교차 확인"
+ },
+ "trust_mid": {
+  "ja": "レシピ出典1件",
+  "en": "Single-source recipe",
+  "ko": "레시피 출처 1곳"
+ },
+ "trust_low": {
+  "ja": "枚数要確認",
+  "en": "Counts unverified",
+  "ko": "장수 확인 필요"
+ },
+ "upd_at": {
+  "ja": "{d} 確認",
+  "en": "Checked {d}",
+  "ko": "{d} 확인"
+ },
+ "tier_hint": {
+  "ja": "デッキを押すと、攻略・対策・レシピが開きます。",
+  "en": "Tap a deck for its guide, counters and recipe.",
+  "ko": "덱을 누르면 공략·상대법·레시피가 열립니다."
+ },
+ "chg_new": {
+  "ja": "NEW",
+  "en": "NEW",
+  "ko": "NEW"
+ },
+ "chg_since": {
+  "ja": "{d}からの変化",
+  "en": "Change since {d}",
+  "ko": "{d} 대비 변화"
+ },
+ "chg_out": {
+  "ja": "圏外",
+  "en": "Off the list",
+  "ko": "티어 밖"
+ },
+ "chg_legend": {
+  "ja": "▲▼は{d}のティア表からの変化です。",
+  "en": "▲▼ show changes since the {d} list.",
+  "ko": "▲▼는 {d} 티어표 대비 변화입니다."
+ },
+ "xshare": {
+  "ja": "今日のティアをXでシェア",
+  "en": "Share today's tiers on X",
+  "ko": "오늘의 티어 X로 공유"
+ },
+ "mu_lede": {
+  "ja": "上位10デッキ同士の相性です。行のデッキから見た有利・不利を5段階で示し、マスを押すと理由が出ます。",
+  "en": "How the top 10 decks fare against each other, on a 5-step scale from the row deck's side. Tap a cell to see why.",
+  "ko": "상위 10덱끼리의 상성입니다. 가로줄 덱 입장에서 본 유불리를 5단계로 보여 줍니다. 칸을 누르면 이유가 나옵니다."
+ },
+ "mu_corner": {
+  "ja": "自分 ＼ 相手",
+  "en": "You \\ Opp.",
+  "ko": "내 덱 \\ 상대"
+ },
+ "r_2": {
+  "ja": "有利",
+  "en": "Favored",
+  "ko": "유리"
+ },
+ "r_1": {
+  "ja": "やや有利",
+  "en": "Slightly favored",
+  "ko": "약간 유리"
+ },
+ "r_0": {
+  "ja": "五分",
+  "en": "Even",
+  "ko": "백중"
+ },
+ "r_-1": {
+  "ja": "やや不利",
+  "en": "Slightly unfavored",
+  "ko": "약간 불리"
+ },
+ "r_-2": {
+  "ja": "不利",
+  "en": "Unfavored",
+  "ko": "불리"
+ },
+ "ev_S": {
+  "ja": "攻略サイトの記述",
+  "en": "Strategy sites",
+  "ko": "공략 사이트 언급"
+ },
+ "ev_C": {
+  "ja": "カード効果からの分析",
+  "en": "Card analysis",
+  "ko": "카드 효과 분석"
+ },
+ "ev_sim": {
+  "ja": "シミュ結果も一致",
+  "en": "Sim agrees",
+  "ko": "시뮬 결과도 일치"
+ },
+ "ev_sim_v": {
+  "ja": "シミュ勝率 {p}%（{n}戦）",
+  "en": "Sim win rate {p}% ({n} games)",
+  "ko": "시뮬 승률 {p}% ({n}판)"
+ },
+ "mu_pick": {
+  "ja": "マスを押すと、その組み合わせの理由と根拠が表示されます。",
+  "en": "Tap a cell to see the reasoning and evidence for that pairing.",
+  "ko": "칸을 누르면 그 대결의 이유와 근거가 나옵니다."
+ },
+ "mu_sim_note": {
+  "ja": "シミュは、このサイトの対戦練習AI同士を各組み合わせ{n}戦させた結果です。AIの動きは単純で速攻デッキが強く出やすいため、判定には使わず、裏付けとしてだけ載せています。",
+  "en": "The sim figure comes from {n} games per pairing between this site's practice AIs. The AI plays simply and tends to favor fast aggro decks, so it never decides a rating; it is shown only as supporting evidence.",
+  "ko": "시뮬은 이 사이트의 대전 연습 AI끼리 조합마다 {n}판을 붙인 결과입니다. AI가 단순해서 속공 덱이 강하게 나오는 편이라 판정에는 쓰지 않고, 뒷받침 근거로만 보여 줍니다."
+ },
+ "start_lede": {
+  "ja": "これから始める人向けに、作りやすく扱いやすい順に選びました。",
+  "en": "Picked for new players: cheap to build and easy to pilot.",
+  "ko": "이제 막 시작했다면 여기서 고르세요. 만들기 쉽고 다루기 쉬운 순서입니다."
+ },
+ "cp_label": {
+  "ja": "必要CP",
+  "en": "CP needed",
+  "ko": "필요 CP"
+ },
+ "open_guide": {
+  "ja": "攻略を見る",
+  "en": "Open guide",
+  "ko": "공략 보기"
+ },
+ "copy_code": {
+  "ja": "コードをコピー",
+  "en": "Copy code",
+  "ko": "코드 복사"
+ },
+ "budget_h": {
+  "ja": "必要CPが少ない順",
+  "en": "Cheapest decks first",
+  "ko": "필요 CP 적은 순"
+ },
+ "budget_note": {
+  "ja": "必要CPは、攻略サイトに載っているデッキ一式を作るための目安です。持っているカードによって実際の量は減ります。",
+  "en": "CP figures are the strategy sites' estimates for building the full deck. You'll need less for cards you already own.",
+  "ko": "필요 CP는 공략 사이트 레시피대로 한 벌을 만들 때 드는 대략적인 양입니다. 이미 가진 카드가 있으면 그만큼 줄어듭니다."
+ },
+ "budget_nocp": {
+  "ja": "（記載なし：{list}）",
+  "en": "(Not listed: {list})",
+  "ko": "(표기 없음: {list})"
+ },
+ "col_deck": {
+  "ja": "デッキ",
+  "en": "Deck",
+  "ko": "덱"
+ },
+ "col_tier": {
+  "ja": "ティア",
+  "en": "Tier",
+  "ko": "티어"
+ },
+ "avoid_h": {
+  "ja": "最初は避けたいデッキ",
+  "en": "Better left for later",
+  "ko": "처음엔 피하는 게 좋은 덱"
+ },
+ "src_label": {
+  "ja": "出典：",
+  "en": "Sources:",
+  "ko": "출처:"
+ },
+ "com_lede": {
+  "ja": "ゲーム内やSNSでよく見かけるのに、ティア表に独立した項目がないデッキ名をまとめました。近いデッキへのリンクと、公開レシピがあればその中身も載せています。",
+  "en": "Deck names you'll see in game and on social media that don't have their own spot on the tier list. Each links to the closest deck here, with the published recipe when one exists.",
+  "ko": "게임 안이나 SNS에서 자주 보이지만 티어표에 따로 없는 덱 이름을 모았습니다. 가장 가까운 덱으로 연결하고, 공개 레시피가 있으면 내용도 실었습니다."
+ },
+ "st_norecipe": {
+  "ja": "公開レシピなし",
+  "en": "No public recipe",
+  "ko": "공개 레시피 없음"
+ },
+ "st_recipe": {
+  "ja": "公開レシピあり",
+  "en": "Recipe available",
+  "ko": "공개 레시피 있음"
+ },
+ "st_mention": {
+  "ja": "名前のみ",
+  "en": "Name only",
+  "ko": "이름만 확인"
+ },
+ "key_cards": {
+  "ja": "キーカード",
+  "en": "Key cards",
+  "ko": "핵심 카드"
+ },
+ "closest": {
+  "ja": "近いデッキ：",
+  "en": "Closest deck here:",
+  "ko": "가까운 덱:"
+ },
+ "howto": {
+  "ja": "当たったときの対策",
+  "en": "How to play against it",
+  "ko": "만났을 때 대처법"
+ },
+ "show_recipe": {
+  "ja": "レシピを見る",
+  "en": "Show recipe",
+  "ko": "레시피 보기"
+ },
+ "recipe_total": {
+  "ja": "メイン {m}枚 · デジタマ {e}枚 · 必要CP {cp}",
+  "en": "Main {m} · Digi-Eggs {e} · CP {cp}",
+  "ko": "메인 {m}장 · 디지타마 {e}장 · 필요 CP {cp}"
+ },
+ "g_egg": {
+  "ja": "デジタマデッキ",
+  "en": "Digi-Egg deck",
+  "ko": "디지타마 덱"
+ },
+ "g_main": {
+  "ja": "メインデッキ",
+  "en": "Main deck",
+  "ko": "메인 덱"
+ },
+ "hist_lede": {
+  "ja": "このサイトのティア表が変わった日と、その中身の記録です。",
+  "en": "A record of each day this site's tier list changed, and what moved.",
+  "ko": "이 사이트 티어표가 바뀐 날과 무엇이 바뀌었는지 기록합니다."
+ },
+ "hist_first": {
+  "ja": "記録開始（{n}デッキ）",
+  "en": "First record ({n} decks)",
+  "ko": "기록 시작 (덱 {n}개)"
+ },
+ "hist_none": {
+  "ja": "まだ変化はありません。",
+  "en": "No changes yet.",
+  "ko": "아직 바뀐 내용이 없습니다."
+ },
+ "fut_est": {
+  "ja": "推定",
+  "en": "Estimate",
+  "ko": "추정"
+ },
+ "cards_n": {
+  "ja": "掲載デッキで使われる{n}枚",
+  "en": "{n} cards from the decks on this site",
+  "ko": "이 사이트 덱에 쓰이는 {n}장"
+ },
+ "q_ph": {
+  "ja": "カード名・番号・効果で検索",
+  "en": "Search by name, number or effect",
+  "ko": "카드 이름·번호·효과로 검색"
+ },
+ "clear": {
+  "ja": "消去",
+  "en": "Clear",
+  "ko": "지우기"
+ },
+ "cres_n": {
+  "ja": "{n}枚",
+  "en": "{n} found",
+  "ko": "{n}장"
+ },
+ "more_n": {
+  "ja": "もっと見る（残り{n}枚）",
+  "en": "Show more ({n} left)",
+  "ko": "더 보기 (남은 {n}장)"
+ },
+ "type_d": {
+  "ja": "デジモン",
+  "en": "Digimon",
+  "ko": "디지몬"
+ },
+ "type_t": {
+  "ja": "テイマー",
+  "en": "Tamers",
+  "ko": "테이머"
+ },
+ "type_o": {
+  "ja": "オプション",
+  "en": "Options",
+  "ko": "옵션"
+ },
+ "type_egg": {
+  "ja": "デジタマ",
+  "en": "Digi-Egg",
+  "ko": "디지타마"
+ },
+ "type_tamer": {
+  "ja": "テイマー",
+  "en": "Tamer",
+  "ko": "테이머"
+ },
+ "type_option": {
+  "ja": "オプション",
+  "en": "Option",
+  "ko": "옵션"
+ },
+ "cost": {
+  "ja": "コスト{n}",
+  "en": "Cost {n}",
+  "ko": "코스트 {n}"
+ },
+ "inherit": {
+  "ja": "［進化元効果］",
+  "en": "[Inherited]",
+  "ko": "[진화원 효과]"
+ },
+ "used_in": {
+  "ja": "このカードを使うデッキ",
+  "en": "Decks that run this card",
+  "ko": "이 카드를 쓰는 덱"
+ },
+ "patch_past": {
+  "ja": "過去のメンテナンス・アップデート",
+  "en": "Past maintenance and updates",
+  "ko": "지난 점검·업데이트"
+ },
+ "checked": {
+  "ja": "{d} 確認",
+  "en": "Checked {d}",
+  "ko": "{d} 확인"
+ },
+ "checked_patch": {
+  "ja": "{d} 確認 · パッチごとに更新",
+  "en": "Checked {d} · updated every patch",
+  "ko": "{d} 확인 · 패치마다 갱신"
+ },
+ "spend_tips": {
+  "ja": "節約のコツ",
+  "en": "How to save",
+  "ko": "아끼는 법"
+ },
+ "spend_src": {
+  "ja": "課金ガイドの出典",
+  "en": "Spending guide sources",
+  "ko": "과금 가이드 출처"
+ },
+ "gloss_h": {
+  "ja": "用語集",
+  "en": "Glossary",
+  "ko": "용어 사전"
+ },
+ "src_h": {
+  "ja": "出典",
+  "en": "Sources",
+  "ko": "출처"
+ },
+ "log_h": {
+  "ja": "更新履歴",
+  "en": "Update log",
+  "ko": "갱신 기록"
+ },
+ "n_items": {
+  "ja": "{n}項目",
+  "en": "{n} items",
+  "ko": "{n}개"
+ },
+ "n_sites": {
+  "ja": "{n}サイト",
+  "en": "{n} sources",
+  "ko": "{n}곳"
+ },
+ "latest": {
+  "ja": "最新 {d}",
+  "en": "Latest {d}",
+  "ko": "최근 {d}"
+ },
+ "close": {
+  "ja": "閉じる",
+  "en": "Close",
+  "ko": "닫기"
+ },
+ "card_zoom": {
+  "ja": "カードの拡大表示",
+  "en": "Card viewer",
+  "ko": "카드 크게 보기"
+ },
+ "zoom_of": {
+  "ja": "{n}を拡大",
+  "en": "View {n} larger",
+  "ko": "{n} 크게 보기"
+ },
+ "not50": {
+  "ja": "規定の50枚と異なる",
+  "en": "Not the required 50",
+  "ko": "규정 50장과 다름"
+ },
+ "unv": {
+  "ja": "韓国語版の公式名未確認",
+  "en": "Official Korean name unconfirmed",
+  "ko": "한국어판 공식 이름 미확인"
+ },
+ "unv_note": {
+  "ja": "",
+  "en": "",
+  "ko": "＊ 표시는 한국어판 공식 이름을 확인하지 못한 카드입니다."
+ },
+ "tap_zoom": {
+  "ja": "カードを押すと拡大と効果が見られます。",
+  "en": "Tap a card to enlarge it and read its effect.",
+  "ko": "카드를 누르면 크게 보고 효과도 읽을 수 있습니다."
+ },
+ "copy_list": {
+  "ja": "カード番号リストをコピー（テキスト）",
+  "en": "Copy card list (text)",
+  "ko": "카드 번호 목록 복사(텍스트)"
+ },
+ "copied": {
+  "ja": "テキストでコピーしました。ゲームに読み込むときは上のデッキコードを使ってください。コードがないレシピは、このリストを見ながら手で組めます。",
+  "en": "Copied as text. To load the deck in the game, use the deck code above. If there's no code, build it by hand from this list.",
+  "ko": "텍스트로 복사했습니다. 게임에서 불러올 때는 위의 덱 코드를 쓰세요. 코드가 없는 레시피는 이 목록을 보며 직접 짜면 됩니다."
+ },
+ "copied_code": {
+  "ja": "デッキコード（{c}）をコピーしました。",
+  "en": "Copied deck code {c}.",
+  "ko": "덱 코드({c})를 복사했습니다."
+ },
+ "copy_fail": {
+  "ja": "コピーできませんでした。手で写してください：",
+  "en": "Couldn't copy. Please copy it by hand:",
+  "ko": "복사하지 못했습니다. 직접 옮겨 적어 주세요:"
+ },
+ "variants": {
+  "ja": "ほかの見本レシピ（{n}件）",
+  "en": "Other sample recipes ({n})",
+  "ko": "다른 견본 레시피 ({n}개)"
+ },
+ "variants_note": {
+  "ja": "サイトによって枚数が少しずつ違います。",
+  "en": "Counts differ a little from site to site.",
+  "ko": "사이트마다 장수가 조금씩 다릅니다."
+ },
+ "me_short": {
+  "ja": "メイン{m} + デジタマ{e}",
+  "en": "Main {m} + Eggs {e}",
+  "ko": "메인 {m} + 디지타마 {e}"
+ },
+ "list": {
+  "ja": "一覧",
+  "en": "List",
+  "ko": "목록"
+ },
+ "back_list": {
+  "ja": "一覧に戻る",
+  "en": "Back to the list",
+  "ko": "목록으로 돌아가기"
+ },
+ "back_tier": {
+  "ja": "ティア表に戻る",
+  "en": "Back to the tier list",
+  "ko": "티어표로 돌아가기"
+ },
+ "jump": {
+  "ja": "ジャンプ",
+  "en": "Jump to",
+  "ko": "바로 가기"
+ },
+ "aka": {
+  "ja": "別名：",
+  "en": "Also called:",
+  "ko": "다른 이름:"
+ },
+ "votes": {
+  "ja": "サイト別の評価",
+  "en": "Ratings by site",
+  "ko": "사이트별 평가"
+ },
+ "deck_code": {
+  "ja": "デッキコード",
+  "en": "Deck code",
+  "ko": "덱 코드"
+ },
+ "official_post": {
+  "ja": "公式Xの投稿",
+  "en": "Official X post",
+  "ko": "공식 X 게시물"
+ },
+ "code_diff": {
+  "ja": "公式Xで紹介されたおすすめデッキのコードです。読み込むと、このページのレシピとは中身が違う公式の構成になります。",
+  "en": "The code for the recommended deck posted on the official X account. It loads the official build, which differs from the recipe on this page.",
+  "ko": "공식 X에 소개된 추천 덱의 코드입니다. 불러오면 이 페이지 레시피와는 카드가 다른 공식 구성이 만들어집니다."
+ },
+ "code_none": {
+  "ja": "このレシピのデッキコードはまだありません。コードはゲーム内でデッキを保存したときに発行されるため、このサイトでは作れません。下のレシピを見て手で組んでください。",
+  "en": "No deck code for this recipe yet. Codes are issued by the game when a deck is saved, so this site can't create them. Build the deck by hand from the recipe below.",
+  "ko": "이 레시피의 덱 코드는 아직 없습니다. 코드는 게임에서 덱을 저장할 때 발급되므로 이 사이트에서 만들 수 없습니다. 아래 레시피를 보고 직접 짜 주세요."
+ },
+ "code_how": {
+  "ja": "ゲームのデッキ編集画面のメニューにある「デッキコード」から読み込めます。",
+  "en": "In the game's deck editor, open the menu and choose Deck Code to load it.",
+  "ko": "게임의 덱 편집 화면 메뉴에 있는 '덱 코드'에서 불러올 수 있습니다."
+ },
+ "sim_this": {
+  "ja": "このデッキでAIと対戦練習",
+  "en": "Practice with this deck vs. the AI",
+  "ko": "이 덱으로 AI와 대전 연습"
+ },
+ "sim_this_s": {
+  "ja": "実際のルール · ルールベースのAIが相手",
+  "en": "Real rules · rule-based AI opponent",
+  "ko": "실제 규칙 · 규칙 기반 AI 상대"
+ },
+ "s_play": {
+  "ja": "回し方",
+  "en": "How to play it",
+  "ko": "운영법"
+ },
+ "s_play_s": {
+  "ja": "初心者向け · 順番どおりに",
+  "en": "For beginners · step by step",
+  "ko": "초보자용 · 순서대로"
+ },
+ "s_counter": {
+  "ja": "弱点と対策",
+  "en": "Weaknesses & counters",
+  "ko": "약점과 상대법"
+ },
+ "s_counter_s": {
+  "ja": "このデッキと当たったら",
+  "en": "When you face this deck",
+  "ko": "이 덱을 만났을 때"
+ },
+ "s_recipe": {
+  "ja": "レシピ",
+  "en": "Recipe",
+  "ko": "레시피"
+ },
+ "s_swap": {
+  "ja": "入れ替え候補",
+  "en": "Swap options",
+  "ko": "바꿔 넣을 카드"
+ },
+ "plain": {
+  "ja": "ひとことで",
+  "en": "In a nutshell",
+  "ko": "한마디로"
+ },
+ "steps": {
+  "ja": "順番どおりに",
+  "en": "Step by step",
+  "ko": "순서대로 따라 하기"
+ },
+ "st_mull": {
+  "ja": "マリガン",
+  "en": "Mulligan",
+  "ko": "멀리건"
+ },
+ "st_early": {
+  "ja": "序盤",
+  "en": "Early game",
+  "ko": "초반"
+ },
+ "st_mid": {
+  "ja": "中盤",
+  "en": "Midgame",
+  "ko": "중반"
+ },
+ "st_late": {
+  "ja": "終盤",
+  "en": "Late game",
+  "ko": "후반"
+ },
+ "st_win": {
+  "ja": "勝ち方",
+  "en": "How to win",
+  "ko": "이기는 법"
+ },
+ "keep": {
+  "ja": "温存するカード",
+  "en": "Cards to hold back",
+  "ko": "아껴 둘 카드"
+ },
+ "mistakes": {
+  "ja": "初心者がよくするミス",
+  "en": "Common beginner mistakes",
+  "ko": "초보가 자주 하는 실수"
+ },
+ "weak": {
+  "ja": "このデッキの弱点",
+  "en": "This deck's weaknesses",
+  "ko": "이 덱의 약점"
+ },
+ "vs_moments": {
+  "ja": "こんな場面では、こうする",
+  "en": "Spot by spot: what to do",
+  "ko": "이런 상황에선 이렇게"
+ },
+ "situation": {
+  "ja": "場面",
+  "en": "Situation",
+  "ko": "상황"
+ },
+ "counter_sum": {
+  "ja": "対策のまとめ",
+  "en": "How to beat it, in short",
+  "ko": "상대법 요약"
+ },
+ "deck_mu": {
+  "ja": "上位デッキとの相性",
+  "en": "Matchups vs. the top decks",
+  "ko": "상위 덱과의 상성"
+ },
+ "no_swaps": {
+  "ja": "出典に入れ替え候補の提案はありません。",
+  "en": "The sources don't suggest any swaps.",
+  "ko": "출처에 바꿔 넣을 카드 제안이 없습니다."
+ },
+ "img_credit": {
+  "ja": "カード画像：Game8（game8.jp）。カード画像・カード名・効果の権利は各権利者に帰属します。レシピと評価は、上の各サイトを参考に独自にまとめたものです。",
+  "en": "Card images: Game8 (game8.jp). Rights to card images, names and effects belong to their owners. Recipes and ratings are our own summary of the sites linked above.",
+  "ko": "카드 이미지: Game8(game8.jp). 카드 이미지·카드명·효과의 권리는 각 권리사에 있습니다. 레시피와 평가는 위에 링크한 사이트를 참고해 직접 정리했습니다."
+ },
+ "foot_h": {
+  "ja": "お知らせと権利表記",
+  "en": "Notice and rights",
+  "ko": "고지 및 권리 표기"
+ },
+ "foot_p1": {
+  "ja": "このページは<b>非公式・非商用のファンツール</b>です。広告・寄付・有料機能はなく、個人のポートフォリオとして公開しています。権利者からご要望があれば、すぐに削除します。",
+  "en": "This page is an <b>unofficial, non-commercial fan tool</b>. It has no ads, donations or paid features, and is published as a personal portfolio piece. It will be removed right away at a rights holder's request.",
+  "ko": "이 페이지는 <b>비공식·비상업 팬 도구</b>입니다. 광고·후원·유료 기능이 없고, 개인 포트폴리오로 공개합니다. 권리사의 요청이 있으면 바로 삭제합니다."
+ },
+ "foot_p2": {
+  "ja": "「デジモン」「DIGIMON ALYSION」および関連するキャラクター名・カード名・カード効果・設定の権利は、©本郷あきよし・東映アニメーション、©BANDAI NAMCO Entertainment Inc.など各権利者に帰属します。カード画像はGame8（game8.jp）に掲載された画像を非商用で使用しており、公式ロゴ・公式イラストは使用していません。",
+  "en": "“Digimon”, “DIGIMON ALYSION” and all related character names, card names, card effects and settings belong to ©Akiyoshi Hongo, Toei Animation, ©BANDAI NAMCO Entertainment Inc. and the other rights holders. Card images are those published on Game8 (game8.jp), used non-commercially. No official logos or key art are used.",
+  "ko": "「디지몬」, 「DIGIMON ALYSION」 및 관련 캐릭터명·카드명·카드 효과·설정의 권리는 ©本郷あきよし・東映アニメーション, ©BANDAI NAMCO Entertainment Inc. 등 각 권리사에 있습니다. 카드 이미지는 Game8(game8.jp)에 게재된 이미지를 비상업 목적으로 쓰며, 공식 로고·공식 일러스트는 쓰지 않습니다."
+ },
+ "foot_p3": {
+  "ja": "ティア・レシピ・回し方は、公開されている攻略サイト（Game8、Gamerch、MetaAlysionなど）を照らし合わせて独自に要約したもので、各デッキと各セクションに出典リンクを付けています。原文の転載はしていません。対戦練習はルールを簡略化した非公式シミュレーターなので、実際のゲームとは結果が異なる場合があります。",
+  "en": "Tiers, recipes and play guides are our own summaries, cross-checked against public strategy sites (Game8, Gamerch, MetaAlysion and others), with source links on every deck and section. No original text is reproduced. Battle practice is an unofficial, simplified simulator, so results may differ from the real game.",
+  "ko": "티어·레시피·운영법은 공개된 공략 사이트(Game8, Gamerch, MetaAlysion 등)를 교차 확인해 직접 요약한 것이며, 각 덱과 섹션에 출처 링크를 달았습니다. 원문을 옮겨 싣지 않습니다. 대전 연습은 규칙을 단순화한 비공식 시뮬레이터라 실제 게임과 결과가 다를 수 있습니다."
+ },
+ "foot_fb": {
+  "ja": "フィードバックを送る ↗",
+  "en": "Send feedback ↗",
+  "ko": "피드백 보내기 ↗"
+ },
+ "foot_x": {
+  "ja": "毎朝、今日のティア表をXに投稿しています。",
+  "en": "Today's tier list goes up on X every morning.",
+  "ko": "매일 아침 X에 오늘의 티어를 올립니다."
+ },
+ "foot_stats": {
+  "ja": "アクセス数だけを数える統計（GoatCounter、Cookie不使用）を使っています。",
+  "en": "This site counts visits only (GoatCounter, no cookies).",
+  "ko": "방문 수만 세는 통계(GoatCounter, 쿠키 없음)를 씁니다."
+ },
+ "foot_small": {
+  "ja": "誤った情報や削除のご依頼は、フィードバックのリンクからお知らせください。",
+  "en": "Please report mistakes or removal requests through the feedback link.",
+  "ko": "틀린 정보나 삭제 요청은 피드백 링크로 알려 주세요."
+ },
+ "nav_info": {
+  "ja": "お知らせ・資料",
+  "en": "News & info",
+  "ko": "소식·자료"
+ },
+ "tier_basis_h": {
+  "ja": "ティアの決め方",
+  "en": "How tiers are decided",
+  "ko": "티어를 정한 기준"
+ },
+ "pu_close": {
+  "ja": "閉じる",
+  "en": "Close",
+  "ko": "닫기"
+ },
+ "pu_never": {
+  "ja": "今後表示しない",
+  "en": "Don't show again",
+  "ko": "다시 보지 않기"
+ },
+ "to_top": {
+  "ja": "ページの先頭へ",
+  "en": "Back to top",
+  "ko": "맨 위로"
+ },
+ "flex_tag": {
+  "ja": "選択枠",
+  "en": "Flex",
+  "ko": "선택"
+ },
+ "recipe_date": {
+  "ja": "レシピ最終変更 {d}",
+  "en": "Recipe last changed {d}",
+  "ko": "레시피 마지막 변경 {d}"
+ },
+ "core_sum": {
+  "ja": "コア {c}枚 · 選択枠 {f}枚（ほかの見本{n}件のうち{k}件以上に入っているカードをコアとしています）",
+  "en": "Core {c} · Flex {f} (a card counts as core when at least {k} of the {n} other sample lists also run it)",
+  "ko": "핵심 {c}장 · 선택 {f}장 (다른 견본 {n}개 중 {k}개 이상에 들어간 카드를 핵심으로 봅니다)"
+ },
+ "core_none": {
+  "ja": "比べられる見本がまだないため、コア・選択枠の区別はありません。",
+  "en": "No other sample lists yet, so core and flex cards are not marked.",
+  "ko": "비교할 견본이 아직 없어 핵심·선택 구분은 없습니다."
+ },
+ "core_sum1": {
+  "ja": "コア {c}枚 · 選択枠 {f}枚（ほかの見本にも入っているカードをコアとしています）",
+  "en": "Core {c} · Flex {f} (a card counts as core when the other sample list also runs it)",
+  "ko": "핵심 {c}장 · 선택 {f}장 (다른 견본에도 들어간 카드를 핵심으로 봅니다)"
+ },
+ "code_this": {
+  "ja": "このページのレシピと同じ構成",
+  "en": "Same build as the recipe on this page",
+  "ko": "이 페이지 레시피와 같은 구성"
+ },
+ "code_this_var": {
+  "ja": "この見本と同じ構成のデッキコード",
+  "en": "Deck code for this exact sample",
+  "ko": "이 견본과 같은 구성의 덱 코드"
+ },
+ "code_match": {
+  "ja": "出典記事に載っているデッキコードです。中身がこのページのレシピと1枚単位で同じことを確認しています。",
+  "en": "This code comes from the source article. We checked that its cards match this page's recipe card for card.",
+  "ko": "출처 기사에 실린 덱 코드입니다. 카드 구성이 이 페이지 레시피와 한 장까지 같은지 확인했습니다."
+ },
+ "code_var": {
+  "ja": "見本「{n}」の構成",
+  "en": "Build of the sample \"{n}\"",
+  "ko": "견본 '{n}' 구성"
+ },
+ "code_none_main": {
+  "ja": "このページの基本レシピのデッキコードはまだありません。下の見本レシピのコードは使えます。",
+  "en": "No deck code for this page's main recipe yet, but the sample recipes below have one.",
+  "ko": "이 페이지 기본 레시피의 덱 코드는 아직 없습니다. 아래 견본 레시피의 코드는 쓸 수 있습니다."
+ },
+ "code_off_h": {
+  "ja": "公式おすすめデッキ",
+  "en": "Official recommended deck",
+  "ko": "공식 추천 덱"
+ },
+ "nav_ud": {
+  "ja": "みんなのデッキ",
+  "en": "Player decks",
+  "ko": "유저 자작덱"
+ },
+ "sec_ud": {
+  "ja": "みんなのデッキ",
+  "en": "Player decks",
+  "ko": "유저 자작덱"
+ },
+ "ud_lede": {
+  "ja": "プレイヤーが組んだデッキを登録なしで投稿・閲覧できます。デッキコードがあるデッキは、コピーしてそのままゲームに読み込めます。",
+  "en": "Share and browse decks built by players, no sign-up needed. If a deck has a deck code, copy it and load it straight into the game.",
+  "ko": "유저가 짠 덱을 가입 없이 올리고 볼 수 있습니다. 덱 코드가 있는 덱은 복사해서 바로 게임에 불러올 수 있습니다."
+ },
+ "ud_tab_list": {
+  "ja": "デッキ一覧",
+  "en": "Browse decks",
+  "ko": "덱 목록"
+ },
+ "ud_tab_new": {
+  "ja": "デッキを投稿",
+  "en": "Post a deck",
+  "ko": "덱 올리기"
+ },
+ "ud_loading": {
+  "ja": "読み込み中…",
+  "en": "Loading…",
+  "ko": "불러오는 중…"
+ },
+ "ud_retry": {
+  "ja": "もう一度",
+  "en": "Try again",
+  "ko": "다시 시도"
+ },
+ "ud_more": {
+  "ja": "もっと見る",
+  "en": "Show more",
+  "ko": "더 보기"
+ },
+ "ud_none": {
+  "ja": "まだ投稿されたデッキはありません。最初のデッキを投稿してみませんか？",
+  "en": "No decks yet. Be the first to post one.",
+  "ko": "아직 올라온 덱이 없습니다. 첫 덱을 올려 보세요."
+ },
+ "ud_none_f": {
+  "ja": "条件に合うデッキがありません。フィルターを変えるか「すべて」を選んでください。",
+  "en": "No decks match. Change the filters or choose All.",
+  "ko": "조건에 맞는 덱이 없습니다. 필터를 바꾸거나 '전체'를 눌러 보세요."
+ },
+ "ud_q_ph": {
+  "ja": "デッキ名・投稿者名で検索",
+  "en": "Search by deck name or poster",
+  "ko": "덱 이름·닉네임으로 검색"
+ },
+ "ud_f_tier": {
+  "ja": "あなたの評価",
+  "en": "Your rating",
+  "ko": "내 평가"
+ },
+ "ud_tier_x": {
+  "ja": "{t}ティア",
+  "en": "{t} tier",
+  "ko": "{t} 티어"
+ },
+ "ud_tier_none": {
+  "ja": "評価なし",
+  "en": "No rating",
+  "ko": "평가 없음"
+ },
+ "ud_code": {
+  "ja": "デッキコード",
+  "en": "Deck code",
+  "ko": "덱 코드"
+ },
+ "ud_nocode_s": {
+  "ja": "コードなし",
+  "en": "No code",
+  "ko": "코드 없음"
+ },
+ "ud_copy_list_s": {
+  "ja": "リストをコピー",
+  "en": "Copy list",
+  "ko": "목록 복사"
+ },
+ "ud_code_note": {
+  "ja": "投稿者が入力したコードです。ゲームで読み込めない場合は報告してください。",
+  "en": "Entered by the poster. If it won't load in the game, please report it.",
+  "ko": "작성자가 입력한 코드입니다. 게임에서 불러올 수 없으면 신고해 주세요."
+ },
+ "ud_nocode": {
+  "ja": "このデッキにはコードがありません。カードリストを見てゲームで組んでください。",
+  "en": "This deck has no code. Build it in the game from the card list.",
+  "ko": "이 덱은 코드가 없습니다. 카드 목록을 보고 게임에서 직접 짜 주세요."
+ },
+ "ud_back": {
+  "ja": "一覧に戻る",
+  "en": "Back to list",
+  "ko": "목록으로"
+ },
+ "ud_gone": {
+  "ja": "このデッキは削除されたか、通報で非表示になっています。",
+  "en": "This deck was deleted or hidden after reports.",
+  "ko": "이 덱은 삭제되었거나 신고로 숨겨졌습니다."
+ },
+ "ud_share": {
+  "ja": "リンクをコピー",
+  "en": "Copy link",
+  "ko": "링크 복사"
+ },
+ "ud_remix": {
+  "ja": "このデッキを元に組む",
+  "en": "Use as a starting point",
+  "ko": "이 덱으로 새로 짜기"
+ },
+ "ud_remixed": {
+  "ja": "デッキをビルダーに読み込みました。",
+  "en": "Loaded the deck into the builder.",
+  "ko": "덱을 빌더로 불러왔습니다."
+ },
+ "ud_total": {
+  "ja": "メイン {m}枚・デジタマ {e}枚",
+  "en": "Main {m} · Digi-Egg {e}",
+  "ko": "메인 {m}장 · 디지타마 {e}장"
+ },
+ "ud_rep": {
+  "ja": "通報",
+  "en": "Report",
+  "ko": "신고"
+ },
+ "ud_rep_note": {
+  "ja": "荒らし・宣伝・コードの間違いなど。5人が通報すると非表示になります。",
+  "en": "Spam, ads, wrong code and so on. Hidden after 5 people report it.",
+  "ko": "도배·광고·틀린 코드 등. 5명이 신고하면 숨겨집니다."
+ },
+ "ud_rep_ask": {
+  "ja": "このデッキを通報しますか？",
+  "en": "Report this deck?",
+  "ko": "이 덱을 신고할까요?"
+ },
+ "ud_rep_yes": {
+  "ja": "通報する",
+  "en": "Report",
+  "ko": "신고하기"
+ },
+ "ud_rep_done": {
+  "ja": "通報済みです。",
+  "en": "You reported this deck.",
+  "ko": "신고한 덱입니다."
+ },
+ "ud_rep_thx": {
+  "ja": "通報を受け付けました。",
+  "en": "Report received.",
+  "ko": "신고가 접수되었습니다."
+ },
+ "ud_cancel": {
+  "ja": "キャンセル",
+  "en": "Cancel",
+  "ko": "취소"
+ },
+ "ud_del": {
+  "ja": "自分の投稿を削除",
+  "en": "Delete my post",
+  "ko": "내 글 삭제"
+ },
+ "ud_del_ask": {
+  "ja": "このデッキを削除しますか？元に戻せません。",
+  "en": "Delete this deck? This can't be undone.",
+  "ko": "이 덱을 삭제할까요? 되돌릴 수 없습니다."
+ },
+ "ud_del_yes": {
+  "ja": "削除する",
+  "en": "Delete",
+  "ko": "삭제하기"
+ },
+ "ud_deleted": {
+  "ja": "削除しました。",
+  "en": "Deleted.",
+  "ko": "삭제했습니다."
+ },
+ "ud_copied_list": {
+  "ja": "カードリストをコピーしました。",
+  "en": "Copied the card list.",
+  "ko": "카드 목록을 복사했습니다."
+ },
+ "ud_copied_link": {
+  "ja": "リンクをコピーしました。",
+  "en": "Copied the link.",
+  "ko": "링크를 복사했습니다."
+ },
+ "ud_mydeck": {
+  "ja": "作成中のデッキ",
+  "en": "Your deck",
+  "ko": "만드는 중인 덱"
+ },
+ "ud_empty_deck": {
+  "ja": "下のカード検索でカードを押すと、ここに入ります。テキストのリストを貼り付けても作れます。",
+  "en": "Tap cards in the search below to add them here, or paste a text list.",
+  "ko": "아래 카드 검색에서 카드를 누르면 여기에 들어갑니다. 텍스트 목록을 붙여넣어도 됩니다."
+ },
+ "ud_ok": {
+  "ja": "投稿できます",
+  "en": "Ready to post",
+  "ko": "올릴 수 있습니다"
+ },
+ "ud_ng": {
+  "ja": "メイン50枚が必要です",
+  "en": "Main deck needs 50 cards",
+  "ko": "메인 50장이 필요합니다"
+ },
+ "ud_clear": {
+  "ja": "全部外す",
+  "en": "Clear",
+  "ko": "모두 빼기"
+ },
+ "ud_clear_sure": {
+  "ja": "もう一度押すと全部外します",
+  "en": "Tap again to clear",
+  "ko": "한 번 더 누르면 모두 뺍니다"
+ },
+ "ud_minus": {
+  "ja": "{n}を1枚減らす",
+  "en": "Remove one {n}",
+  "ko": "{n} 1장 빼기"
+ },
+ "ud_plus": {
+  "ja": "{n}を1枚追加",
+  "en": "Add one {n}",
+  "ko": "{n} 1장 넣기"
+ },
+ "ud_lim4": {
+  "ja": "{n}は4枚までです。",
+  "en": "Up to 4 copies of {n}.",
+  "ko": "{n}은(는) 4장까지입니다."
+ },
+ "ud_lim1": {
+  "ja": "{n}は制限カードのため1枚までです。",
+  "en": "{n} is restricted: 1 copy only.",
+  "ko": "{n}은(는) 제한 카드라 1장까지입니다."
+ },
+ "ud_full_e": {
+  "ja": "デジタマデッキは5枚までです。",
+  "en": "The Digi-Egg deck holds up to 5 cards.",
+  "ko": "디지타마 덱은 5장까지입니다."
+ },
+ "ud_full_m": {
+  "ja": "メインデッキは50枚までです。",
+  "en": "The main deck holds 50 cards.",
+  "ko": "메인 덱은 50장까지입니다."
+ },
+ "ud_v_main": {
+  "ja": "メインデッキが{n}枚です（50枚ちょうどが必要）。",
+  "en": "Main deck has {n} cards (exactly 50 needed).",
+  "ko": "메인 덱이 {n}장입니다(정확히 50장 필요)."
+ },
+ "ud_v_egg": {
+  "ja": "デジタマデッキが{n}枚です（5枚まで）。",
+  "en": "Digi-Egg deck has {n} cards (5 at most).",
+  "ko": "디지타마 덱이 {n}장입니다(5장까지)."
+ },
+ "ud_v_place": {
+  "ja": "{n}の置き場所が正しくありません。",
+  "en": "{n} is in the wrong deck.",
+  "ko": "{n}의 위치가 잘못되었습니다."
+ },
+ "ud_v_nick": {
+  "ja": "ニックネームを入力してください。",
+  "en": "Enter a nickname.",
+  "ko": "닉네임을 입력해 주세요."
+ },
+ "ud_v_title": {
+  "ja": "デッキ名を入力してください。",
+  "en": "Enter a deck name.",
+  "ko": "덱 이름을 입력해 주세요."
+ },
+ "ud_paste_h": {
+  "ja": "テキストのリストを貼り付けて作る",
+  "en": "Build from a pasted text list",
+  "ko": "텍스트 목록 붙여넣어 만들기"
+ },
+ "ud_paste_hint": {
+  "ja": "1行に1種類。カード番号か名前と枚数を書いてください（例：4 BT1-010 / BD1-002 x4 / ジェムモン 4枚）。このサイトの「リストをコピー」形式もそのまま使えます。作成中のデッキは、このリストで置き換わります。",
+  "en": "One card per line: a card number or name plus the count (e.g. 4 BT1-010 / BD1-002 x4 / Gemmon 4). Lists copied from this site work as they are. This replaces the deck you're building.",
+  "ko": "한 줄에 한 종류씩, 카드 번호나 이름과 장수를 적어 주세요(예: 4 BT1-010 / BD1-002 x4 / 젬몬 4장). 이 사이트의 '목록 복사' 형식도 그대로 쓸 수 있습니다. 지금 만들던 덱은 이 목록으로 바뀝니다."
+ },
+ "ud_paste_go": {
+  "ja": "読み込む",
+  "en": "Load list",
+  "ko": "불러오기"
+ },
+ "ud_paste_ok": {
+  "ja": "{n}枚を読み込みました（読めなかった行：{b}）。",
+  "en": "Loaded {n} cards ({b} lines not recognized).",
+  "ko": "{n}장을 불러왔습니다(못 읽은 줄: {b})."
+ },
+ "ud_paste_none": {
+  "ja": "カードを読み取れませんでした。番号か名前を確認してください。",
+  "en": "No cards recognized. Check the numbers or names.",
+  "ko": "카드를 읽지 못했습니다. 번호나 이름을 확인해 주세요."
+ },
+ "ud_paste_bad": {
+  "ja": "読めなかった行：{l}",
+  "en": "Not recognized: {l}",
+  "ko": "못 읽은 줄: {l}"
+ },
+ "ud_find_h": {
+  "ja": "カードを探して追加",
+  "en": "Find cards to add",
+  "ko": "카드 찾아서 넣기"
+ },
+ "ud_bq_ph": {
+  "ja": "カード名・番号（例：ジェムモン、BT1-010）",
+  "en": "Card name or number (e.g. Gemmon, BT1-010)",
+  "ko": "카드 이름·번호(예: 젬몬, BT1-010)"
+ },
+ "ud_pick_hint": {
+  "ja": "押すと1枚追加",
+  "en": "Tap to add one",
+  "ko": "누르면 1장 추가"
+ },
+ "ud_post_h": {
+  "ja": "投稿内容",
+  "en": "Post details",
+  "ko": "올릴 내용"
+ },
+ "ud_f_nick": {
+  "ja": "ニックネーム",
+  "en": "Nickname",
+  "ko": "닉네임"
+ },
+ "ud_f_title": {
+  "ja": "デッキ名",
+  "en": "Deck name",
+  "ko": "덱 이름"
+ },
+ "ud_f_code": {
+  "ja": "デッキコード",
+  "en": "Deck code",
+  "ko": "덱 코드"
+ },
+ "ud_f_code_s": {
+  "ja": "任意・ゲームのデッキ編集で発行した数字",
+  "en": "Optional: the number issued in the game's deck editor",
+  "ko": "선택 사항 · 게임 덱 편집에서 발급한 숫자"
+ },
+ "ud_f_tier_s": {
+  "ja": "任意",
+  "en": "Optional",
+  "ko": "선택 사항"
+ },
+ "ud_f_body": {
+  "ja": "説明",
+  "en": "Description",
+  "ko": "설명"
+ },
+ "ud_f_body_s": {
+  "ja": "任意・回し方や採用理由など（1000文字まで）",
+  "en": "Optional: how to play it, card choices (up to 1,000 characters)",
+  "ko": "선택 사항 · 운영법, 채용 이유 등(1000자까지)"
+ },
+ "ud_rules": {
+  "ja": "登録不要で誰でも見られます。個人情報・悪口・宣伝は書かないでください。通報が5件たまるか、管理者が確認して不適切と判断すると非表示になります。同じ端末からなら後で削除できます。",
+  "en": "Anyone can see posts, no sign-up needed. Don't include personal info, insults or ads. Posts are hidden after 5 reports or when a moderator finds them inappropriate. You can delete a post later from the same device.",
+  "ko": "가입 없이 누구나 볼 수 있습니다. 개인정보·욕설·광고는 쓰지 마세요. 신고 5건이 쌓이거나 관리자가 확인해 부적절하다고 판단하면 숨겨집니다. 같은 기기에서는 나중에 삭제할 수 있습니다."
+ },
+ "ud_post": {
+  "ja": "投稿する",
+  "en": "Post deck",
+  "ko": "올리기"
+ },
+ "ud_sending": {
+  "ja": "送信中…",
+  "en": "Posting…",
+  "ko": "올리는 중…"
+ },
+ "ud_posted": {
+  "ja": "投稿しました。",
+  "en": "Deck posted.",
+  "ko": "덱을 올렸습니다."
+ },
+ "ud_e_too_fast": {
+  "ja": "連続投稿はできません。1分ほど待ってください。",
+  "en": "Please wait about a minute before posting again.",
+  "ko": "연속으로 올릴 수 없습니다. 1분쯤 뒤에 다시 올려 주세요."
+ },
+ "ud_e_too_many": {
+  "ja": "1日の上限に達しました。明日また試してください。",
+  "en": "You've hit today's limit. Please try again tomorrow.",
+  "ko": "오늘 올릴 수 있는 횟수를 넘었습니다. 내일 다시 올려 주세요."
+ },
+ "ud_e_busy": {
+  "ja": "投稿が集中しています。しばらくして試してください。",
+  "en": "Lots of posts right now. Please try again later.",
+  "ko": "지금 글이 몰리고 있습니다. 잠시 뒤에 다시 올려 주세요."
+ },
+ "ud_e_dup": {
+  "ja": "同じデッキを今日すでに投稿しています。",
+  "en": "You already posted this deck today.",
+  "ko": "오늘 이미 같은 덱을 올렸습니다."
+ },
+ "ud_e_bad_count": {
+  "ja": "枚数がルールに合いません（メイン50枚、デジタマ5枚まで）。",
+  "en": "Card counts don't fit the rules (main 50, Digi-Egg up to 5).",
+  "ko": "장수가 규칙에 맞지 않습니다(메인 50장, 디지타마 5장까지)."
+ },
+ "ud_e_bad_cards": {
+  "ja": "カードの枚数制限に合いません（同じ番号は4枚まで、制限カードは1枚）。",
+  "en": "Copy limits not met (4 per card number, 1 for restricted cards).",
+  "ko": "장수 제한에 맞지 않습니다(같은 번호 4장, 제한 카드 1장)."
+ },
+ "ud_e_bad_code": {
+  "ja": "デッキコードは数字だけで入力してください。",
+  "en": "Enter the deck code as numbers only.",
+  "ko": "덱 코드는 숫자만 입력해 주세요."
+ },
+ "ud_e_bad_text": {
+  "ja": "入力内容を確認してください（ニックネーム20文字、デッキ名40文字まで）。",
+  "en": "Check your entries (nickname up to 20, deck name up to 40 characters).",
+  "ko": "입력 내용을 확인해 주세요(닉네임 20자, 덱 이름 40자까지)."
+ },
+ "ud_e_net": {
+  "ja": "通信に失敗しました。もう一度試してください。",
+  "en": "Connection failed. Please try again.",
+  "ko": "연결에 실패했습니다. 다시 시도해 주세요."
+ },
+ "ud_e_load": {
+  "ja": "デッキを読み込めませんでした。「もう一度」を押してください。",
+  "en": "Couldn't load decks. Tap Try again.",
+  "ko": "덱을 불러오지 못했습니다. '다시 시도'를 눌러 주세요."
+ },
+ "skip": {
+  "ja": "本文へスキップ",
+  "en": "Skip to content",
+  "ko": "본문으로 건너뛰기"
+ },
+ "col_bar": {
+  "ja": "必要CPの比較",
+  "en": "CP comparison",
+  "ko": "필요 CP 비교"
+ },
+ "ud_paste_ok0": {
+  "ja": "{n}枚を読み込みました。",
+  "en": "Loaded {n} cards.",
+  "ko": "{n}장을 불러왔습니다."
+ },
+ "nav_decks": {
+  "ja": "デッキ・カード",
+  "en": "Decks & cards",
+  "ko": "덱·카드"
+ },
+ "nav_news": {
+  "ja": "お知らせ",
+  "en": "News",
+  "ko": "소식"
+ },
+ "nb_more": {
+  "ja": "詳しく",
+  "en": "Details",
+  "ko": "자세히"
+ },
+ "more_src": {
+  "ja": "サイト別の評価・出典",
+  "en": "Ratings by site & sources",
+  "ko": "사이트별 평가·출처"
+ },
+ "h1": {
+  "ja": "デジモンアリシオン ティア表・最強デッキ",
+  "en": "Digimon Alysion Tier List & Best Decks",
+  "ko": "디지몬 알리시온 티어표·덱 추천"
+ },
+ "dp_title": {
+  "ja": "{n}デッキのレシピ・回し方・デッキコード【デジモンアリシオン】",
+  "en": "{n} Deck Recipe, Deck Code & How to Play – Digimon Alysion",
+  "ko": "디지몬 알리시온 {n} 덱 레시피·덱 코드·운영법"
+ },
+ "dp_h1": {
+  "ja": "{n}デッキ レシピ・回し方",
+  "en": "{n} Deck: Recipe & Guide",
+  "ko": "{n} 덱 레시피·운영법"
+ },
+ "dp_desc": {
+  "ja": "デジモンアリシオンの{n}デッキ（{t}ティア）のレシピとデッキコード、回し方、弱点と対策。{s}",
+  "en": "Digimon Alysion {n} deck (Tier {t}): recipe, deck code, how to play it, weaknesses and counters. {s}",
+  "ko": "디지몬 알리시온 {n} 덱({t}티어) 레시피와 덱 코드, 운영법, 약점과 상대법. {s}"
+ },
+ "dp_crumb": {
+  "ja": "ティア表",
+  "en": "Tier list",
+  "ko": "티어표"
+ },
+ "dp_eyebrow": {
+  "ja": "デジモンアリシオン · デッキ攻略",
+  "en": "Digimon Alysion · Deck guide",
+  "ko": "디지몬 알리시온 · 덱 공략"
+ },
+ "dp_open": {
+  "ja": "サイトで開く：AIと対戦練習・相性表",
+  "en": "Open in the guide: AI practice & matchups",
+  "ko": "사이트에서 열기: AI 대전 연습·상성표"
+ },
+ "dp_others": {
+  "ja": "ほかのデッキ",
+  "en": "Other decks",
+  "ko": "다른 덱"
+ },
+ "dp_index_h": {
+  "ja": "デッキ別レシピ・回し方",
+  "en": "Deck recipes & guides",
+  "ko": "덱별 레시피·운영법"
+ },
+ "dp_page": {
+  "ja": "このデッキのページ",
+  "en": "Page for this deck",
+  "ko": "이 덱 페이지"
+ },
+ "dp_copied": {
+  "ja": "コピーしました",
+  "en": "Copied",
+  "ko": "복사했습니다"
+ },
+ "dp_aka": {
+  "ja": "別名：",
+  "en": "Also called: ",
+  "ko": "다른 이름: "
+ },
+ "mu_me": {
+  "ja": "自分のデッキ",
+  "en": "Your deck",
+  "ko": "내 덱"
+ },
+ "hist_more": {
+  "ja": "以前の変動を見る",
+  "en": "Earlier changes",
+  "ko": "이전 변동 더 보기"
+ },
+ "mu_lede_m": {
+  "ja": "上位10デッキ同士の相性です。自分のデッキを選ぶと、相手ごとの有利・不利が5段階で並びます。行を押すと理由と根拠が開きます。",
+  "en": "How the top 10 decks fare against each other. Pick your deck to see a 5-step rating against each opponent. Tap a row to see why.",
+  "ko": "상위 10덱끼리의 상성입니다. 내 덱을 고르면 상대 덱별 유불리가 5단계로 나옵니다. 줄을 누르면 이유와 근거가 펼쳐집니다."
+ },
+ "tz": {
+  "ja": "JST",
+  "en": "KST/JST (UTC+9)",
+  "ko": "KST"
+ },
+ "cs_none": {
+  "ja": "「{q}」に一致するカードはありません。",
+  "en": "No cards match \"{q}\".",
+  "ko": "'{q}'에 맞는 카드가 없습니다."
+ },
+ "cs_maybe": {
+  "ja": "もしかして：",
+  "en": "Did you mean:",
+  "ko": "혹시 이 카드인가요?"
+ },
+ "cs_tip": {
+  "ja": "カード番号（例：BT1-010）でも探せます。色で絞っているときは「すべて」に戻してください。",
+  "en": "You can also search by card number (e.g. BT1-010). If a color filter is on, switch back to All.",
+  "ko": "카드 번호(예: BT1-010)로도 찾을 수 있습니다. 색 필터가 켜져 있다면 '전체'로 바꿔 보세요."
+ },
+ "ud_none_go": {
+  "ja": "デッキを投稿する",
+  "en": "Post a deck",
+  "ko": "덱 올리기"
+ },
+ "ud_from": {
+  "ja": "このデッキをもとに自作デッキを作る",
+  "en": "Build your own deck from this one",
+  "ko": "이 덱으로 자작덱 만들기"
+ },
+ "ud_from_ok": {
+  "ja": "{n}のレシピを読み込みました。カードを入れ替えて投稿できます。",
+  "en": "Loaded the {n} recipe. Swap cards and post it.",
+  "ko": "{n} 레시피를 불러왔습니다. 카드를 바꿔서 올릴 수 있습니다."
+ },
+ "ud_from_rep": {
+  "ja": "作成中だったデッキは、このレシピで置き換わりました。",
+  "en": "The deck you were building was replaced by this recipe.",
+  "ko": "만들던 덱은 이 레시피로 바뀌었습니다."
+ },
+ "rank_h": {
+  "ja": "ランクマッチ",
+  "en": "Ranked match",
+  "ko": "랭크 매치"
+ },
+ "rank_season": {
+  "ja": "シーズン1：11/26（水）14:00〜12/23（水）13:59",
+  "en": "Season 1: Nov 26 (Wed) 14:00 – Dec 23 (Wed) 13:59",
+  "ko": "시즌 1: 11/26(수) 14:00 ~ 12/23(수) 13:59"
+ },
+ "rank_left": {
+  "ja": "終了まであと{n}日",
+  "en": "{n} days left",
+  "ko": "종료까지 {n}일"
+ },
+ "rank_left0": {
+  "ja": "今日で終了",
+  "en": "Ends today",
+  "ko": "오늘 종료"
+ },
+ "rank_over": {
+  "ja": "シーズン1は終了しました。シーズン2の情報は発表され次第反映します。",
+  "en": "Season 1 has ended. Season 2 details will be added once announced.",
+  "ko": "시즌 1이 끝났습니다. 시즌 2 정보는 발표되는 대로 반영합니다."
+ },
+ "rank_tz": {
+  "ja": "時刻は日本・韓国時間（UTC+9）",
+  "en": "Times are JST/KST (UTC+9)",
+  "ko": "시각은 한국·일본 시각(UTC+9)"
+ },
+ "rank_rule_h": {
+  "ja": "基本ルール",
+  "en": "Basics",
+  "ko": "기본 규칙"
+ },
+ "rank_rule1": {
+  "ja": "ビギナー〜マスターの7段階。",
+  "en": "7 ranks, from Beginner to Master.",
+  "ko": "비기너부터 마스터까지 7단계입니다."
+ },
+ "rank_rule2": {
+  "ja": "勝つと★+1、負けると★−1。",
+  "en": "Win: +1★. Lose: −1★.",
+  "ko": "이기면 ★+1, 지면 ★−1입니다."
+ },
+ "rank_rule3": {
+  "ja": "報酬はシーズン中に到達した最高ランクで決まります。",
+  "en": "Rewards are based on the highest rank you reached during the season.",
+  "ko": "보상은 시즌 중 도달한 최고 랭크로 정해집니다."
+ },
+ "rank_down_h": {
+  "ja": "降格（非公式情報）",
+  "en": "Demotion (unofficial)",
+  "ko": "강등(비공식 정보)"
+ },
+ "rank_safe": {
+  "ja": "ビギナー〜ゴールド、マスター",
+  "en": "Beginner – Gold, Master",
+  "ko": "비기너~골드, 마스터"
+ },
+ "rank_safe_v": {
+  "ja": "降格なし",
+  "en": "No demotion",
+  "ko": "강등 없음"
+ },
+ "rank_risk": {
+  "ja": "プラチナ、ダイヤ",
+  "en": "Platinum, Diamond",
+  "ko": "플래티넘, 다이아"
+ },
+ "rank_risk_v": {
+  "ja": "負けると下のランクに落ちることがある",
+  "en": "Losses can drop you a rank",
+  "ko": "지면 아래 랭크로 떨어질 수 있음"
+ },
+ "rank_down_note": {
+  "ja": "公式の発表はなく、非公式サイト dtcg.app（12/02）の情報です。ゲーム内表示と違う場合があります。",
+  "en": "Not officially announced. Based on the unofficial site dtcg.app (Dec 2); the game may differ.",
+  "ko": "공식 발표가 아니라 비공식 사이트 dtcg.app(12/02)의 정보입니다. 게임 화면과 다를 수 있습니다."
+ },
+ "rank_next": {
+  "ja": "シーズン2の開始日と、どのランクから始まるかはまだ発表されていません。",
+  "en": "The Season 2 start date and starting rank have not been announced yet.",
+  "ko": "시즌 2 시작일과 어느 랭크에서 다시 시작하는지는 아직 발표되지 않았습니다."
+ },
+ "rank_tip": {
+  "ja": "最高ランクで報酬が決まるので、上がったあとに負けが続いても報酬は下がりません。目標ランクに届いたら、無理に続けなくても大丈夫です。",
+  "en": "Since rewards use your highest rank, a losing streak afterward won't lower them. Once you hit your goal, you can stop.",
+  "ko": "보상은 최고 랭크 기준입니다. 올라간 뒤에 연패해도 보상은 줄지 않으니, 목표 랭크에 닿았다면 무리해서 계속할 필요는 없습니다."
+ },
+ "hp_h": {
+  "ja": "初手の確率",
+  "en": "Opening-hand odds",
+  "ko": "첫 손패 확률"
+ },
+ "hp_lede": {
+  "ja": "カードを選ぶと、最初の手札5枚に1枚以上来る確率を表示します。",
+  "en": "Pick a card to see the chance of drawing at least one in your opening 5.",
+  "ko": "카드를 고르면 첫 손패 5장에 1장 이상 들어올 확률을 보여 줍니다."
+ },
+ "hp_pick": {
+  "ja": "カード",
+  "en": "Card",
+  "ko": "카드"
+ },
+ "hp_n": {
+  "ja": "{n}枚",
+  "en": "×{n}",
+  "ko": "{n}장"
+ },
+ "hp_p1": {
+  "ja": "そのまま",
+  "en": "No mulligan",
+  "ko": "멀리건 없이"
+ },
+ "hp_p2": {
+  "ja": "来なければ1回マリガン",
+  "en": "Mulligan once if missing",
+  "ko": "안 오면 멀리건 1번"
+ },
+ "hp_note": {
+  "ja": "メイン50枚・初手5枚・マリガン1回で計算。マリガンは紙のカードゲームのルール基準で、アリシオンでの扱いは未確認です。",
+  "en": "Assumes a 50-card main deck, 5-card hand and one mulligan. The mulligan follows the paper card game rules; not yet confirmed for Alysion.",
+  "ko": "메인 50장·첫 손패 5장·멀리건 1회로 계산했습니다. 멀리건은 종이 카드게임 규칙 기준이며, 알리시온에서도 같은지는 확인하지 못했습니다."
+ },
+ "fav_add": {
+  "ja": "マイデッキに追加",
+  "en": "Add to My decks",
+  "ko": "내 덱에 추가"
+ },
+ "fav_on": {
+  "ja": "マイデッキに登録済み",
+  "en": "In My decks",
+  "ko": "내 덱에 추가됨"
+ },
+ "fav_h": {
+  "ja": "マイデッキ",
+  "en": "My decks",
+  "ko": "내 덱"
+ },
+ "fav_added": {
+  "ja": "マイデッキに追加しました。ティア表のいちばん上に表示されます。",
+  "en": "Added to My decks. It now shows at the top of the tier list.",
+  "ko": "내 덱에 추가했습니다. 티어표 맨 위에 보입니다."
+ },
+ "fav_removed": {
+  "ja": "マイデッキから外しました。",
+  "en": "Removed from My decks.",
+  "ko": "내 덱에서 뺐습니다."
+ },
+ "fav_note": {
+  "ja": "この端末のブラウザにだけ保存されます。",
+  "en": "Saved only in this browser on this device.",
+  "ko": "이 기기의 브라우저에만 저장됩니다."
+ },
+ "fav_last": {
+  "ja": "最後の変動：{d} {a}→{b}",
+  "en": "Last change: {d} {a}→{b}",
+  "ko": "마지막 변동: {d} {a}→{b}"
+ },
+ "fav_nochg": {
+  "ja": "{d}から変動なし",
+  "en": "No change since {d}",
+  "ko": "{d}부터 변동 없음"
+ },
+ "flow_h": {
+  "ja": "ティアの推移",
+  "en": "Tier history",
+  "ko": "티어 흐름"
+ },
+ "flow_note": {
+  "ja": "このサイトの記録（{d}から）です。変わった日だけ表示しています。",
+  "en": "From this site's records since {d}. Only days with a change are shown.",
+  "ko": "이 사이트의 기록({d}부터)입니다. 바뀐 날만 표시합니다."
+ },
+ "flow_out": {
+  "ja": "圏外",
+  "en": "Off the list",
+  "ko": "티어 밖"
+ },
+ "flow_same": {
+  "ja": "{d}からずっと{t}",
+  "en": "{t} since {d}",
+  "ko": "{d}부터 계속 {t}"
+ }
+}

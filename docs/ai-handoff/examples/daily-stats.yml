@@ -1,0 +1,18 @@
+# 예시(꺼져 있음). AI 없이 방문 통계를 매일 stats/site.json 으로 저장. 켜려면 .github/workflows/ 로 복사.
+# 주의: Claude 매일 반영(08:27)이 켜져 있는 동안은 저장소를 공유 폴더 내용으로 통째로 맞추므로 stats/ 가 지워집니다. Claude를 끈 뒤에 쓰세요.
+name: Daily stats
+on:
+  schedule:
+    - cron: '13 0 * * *'   # 매일 09:13 KST
+  workflow_dispatch: {}
+permissions: { contents: write }
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: mkdir -p stats && (python3 src/stats/gc-fetch.py > stats/site.json || (sleep 30 && python3 src/stats/gc-fetch.py > stats/site.json))
+      - run: |
+          git config user.name "digitamer96"
+          git config user.email "363517865+digitamer96@users.noreply.github.com"
+          git add stats/site.json && (git diff --cached --quiet || (git commit -m "Stats $(TZ=Asia/Seoul date +%F)" && git push))

@@ -1,0 +1,542 @@
+{
+"메모리": {
+"en": [
+"Memory",
+"The shared gauge in the middle (0–10). Playing a Digimon, digivolving, or using an Option moves the marker toward your opponent by the cost, and once it reaches 1 or more on their side, your turn ends. That number becomes your opponent's starting memory, so the basic rule is to hand over as little as possible when you pass the turn."
+],
+"ja": [
+"メモリー",
+"両プレイヤーが共有する中央のゲージ（0〜10）。デジモンの登場・進化・オプションの使用でコストの分だけ目盛りが相手側へ動き、相手側が1以上になると自分のターンが終わります。相手側に移った数がそのまま相手ターン開始時のメモリーになるので、ターンを渡すときは相手に与える量を少なくするのが基本です。"
+]
+},
+"메모리 게이지": {
+"en": [
+"Memory Gauge",
+"The shared gauge in the middle. See \"Memory\"."
+],
+"ja": [
+"メモリーゲージ",
+"中央の共有ゲージ。「メモリー」の項目を参照してください。"
+]
+},
+"육성 에어리어": {
+"en": [
+"Breeding Area",
+"Your own safe zone for hatching and raising Digi-Eggs. Digimon here can't be targeted by your opponent's effects or attacked. In the breeding phase you can do only one of these: hatch, or move a Level 3+ Digimon to the battle area."
+],
+"ja": [
+"育成エリア",
+"デジタマを孵化させて育てる自分だけの安全地帯。ここにいるデジモンは相手の効果も攻撃も受けません。育成フェイズでは「孵化」か「Lv3以上をバトルエリアに移動」のどちらか一方だけ行えます。"
+]
+},
+"배틀 에어리어": {
+"en": [
+"Battle Area",
+"The zone where you play Digimon and Tamers and actually fight. Cards here can be targeted by your opponent's effects and attacks."
+],
+"ja": [
+"バトルエリア",
+"デジモンやテイマーを出して実際に戦う場所。ここにあるカードは相手の効果や攻撃の対象になります。"
+]
+},
+"부화": {
+"en": [
+"Hatch",
+"When your breeding area is empty, you place the top card of your Digi-Egg deck there. A Digi-Egg is Level 2 with no DP, and it can't move to the battle area until it becomes Level 3."
+],
+"ja": [
+"孵化",
+"育成エリアが空いているとき、デジタマデッキの一番上の1枚を置くこと。デジタマはLv2でDPがなく、Lv3になるまでバトルエリアに出せません。"
+]
+},
+"디지타마": {
+"en": [
+"Digi-Egg",
+"A Digimon's egg (Level 2). It goes in a separate Digi-Egg deck (0–5 cards) apart from your main deck, and you hatch it in the breeding area."
+],
+"ja": [
+"デジタマ",
+"デジモンの卵（Lv2）。メインデッキとは別のデジタマデッキ（0〜5枚）に入れ、育成エリアで孵化させます。"
+]
+},
+"진화": {
+"en": [
+"Digivolve",
+"Placing a card one level higher on top of your Digimon. You pay a digivolution cost that is cheaper than playing it, and you draw 1 card when you digivolve. The cards underneath become digivolution cards."
+],
+"ja": [
+"進化",
+"自分のデジモンの上にレベルが1高いカードを重ねること。登場より安い「進化コスト」を支払い、進化すると1枚ドローします。下に重なったカードは「進化元」になります。"
+]
+},
+"진화원": {
+"en": [
+"Digivolution Cards",
+"The cards stacked under a Digimon. The Digimon on top inherits the [Inherited Effect] written on them. If your opponent makes you trash digivolution cards, those effects are lost."
+],
+"ja": [
+"進化元",
+"デジモンの下に重なっているカード。進化元に書かれた【進化元効果】は上のデジモンがそのまま引き継ぎます。相手に進化元を破棄されると、その効果は失われます。"
+]
+},
+"진화원 효과": {
+"en": [
+"Inherited Effect",
+"An effect printed on a digivolution card (a card underneath). The Digimon on top inherits and uses it. Examples: DP +1000, Security Attack +1."
+],
+"ja": [
+"進化元効果",
+"進化元（下に重なったカード）に書かれた効果。上のデジモンが引き継いで使います。例：DP+1000、セキュリティアタック+1。"
+]
+},
+"진화 코스트": {
+"en": [
+"Digivolution Cost",
+"The memory you pay to digivolve onto a Digimon. It is usually much cheaper than the play cost."
+],
+"ja": [
+"進化コスト",
+"デジモンの上に重ねて進化するときに支払うメモリー。たいてい登場コストよりかなり安くなります。"
+]
+},
+"등장 코스트": {
+"en": [
+"Play Cost",
+"The memory you pay to play a Digimon or Tamer from your hand directly to the battle area."
+],
+"ja": [
+"登場コスト",
+"手札からデジモンやテイマーを直接バトルエリアに出すときに支払うメモリー。"
+]
+},
+"시큐리티": {
+"en": [
+"Security",
+"Your life. At the start of the game you place the top 5 cards of your deck face down. If you are attacked when it is empty, you lose."
+],
+"ja": [
+"セキュリティ",
+"自分のライフ。ゲーム開始時にデッキの上から5枚を裏向きで置きます。0枚の状態で攻撃を受けると負けです。"
+]
+},
+"시큐리티 체크": {
+"en": [
+"Security Check",
+"When you attack your opponent, you flip the top card of their security. If it's a Digimon, the two battle by DP (if yours loses, it is deleted). If it's a Tamer or Option with a [Security] effect, that effect activates for free."
+],
+"ja": [
+"セキュリティチェック",
+"相手プレイヤーを攻撃したとき、セキュリティの一番上を1枚めくること。デジモンならDPでバトル（負ければ攻撃したデジモンが消滅）、テイマーやオプションに【セキュリティ】効果があれば無料で発動します。"
+]
+},
+"시큐리티 어택": {
+"en": [
+"Security Attack",
+"\"Security Attack +N\" means one attack checks N more security cards. With +1, one attack checks 2 cards."
+],
+"ja": [
+"セキュリティアタック",
+"「セキュリティアタック+N」は1回の攻撃でセキュリティをN枚多くチェックするという意味。+1なら1回の攻撃で2枚です。"
+]
+},
+"다이렉트 어택": {
+"en": [
+"Direct Attack",
+"Attacking your opponent when they have 0 security cards. If it goes through, you win."
+],
+"ja": [
+"ダイレクトアタック",
+"相手のセキュリティが0枚のときに相手プレイヤーを攻撃すること。通れば勝利です。"
+]
+},
+"블로커": {
+"en": [
+"Blocker",
+"When your opponent attacks, you can suspend this Digimon to make it the new target of the attack. It acts as a wall that protects your security."
+],
+"ja": [
+"ブロッカー",
+"相手が攻撃したとき、このデジモンをレストして攻撃対象を自分に変えられる能力。セキュリティを守る壁の役割です。"
+]
+},
+"레스트": {
+"en": [
+"Suspend",
+"A card turned sideways. Digimon become suspended when they attack or block. Suspended Digimon can be attacked by your opponent."
+],
+"ja": [
+"レスト",
+"カードを横向きにした状態。攻撃やブロックをするとレストします。レストしたデジモンは相手の攻撃対象になります。"
+]
+},
+"액티브": {
+"en": [
+"Unsuspend",
+"A card standing upright (ready to act). All your cards unsuspend at the start of your turn (unsuspend phase). Effects that unsuspend a Digimon let one that already attacked stand back up and attack again."
+],
+"ja": [
+"アクティブ",
+"カードが縦向きの状態（行動可能）。自分のターン開始時（アクティブフェイズ）にすべてアクティブに戻ります。「アクティブにする」効果は、攻撃したデジモンを起こしてもう一度攻撃させてくれます。"
+]
+},
+"재밍": {
+"en": [
+"Jamming",
+"This Digimon isn't deleted in battles against Digimon revealed by security checks, so it can attack security safely. It still receives the effects of Options and Tamers in security."
+],
+"ja": [
+"ジャミング",
+"このデジモンはセキュリティチェックでめくれたデジモンとのバトルでは消滅しません。セキュリティを安全に攻撃できます。ただし、セキュリティのオプションやテイマーの効果はそのまま受けます。"
+]
+},
+"관통": {
+"en": [
+"Piercing",
+"When this Digimon attacks an opponent's Digimon and only that Digimon is deleted in battle, it then performs a security check too. It can cut into security even when stopped by a blocker."
+],
+"ja": [
+"貫通",
+"このデジモンが相手のデジモンを攻撃し、バトルで相手のデジモンだけを消滅させたとき、続けてセキュリティチェックも行います。ブロッカーに止められてもセキュリティを削れます。"
+]
+},
+"속공": {
+"en": [
+"Rush",
+"Lets a Digimon attack on the same turn it was played."
+],
+"ja": [
+"速攻",
+"登場したそのターンでもすぐ攻撃できる能力。"
+]
+},
+"리부트": {
+"en": [
+"Reboot",
+"This Digimon also unsuspends during your opponent's unsuspend phase, so it can attack on your turn and still block on theirs."
+],
+"ja": [
+"再起動",
+"相手ターンのアクティブフェイズにもアクティブに戻る能力。自分のターンに攻撃しても、相手ターンにブロックできます。"
+]
+},
+"리커버리": {
+"en": [
+"Recovery",
+"\"Recovery +N\" places the top N cards of your deck on top of your security. It restores your life."
+],
+"ja": [
+"リカバリー",
+"「リカバリー+N」は自分のデッキの上からN枚をセキュリティの上に置く効果。ライフの回復です。"
+]
+},
+"퇴화": {
+"en": [
+"De-Digivolve",
+"\"De-Digivolve N\" trashes the top N cards of an opponent's Digimon, lowering its level."
+],
+"ja": [
+"退化",
+"「退化N」は相手のデジモンの一番上のカードをN枚破棄して、レベルを下げる効果。"
+]
+},
+"디지버스트": {
+"en": [
+"Digi-Burst",
+"\"Digi-Burst N\" trashes N of your Digimon's digivolution cards to use a powerful effect. The cost is losing those digivolution cards."
+],
+"ja": [
+"デジバースト",
+"「デジバーストN」は自分のデジモンの進化元をN枚破棄して強力な効果を使うこと。進化元を失う代償があります。"
+]
+},
+"흡수 진화": {
+"en": [
+"Digisorption",
+"A way of digivolving that reduces the digivolution cost by suspending one of your Digimon in the battle area (as described by Game8)."
+],
+"ja": [
+"吸収進化",
+"自分のバトルエリアのデジモンをレストして進化コストを下げる進化方法（Game8の説明による）。"
+]
+},
+"길동무": {
+"en": [
+"Retaliation",
+"When this Digimon is deleted in battle, the opposing Digimon it fought is deleted too. Battling it with a big Digimon is a bad trade."
+],
+"ja": [
+"道連れ",
+"このデジモンがバトルで消滅したとき、戦った相手のデジモンも一緒に消滅させる効果。大きなデジモンでこのデジモンと戦うと損をします。"
+]
+},
+"소멸 시": {
+"en": [
+"On Deletion",
+"An [On Deletion] effect activates when this Digimon is deleted and goes to the trash. It doesn't activate if the Digimon is returned to the hand or deck instead of being deleted."
+],
+"ja": [
+"消滅時",
+"【消滅時】効果は、このデジモンが消滅してトラッシュに行くときに発動します。消滅ではなく手札やデッキに戻された場合は発動しません。"
+]
+},
+"소멸": {
+"en": [
+"Delete",
+"When a Digimon loses a battle or is removed by an effect and goes to the trash."
+],
+"ja": [
+"消滅",
+"デジモンがバトルで負けたり、効果で除去されたりしてトラッシュに行くこと。"
+]
+},
+"바운스": {
+"en": [
+"Bounce",
+"Community slang for removal that returns an opponent's card to the hand. It isn't deletion, so [On Deletion] effects don't activate."
+],
+"ja": [
+"バウンス",
+"相手のカードを手札に戻す除去を指すコミュニティ用語。消滅ではないので【消滅時】効果は発動しません。"
+]
+},
+"토큰": {
+"en": [
+"Token",
+"A stand-in Digimon created by an effect. It isn't a real card, so it disappears when it leaves the field."
+],
+"ja": [
+"トークン",
+"効果で作られる仮のデジモン。カードではないので、場を離れると消えます。"
+]
+},
+"테이머": {
+"en": [
+"Tamer",
+"A card for a human character. Tamers can't attack or block, but while in play they give ongoing effects such as extra memory or searching."
+],
+"ja": [
+"テイマー",
+"人間キャラクターのカード。攻撃やブロックはできませんが、場に置いておくとメモリー増加やサーチなどの継続効果をもたらします。"
+]
+},
+"옵션": {
+"en": [
+"Option",
+"A one-shot card, like a spell, that goes to the trash after use. To use one you need a Digimon or Tamer of the same color (when revealed from security, it activates with no requirement or cost)."
+],
+"ja": [
+"オプション",
+"一度使うと捨てる魔法のようなカード。使うには同じ色のデジモンかテイマーが必要です（セキュリティからめくれた場合は条件・コストなしで発動）。"
+]
+},
+"DP": {
+"en": [
+"DP",
+"A Digimon's battle power. In a battle, the side with higher DP wins. If they are equal, both are deleted."
+],
+"ja": [
+"DP",
+"デジモンの戦闘力。バトルではDPが高い方が勝ち、同じなら両方消滅します。"
+]
+},
+"멀리건": {
+"en": [
+"Mulligan",
+"Before the game starts, if you don't like your opening hand of 5, you shuffle all of it back into your deck and draw 5 new cards. You can do it only once, and only for the whole hand."
+],
+"ja": [
+"マリガン",
+"ゲーム開始前、最初の手札5枚が気に入らなければすべてデッキに戻してシャッフルし、5枚引き直すこと。1回だけ、手札すべての交換のみ可能です。"
+]
+},
+"트래시": {
+"en": [
+"Trash",
+"The discard pile where deleted or used cards go. Purple uses it as a resource."
+],
+"ja": [
+"トラッシュ",
+"消滅したカードや使ったカードが行く捨て札置き場。紫はここを資源として使います。"
+]
+},
+"서치": {
+"en": [
+"Search",
+"An effect that finds the card you want in your deck and adds it to your hand."
+],
+"ja": [
+"サーチ",
+"デッキから欲しいカードを探して手札に加える効果。"
+]
+},
+"필요 CP": {
+"en": [
+"CP Needed",
+"The total CP Game8 lists as needed to complete this deck. The lower it is, the easier the deck is to build. (CP is the in-game currency used to craft cards.)"
+],
+"ja": [
+"必要CP",
+"Game8が記載している「このデッキを完成させるのに必要なCP」の合計。低いほど作りやすいデッキです。（CPはカードの合成に使うゲーム内通貨です。）"
+]
+},
+"디지젬": {
+"en": [
+"DigiGems",
+"The paid in-game currency. You buy it with real money or earn it as a reward, and spend it on card packs, the Battle Pass, and more."
+],
+"ja": [
+"デジジェム",
+"ゲーム内の有償通貨。現金で購入したり報酬で受け取ったりでき、カードパックやバトルパスなどの購入に使います。"
+]
+},
+"특가 디지젬": {
+"en": [
+"Value DigiGems",
+"DigiGem bundles marked \"お得\" (good value) in the shop. Each can be bought only once per player and has the lowest price per gem."
+],
+"ja": [
+"お得パック",
+"ショップで「お得」と表示されたデジジェム商品。1人1回限りで、ジェム1個あたりの価格が最も安くなります。"
+]
+},
+"배틀패스": {
+"en": [
+"Battle Pass",
+"A product that gives tiered rewards as you level it up through battles and missions during a season. It has a free reward track and a paid (premium) track unlocked with DigiGems."
+],
+"ja": [
+"バトルパス",
+"シーズン中に対戦やミッションでレベルを上げると段階ごとに報酬がもらえる商品。無料の報酬ラインと、デジジェムで開放する有料（プレミアム）の報酬ラインがあります。"
+]
+},
+"10연": {
+"en": [
+"10-Pack Pull",
+"Opening 10 card packs at once. The last card of the 10th pack is guaranteed to be SR or higher."
+],
+"ja": [
+"10連",
+"カードパックを10個まとめて開封すること。10パック目の最後のカードはSR以上が確定します。"
+]
+},
+"CP": {
+"en": [
+"CP",
+"Card Points. You get them by disassembling spare cards and spend them to craft (synthesize) the cards you want."
+],
+"ja": [
+"CP",
+"カードポイント。余ったカードを分解すると手に入り、欲しいカードを作る（合成する）ときに使います。"
+]
+},
+"SEC": {
+"en": [
+"SEC",
+"Secret Rare. The rarest rarity (about 2% from packs). Rarity goes C (Common) < U (Uncommon) < R (Rare) < SR (Super Rare) < SEC."
+],
+"ja": [
+"SEC",
+"シークレットレア。最も珍しいレアリティ（パックから約2%）。レアリティはC（コモン）＜U（アンコモン）＜R（レア）＜SR（スーパーレア）＜SECの順です。"
+]
+},
+"SR": {
+"en": [
+"SR",
+"Super Rare. The rarity just below SEC."
+],
+"ja": [
+"SR",
+"スーパーレア。SECのすぐ下のレアリティです。"
+]
+},
+"SEC 확정 티켓": {
+"en": [
+"Guaranteed SEC Ticket",
+"A ticket that always gives you 1 SEC card when used."
+],
+"ja": [
+"SEC確定チケット",
+"使うと必ずSECカードが1枚手に入るチケット。"
+]
+},
+"SEC 해독 티켓": {
+"en": [
+"SEC Decryption Ticket",
+"An SEC-related ticket you get from the Battle Pass and login rewards. Check the in-game description for exactly what it is used for."
+],
+"ja": [
+"SEC解読チケット",
+"バトルパスやログイン報酬でもらえるSEC関連のチケット（英語名「SEC Decryption Ticket」）。正確な使い道はゲーム内の説明を確認してください。"
+]
+},
+"패럴렐 칩": {
+"en": [
+"Parallel Chip",
+"A cosmetic item that turns a card into a \"parallel\" (alternate art) version. Its performance is the same."
+],
+"ja": [
+"パラレルチップ",
+"カードを「パラレル」（イラスト違いの特別版）の見た目に変える装飾アイテム。性能は同じです。"
+]
+},
+"프리미엄 칩": {
+"en": [
+"Premium Chip",
+"A cosmetic item that gives a card a special finish such as a shiny foil. Its performance is the same."
+],
+"ja": [
+"プレミアムチップ",
+"カードをキラキラした加工などに変える装飾アイテム。性能は同じです。"
+]
+},
+"DLOG": {
+"en": [
+"DLOG",
+"Battle Carnival points. You earn them by winning ranked and free battles, and the total unlocks rewards."
+],
+"ja": [
+"DLOG",
+"バトルカーニバルのポイント。ランク戦やフリー対戦で勝つと貯まり、累計に応じて報酬がもらえます。"
+]
+},
+"배틀 카니발": {
+"en": [
+"Battle Carnival",
+"A limited-time battle event. Just play and win as usual to build up DLOG and wins and earn rewards."
+],
+"ja": [
+"バトルカーニバル",
+"期間限定の対戦イベント。いつも通り対戦して勝つとDLOGと勝利数が貯まり、報酬がもらえます。"
+]
+},
+"코인": {
+"en": [
+"Coins",
+"The free in-game currency. You collect it from missions and events and spend it on card packs (5,000 Coins for a 10-pack pull) or promo cards in the shop."
+],
+"ja": [
+"コイン",
+"ゲーム内の無償通貨。ミッションやイベントで集め、カードパック（10連5,000コイン）やショップのプロモカードの購入に使います。"
+]
+},
+"분해": {
+"en": [
+"Disassemble",
+"Getting rid of spare cards in exchange for CP. Copies beyond 4 can be handled all at once with bulk disassembly of extras."
+],
+"ja": [
+"分解",
+"余ったカードをなくしてCPを受け取ること。4枚を超えて持っているカードは、余った分をまとめて分解する機能で一度に処理できます。"
+]
+},
+"합성": {
+"en": [
+"Synthesize",
+"Spending CP to craft the card you want directly."
+],
+"ja": [
+"合成",
+"CPを使って欲しいカードを直接作ること。"
+]
+}
+}

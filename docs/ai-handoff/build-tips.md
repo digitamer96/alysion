@@ -1,0 +1,19 @@
+# 빌드·번역 요령 (지금까지 쌓인 노하우)
+
+- 번역 누락 위치: `_missing.txt` 의 `ja\tdata\t<경로>` 줄 3번째 칸이 정확한 경로 → `cut -f3,4 _missing.txt` 로 목록화. `page-left` 줄은 잘린 조각이라 경로를 모름 → decks.json·meta.json 에서 한글이 있고 번역 사전에 없는 경로를 직접 찾기(카드명 `eggs/*/3`·`main/*/4`·`swaps/*/1` 제외).
+- 덱 i 의 번역 파일: `i18n/decks/00-02 · 03-05 · 06-08 · 09-11 · 12-20`. meta 키는 `meta.tr.json`.
+- 숫자만 바뀐 문구(마스터 집계 303→323덱, 날짜)는 어제 공개본(`en.html`·`index.html`)에서 같은 문장을 찾아 숫자만 고치면 빠름. 형식: "N of 323 Master-rank decks (#R)" / "マスター到達デッキ323個中N個（R位）", 공동 = tied #R / 同率R位.
+- 원문 끝에 문장이 덧붙으면 기존 번역 키가 사라짐 → 어제 공개본에서 그 문장 번역을 가져와 뒤에 새 번역만 이어 붙이기.
+- 한국어 문구를 직접 고칠 땐 `board/decks.json` 과 `public/i18n/_base/decks.json` 을 같이 고치고, `i18n/decks/*.json` 의 같은 키 `[en, ja]` 도 바꿔야 번역 키가 안 날아감. 매일 바뀌는 원문 다듬기는 `i18n/ko-fix.json` 사용.
+- 빌드가 실패해도 `site-src/tier-history.json` 에 새 덱 이름이 한국어로 ja/en 에 저장될 수 있음 → 번역 후 그 names 항목을 지우고 다시 빌드.
+- 원본 배열(덱·log)에 항목이 끼어들면 번호 키 번역이 밀림 → `i18n-remap.js` 가 `_base` 와 비교해 자동 재정렬. 이상하면 어제 공개본의 data-meta/data-decks 에서 번역을 다시 뽑아 복원.
+- 문구 자동 검사: `board/verify-decks.js` 의 BANNED(금지 문구), 본문 '이름(번호)' 일치, 레시피 밖 카드 경고. 새 오기 유형을 찾으면 BANNED에 추가.
+- 미리보기 빌드: `PUBLIC_OUT=/tmp/prev node make-public.js` (공개 파일을 덮지 않음).
+- 화면 수정 위치: `site-src/template.html`(CSS 블록 이름 "Readability v2 (2026-12-18)", "Mobile polish (2026-12-17)", "Package 2026-12-17" 등), 덱 페이지 `deck.html`, 문구 `ui.json`(일본어 콜론은 전각 "："). 랭크 시즌 종료 `RANK_END` 상수(2026-12-23T13:59+09:00) — 시즌 2 발표 시 `ui.json` rank_* 와 같이 수정.
+
+## 이름 표기 메모
+- 한국 더빙명 주의: 리키 = 高石タケル(T.K. Takaishi), 신태일 = 八神太一(Tai Kamiya), 장한솔 = 泉光子郎(Izzy Izumi).
+- 슬레이프몬 BT3-043 영어 카드명 = Kentaurosmon. SD2-07 白魔 = Pale Death. BT1-102 = Blade of the True, BT2-093 = Shield of the Just, BT3-090 JP = マスティモン, 토우몬 = シャッコウモン(Shakkoumon).
+- 적 알리시온 = Red Ali / 赤アリシオン, 루비우스드라몬 = Rubeusdramon / ルビウスドラモン, 젬몬 = ジェムモン, 메가로그라우몬 = WarGrowlmon, 라이즈그레이몬 = RiseGreymon, BD4-010 = Dark Retribution / 暗闇の冥罰(Game8 덱 표기는 暗黒の冥罰).
+- 영어 카드명 확인: `curl -sL "https://digimoncard.io/api-public/search.php?card=번호"`. 알리시온 신규(BD) 카드는 https://game8.co/games/Digimon-Alysion/archives/638381 (List of New Cards).
+- 표기 통일: ja DCinside·"N件中M件"·Lv5(점 없음), ko "디지타마"·"급하지 않음", en suspend(rest 아님).
