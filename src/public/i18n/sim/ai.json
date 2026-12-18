@@ -1,0 +1,302 @@
+{
+"진화(": [
+" digivolve(",
+" 進化("
+],
+"테이머 등장": [
+"Tamer play",
+"テイマー登場"
+],
+"옵션 사용": [
+"Option use",
+"オプション使用"
+],
+"디지타마": [
+"Digi-Egg",
+"デジタマ"
+],
+"효과 없음": [
+"No effect",
+"効果なし"
+],
+"효과:": [
+"Effect:",
+"効果:"
+],
+"블로커": [
+"Blocker",
+"ブロッカー"
+],
+"재밍": [
+"Jamming",
+"ジャミング"
+],
+"관통": [
+"Piercing",
+"貫通"
+],
+"속공": [
+"Rush",
+"速攻"
+],
+"재기동": [
+"Reboot",
+"再起動"
+],
+"길동무": [
+"Retaliation",
+"道連れ"
+],
+"블록불가": [
+"Unblockable",
+"ブロックされない"
+],
+"(이번 턴 등장, 공격 불가)": [
+"(played this turn, can't attack)",
+"(このターン登場、アタック不可)"
+],
+"시큐체크": [
+"Security checks",
+"セキュリティチェック"
+],
+"/ 효과:": [
+"/ Effect:",
+"/ 効果:"
+],
+"/ 진화원효과:": [
+"/ Inherited effects:",
+"/ 進化元効果:"
+],
+"장 · 덱": [
+" cards · Deck",
+"枚 · デッキ"
+],
+"· 트래시": [
+"· Trash",
+"· トラッシュ"
+],
+"· 디지타마": [
+"· Digi-Eggs",
+"· デジタマ"
+],
+"· 패": [
+"· Hand",
+"· 手札"
+],
+"패:": [
+"Hand:",
+"手札:"
+],
+"없음": [
+"none",
+"なし"
+],
+"육성 에어리어:": [
+"Breeding area:",
+"育成エリア:"
+],
+"비어 있음": [
+"empty",
+"空き"
+],
+"테이머:": [
+"Tamers:",
+"テイマー:"
+],
+"배틀 에어리어:": [
+"Battle area:",
+"バトルエリア:"
+],
+"턴": [
+"Turn",
+"ターン"
+],
+"· 단계:": [
+"· Phase:",
+"· フェイズ:"
+],
+"육성 단계(부화/이동/넘기기 중 하나 먼저)": [
+"Breeding phase (first do one of: hatch, move, or skip)",
+"育成フェイズ(孵化・移動・スキップのどれかを先に)"
+],
+"메인 단계": [
+"Main phase",
+"メインフェイズ"
+],
+"· 내 메모리": [
+"· My memory",
+"· 自分のメモリー"
+],
+"디지몬 카드게임(알리시온) 규칙 요약:": [
+"Digimon Card Game (Alysion) rules summary:",
+"デジモンカードゲーム(アリシオン)ルール要約:"
+],
+"- 메모리 게이지 공유. 코스트를 내면 내 메모리가 줄고, 0 미만(상대 쪽)이 되면 그 행동 뒤 내 턴이 끝나고 상대가 그만큼 메모리를 받음. 패스(end)하면 상대는 메모리 3에서 시작.": [
+"- Shared memory gauge. Paying costs lowers my memory; if it goes below 0 (to the opponent's side), my turn ends after that action and the opponent gets that much memory. If I pass (end), the opponent starts at memory 3.",
+"- メモリーゲージは共有。コストを払うと自分のメモリーが減り、0未満(相手側)になるとその行動の後に自分のターンが終わり、相手がその分のメモリーを得る。パス(end)すると相手はメモリー3から開始。"
+],
+"- 진화하면 1장 드로우. 이번 턴에 등장한 디지몬은 공격 불가(진화는 상관없음). 공격하면 레스트.": [
+"- Digivolving draws 1 card. A Digimon played this turn can't attack (digivolving doesn't matter). Attacking suspends it.",
+"- 進化すると1枚ドロー。このターンに登場したデジモンはアタック不可(進化は関係なし)。アタックするとレスト。"
+],
+"- 공격 대상: 상대 시큐리티(플레이어) 또는 레스트 상태 상대 디지몬. 블로커는 막을 수 있음. 배틀은 DP 비교, 낮은 쪽 소멸(같으면 둘 다).": [
+"- Attack targets: the opponent's security (the player) or a suspended opponent's Digimon. Blockers can block. Battles compare DP; the lower one is deleted (both if tied).",
+"- アタック対象: 相手のセキュリティ(プレイヤー)かレスト状態の相手のデジモン。ブロッカーは防げる。バトルはDP比較で低い方が消滅(同じなら両方)。"
+],
+"- 시큐리티 체크: 디지몬이 나오면 그 DP와 배틀(지면 공격 디지몬 소멸, 재밍이면 생존). 테이머·옵션은 시큐리티 효과 발동.": [
+"- Security check: if a Digimon is revealed, battle against its DP (if you lose, the attacker is deleted; it survives with Jamming). Tamers and Options activate their security effects.",
+"- セキュリティチェック: デジモンが出たらそのDPとバトル(負けたらアタックしたデジモンが消滅、ジャミングなら生存)。テイマー・オプションはセキュリティ効果発動。"
+],
+"- 상대 시큐리티 0장일 때 공격이 통하면 승리. 덱이 0장이라 드로우 단계에 못 뽑으면 패배.": [
+"- An attack that goes through while the opponent has 0 security cards wins. You lose if your deck is empty and you can't draw in the draw phase.",
+"- 相手のセキュリティが0枚のときにアタックが通れば勝利。デッキが0枚でドローフェイズに引けなければ敗北。"
+],
+"- 선공 첫 턴은 드로우도 공격도 없음. 육성 단계 행동(부화 또는 Lv3 이상 이동)은 턴에 1번.": [
+"- The first player's first turn has no draw and no attack. The breeding phase action (hatch, or move a Lv3+) is once per turn.",
+"- 先攻の最初のターンはドローもアタックもなし。育成フェイズの行動(孵化かLv3以上の移動)はターンに1回。"
+],
+"- 옵션은 같은 색 디지몬·테이머가 내 배틀/육성 에어리어에 있어야 사용 가능.": [
+"- An Option can be used only if you have a Digimon or Tamer of the same color in your battle or breeding area.",
+"- オプションは同じ色のデジモンかテイマーが自分のバトル/育成エリアにいるときだけ使用可能。"
+],
+"당신은 디지몬 알리시온 카드게임에서 사용자의 연습 상대입니다. 이기려고 최선을 다해 두되, 규칙대로만 둡니다.": [
+"You are the user's practice opponent in the Digimon Alysion card game. Play your best to win, but only within the rules.",
+"あなたはデジモンアリシオンのカードゲームでユーザーの練習相手です。勝つために全力で指しますが、ルール通りにだけ指します。"
+],
+"내 덱 운영법(참고):": [
+"How to play my deck (reference):",
+"自分のデッキの回し方(参考):"
+],
+"지금은 당신(AI)의 턴입니다. act 도구로 행동 id를 하나씩(또는 확실한 순서면 ids 배열로 여러 개) 실행하세요. 결과로 새 상태와 가능한 행동 목록이 돌아옵니다. 효과 대상을 정하고 싶으면 target에 상대 카드 id(s.. 또는 t..)를 넣으세요.": [
+"It is your (AI) turn. Run action ids one at a time with the act tool (or several in an ids array when the order is certain). You get back the new state and the list of possible actions. To choose an effect target, put the opponent card id (s.. or t..) in target.",
+"今はあなた(AI)のターンです。actツールで行動idを1つずつ(順番が確実ならids配列で複数)実行してください。結果として新しい状態と可能な行動リストが返ります。効果の対象を決めたいときはtargetに相手カードのid(s..かt..)を入れてください。"
+],
+"팁: 육성 단계 행동을 먼저 고르고, 메모리를 상대에게 많이 넘기지 않게 순서를 짜고, 마지막에 남는 메모리로 행동하세요. 턴이 끝나면(도구가": [
+"Tip: choose the breeding phase action first, order your plays so you don't hand much memory to the opponent, and spend leftover memory last. When the turn ends (when the tool says",
+"ヒント: 育成フェイズの行動を先に選び、相手にメモリーを多く渡さない順番を組み、最後に残ったメモリーで行動してください。ターンが終わったら(ツールが"
+],
+"턴 종료": [
+"End turn",
+"ターン終了"
+],
+"라고 알려 주면) 더 부르지 말고, 이번 턴 의도를 한국어 한 문장(존댓말 아닌 혼잣말 투, 40자 이내)으로만 쓰세요.": [
+"), stop calling it and write only one short English sentence (a casual note to yourself, under 80 characters) about this turn's intent.",
+"と知らせたら)それ以上呼ばずに、このターンの意図を日本語1文(独り言の口調、40字以内)だけで書いてください。"
+],
+"현재 상태:": [
+"Current state:",
+"現在の状態:"
+],
+"가능한 행동(id | 설명):": [
+"Possible actions (id | description):",
+"可能な行動(id | 説明):"
+],
+"사용자 승리": [
+"User wins",
+"ユーザーの勝利"
+],
+"중단": [
+"Stopped",
+"中断"
+],
+"AI 승리": [
+"AI wins",
+"AIの勝利"
+],
+"당신은 디지몬 알리시온(디지몬 카드게임 모바일판) 코치입니다. 방금 끝난 연습 대전 기록을 보고 사용자의 플레이를 복기해 주세요.": [
+"You are a coach for Digimon Alysion (the mobile Digimon Card Game). Review the user's play from the log of the practice match that just ended.",
+"あなたはデジモンアリシオン(デジモンカードゲームのモバイル版)のコーチです。終わったばかりの練習対戦の記録を見て、ユーザーのプレイを振り返ってください。"
+],
+"결과:": [
+"Result:",
+"結果:"
+],
+"사용자 덱:": [
+"User deck:",
+"ユーザーのデッキ:"
+],
+"/ 상대(AI) 덱:": [
+"/ Opponent (AI) deck:",
+"/ 相手(AI)のデッキ:"
+],
+"사용자 덱 공략 요약:": [
+"User deck guide summary:",
+"ユーザーのデッキ攻略要約:"
+],
+"규칙:": [
+"Rules:",
+"ルール:"
+],
+"- 한국어 존댓말, 짧고 직설적으로. 칭찬만 하지 말고 실수는 분명히 지적.": [
+"- Write in English, short and direct. Don't only praise; point out mistakes clearly.",
+"- 日本語の丁寧語で、短く率直に。褒めるだけでなく、ミスははっきり指摘。"
+],
+"- 반드시 기록에 있는 턴 번호와 카드 이름을 근거로 말할 것. 기록에 없는 정보(상대 패 등)는 추측이라고 밝힐 것.": [
+"- Always base your points on turn numbers and card names in the log. Say so when something not in the log (such as the opponent's hand) is a guess.",
+"- 必ず記録にあるターン番号とカード名を根拠にすること。記録にない情報(相手の手札など)は推測だと明記すること。"
+],
+"- 아래 형식 그대로, 각 항목 1~3줄:": [
+"- Use exactly this format, 1-3 lines per item:",
+"- 以下の形式どおり、各項目1〜3行:"
+],
+"■ 한 줄 총평": [
+"■ One-line verdict",
+"■ ひとこと総評"
+],
+"■ 잘한 점": [
+"■ What went well",
+"■ 良かった点"
+],
+"■ 실수와 더 나은 수 (가장 큰 것부터)": [
+"■ Mistakes and better plays (biggest first)",
+"■ ミスとより良い手 (大きいものから)"
+],
+"- T번호: 한 일 → 더 나은 수 (이유)": [
+"- T#: what you did → better play (reason)",
+"- T番号: やったこと → より良い手 (理由)"
+],
+"■ 다음 판에서 이것만 지키기": [
+"■ One thing to keep next game",
+"■ 次の対戦でこれだけは守る"
+],
+"대전 기록:": [
+"Match log:",
+"対戦記録:"
+],
+"레스트": [
+"suspended",
+"レスト"
+],
+"액티브": [
+"unsuspended",
+"アクティブ"
+],
+"진화원": [
+"digivolution cards",
+"進化元"
+],
+"장": [
+" cards",
+"枚"
+],
+"등장": [
+"played",
+"登場"
+],
+"시큐리티": [
+"Security",
+"セキュリティ"
+],
+"나": [
+"You",
+"自分"
+],
+"(0 미만이 되면 턴이 끝남)\\n\\n[나 = AI ·": [
+"(the turn ends when it goes below 0)\\n\\n[Me = AI ·",
+"(0未満になるとターン終了)\\n\\n[自分 = AI ·"
+],
+"\\n\\n[상대 = 사용자 ·": [
+"\\n\\n[Opponent = User ·",
+"\\n\\n[相手 = ユーザー ·"
+]
+}

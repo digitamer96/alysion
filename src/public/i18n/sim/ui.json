@@ -1,0 +1,1142 @@
+{
+ "블로커": [
+  "Blocker",
+  "ブロッカー"
+ ],
+ "재밍": [
+  "Jamming",
+  "ジャミング"
+ ],
+ "관통": [
+  "Piercing",
+  "貫通"
+ ],
+ "속공": [
+  "Rush",
+  "速攻"
+ ],
+ "재기동": [
+  "Reboot",
+  "再起動"
+ ],
+ "길동무": [
+  "Retaliation",
+  "道連れ"
+ ],
+ "블록 불가": [
+  "Unblockable",
+  "ブロックされない"
+ ],
+ "액티브 공격": [
+  "Can attack unsuspended Digimon",
+  "アクティブ状態にもアタック可"
+ ],
+ "레스트": [
+  "suspended",
+  "レスト"
+ ],
+ "크게": [
+  "Zoom",
+  "拡大"
+ ],
+ "대전 연습": [
+  "Battle Practice",
+  "対戦練習"
+ ],
+ "덱 두 개를 골라 AI와 실제 규칙으로 대전 → 규칙 기반 AI 상대": [
+  "Pick two decks and battle the AI with the real rules → rule-based AI opponent",
+  "デッキを2つ選んで実際のルールでAIと対戦 → ルールベースAIが相手"
+ ],
+ "티어": [
+  "Tier",
+  "ティア"
+ ],
+ "· 메인": [
+  "· Main",
+  "· メイン"
+ ],
+ "장": [
+  " cards",
+  "枚"
+ ],
+ "· 카드 데이터 없음": [
+  "· card data missing",
+  "· カードデータなし"
+ ],
+ "상대 덱은 규칙 기반 AI가 둡니다. 대전이 끝나면 기록 버튼으로 전체 흐름을 다시 볼 수 있어요.": [
+  "A rule-based AI plays the opponent's deck. After the match, use the Log button to review the whole game.",
+  "相手のデッキはルールベースのAIが操作します。対戦が終わったら、記録ボタンで全体の流れを振り返れます。"
+ ],
+ "공략집": [
+  "Guide",
+  "攻略ガイド"
+ ],
+ "디지몬 알리시온 · 실제 규칙": [
+  "DIGIMON ALYSION · real rules",
+  "デジモンアリシオン · 実際のルール"
+ ],
+ "덱을 고르세요": [
+  "Choose decks",
+  "デッキを選んでください"
+ ],
+ "내 덱과 AI 덱을 고르면 메모리·육성·진화·블록·시큐리티 규칙대로 대전합니다.": [
+  "Pick your deck and the AI's deck to battle with the memory, breeding, digivolution, blocking, and security rules.",
+  "自分のデッキとAIのデッキを選ぶと、メモリー・育成・進化・ブロック・セキュリティのルール通りに対戦します。"
+ ],
+ "내 덱": [
+  "Your deck",
+  "自分のデッキ"
+ ],
+ "AI 덱": [
+  "AI deck",
+  "AIのデッキ"
+ ],
+ "선공": [
+  "Goes first",
+  "先攻"
+ ],
+ "랜덤": [
+  "Random",
+  "ランダム"
+ ],
+ "내가 선공": [
+  "You go first",
+  "自分が先攻"
+ ],
+ "AI 선공": [
+  "AI goes first",
+  "AIが先攻"
+ ],
+ "구현 범위와 한계": [
+  "What's implemented and limits",
+  "実装範囲と限界"
+ ],
+ "규칙: Game8 「対戦のルールと流れ」(알리시온)과 디지몬 카드게임 종합 규칙 기준. 메인 50장·디지타마, 멀리건 1회, 시큐리티 5장, 선공 첫 턴 드로우·공격 없음, 메모리 게이지(상대 쪽으로 넘어가면 턴 종료, 패스 시 상대 3), 육성 에어리어(부화·이동), 진화 보너스 드로우, 블로커·재밍·관통·속공·재기동·길동무, 시큐리티 체크·시큐리티 효과, 덱 아웃 패배.": [
+  "Rules: based on Game8's \"対戦のルールと流れ\" (battle rules and flow, Alysion) and the Digimon Card Game comprehensive rules. 50-card main deck and Digi-Eggs, 1 mulligan, 5 security cards, no draw or attack on the first player's first turn, memory gauge (the turn ends when it moves to the opponent's side; passing gives the opponent 3), breeding area (hatch, move), digivolve bonus draw, Blocker, Jamming, Piercing, Rush, Reboot, Retaliation, security checks and security effects, and losing by deck-out.",
+  "ルール: Game8「対戦のルールと流れ」(アリシオン)とデジモンカードゲーム総合ルール準拠。メイン50枚・デジタマ、マリガン1回、セキュリティ5枚、先攻1ターン目はドロー・アタックなし、メモリーゲージ(相手側に移るとターン終了、パス時は相手3)、育成エリア(孵化・移動)、進化ボーナスドロー、ブロッカー・ジャミング・貫通・速攻・再起動・道連れ、セキュリティチェック・セキュリティ効果、デッキ切れ敗北。"
+ ],
+ "단순화: 덱 위 공개 후 나머지 순서는 자동, 같은 타이밍 효과 순서는 자동, 카운터 타이밍(블라스트 진화)은 없습니다. 실제 게임과 결과가 다를 수 있어요.": [
+  "Simplified: the order of remaining cards after revealing from the deck and the order of simultaneous effects are automatic, and there is no counter timing (Blast Digivolve). Results may differ from the real game.",
+  "簡略化: デッキの上からオープンした後の残りの順番、同じタイミングの効果の順番は自動で、カウンタータイミング(ブラスト進化)はありません。実際のゲームと結果が異なる場合があります。"
+ ],
+ "상대는 규칙 기반 AI(정해진 우선순위로 수를 고르는 방식)가 둡니다. 실제 사람보다 단순하게 플레이해요.": [
+  "The opponent is a rule-based AI (it picks moves by fixed priorities). It plays more simply than a real person.",
+  "相手はルールベースのAI(決まった優先順位で手を選ぶ方式)が操作します。実際の人より単純にプレイします。"
+ ],
+ "대전 시작": [
+  "Start battle",
+  "対戦開始"
+ ],
+ "시큐리티": [
+  "Security",
+  "セキュリティ"
+ ],
+ "등장시": [
+  "On Play",
+  "登場時"
+ ],
+ "진화시": [
+  "When Digivolving",
+  "進化時"
+ ],
+ "공격시": [
+  "When Attacking",
+  "アタック時"
+ ],
+ "소멸시": [
+  "On Deletion",
+  "消滅時"
+ ],
+ "내 턴 시작시": [
+  "Start of Your Turn",
+  "自分のターン開始時"
+ ],
+ "내 턴 종료시": [
+  "End of Your Turn",
+  "自分のターン終了時"
+ ],
+ "시큐리티 어택": [
+  "Security Attack",
+  "セキュリティアタック"
+ ],
+ "메인": [
+  "Main",
+  "メイン"
+ ],
+ "내 턴": [
+  "Your Turn",
+  "自分のターン"
+ ],
+ "상대 턴": [
+  "Opponent's Turn",
+  "相手のターン"
+ ],
+ "서로의 턴": [
+  "All Turns",
+  "お互いのターン"
+ ],
+ "턴 1회": [
+  "Once Per Turn",
+  "ターンに1回"
+ ],
+ "패에서 내서 배틀 에어리어에 나왔을 때 한 번 발동해요. 진화로 올라왔을 때는 발동하지 않아요.": [
+  "Activates once when the card is played from your hand into the battle area. It doesn't activate when you digivolve into it.",
+  "手札から出してバトルエリアに登場したときに1回発動します。進化で重ねたときは発動しません。"
+ ],
+ "이 카드로 진화했을 때 한 번 발동해요.": [
+  "Activates once when you digivolve into this card.",
+  "このカードに進化したときに1回発動します。"
+ ],
+ "이 디지몬이 공격할 때 발동해요.": [
+  "Activates when this Digimon attacks.",
+  "このデジモンがアタックするときに発動します。"
+ ],
+ "이 디지몬이 소멸해서 트래시(버린 카드 더미)로 갈 때 발동해요.": [
+  "Activates when this Digimon is deleted and goes to the trash (discard pile).",
+  "このデジモンが消滅してトラッシュ(捨て札置き場)に行くときに発動します。"
+ ],
+ "내 턴이 시작될 때 발동해요.": [
+  "Activates at the start of your turn.",
+  "自分のターンが始まるときに発動します。"
+ ],
+ "내 턴이 끝날 때 발동해요.": [
+  "Activates at the end of your turn.",
+  "自分のターンが終わるときに発動します。"
+ ],
+ "이 카드가 시큐리티에서 뒤집혔을 때(상대가 내 시큐리티를 공격했을 때) 공짜로 발동해요.": [
+  "Activates for free when this card is flipped from your security (when your opponent attacks your security).",
+  "このカードがセキュリティからめくられたとき(相手が自分のセキュリティをアタックしたとき)、無料で発動します。"
+ ],
+ "공격이 통했을 때 상대 시큐리티를 몇 장 넘기는지예요. 기본 1장이고 +1이면 2장이에요.": [
+  "How many of the opponent's security cards an attack checks. The base is 1, so +1 means 2.",
+  "アタックが通ったときに相手のセキュリティを何枚めくるかです。基本は1枚で、+1なら2枚です。"
+ ],
+ "내 메인 단계에 카드를 눌러 직접 쓰는 효과예요.": [
+  "An effect you use yourself by tapping the card during your main phase.",
+  "自分のメインフェイズにカードを押して自分で使う効果です。"
+ ],
+ "내 턴 동안 계속 적용돼요.": [
+  "Applies throughout your turn.",
+  "自分のターンの間、ずっと適用されます。"
+ ],
+ "상대 턴 동안 계속 적용돼요.": [
+  "Applies throughout your opponent's turn.",
+  "相手のターンの間、ずっと適用されます。"
+ ],
+ "내 턴과 상대 턴 모두 계속 적용돼요.": [
+  "Applies throughout both your turn and your opponent's turn.",
+  "自分のターンと相手のターンの両方で、ずっと適用されます。"
+ ],
+ "한 턴에 한 번만 쓸 수 있어요.": [
+  "Can be used only once per turn.",
+  "1ターンに1回だけ使えます。"
+ ],
+ "상대가 공격할 때 이 디지몬을 레스트(가로로 눕힘)해서 대신 막을 수 있어요.": [
+  "When your opponent attacks, you can suspend this Digimon (turn it sideways) to block instead.",
+  "相手がアタックしたとき、このデジモンをレスト(横向きにする)して代わりに防げます。"
+ ],
+ "상대 시큐리티에서 나온 디지몬과 싸워 져도 소멸하지 않아요.": [
+  "Isn't deleted even if it loses a battle against a Digimon revealed from your opponent's security.",
+  "相手のセキュリティから出たデジモンとのバトルに負けても消滅しません。"
+ ],
+ "공격 중 배틀로 상대 디지몬을 쓰러뜨리면 이어서 시큐리티도 넘겨요.": [
+  "If it deletes an opponent's Digimon in battle while attacking, it goes on to check security too.",
+  "アタック中のバトルで相手のデジモンを倒すと、続けてセキュリティもチェックします。"
+ ],
+ "상대 턴에도 다시 세워져서(액티브) 블록할 수 있어요.": [
+  "Unsuspends during your opponent's turn too, so it can block.",
+  "相手のターンにも起き上がって(アクティブ)ブロックできます。"
+ ],
+ "이 디지몬이 배틀로 소멸하면 싸운 상대 디지몬도 같이 소멸해요.": [
+  "If this Digimon is deleted in battle, the opponent's Digimon it fought is deleted too.",
+  "このデジモンがバトルで消滅すると、戦った相手のデジモンも一緒に消滅します。"
+ ],
+ "나온 턴에도 바로 공격할 수 있어요.": [
+  "Can attack on the turn it's played.",
+  "登場したターンでもすぐにアタックできます。"
+ ],
+ "디지버스트": [
+  "Digi-Burst",
+  "デジバースト"
+ ],
+ "이 디지몬 밑에 깔린 진화원 카드를 숫자만큼 버리고 쓰는 효과예요.": [
+  "An effect you use by trashing that many digivolution cards from under this Digimon.",
+  "このデジモンの下にある進化元を数字の枚数だけ破棄して使う効果です。"
+ ],
+ "흡수 진화": [
+  "Digisorption",
+  "吸収進化"
+ ],
+ "진화할 때 내 다른 디지몬 1체를 레스트하면 진화 코스트가 숫자만큼 줄어요.": [
+  "When digivolving, suspend 1 of your other Digimon to reduce the digivolution cost by that number.",
+  "進化するとき、自分の他のデジモン1体をレストすると進化コストが数字の分だけ下がります。"
+ ],
+ "퇴화": [
+  "De-Digivolve",
+  "退化"
+ ],
+ "상대 디지몬의 맨 위 카드를 숫자만큼 버려서 레벨을 낮춰요.": [
+  "Trashes that many cards from the top of an opponent's Digimon to lower its level.",
+  "相手のデジモンの一番上のカードを数字の枚数だけ破棄してレベルを下げます。"
+ ],
+ "카드를 가로로 눕힌 상태예요. 공격·블록하면 레스트가 되고, 레스트된 디지몬은 상대가 공격할 수 있어요.": [
+  "The card is turned sideways. Attacking or blocking suspends it, and your opponent can attack a suspended Digimon.",
+  "カードを横向きにした状態です。アタック・ブロックするとレストになり、レストしたデジモンは相手からアタックされます。"
+ ],
+ "액티브": [
+  "unsuspended",
+  "アクティブ"
+ ],
+ "카드가 세워진 상태예요. 공격하거나 블록할 수 있어요.": [
+  "The card is upright. It can attack or block.",
+  "カードが縦向きの状態です。アタックやブロックができます。"
+ ],
+ "소멸": [
+  "deleted",
+  "消滅"
+ ],
+ "디지몬을 트래시(버린 카드 더미)로 보내는 거예요.": [
+  "Sends a Digimon to the trash (discard pile).",
+  "デジモンをトラッシュ(捨て札置き場)に送ることです。"
+ ],
+ "진화원": [
+  "digivolution cards",
+  "進化元"
+ ],
+ "진화할 때 밑에 깔린 카드예요. 진화원 효과는 밑에 깔려 있어도 적용돼요.": [
+  "The cards placed underneath when you digivolve. Their inherited effects apply even while they are underneath.",
+  "進化したときに下に重なったカードです。進化元効果は下にあっても適用されます。"
+ ],
+ "메모리": [
+  "Memory",
+  "メモリー"
+ ],
+ "화면 가운데 숫자 줄이에요. 카드를 쓰면 줄고, 상대 쪽으로 넘어가면 내 턴이 끝나요.": [
+  "The row of numbers in the middle of the screen. It goes down as you use cards, and your turn ends once it moves to your opponent's side.",
+  "画面中央の数字の列です。カードを使うと減り、相手側に移ると自分のターンが終わります。"
+ ],
+ "특징": [
+  "trait",
+  "特徴"
+ ],
+ "카드에 적힌 분류(예: 「알리시온」)예요. 효과가 특정 특징만 가리킬 때 써요.": [
+  "A category printed on the card (e.g. [Alysion]). Used when an effect refers only to a certain trait.",
+  "カードに書かれた分類(例:「アリシオン」)です。効果が特定の特徴だけを指すときに使います。"
+ ],
+ "전투력이에요. 배틀하면 DP가 낮은 쪽이 소멸해요. 같으면 둘 다 소멸해요.": [
+  "Battle power. In a battle, the one with lower DP is deleted. If they're equal, both are deleted.",
+  "戦闘力です。バトルするとDPが低い方が消滅します。同じなら両方消滅します。"
+ ],
+ "육성": [
+  "Breeding",
+  "育成"
+ ],
+ "디지타마를 부화시켜 키우는 칸이에요. 여기 있는 디지몬은 공격받지 않고, 배틀 에어리어로 이동시켜야 싸울 수 있어요.": [
+  "The area where you hatch and raise Digi-Eggs. Digimon here can't be attacked, and they must move to the battle area to fight.",
+  "デジタマを孵化させて育てる場所です。ここにいるデジモンはアタックされず、バトルエリアに移動させないと戦えません。"
+ ],
+ "|코스트\\s?[+\\-]?\\d+|메모리\\s?[+\\-]?\\d+)/g,": [
+  "|[Cc]ost\\s?[+\\-]?\\d+|[Mm]emory\\s?[+\\-]?\\d+)/g,",
+  "|コスト\\s?[+\\-]?\\d+|メモリー\\s?[+\\-]?\\d+)/g,"
+ ],
+ "효과 없음": [
+  "No effect",
+  "効果なし"
+ ],
+ "효과 없음 (능력치만 있는 카드)": [
+  "No effect (a card with stats only)",
+  "効果なし (能力値だけのカード)"
+ ],
+ "이 카드에 나온 말": [
+  "Terms on this card",
+  "このカードに出てくる用語"
+ ],
+ "카드 정보": [
+  "card info",
+  "カード情報"
+ ],
+ "닫기": [
+  "Close",
+  "閉じる"
+ ],
+ ": return sfx(/소멸/.test(e.text) ?": [
+  ": return sfx(/delet|消滅/.test(e.text) ?",
+  ": return sfx(/delet|消滅/.test(e.text) ?"
+ ],
+ ": if (/소멸/.test(e.text)) return sfx(": [
+  ": if (/delet|消滅/.test(e.text)) return sfx(",
+  ": if (/delet|消滅/.test(e.text)) return sfx("
+ ],
+ "제가 진 결정적인 이유가 뭐예요?": [
+  "What was the main reason I lost?",
+  "負けた決定的な理由は何ですか?"
+ ],
+ "제 덱은 초반에 뭘 해야 해요?": [
+  "What should my deck do early on?",
+  "自分のデッキは序盤に何をすればいいですか?"
+ ],
+ "메모리는 어떻게 아껴 써요?": [
+  "How do I save memory?",
+  "メモリーはどう節約すればいいですか?"
+ ],
+ "블로커는 언제 막는 게 좋아요?": [
+  "When should I block with a Blocker?",
+  "ブロッカーはいつ防ぐのがいいですか?"
+ ],
+ "지금 뭘 하면 좋을까요?": [
+  "What should I do now?",
+  "今何をすればいいですか?"
+ ],
+ "메모리가 정확히 뭐예요?": [
+  "What exactly is memory?",
+  "メモリーとは正確に何ですか?"
+ ],
+ "진화는 어떻게 해요?": [
+  "How do I digivolve?",
+  "進化はどうやりますか?"
+ ],
+ "공격은 언제 해야 해요?": [
+  "When should I attack?",
+  "アタックはいつすればいいですか?"
+ ],
+ "AI에게 물어보기": [
+  "Ask the AI",
+  "AIに聞く"
+ ],
+ "이번 판 기록을 보고 답해요": [
+  "Answers based on this game's log",
+  "この対戦の記録を見て答えます"
+ ],
+ "지금 판 상황을 보고 답해요": [
+  "Answers based on the current game",
+  "今の対戦状況を見て答えます"
+ ],
+ "모르는 걸 편하게 물어보세요": [
+  "Ask anything you're unsure about",
+  "わからないことを気軽に聞いてください"
+ ],
+ "AI에게 질문": [
+  "Ask the AI",
+  "AIに質問"
+ ],
+ "보내기": [
+  "Send",
+  "送信"
+ ],
+ "사용자": [
+  "User",
+  "ユーザー"
+ ],
+ "결과:": [
+  "Result:",
+  "結果:"
+ ],
+ "사용자 승리": [
+  "User wins",
+  "ユーザーの勝利"
+ ],
+ "AI 승리": [
+  "AI wins",
+  "AIの勝利"
+ ],
+ "중단": [
+  "Stopped",
+  "中断"
+ ],
+ "현재 상태(사용자 시점):\\n": [
+  "Current state (user's view):\\n",
+  "現在の状態(ユーザー視点):\\n"
+ ],
+ "[나 = AI ·": [
+  "[Me = AI ·",
+  "[自分 = AI ·"
+ ],
+ "[나 = 사용자 ·": [
+  "[Me = User ·",
+  "[自分 = ユーザー ·"
+ ],
+ "[상대 = 사용자 ·": [
+  "[Opponent = User ·",
+  "[相手 = ユーザー ·"
+ ],
+ "[상대 = AI ·": [
+  "[Opponent = AI ·",
+  "[相手 = AI ·"
+ ],
+ "당신은 디지몬 알리시온(디지몬 카드게임 모바일판) 코치입니다. 사용자는 이 게임을 거의 처음 해 보는 초보이고, 방금 당신(AI)과 연습 대전을": [
+  "You are a coach for Digimon Alysion (the mobile Digimon Card Game). The user is a beginner who has barely played this game, and has",
+  "あなたはデジモンアリシオン(デジモンカードゲームのモバイル版)のコーチです。ユーザーはこのゲームをほぼ初めて遊ぶ初心者で、たった今あなた(AI)と練習対戦を"
+ ],
+ "마쳤습니다": [
+  "just finished a practice match with you (AI)",
+  "終えました"
+ ],
+ "하는 중입니다. 지금은 대전 도중 질문입니다": [
+  "is in the middle of a practice match with you (AI). This question comes mid-match",
+  "しているところです。今は対戦中の質問です"
+ ],
+ "답변 규칙:": [
+  "Answer rules:",
+  "回答ルール:"
+ ],
+ "- 한국어 존댓말. 3~6문장으로 짧고 쉽게.": [
+  "- English, 3-6 short, easy sentences.",
+  "- 日本語の丁寧語で。3〜6文で短くやさしく。"
+ ],
+ "- 어려운 용어는 처음 나올 때 괄호로 쉽게 풀어 쓰기. 예: 레스트(카드를 눕힌 상태).": [
+  "- Explain hard terms in parentheses the first time. Example: suspended (the card is turned sideways).",
+  "- 難しい用語は初めて出たときに括弧でやさしく説明。例: レスト(カードを横向きにした状態)。"
+ ],
+ "- 판 이야기를 할 때는 기록의 턴 번호와 카드 이름을 근거로. 기록에 없는 것(상대 패 등)은 모른다고 하거나 추측이라고 밝히기.": [
+  "- When talking about the game, base it on turn numbers and card names in the log. For anything not in the log (such as the opponent's hand), say you don't know or that it's a guess.",
+  "- 対戦の話は記録のターン番号とカード名を根拠に。記録にないこと(相手の手札など)は、わからないと言うか推測だと明記。"
+ ],
+ "\\n- 대전 중이므로 AI 패나 다음 수는 밝히지 말고, 사용자에게 도움이 되는 일반 조언과 지금 가능한 선택지를 설명.": [
+  "\\n- The match is in progress, so don't reveal the AI's hand or next move; explain general advice and the options available now.",
+  "\\n- 対戦中なので、AIの手札や次の手は明かさず、ユーザーに役立つ一般的なアドバイスと今できる選択肢を説明。"
+ ],
+ "- 마크다운 제목·표 쓰지 말기. 목록이 필요하면 짧은 줄로.": [
+  "- No Markdown headings or tables. Use short lines if a list is needed.",
+  "- Markdownの見出し・表は使わない。リストが必要なら短い行で。"
+ ],
+ "사용자 덱:": [
+  "User deck:",
+  "ユーザーのデッキ:"
+ ],
+ "/ AI 덱:": [
+  "/ AI deck:",
+  "/ AIのデッキ:"
+ ],
+ "사용자 덱 운영 요약:": [
+  "User deck play summary:",
+  "ユーザーのデッキの回し方要約:"
+ ],
+ "\\n앞서 당신이 쓴 복기:\\n": [
+  "\\nYour earlier review:\\n",
+  "\\n先にあなたが書いた振り返り:\\n"
+ ],
+ "대전 기록:": [
+  "Match log:",
+  "対戦記録:"
+ ],
+ "이 화면에서는 AI를 부를 수 없어요. AI 앱에서 열어 주세요.": [
+  "The AI isn't available on this screen.",
+  "この画面ではAIを呼べません。"
+ ],
+ "\\n\\n사용자 질문:": [
+  "\\n\\nUser question:",
+  "\\n\\nユーザーの質問:"
+ ],
+ "답이 비어 있어요. 다시 물어봐 주세요.": [
+  "The answer was empty. Please ask again.",
+  "回答が空でした。もう一度聞いてください。"
+ ],
+ "AI 호출 한도에 걸렸어요. 잠시 뒤 다시 물어봐 주세요.": [
+  "Hit the AI usage limit. Please ask again in a moment.",
+  "AIの呼び出し上限に達しました。少し後でもう一度聞いてください。"
+ ],
+ "AI 사용이 허용되지 않았어요.": [
+  "AI use wasn't allowed.",
+  "AIの使用が許可されませんでした。"
+ ],
+ "질문을 멈췄어요.": [
+  "Stopped the question.",
+  "質問を止めました。"
+ ],
+ "답을 받다가 연결이 끊겼어요. 다시 보내 주세요.": [
+  "The connection dropped while receiving the answer. Please send it again.",
+  "回答の受信中に接続が切れました。もう一度送ってください。"
+ ],
+ "처음이라면 이것만": [
+  "New here? Just read this",
+  "初めてならこれだけ"
+ ],
+ "이기는 법": [
+  "How to win",
+  "勝ち方"
+ ],
+ "상대 시큐리티(노란 칸 5개)를 공격으로 0장까지 줄이고, 그다음 한 번 더 공격이 통하면 이겨요.": [
+  "Attack to bring your opponent's security (the 5 yellow slots) down to 0, then land one more attack to win.",
+  "相手のセキュリティ(黄色い枠5つ)をアタックで0枚まで減らし、そのあともう一度アタックが通れば勝ちです。"
+ ],
+ "내 턴 순서": [
+  "Your turn, step by step",
+  "自分のターンの流れ"
+ ],
+ "육성 단계": [
+  "Breeding phase",
+  "育成フェイズ"
+ ],
+ ": 디지타마 부화, 또는 육성 칸의 디지몬을 싸우는 칸으로 이동, 또는 넘기기.": [
+  ": hatch a Digi-Egg, move the Digimon in the breeding area to the battle area, or skip.",
+  ": デジタマを孵化、育成エリアのデジモンをバトルエリアに移動、またはスキップ。"
+ ],
+ "메인 단계": [
+  "Main phase",
+  "メインフェイズ"
+ ],
+ ": 카드 내기·진화·공격. 다 했으면": [
+  ": play cards, digivolve, attack. When you're done,",
+  ": カードを出す・進化・アタック。終わったら"
+ ],
+ "턴 종료": [
+  "End turn",
+  "ターン終了"
+ ],
+ "메모리 (가운데 숫자 줄)": [
+  "Memory (the row of numbers in the middle)",
+  "メモリー (中央の数字の列)"
+ ],
+ "카드를 내면 코스트만큼 숫자가 왼쪽(AI 쪽)으로 움직여요. 0을 넘어가면 그 즉시 내 턴이 끝나고, 넘어간 만큼 AI가 써요. 그래서 큰 카드는 마지막에 쓰는 게 좋아요.": [
+  "Playing a card moves the marker left (toward the AI) by its cost. Once it passes 0, your turn ends right away and the AI gets to use the amount it passed. So it's best to play big cards last.",
+  "カードを出すとコストの分だけ数字が左(AI側)に動きます。0を越えるとその瞬間に自分のターンが終わり、越えた分をAIが使います。だから大きいカードは最後に使うのがおすすめです。"
+ ],
+ "진화": [
+  "Digivolve",
+  "進化"
+ ],
+ "Lv3 위에 같은 색 Lv4처럼 한 단계 높은 카드를 겹쳐요. 새로 내는 것보다 싸고 카드 1장을 더 뽑아요. 진화해도 그 턴에 공격할 수 있어요. 새로 낸 디지몬은 그 턴에 공격 못 해요.": [
+  "Stack a card one level higher on top, like a Lv4 of the same color on a Lv3. It's cheaper than playing it fresh, and you draw 1 extra card. A digivolved Digimon can still attack that turn; a newly played one can't.",
+  "Lv3の上に同じ色のLv4のように、1段階高いカードを重ねます。新しく出すより安く、カードを1枚多く引けます。進化してもそのターンにアタックできます。新しく出したデジモンはそのターンにアタックできません。"
+ ],
+ "첫 턴": [
+  "First turn",
+  "最初のターン"
+ ],
+ "먼저 하는 사람(선공)은 첫 턴에 카드를 뽑지 않고, 공격도 할 수 없어요.": [
+  "The player who goes first doesn't draw on their first turn and can't attack.",
+  "先に始める人(先攻)は最初のターンにカードを引かず、アタックもできません。"
+ ],
+ "공격과 배틀": [
+  "Attacks and battles",
+  "アタックとバトル"
+ ],
+ "세워진(액티브) 디지몬을 눌러 공격해요. 공격하면 눕혀져요(레스트). 상대 시큐리티를 치거나, 눕혀진 상대 디지몬을 칠 수 있어요. 배틀은 DP가 높은 쪽이 이기고 진 쪽은 소멸해요.": [
+  "Tap an upright (unsuspended) Digimon to attack. Attacking turns it sideways (suspended). You can hit your opponent's security or a suspended opponent's Digimon. In a battle, higher DP wins and the loser is deleted.",
+  "縦向き(アクティブ)のデジモンを押してアタックします。アタックすると横向き(レスト)になります。相手のセキュリティか、レストした相手のデジモンを攻撃できます。バトルはDPが高い方が勝ち、負けた方は消滅します。"
+ ],
+ "화면 보는 법": [
+  "Reading the screen",
+  "画面の見方"
+ ],
+ "빛나는 카드 = 지금 쓸 수 있는 카드": [
+  "Glowing card = a card you can use now",
+  "光っているカード = 今使えるカード"
+ ],
+ "금색 동그라미 = 코스트, 아래 숫자 = DP, 오른쪽 위 파란 숫자 = 밑에 깔린 진화원 수": [
+  "Gold circle = cost, bottom number = DP, blue number at top right = number of digivolution cards underneath",
+  "金色の丸 = コスト、下の数字 = DP、右上の青い数字 = 下にある進化元の枚数"
+ ],
+ "카드를 꾹 누르면": [
+  "Press and hold a card",
+  "カードを長押しすると"
+ ],
+ "한국어 설명을 크게 볼 수 있어요. 효과의 색 칩을 누르면 뜻이 나와요.": [
+  "to see a large explanation. Tap a colored chip in an effect to see what it means.",
+  "大きな説明を見られます。効果の色付きチップを押すと意味が出ます。"
+ ],
+ "효과음": [
+  "Sound effects",
+  "効果音"
+ ],
+ "끄기": [
+  "off",
+  "オフ"
+ ],
+ "켜기": [
+  "on",
+  "オン"
+ ],
+ "배틀 에어리어 비어 있음": [
+  "Battle area empty",
+  "バトルエリアは空"
+ ],
+ "비어 있음": [
+  "Empty",
+  "空"
+ ],
+ "나": [
+  "You",
+  "自分"
+ ],
+ "패": [
+  "Hand",
+  "手札"
+ ],
+ "덱": [
+  "Deck",
+  "デッキ"
+ ],
+ "트래시": [
+  "Trash",
+  "トラッシュ"
+ ],
+ "타마": [
+  "Eggs",
+  "タマ"
+ ],
+ "· 부화·이동하거나 넘기세요. 카드를 꾹 누르면 설명.": [
+  "· Hatch, move, or skip. Press and hold a card for details.",
+  "· 孵化・移動するかスキップしてください。カードを長押しで説明。"
+ ],
+ "· 빛나는 카드를 눌러 행동. 꾹 누르면 설명. 메모리": [
+  "· Tap a glowing card to act. Press and hold for details. Memory",
+  "· 光っているカードを押して行動。長押しで説明。メモリー"
+ ],
+ "할 수 있는 행동이 없어요.": [
+  "No actions available.",
+  "できる行動がありません。"
+ ],
+ "부화": [
+  "Hatch",
+  "孵化"
+ ],
+ "이동": [
+  "Move",
+  "移動"
+ ],
+ "넘기기": [
+  "Skip",
+  "スキップ"
+ ],
+ "대전 종료": [
+  "Battle over",
+  "対戦終了"
+ ],
+ "AI 차례": [
+  "AI's turn",
+  "AIの番"
+ ],
+ "나가기": [
+  "Exit",
+  "やめる"
+ ],
+ "턴": [
+  "Turn",
+  "ターン"
+ ],
+ "내 차례": [
+  "Your turn",
+  "自分の番"
+ ],
+ "규칙 도움말·질문": [
+  "Rules help",
+  "ルールヘルプ"
+ ],
+ "대전 기록": [
+  "Battle log",
+  "対戦記録"
+ ],
+ "← AI 쪽": [
+  "← AI side",
+  "← AI側"
+ ],
+ "내 메모리": [
+  "Your memory",
+  "自分のメモリー"
+ ],
+ "내 쪽 →": [
+  "Your side →",
+  "自分側 →"
+ ],
+ "내 패": [
+  "Your hand",
+  "自分の手札"
+ ],
+ "등장 코스트": [
+  "Play Cost",
+  "登場コスト"
+ ],
+ "코스트": [
+  "cost",
+  "コスト"
+ ],
+ "패 없음": [
+  "No cards in hand",
+  "手札なし"
+ ],
+ "디지몬": [
+  "Digimon",
+  "デジモン"
+ ],
+ "테이머": [
+  "Tamer",
+  "テイマー"
+ ],
+ "옵션": [
+  "Option",
+  "オプション"
+ ],
+ "디지타마": [
+  "Digi-Egg",
+  "デジタマ"
+ ],
+ "진화:": [
+  "Digivolve:",
+  "進化:"
+ ],
+ "에서": [
+  ", cost",
+  "から"
+ ],
+ "(기본": [
+  "(base",
+  "(基本"
+ ],
+ "사용": [
+  "Use",
+  "使用"
+ ],
+ "등장": [
+  "Play",
+  "登場"
+ ],
+ "카드 크게 보기": [
+  "View card larger",
+  "カードを拡大"
+ ],
+ "효과": [
+  "Effect",
+  "効果"
+ ],
+ "진화원 효과 · 이 카드가 밑에 깔려 있을 때": [
+  "Inherited effect · while this card is underneath",
+  "進化元効果 · このカードが下にあるとき"
+ ],
+ "· 시큐리티 체크": [
+  "· Security checks",
+  "· セキュリティチェック"
+ ],
+ "육성 에어리어의 디지몬은 공격할 수 없어요. 다음 턴 육성 단계에 이동시키세요.": [
+  "Digimon in the breeding area can't attack. Move it in your next breeding phase.",
+  "育成エリアのデジモンはアタックできません。次のターンの育成フェイズに移動させてください。"
+ ],
+ "선공 첫 턴에는 공격할 수 없어요(알리시온 규칙).": [
+  "You can't attack on the first player's first turn (Alysion rule).",
+  "先攻の最初のターンはアタックできません(アリシオンのルール)。"
+ ],
+ "레스트(눕힌) 상태라 이번 턴엔 공격할 수 없어요.": [
+  "It's suspended (sideways), so it can't attack this turn.",
+  "レスト(横向き)状態なので、このターンはアタックできません。"
+ ],
+ "이번 턴에 새로 나와서 공격할 수 없어요. 진화로 올라온 건 공격할 수 있어요.": [
+  "It was just played this turn, so it can't attack. Digimon that digivolved can attack.",
+  "このターンに新しく出たのでアタックできません。進化したデジモンはアタックできます。"
+ ],
+ "주황 글씨가 AI 쪽 기록입니다.": [
+  "Orange text is the AI's side.",
+  "オレンジ色の文字がAI側の記録です。"
+ ],
+ "내": [
+  "Your",
+  "自分の"
+ ],
+ "이름을 누르면 카드 설명을 볼 수 있어요.": [
+  "Tap a name to see the card's details.",
+  "名前を押すとカードの説明が見られます。"
+ ],
+ "카드를 꾹 누르면 설명을 볼 수 있어요.": [
+  "Press and hold a card to see its details.",
+  "カードを長押しすると説明が見られます。"
+ ],
+ "장을 고르세요": [
+  " card(s) to choose",
+  "枚選んでください"
+ ],
+ "최대": [
+  "Choose up to",
+  "最大"
+ ],
+ "개까지 고를 수 있어요": [
+  "",
+  "個まで選べます"
+ ],
+ "선택 완료": [
+  "Done",
+  "選択完了"
+ ],
+ "고르지 않기": [
+  "Choose none",
+  "選ばない"
+ ],
+ "사용 안 함": [
+  "Don't use",
+  "使わない"
+ ],
+ "예": [
+  "Yes",
+  "はい"
+ ],
+ "아니요": [
+  "No",
+  "いいえ"
+ ],
+ "내 시큐리티": [
+  "your security",
+  "自分のセキュリティ"
+ ],
+ "AI의": [
+  "AI's",
+  "AIの"
+ ],
+ ")가": [
+  ") attacks",
+  ")が"
+ ],
+ "를 공격합니다. 블록할까요?": [
+  ". Block?",
+  "にアタックします。ブロックしますか?"
+ ],
+ "로 블록": [
+  ": block with it",
+  "でブロック"
+ ],
+ "시큐리티:": [
+  "Security:",
+  "セキュリティ:"
+ ],
+ "블록:": [
+  "Block:",
+  "ブロック:"
+ ],
+ "첫 패 5장 ·": [
+  "Opening hand (5) ·",
+  "最初の手札5枚 ·"
+ ],
+ "AI가 선공": [
+  "AI goes first",
+  "AIが先攻"
+ ],
+ "Lv3 디지몬이 없으면 다시 뽑는 걸 권해요. 멀리건은 한 번만 됩니다. 카드를 누르면 설명이 나와요.": [
+  "If you have no Lv3 Digimon, a redraw is recommended. You can mulligan only once. Tap a card for details.",
+  "Lv3のデジモンがなければ引き直しをおすすめします。マリガンは1回だけです。カードを押すと説明が出ます。"
+ ],
+ "이대로 시작": [
+  "Keep and start",
+  "このまま開始"
+ ],
+ "멀리건(5장 다시 뽑기)": [
+  "Mulligan (redraw 5)",
+  "マリガン(5枚引き直し)"
+ ],
+ "AI 멀리건": [
+  "AI mulligans",
+  "AIがマリガン"
+ ],
+ "팁": [
+  "Tip",
+  "ヒント"
+ ],
+ "카드를 꾹 누르면 한국어 설명을 크게 볼 수 있어요. 오른쪽 위 ? 버튼에 규칙 요약이 있어요.": [
+  "Press and hold a card to see a large explanation. The ? button at the top right has a rules summary.",
+  "カードを長押しすると大きな説明が見られます。右上の?ボタンにルールの要約があります。"
+ ],
+ "오류로 행동을 끝까지 처리하지 못했습니다:": [
+  "An error stopped the action from finishing:",
+  "エラーで行動を最後まで処理できませんでした:"
+ ],
+ "AI(나)의 행동을 실행합니다. id는 가능한 행동 목록의 id 그대로. ids 배열로 여러 개를 순서대로 실행할 수도 있습니다. target은 효과 대상 카드 id(선택). 결과로 일어난 일, 새 상태, 새 행동 목록, 또는 턴 종료 여부를 돌려줍니다.": [
+  "Runs the AI's (my) action. id is exactly an id from the possible actions list. An ids array runs several in order. target is the effect target card id (optional). Returns what happened, the new state, the new action list, or whether the turn ended.",
+  "AI(自分)の行動を実行します。idは可能な行動リストのidそのまま。ids配列で複数を順番に実行することもできます。targetは効果の対象カードid(任意)。結果として起きたこと、新しい状態、新しい行動リスト、またはターン終了かどうかを返します。"
+ ],
+ "중단됨": [
+  "Stopped",
+  "中断"
+ ],
+ "이미 턴이 끝났습니다. 더 호출하지 말고 한 문장 요약만 쓰세요.": [
+  "The turn is already over. Don't call again; write only a one-sentence summary.",
+  "すでにターンは終わりました。これ以上呼ばずに1文の要約だけ書いてください。"
+ ],
+ "는 지금 할 수 없는 행동입니다. 현재 가능한 행동:\\n": [
+  " is not a possible action now. Possible actions:\\n",
+  "は今できない行動です。現在可能な行動:\\n"
+ ],
+ "실행:": [
+  "Ran:",
+  "実行:"
+ ],
+ "\\n일어난 일:\\n": [
+  "\\nWhat happened:\\n",
+  "\\n起きたこと:\\n"
+ ],
+ "\\n게임이 끝났습니다(": [
+  "\\nThe game is over (",
+  "\\nゲームが終わりました("
+ ],
+ "당신 승리": [
+  "you won",
+  "あなたの勝ち"
+ ],
+ "당신 패배": [
+  "you lost",
+  "あなたの負け"
+ ],
+ "). 한 문장 요약만 쓰세요.": [
+  "). Write only a one-sentence summary.",
+  ")。1文の要約だけ書いてください。"
+ ],
+ "\\n턴 종료. 더 호출하지 말고 이번 턴 의도를 한 문장으로만 쓰세요.": [
+  "\\nTurn over. Don't call again; write this turn's intent in one sentence only.",
+  "\\nターン終了。これ以上呼ばずに、このターンの意図を1文だけで書いてください。"
+ ],
+ "\\n\\n새 상태:\\n": [
+  "\\n\\nNew state:\\n",
+  "\\n\\n新しい状態:\\n"
+ ],
+ "\\n\\n가능한 행동:\\n": [
+  "\\n\\nPossible actions:\\n",
+  "\\n\\n可能な行動:\\n"
+ ],
+ "AI가 생각 중": [
+  "AI is thinking",
+  "AIが考え中"
+ ],
+ "AI 사용이 허용되지 않아 이번 판은 규칙 AI가 대신 둡니다.": [
+  "AI use wasn't allowed, so the rule-based AI plays this game instead.",
+  "AIの使用が許可されなかったため、この対戦はルールAIが代わりに操作します。"
+ ],
+ "AI 호출 한도에 걸려 이번 턴은 규칙 AI가 마무리했어요.": [
+  "Hit the AI usage limit, so the rule-based AI finished this turn.",
+  "AIの呼び出し上限に達したため、このターンはルールAIが仕上げました。"
+ ],
+ "AI 응답이 끊겨 이번 턴은 규칙 AI가 마무리했어요.": [
+  "The AI response dropped, so the rule-based AI finished this turn.",
+  "AIの応答が途切れたため、このターンはルールAIが仕上げました。"
+ ],
+ "남은 행동은 규칙 AI가 마무리": [
+  "The rule-based AI finished the remaining actions",
+  "残りの行動はルールAIが仕上げ"
+ ],
+ "AI 복기": [
+  "AI review",
+  "AIの振り返り"
+ ],
+ "기록을 읽고 있어요. 30초~1분 걸릴 수 있어요.": [
+  "Reading the log. This can take 30 seconds to a minute.",
+  "記録を読んでいます。30秒〜1分かかることがあります。"
+ ],
+ "다시 요청": [
+  "Request again",
+  "もう一度依頼"
+ ],
+ "대전 결과": [
+  "Battle result",
+  "対戦結果"
+ ],
+ "기록": [
+  "Log",
+  "記録"
+ ],
+ "승리": [
+  "Victory",
+  "勝利"
+ ],
+ "패배": [
+  "Defeat",
+  "敗北"
+ ],
+ "턴 · 내 시큐리티": [
+  " turns · Your security",
+  "ターン · 自分のセキュリティ"
+ ],
+ "장 · AI 시큐리티": [
+  " cards · AI security",
+  "枚 · AIのセキュリティ"
+ ],
+ "같은 덱으로 다시": [
+  "Rematch with the same decks",
+  "同じデッキでもう一度"
+ ],
+ "덱 다시 고르기": [
+  "Choose decks again",
+  "デッキを選び直す"
+ ],
+ "공략집으로": [
+  "Back to the guide",
+  "攻略ガイドへ"
+ ],
+ "AI 사용을 허용하지 않아 복기를 못 했어요.": [
+  "AI use wasn't allowed, so no review was made.",
+  "AIの使用が許可されなかったため、振り返りができませんでした。"
+ ],
+ "AI 호출 한도에 걸렸어요. 잠시 뒤 다시 요청해 주세요.": [
+  "Hit the AI usage limit. Please try again in a moment.",
+  "AIの呼び出し上限に達しました。少し後でもう一度依頼してください。"
+ ],
+ "복기를 받는 중 연결이 끊겼어요.": [
+  "The connection dropped while receiving the review.",
+  "振り返りの受信中に接続が切れました。"
+ ],
+ "설명을 준비하지 못한 용어예요.": [
+  "No explanation for this term yet.",
+  "説明を用意していない用語です。"
+ ],
+ "대전을 그만둘까요?": [
+  "Quit this battle?",
+  "対戦をやめますか?"
+ ],
+ "그만두면 이 판은 기록되지 않아요. 공략집으로만 나가면 이어서 할 수 있어요.": [
+  "If you quit, this game isn't kept. If you just go back to the guide, you can continue later.",
+  "やめるとこの対戦は記録されません。攻略ガイドに戻るだけなら続きから遊べます。"
+ ],
+ "공략집 보기 (이어하기 가능)": [
+  "View the guide (you can continue)",
+  "攻略ガイドを見る (続きから遊べる)"
+ ],
+ "그만두고 덱 다시 고르기": [
+  "Quit and choose decks again",
+  "やめてデッキを選び直す"
+ ],
+ "계속하기": [
+  "Keep playing",
+  "続ける"
+ ],
+ "이 남았어요. 턴을 끝내면 AI가 메모리 3에서 시작합니다. 끝낼까요?": [
+  " left. If you end your turn, the AI starts at memory 3. End turn?",
+  "残っています。ターンを終えるとAIはメモリー3から始めます。終えますか?"
+ ],
+ "지금은 AI 차례예요.": [
+  "It's the AI's turn now.",
+  "今はAIの番です。"
+ ],
+ "옵션은 같은 색 디지몬이나 테이머가 내 필드(육성 포함)에 있어야 쓸 수 있어요.": [
+  "You can use an Option only if you have a Digimon or Tamer of the same color on your field (including breeding).",
+  "オプションは同じ色のデジモンかテイマーが自分の場(育成を含む)にいるときだけ使えます。"
+ ],
+ "이 옵션은 [메인] 효과가 없어요.": [
+  "This Option has no [Main] effect.",
+  "このオプションには[メイン]効果がありません。"
+ ],
+ "디지타마는 패에서 쓸 수 없어요.": [
+  "Digi-Eggs can't be used from your hand.",
+  "デジタマは手札から使えません。"
+ ],
+ "진화할 수 있는 디지몬(레벨·색이 맞는)이 없어요. 등장은 언제든 가능하지만 메모리가 상대에게 넘어갈 수 있어요.": [
+  "You have no Digimon it can digivolve from (matching level and color). You can always play it, but memory may pass to your opponent.",
+  "進化できるデジモン(レベル・色が合う)がいません。登場はいつでもできますが、メモリーが相手に渡ることがあります。"
+ ],
+ "진화원 수:": [
+  "Digivolution cards:",
+  "進化元:"
+ ],
+ "지금 가진 키워드:": [
+  "Current keywords:",
+  "今持っているキーワード:"
+ ],
+ "카드를 내면 코스트만큼 표시가 오른쪽(AI 쪽)으로 움직여요. 실제 게임 화면과 같은 방향이에요. 0을 넘어가면 그 즉시 내 턴이 끝나고, 넘어간 만큼 AI가 써요. 그래서 큰 카드는 마지막에 쓰는 게 좋아요.": [
+  "Playing a card moves the marker right (toward the AI) by its cost, the same direction as the real game screen. Once it passes 0, your turn ends right away and the AI gets to use the amount it passed. So it's best to play big cards last.",
+  "カードを出すとコストの分だけマーカーが右(AI側)に動きます。実際のゲーム画面と同じ向きです。0を越えるとその瞬間に自分のターンが終わり、越えた分をAIが使います。だから大きいカードは最後に使うのがおすすめです。"
+ ],
+ "← 내 쪽": [
+  "← Your side",
+  "← 自分側"
+ ],
+ "AI 쪽 →": [
+  "AI side →",
+  "AI側 →"
+ ],
+ "카드 효과: 공략집 17덱의 메인 레시피에 들어간 211장 전부를 Game8 카드 페이지 원문(11/30, 12/02 추가분) 기준으로 넣었습니다. 카오스몬 계열·페닉스몬은 Game8 표기 오류라 평가문 기준으로 진화 조건을 고쳤고, 카오스몬(BT4-090)의 진화 색은 추정입니다.": [
+  "Card effects: all 211 cards in the main recipes of the guide's 17 decks are implemented from the card text on Game8's card pages (as of 11/30, plus additions on 12/02). The Chaosmon line and Phoenixmon have errors on Game8, so their digivolution requirements were corrected from the review text; Chaosmon (BT4-090)'s digivolution color is a guess.",
+  "カード効果: 攻略ガイドの17デッキのメインレシピに入っている211枚すべてを、Game8のカードページの原文（11/30時点、12/02追加分）をもとに実装しました。カオスモン系・ホウオウモンはGame8の表記ミスのため評価文をもとに進化条件を直しており、カオスモン(BT4-090)の進化色は推定です。"
+ ]
+}

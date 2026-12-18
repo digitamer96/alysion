@@ -1,0 +1,40 @@
+# 예시(꺼져 있음). 켜려면 .github/workflows/daily-update.yml 로 복사하고
+# 저장소 Settings > Secrets and variables > Actions 에 OPENAI_API_KEY 를 넣으세요.
+# Claude 예약 작업과 동시에 돌리지 마세요(한쪽만).
+name: Daily update (Codex)
+on:
+  schedule:
+    - cron: '43 22 * * *'   # 매일 07:43 KST (= 22:43 UTC 전날)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          # 웹 조사(curl·웹 열람)가 필요하므로 네트워크를 허용하는 권한 프로필을 쓰세요: https://developers.openai.com/codex/permissions
+          permission-profile: ":workspace"
+          prompt: |
+            AGENTS.md 를 읽고, docs/ai-handoff/daily-1-board-update.md 를 순서대로 수행한 뒤
+            docs/ai-handoff/daily-2-publish.md 의 1~2단계(번역 보충 + sh src/build-site.sh)를 수행하세요.
+            커밋·푸시는 하지 말고 끝에 한국어 요약을 summary.md 로 저장하세요.
+      - name: Open PR
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name "digitamer96"
+          git config user.email "363517865+digitamer96@users.noreply.github.com"
+          B="daily/$(date -u +%Y%m%d)"
+          git checkout -b "$B"
+          git add -A ':!summary.md'
+          git diff --cached --quiet && exit 0
+          git commit -m "Daily update $(TZ=Asia/Seoul date +%F)"
+          git push origin "$B"
+          gh api repos/${{ github.repository }}/pulls -f title="Daily update $(TZ=Asia/Seoul date +%F)" -f head="$B" -f base=main -F body=@summary.md
