@@ -21,7 +21,9 @@ cp "$A/stats/gc-fetch.py" "$S/stats/"
 cp -r "$A/repo-tools/." "$S/"
 cp "$A/research-notes.md" "$A/publish.sh" "$A/export-src.sh" "$S/"
 # 다른 AI용 안내 파일(AGENTS.md 등)은 저장소 맨 위로
-cp -r "$A/handoff/." "$A/site/"
+# chatgpt/ 는 운영자 개인용(ChatGPT에 올릴 파일)이라 저장소에 넣지 않음
+(cd "$A/handoff" && find . -path ./chatgpt -prune -o -type f -print | while read -r f; do mkdir -p "$A/site/$(dirname "$f")"; cp "$f" "$A/site/$f"; done)
+rm -rf "$A/site/chatgpt"
 echo "export-src: $(find "$S" -type f | wc -l) files"
 # 내보낸 파일 목록·해시(다른 AI가 저장소에서 고친 파일을 import-from-repo.py 가 찾아내는 기준)
 cd "$S" && find . -type f ! -name '.export-manifest' | sort | xargs sha256sum > .export-manifest

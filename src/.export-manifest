@@ -17,7 +17,7 @@ dec1d6f97144e80edc754039c11d907ec7e45f16a865eaedae361e72bf9b06b4  ./board/sim.js
 c5acec2653469eb09c51ee774c594ec8891e062729897a16803d38f6bc8c8131  ./board/template.html
 9f9bc8b8f45131c2236bcf810aea03bd7b565bf663fe09dac211f3940524bbec  ./board/verify-decks.js
 2e2fb737fd57d276d416e5eb5ae79d48eb544bc5e5a33d0b6873ff32d04b71ce  ./build-site.sh
-1b0cdaa7ef52be6650ef3d582983e331a4e65d3e2fdf46164312391ad102155a  ./export-src.sh
+7f4280789a19d8841f62fe111ad61039556f5a6fd7ff456c16b4c6f884a3f7be  ./export-src.sh
 0fe1e10d80da4fe1fdbba4567d80ea3dd3c1b7ebaf954c9c6d572ef09c4bb8ee  ./public/i18n-remap.js
 c9e8477d09e04337ee2427e2a118f69c42dab114f184649db0755f53e5e44514  ./public/i18n/_base/decks.json
 6e79bcc96031e507805fc29dc48274ecf0ddd29e42b5e044ec5fb81249e2ea58  ./public/i18n/_base/meta.json
