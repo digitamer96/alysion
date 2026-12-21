@@ -1,6 +1,7 @@
 {
 "decks/6/name": ["Purple MetalGarurumon & Plutomon","紫メタルガルルモン＆プルートモン"],
 "decks/6/type": ["Control","コントロール"],
+"decks/6/trustNote": ["Single source: Game8. Of its 54 cards, counting the 4 DemiMeramon as Digi-Eggs gives exactly 50 main. On tiers, we followed the most recently updated sources, Game8 (12/02, Tier 3) and Gachago (12/01, B), and moved it from A to B in the 12/02 night recheck (MetaAlysion and note, both 11/28, have it at A). 12/21: In its 12/19 version, the Master tally (CardNexus) regrouped the purple decks, and the “Purple Plutomon” entry this deck belonged to (12 decks, #10) disappeared. Counting the closest entry, “Purple Control” (6 decks, tied #13), the 4-source average drops from 0.75 to 0.50, so under our rules it moved from B to C.","出典はGame8のみです。54枚のうちプチメラモン4枚をデジタマとすると、メインがちょうど50枚になります。ティアは、最も新しく更新されたGame8（12/02 Tier3）とGachago（12/01 B）に合わせ、12/02夜の再点検でAからBに下げました（MetaAlysion・noteの11/28版はA）。12/21：マスター集計（CardNexus）が12/19版で紫デッキの区分を分け直し、このデッキが入っていた「紫プルートモン」の項目（12件、10位）がなくなりました。最も近い「紫コントロール」の項目（6件、同率13位）で数えると4出典の平均が0.75→0.50になるため、ルールどおりBからCに下げました。"],
 "decks/6/summary": ["Uses the trash as a resource to cast expensive purple Options for free and bring Digimon back. It needs little CP, so it's good on a budget.","トラッシュを資源にして高コストの紫オプションを無料で使い、デジモンを復活させるデッキ。必要CPが低く、少ない予算で組みやすいです。"],
 "decks/6/src/0/0": ["Game8 deck recipe","Game8 デッキレシピ"],
 "decks/6/mulligan": ["<b>Must keep:</b> either Gabumon, Tapirmon. <b>Nice to have:</b> SkullMeramon, LadyDevimon. {{Mulligan}} if you have no Level 3 starter, or only Level 6 Digimon and expensive Options.","<b>必ずキープ：</b>ガブモン2種、バクモン。<b>あると良い：</b>デスメラモン、レディーデビモン。始動のLv3がないか、Lv6や高コストのオプションばかりなら{{マリガン}}。"],
@@ -27,6 +28,7 @@
 "decks/6/vs/2/0": ["When your opponent is slow early on","相手が序盤に遅いとき"],
 "decks/6/vs/2/1": ["Cut as much security as you can before they're set up. This deck gets stronger late.","準備が整う前にセキュリティをできるだけ削ります。このデッキは後半に強くなります。"],
 "decks/6/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/6/votes/1/2": ["6 of 332 Master-rank decks (tied #13). The 12/19 version regrouped decks and dropped the “Purple Plutomon” entry, so this counts the closest one, “Purple Control (Lilithmon/MetalGarurumon/Myotismon)”","マスター到達デッキ332件中6件（同率13位）。12/19版で区分が変わり「紫プルートモン」の項目がなくなったため、最も近い「紫コントロール（リリスモン／メタルガルルモン／ヴァンデモン）」の項目で集計"],
 "decks/6/votes/2/2": ["Not on the list","表に未掲載"],
 "decks/6/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/6/votes/3/2": ["Not on the list","表に未掲載"],
@@ -71,6 +73,7 @@
 "decks/7/variants/2/name": ["CardNexus Master-rank sample (12/08)","CardNexus マスター到達見本（12/08）"],
 "decks/7/variants/2/src/0": ["CardNexus Master-rank deck (DifferentFight)","CardNexus マスター到達デッキ（DifferentFight）"],
 "decks/7/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/7/votes/1/2": ["8 of 332 Master-rank decks (#12)","マスター到達デッキ332件中8件（12位）"],
 "decks/7/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/7/votes/7/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/7/votes/7/2": ["Reached Master","マスター到達"],
@@ -110,6 +113,7 @@
 "decks/8/variants/2/name": ["DCinside Master-rank sample","DCinside マスター到達見本"],
 "decks/8/variants/2/src/0": ["DCinside Digimon TCG gallery","DCinside デジモンTCGギャラリー"],
 "decks/8/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/8/votes/1/2": ["16 of 332 Master-rank decks (#8)","マスター到達デッキ332件中16件（8位）"],
 "decks/8/votes/2/2": ["Tier2 (Blue Imperialdramon DM)","Tier2（青インペリアルドラモンDM）"],
 "decks/8/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/8/votes/7/0": ["DCinside gallery","DCinside ギャラリー"],
@@ -117,9 +121,5 @@
 "decks/8/votes/8/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/8/votes/8/2": ["Reached Master (Imperialdramon). 525140: used only Imperialdramon from Platinum up, deck code 101091046. 525110: took two alt accounts to Master with Imperialdramon, saying it was harder because it isn't Tier 1","マスター到達（インペリアルドラモン）。525140：プラチナからインペリアルドラモンだけを使用、デッキコード101091046。525110：サブアカウント2つともインペリアルドラモンでマスター、Tier1ではないぶん大変だったという評価"],
 "decks/8/votes/9/0": ["Tamers Cup Round 1 (CardNexus)","テイマーズカップ第1ラウンド（CardNexus）"],
-"decks/8/votes/9/2": ["2 of 25 Group A decks. Tally of decks posted on X by players who reached Group A with 4+ wins; not used in the score","Aグループ25デッキ中2デッキ。4勝以上でAグループに進んだプレイヤーがXに投稿したデッキの集計で、点数には反映していません"],
-"decks/7/votes/1/2": ["8 of 332 Master-rank decks (#12)", "マスター到達デッキ332件中8件（12位）"],
-"decks/8/votes/1/2": ["16 of 332 Master-rank decks (#8)", "マスター到達デッキ332件中16件（8位）"],
-"decks/6/votes/1/2": ["6 of 332 Master-rank decks (tied #13). The 12/19 version regrouped decks and dropped the “Purple Plutomon” entry, so this counts the closest one, “Purple Control (Lilithmon/MetalGarurumon/Myotismon)”", "マスター到達デッキ332件中6件（同率13位）。12/19版で区分が変わり「紫プルートモン」の項目がなくなったため、最も近い「紫コントロール（リリスモン／メタルガルルモン／ヴァンデモン）」の項目で集計"],
-"decks/6/trustNote": ["Single source: Game8. Of its 54 cards, counting the 4 DemiMeramon as Digi-Eggs gives exactly 50 main. On tiers, we followed the most recently updated sources, Game8 (12/02, Tier 3) and Gachago (12/01, B), and moved it from A to B in the 12/02 night recheck (MetaAlysion and note, both 11/28, have it at A). 12/21: In its 12/19 version, the Master tally (CardNexus) regrouped the purple decks, and the “Purple Plutomon” entry this deck belonged to (12 decks, #10) disappeared. Counting the closest entry, “Purple Control” (6 decks, tied #13), the 4-source average drops from 0.75 to 0.50, so under our rules it moved from B to C.", "出典はGame8のみです。54枚のうちプチメラモン4枚をデジタマとすると、メインがちょうど50枚になります。ティアは、最も新しく更新されたGame8（12/02 Tier3）とGachago（12/01 B）に合わせ、12/02夜の再点検でAからBに下げました（MetaAlysion・noteの11/28版はA）。12/21：マスター集計（CardNexus）が12/19版で紫デッキの区分を分け直し、このデッキが入っていた「紫プルートモン」の項目（12件、10位）がなくなりました。最も近い「紫コントロール」の項目（6件、同率13位）で数えると4出典の平均が0.75→0.50になるため、ルールどおりBからCに下げました。"]
+"decks/8/votes/9/2": ["2 of 25 Group A decks. Tally of decks posted on X by players who reached Group A with 4+ wins; not used in the score","Aグループ25デッキ中2デッキ。4勝以上でAグループに進んだプレイヤーがXに投稿したデッキの集計で、点数には反映していません"]
 }
