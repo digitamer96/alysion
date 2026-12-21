@@ -39,6 +39,7 @@
 "decks/3/votes/9/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/3/votes/9/2": ["Reached Master with a Yukinamon deck (529264): a Gaogamon-line build with 2 Omnimon, 5 Valner Dragnogh and 4 Hammer Spark, said to be strong against Multicolor Mega Control. Reading on hold because the card numbers in the deck image are blurry","ユキナモンデッキでマスター到達（529264）。ガオガモン系・オメガモン2枚・ヴァルナー・ドラグノフ5枚・ハンマースパーク4枚の型で、多色究極体コントロールに強かったという評価。デッキ画像のカード番号がぼやけているため判読保留"],
 "decks/3/votes/10/0": ["DCinside gallery","DCinside ギャラリー"],
+"decks/3/votes/10/2": ["Reached Master with Blue Yukinamon (529462; used Blue-Green Aggro up to Silver). The deck screen shows all 50 main cards and 5 Digi-Eggs (41 Digimon, 5 Tamers, 4 Options, a build with 2 Omnimon), but reading is on hold because the card numbers are blurry","青ユキナモンでマスター到達（529462、シルバーまでは青緑アグロ）。デッキ画面でメイン50枚・デジタマ5枚をすべて公開（デジモン41・テイマー5・オプション4、オメガモン2枚入りの型）だが、カード番号がぼやけているため判読保留"],
 "decks/4/name": ["Blue-Green Aggro (Rookie Rush)","青緑アグロ（ルーキーラッシュ）"],
 "decks/4/type": ["Aggro","アグロ"],
 "decks/4/trustNote": ["Switched to Game8's recipe updated on 12/02 (50 main + 5 Digi-Eggs). From the previous version (3 Otamamon, 3 Falcomon, 2 Aqua Viper; same as Game8's free-to-play picks and elpisoul), those 8 cards were cut for 3 Strabimon, 4 Floramon and 1 more Gabumon, plus 1 DemiVeemon in the Digi-Eggs. The new build comes from Game8 alone so far, so reliability is medium. The previous version is kept as is in “Game8 free-to-play sample” below. Overseas AI simulations (digimoncard.io, OSLink) already ranked it No. 1, and Game8 also raised it to Tier 1 on 12/02.","Game8の12/02更新レシピ（メイン50＋デジタマ5）に変更しました。前の版（オタマモン3・ファルコモン3・アクア・バイパー2。Game8の無課金おすすめ・elpisoulと同じ）からこの8枚を抜き、ストラビモン3・フローラモン4・ガブモン1を追加、デジタマにチビモン1を入れています。新しい構成はまだGame8の1か所だけなので、信頼度は普通です。前の版は下の「Game8 無課金見本」にそのまま残しています。海外のAIシミュレーション（digimoncard.io、OSLink）はもともと1位とし、12/02にはGame8もTier1に上げました。"],
@@ -138,8 +139,7 @@
 "decks/5/votes/8/2": ["Reached Master (“Red Ali”, an anti-aggro build mixing in Lucemon and Magnadramon, post 523172)","マスター到達（「赤アリ」、ルーチェモン・ホーリードラモンを混ぜたアグロ対策型、投稿523172）"],
 "decks/5/votes/9/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/5/votes/9/2": ["Reached Master free-to-play with “Red Ali” (525072)","無課金の赤アリでマスター到達（525072）"],
-"decks/3/votes/1/2": ["25 of 331 Master-rank decks (#5)", "マスター到達デッキ331件中25件（5位）"],
-"decks/4/votes/1/2": ["26 of 331 Master-rank decks (#4)", "マスター到達デッキ331件中26件（4位）"],
-"decks/5/votes/1/2": ["11 of 331 Master-rank decks (tied #11)", "マスター到達デッキ331件中11件（同率11位）"],
-"decks/3/votes/10/2": ["Reached Master with Blue Yukinamon (529462; used Blue-Green Aggro up to Silver). The deck screen shows all 50 main cards and 5 Digi-Eggs (41 Digimon, 5 Tamers, 4 Options, a build with 2 Omnimon), but reading is on hold because the card numbers are blurry", "青ユキナモンでマスター到達（529462、シルバーまでは青緑アグロ）。デッキ画面でメイン50枚・デジタマ5枚をすべて公開（デジモン41・テイマー5・オプション4、オメガモン2枚入りの型）だが、カード番号がぼやけているため判読保留"]
+"decks/3/votes/1/2": ["25 of 332 Master-rank decks (#5)", "マスター到達デッキ332件中25件（5位）"],
+"decks/4/votes/1/2": ["26 of 332 Master-rank decks (#4)", "マスター到達デッキ332件中26件（4位）"],
+"decks/5/votes/1/2": ["11 of 332 Master-rank decks (#10)", "マスター到達デッキ332件中11件（10位）"]
 }

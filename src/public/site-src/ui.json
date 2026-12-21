@@ -14,6 +14,16 @@
   "en": "Digimon Alysion (DIGIMON ALYSION) tier list for the current ranked meta, with the best deck recipes, deck codes, how to play each deck and a matchup chart, updated every morning. Also card search and battle practice against an AI. An unofficial, non-commercial fan tool.",
   "ko": "디지몬 알리시온(DIGIMON ALYSION) 최신 랭크 환경 티어표와 덱 추천. 덱마다 레시피·덱 코드·운영법·상성표를 매일 아침 갱신합니다. 카드 검색과 AI 대전 연습도 할 수 있는 비공식·비상업 팬 도구입니다."
  },
+ "seo_title": {
+  "ja": "【{d}更新】デジモンアリシオン ティア表・最強デッキ｜Sティア{n}デッキ",
+  "en": "Digimon Alysion Tier List ({d}): {n} S-Tier Decks & Recipes",
+  "ko": "[{d} 갱신] 디지몬 알리시온 티어표·덱 추천 | S티어 {n}덱"
+ },
+ "seo_desc": {
+  "ja": "{d}更新。デジモンアリシオン（DIGIMON ALYSION）の最新環境ティア表と最強デッキ。Sティア{n}デッキを含む全{t}デッキのデッキレシピ・デッキコード・回し方・相性表を毎朝更新。カード検索やAI対戦練習もできる非公式・非商用のファンツールです。",
+  "en": "Updated {d}. Digimon Alysion (DIGIMON ALYSION) tier list for the current ranked meta: {n} S-tier decks out of {t}, each with deck recipe, deck code, how to play and matchups. Updated every morning. Also card search and AI battle practice. An unofficial, non-commercial fan tool.",
+  "ko": "{d} 갱신. 디지몬 알리시온(DIGIMON ALYSION) 최신 랭크 환경 티어표와 덱 추천. S티어 {n}덱을 포함한 {t}덱의 레시피·덱 코드·운영법·상성표를 매일 아침 갱신합니다. 카드 검색과 AI 대전 연습도 되는 비공식·비상업 팬 도구입니다."
+ },
  "brand": {
   "ja": "ALYSION GUIDE",
   "en": "ALYSION GUIDE",

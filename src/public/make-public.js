@@ -163,6 +163,16 @@ function xShare() {
   return 'https://x.com/intent/post?text=' + encodeURIComponent(text) + '&amp;url=' + encodeURIComponent(SITE_URL);
 }
 
+// 메인 3페이지 검색 제목·설명: 갱신 날짜와 S티어 덱 수를 빌드 때 계산(날짜를 못 읽으면 고정 문구)
+function seoText(lang, U) {
+  const m = /(\d{4})-(\d{2})-(\d{2})/.exec(META.updated || '');
+  if (!m || !U.seo_title || !U.seo_desc) return { title: U.page_title, desc: U.page_desc };
+  const d = lang === 'en' ? ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+m[2] - 1] + ' ' + (+m[3]) : `${+m[2]}/${+m[3]}`;
+  const v = { d, n: DECKS.filter(x => x.tier === 'S').length, t: DECKS.length };
+  const f = s => s.replace(/\{([dnt])\}/g, (_, k) => v[k]);
+  return { title: f(U.seo_title), desc: f(U.seo_desc) };
+}
+
 // 카드 이름: ja=일본어판, en=영어판(cardnames-en.json), ko=한국어판 공식명(없으면 시뮬 DB의 한글 이름)
 function nameOf(lang, no, jp) {
   if (lang === 'ja') { const n = jp || (DB[no] && DB[no].jp) || (CARD_IMG[no] && CARD_IMG[no].jp); if (!n) throw new Error('일본어 카드명 없음: ' + no); return n; }
@@ -374,8 +384,9 @@ for (const lang of LANGS) {
   const nav = LANGS.map(l => `<a href="${href(l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LABEL[l]}</a>`).join('');
   const alt = LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${SITE_URL}${PAGE[l] === 'index.html' ? '' : PAGE[l]}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${SITE_URL}">\n<link rel="canonical" href="${SITE_URL}${PAGE[lang] === 'index.html' ? '' : PAGE[lang]}">`;
   const fonts = `https://fonts.googleapis.com/css2?family=${FONTS[lang][0]}&family=Space+Grotesk:wght@500;700&display=swap`;
+  const SEO = seoText(lang, U);
   const rep = {
-    __LANG__: lang, __TITLE__: escH(U.page_title), __DESC__: escH(U.page_desc), __URL__: SITE_URL + (PAGE[lang] === 'index.html' ? '' : PAGE[lang]), __SITE__: SITE_URL,
+    __LANG__: lang, __TITLE__: escH(SEO.title), __DESC__: escH(SEO.desc), __URL__: SITE_URL + (PAGE[lang] === 'index.html' ? '' : PAGE[lang]), __SITE__: SITE_URL,
     __HREFLANG__: alt, __FONTS__: fonts.replace(/&/g, '&amp;'), __FBODY__: FONTS[lang][1], __LANGNAV__: nav, __XSHARE__: xShare(), __SIMF__: SIMF[lang],
     __HEADING__: escH(U.h1), __SITENAME__: escH(U.title), __SKIP__: escH(U.skip), __OGLOCALE__: OG_LOCALE[lang], __VERIFY__: VERIFY_META.map(m => m + '\n').join(''),
     __JSONLD__: jsonSafe({ '@context': 'https://schema.org', '@type': 'WebSite', name: U.page_title, alternateName: [U.title, 'DIGIMON ALYSION'], url: SITE_URL + (PAGE[lang] === 'index.html' ? '' : PAGE[lang]), inLanguage: lang, description: U.page_desc,
