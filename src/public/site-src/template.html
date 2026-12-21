@@ -172,6 +172,7 @@ section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:60px}
 .tl.S{background:var(--s-soft);color:var(--s)}.tl.A{background:var(--a-soft);color:var(--a)}.tl.B{background:var(--b-soft);color:var(--b)}.tl.C{background:var(--c-soft);color:var(--c)}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;min-width:0}
 .tile{position:relative;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:0;cursor:pointer;display:flex;flex-direction:column;overflow:hidden;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease;min-width:0;box-shadow:var(--shadow-s)}
+a.tile{color:inherit;text-decoration:none}
 .tile:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
 .tile .art{display:block;height:108px;background:var(--line);overflow:hidden;position:relative}
 .tile .art img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;display:block;transition:transform .3s ease}
@@ -906,7 +907,7 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
     <div class="sh"><h2 id="t-tier"></h2><small id="t-tier-upd"></small></div>
     <details class="fold mini"><summary><span id="t-basis"></span></summary><div class="fold-b"><p class="lede" id="t-tier-basis"></p></div></details>
     <div class="filters" role="group" id="filters"></div>
-    <div class="tiers" id="tiers"></div>
+    <div class="tiers" id="tiers">__TIERSTATIC__</div>
     <div class="tbot"><p class="hint" id="t-tier-hint"></p><a class="btn" id="xshare" href="__XSHARE__" target="_blank" rel="noopener"></a></div>
   </section>
 

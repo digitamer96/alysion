@@ -288,6 +288,14 @@ function deckLinks(lang, D, prefix, cur) {  // prefix: 메인 페이지 'deck/',
   return DECK_IDS.filter(id => id !== cur).map(id => { const d = D.decks.find(x => x.id === id);
     return `<li><a href="${prefix}${p.basename(deckFile(id, lang))}" style="--tc:var(--${d.tier.toLowerCase()})"><b>${d.tier}</b>${escH(d.name)}</a></li>`; }).join('');
 }
+// 메인 티어표 미리 그리기(2026-12-21 검색 유입): JS 가 그리기 전에도 덱 이름·요약·덱 페이지 링크가 HTML 에 있음. JS 의 renderTiers() 가 곧바로 덮어씀
+function tierStatic(lang, D) {
+  const IMGSET = new Set(IMGS);
+  return ['S', 'A', 'B', 'C'].map(t => { const ds = DECK_IDS.map(id => D.decks.find(x => x.id === id)).filter(d => d.tier === t); if (!ds.length) return '';
+    return `<div class="tier"><div class="tl ${t}">${t}</div><div class="tiles">` + ds.map(d => `<a class="tile" href="deck/${p.basename(deckFile(d.id, lang))}">` +
+      (IMGSET.has(d.key) ? `<span class="art"><img src="cards/${d.key}.webp" alt="" loading="lazy" decoding="async"></span>` : '') +
+      `<span class="bd"><span class="row"><span class="nm">${escH(d.name)}</span></span><span class="sum">${escH(textOnly(d.summary))}</span></span></a>`).join('') + `</div></div>`; }).join('');
+}
 function buildDeckPages(lang, D, SD) {
   const U = SD.ui, X = SD.extra, IMGSET = new Set(IMGS), out = [];
   const T = (k, v) => { const s = U[k]; if (s == null) throw new Error('ui.json 키 없음: ' + k); return v ? fillT(s, v) : s; };
@@ -325,6 +333,11 @@ function buildDeckPages(lang, D, SD) {
         return `<details><summary>${escH(v.name)} <small>(${escH(v.src[2])} · ${escH(T('me_short', { m, e }))})</small></summary>${cards(v.eggs, v.main)}<p class="hint">${escH(T('src_label'))} <a href="${escH(v.src[1])}" rel="noopener">${escH(v.src[0])}</a></p></details>`; }).join('') : '') +
       `</section>`;
     body += `<a class="open" href="../${homeOf(lang)}#${id}">${escH(T('dp_open'))}</a>`;
+    { const st = T('dp_share_text', { n: name, t: d.tier }) + '\n#デジモンアリシオン';
+      body += `<div class="share" role="group" aria-label="${escH(T('share_h'))}"><a class="sbtn x" href="https://x.com/intent/post?text=${encodeURIComponent(st)}&amp;url=${encodeURIComponent(url)}&amp;via=digitamer96" target="_blank" rel="noopener">${escH(T('share_x'))}</a>` +
+        (lang === 'ja' ? `<a class="sbtn line" href="https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(url)}" target="_blank" rel="noopener">${escH(T('share_line'))}</a>` : '') +
+        `<button type="button" class="sbtn" data-code="${escH(url)}" data-ok="${escH(T('share_copied'))}">${escH(T('share_copy'))}</button>` +
+        `<button type="button" class="sbtn more" data-share="${escH(url)}" data-title="${escH(title)}" hidden>${escH(T('share_more'))}</button></div>`; }
     body += `<section id="play"><h2>${escH(T('s_play'))}</h2>` + L('plain', d.plain ? `<p>${stripT(d.plain)}</p>` : '') +
       `<h3>${escH(T('steps'))}</h3><ol class="steps">${steps.map(([k, v]) => `<li><b class="k">${escH(T(k))}</b>${stripT(v)}</li>`).join('')}</ol>` +
       (d.keep ? `<div class="callout"><h3>${escH(T('keep'))}</h3><p>${stripT(d.keep)}</p></div>` : '') +
@@ -391,6 +404,7 @@ for (const lang of LANGS) {
     __HEADING__: escH(U.h1), __SITENAME__: escH(U.title), __SKIP__: escH(U.skip), __OGLOCALE__: OG_LOCALE[lang], __VERIFY__: VERIFY_META.map(m => m + '\n').join(''),
     __JSONLD__: jsonSafe({ '@context': 'https://schema.org', '@type': 'WebSite', name: U.page_title, alternateName: [U.title, 'DIGIMON ALYSION'], url: SITE_URL + (PAGE[lang] === 'index.html' ? '' : PAGE[lang]), inLanguage: lang, description: U.page_desc,
       dateModified: (/(\d{4}-\d{2}-\d{2})/.exec(META.updated || '') || [])[1], author: { '@type': 'Person', name: 'digitamer96', url: X_URL }, about: { '@type': 'VideoGame', name: 'DIGIMON ALYSION' } }),
+    __TIERSTATIC__: tierStatic(lang, D),
     __DECKLINKS__: `<details><summary><h2 id="dl-h">${escH(U.dp_index_h)}</h2></summary><ul class="dlist">${deckLinks(lang, D, 'deck/', null)}</ul></details>`,
     __META__: jsonSafe(D.meta), __DECKS__: jsonSafe(D.decks), __GLOSS__: jsonSafe(D.gloss), __IMGS__: JSON.stringify(IMGS), __SITEDATA__: jsonSafe(SD),
   };
