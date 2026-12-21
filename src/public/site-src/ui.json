@@ -1758,5 +1758,40 @@
   "ja": "{d}からずっと{t}",
   "en": "{t} since {d}",
   "ko": "{d}부터 계속 {t}"
+ },
+ "share_h": {
+  "ja": "このページを共有",
+  "en": "Share this page",
+  "ko": "이 페이지 공유"
+ },
+ "share_x": {
+  "ja": "Xでポスト",
+  "en": "Post on X",
+  "ko": "X에 공유"
+ },
+ "share_line": {
+  "ja": "LINEで送る",
+  "en": "Send on LINE",
+  "ko": "LINE으로 보내기"
+ },
+ "share_copy": {
+  "ja": "リンクをコピー",
+  "en": "Copy link",
+  "ko": "링크 복사"
+ },
+ "share_copied": {
+  "ja": "リンクをコピーしました",
+  "en": "Link copied",
+  "ko": "링크를 복사했습니다"
+ },
+ "share_more": {
+  "ja": "その他のアプリ",
+  "en": "More apps",
+  "ko": "다른 앱으로"
+ },
+ "dp_share_text": {
+  "ja": "【デジモンアリシオン】{n}（{t}ティア）のデッキレシピ・デッキコード・回し方",
+  "en": "Digimon Alysion: {n} ({t} tier) deck recipe, deck code & how to play",
+  "ko": "디지몬 알리시온 {n} ({t}티어) 덱 레시피·덱 코드·운영법"
  }
 }
