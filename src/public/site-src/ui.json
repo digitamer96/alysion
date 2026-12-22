@@ -1605,9 +1605,9 @@
   "ko": "오늘 종료"
  },
  "rank_over": {
-  "ja": "シーズン1は終了しました。シーズン2の情報は発表され次第反映します。",
-  "en": "Season 1 has ended. Season 2 details will be added once announced.",
-  "ko": "시즌 1이 끝났습니다. 시즌 2 정보는 발표되는 대로 반영합니다."
+  "ja": "シーズン1は終了しました。シーズン2の詳しい情報は、確認でき次第反映します。",
+  "en": "Season 1 has ended. We'll add Season 2 details as soon as we confirm them.",
+  "ko": "시즌 1이 끝났습니다. 시즌 2의 자세한 정보는 확인되는 대로 반영합니다."
  },
  "rank_tz": {
   "ja": "時刻は日本・韓国時間（UTC+9）",
@@ -1665,9 +1665,9 @@
   "ko": "공식 발표가 아니라 비공식 사이트 dtcg.app(12/02)의 정보입니다. 게임 화면과 다를 수 있습니다."
  },
  "rank_next": {
-  "ja": "シーズン2の開始日と、どのランクから始まるかはまだ発表されていません。",
-  "en": "The Season 2 start date and starting rank have not been announced yet.",
-  "ko": "시즌 2 시작일과 어느 랭크에서 다시 시작하는지는 아직 발표되지 않았습니다."
+  "ja": "シーズン2は12/23に始まります。どのランクから始まるかは、まだ確認できていません。",
+  "en": "Season 2 starts on 12/23. We haven't confirmed which rank you start from yet.",
+  "ko": "시즌 2는 12/23에 시작합니다. 어느 랭크에서 다시 시작하는지는 아직 확인하지 못했습니다."
  },
  "rank_tip": {
   "ja": "最高ランクで報酬が決まるので、上がったあとに負けが続いても報酬は下がりません。目標ランクに届いたら、無理に続けなくても大丈夫です。",

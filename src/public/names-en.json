@@ -25,7 +25,7 @@
  },
  "BD1-006": {
   "jp": "ルビウスドラモン",
-  "kr": "루비우스드라몬",
+  "kr": "루베우스드라몬",
   "en": "Rubeusdramon",
   "en_src": "game8.co"
  },
@@ -49,19 +49,19 @@
  },
  "BD2-003": {
   "jp": "テンコモン",
-  "kr": "텐코몬",
+  "kr": "천호몬",
   "en": "Tenkomon",
   "en_src": "game8.co"
  },
  "BD2-004": {
   "jp": "セッカモン",
-  "kr": "셋카몬",
+  "kr": "눈꽃몬",
   "en": "Sekkamon",
   "en_src": "game8.co"
  },
  "BD2-005": {
   "jp": "ユキナモン",
-  "kr": "유키나몬",
+  "kr": "설녀몬",
   "en": "Yukinamon",
   "en_src": "game8.co"
  },
@@ -73,7 +73,7 @@
  },
  "BD2-008": {
   "jp": "ヴァルナー・ドラグノフ",
-  "kr": "발너 드라그노프",
+  "kr": "발너 드라구노프",
   "en": "Valner Dragnogh",
   "en_src": "game8.co"
  },
@@ -121,7 +121,7 @@
  },
  "BD3-008": {
   "jp": "風真照人（黒）",
-  "kr": "카자마 쇼토(검정)",
+  "kr": "카자마 쇼토(블랙)",
   "en": "Shoto Kazama (Black)",
   "en_src": "game8.co"
  },
@@ -1033,13 +1033,13 @@
  },
  "SD1-05": {
   "jp": "ルビウスドラモン",
-  "kr": "루비우스드라몬",
+  "kr": "루베우스드라몬",
   "en": "Rubeusdramon",
   "en_src": "game8.co"
  },
  "SD1-06": {
   "jp": "本堂カナタ",
-  "kr": "혼도 카나타",
+  "kr": "혼도우 카나타",
   "en": "Kanata Hondo",
   "en_src": "game8.co"
  },
@@ -1057,25 +1057,25 @@
  },
  "SD2-03": {
   "jp": "テンコモン",
-  "kr": "텐코몬",
+  "kr": "천호몬",
   "en": "Tenkomon",
   "en_src": "game8.co"
  },
  "SD2-04": {
   "jp": "セッカモン",
-  "kr": "셋카몬",
+  "kr": "눈꽃몬",
   "en": "Sekkamon",
   "en_src": "game8.co"
  },
  "SD2-05": {
   "jp": "ユキナモン",
-  "kr": "유키나몬",
+  "kr": "설녀몬",
   "en": "Yukinamon",
   "en_src": "game8.co"
  },
  "SD2-06": {
   "jp": "ヴァルナー・ドラグノフ",
-  "kr": "발너 드라그노프",
+  "kr": "발너 드라구노프",
   "en": "Valner Dragnogh",
   "en_src": "game8.co"
  },
