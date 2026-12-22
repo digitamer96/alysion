@@ -31,7 +31,7 @@
   "yukinamon": {
    "ja": "ユキナ",
    "en": "Yukina",
-   "ko": "유키나"
+   "ko": "설녀"
   },
   "aggro": {
    "ja": "青緑アグロ",
@@ -41,7 +41,7 @@
   "rubius": {
    "ja": "ルビウス",
    "en": "Rubeus",
-   "ko": "루비우스"
+   "ko": "루베우스"
   },
   "imperialdramon": {
    "ja": "インペリ",
@@ -85,7 +85,7 @@
    "ev": "C",
    "ja": "ウォーグレイモンのDPマイナスでセッカモン（DP6000）は処理しやすい一方、ユキナモンは進化元の枚数でバトルに勝つため、DP勝負が通りにくく五分です。",
    "en": "WarGreymon's DP reduction handles Sekkamon (DP 6000) well, but Yukinamon wins battles by digivolution-card count, so DP alone won't settle it. Even.",
-   "ko": "워그레이몬의 DP 감소로 셋카몬(DP 6000)은 잘 잡지만, 유키나몬은 진화원 수로 배틀을 이겨 DP 싸움이 잘 통하지 않습니다. 반반입니다."
+   "ko": "워그레이몬의 DP 감소로 눈꽃몬(DP 6000)은 잘 잡지만, 설녀몬은 진화원 수로 배틀을 이겨 DP 싸움이 잘 통하지 않습니다. 반반입니다."
   },
   "wargreymon|aggro": {
    "r": 1,
@@ -99,7 +99,7 @@
    "ev": "S",
    "ja": "ルビウスドラモン側はブロッカーを除去しつつ、複数枚チェックで先にセキュリティを削ってきます。攻略サイトでもウォーグレイモンに強い相手とされています。",
    "en": "Rubeusdramon removes Blockers and checks several security cards per attack, racing WarGreymon down first. Guide sites also name it as a good answer to WarGreymon.",
-   "ko": "루비우스드라몬 쪽은 블로커를 지우면서 여러 장 체크로 먼저 시큐리티를 깎습니다. 공략 사이트들도 워그레이몬에 강한 상대로 꼽습니다."
+   "ko": "루베우스드라몬 쪽은 블로커를 지우면서 여러 장 체크로 먼저 시큐리티를 깎습니다. 공략 사이트들도 워그레이몬에 강한 상대로 꼽습니다."
   },
   "wargreymon|imperialdramon": {
    "r": -1,
@@ -141,7 +141,7 @@
    "ev": "C",
    "ja": "ユキナモンは進化元の枚数でバトルに勝つため、ブロックしてもブロッカーを失います。一方でゼファーガモンのブロッカーの物量は、ユキナモン1体では捌き切れません。五分です。",
    "en": "Yukinamon wins battles by digivolution-card count, so blocking it costs you the Blocker. On the other hand, a single Yukinamon can't clear Zephagamon's whole wall. Even.",
-   "ko": "유키나몬은 진화원 수로 배틀을 이겨 블로커로 막아도 블로커만 잃습니다. 반대로 제퍼가몬의 블로커 물량은 유키나몬 한 마리로 다 치우기 어렵습니다. 반반입니다."
+   "ko": "설녀몬은 진화원 수로 배틀을 이겨 블로커로 막아도 블로커만 잃습니다. 반대로 제퍼가몬의 블로커 물량은 설녀몬 한 마리로 다 치우기 어렵습니다. 반반입니다."
   },
   "zephagamon|aggro": {
    "r": 2,
@@ -155,7 +155,7 @@
    "ev": "C",
    "ja": "ルビウスドラモンのラインはアタック時・進化時にDP4000～6000以下（本堂カナタや進化元でさらに上がる）を消滅させ、ゼファーガモンデッキのブロッカー（ほとんどがDP5000～7000）を1体ずつはがします。やや不利です。",
    "en": "The Rubeusdramon line deletes DP 4000–6000 or less when attacking or digivolving (Kanata Hondo and digivolution cards raise that cap), peeling off Zephagamon's Blockers (mostly DP 5000–7000) one by one. Slightly unfavored.",
-   "ko": "루비우스드라몬 라인은 공격·진화 때 DP 4000~6000 이하(혼도 카나타·진화원으로 더 늘어남)를 지워, 제퍼가몬 덱의 블로커(대부분 DP 5000~7000)를 하나씩 벗겨냅니다. 약간 불리합니다."
+   "ko": "루베우스드라몬 라인은 공격·진화 때 DP 4000~6000 이하(혼도우 카나타·진화원으로 더 늘어남)를 지워, 제퍼가몬 덱의 블로커(대부분 DP 5000~7000)를 하나씩 벗겨냅니다. 약간 불리합니다."
   },
   "zephagamon|imperialdramon": {
    "r": 1,
@@ -190,7 +190,7 @@
    "ev": "C",
    "ja": "ユキナモンはDP10000以上でニーズヘッグモンの範囲（DP5000以下）の外にいるうえ、進化元破棄で緑の進化の流れも崩してきます。やや不利です。",
    "en": "Yukinamon sits at DP 10000 or more, outside Nidhoggmon's DP 5000 range, and its digivolution-card trashing disrupts Green's evolution chains. Slightly unfavored.",
-   "ko": "유키나몬은 DP 10000 이상이라 니즈헤그몬의 범위(DP 5000 이하) 밖이고, 진화원 폐기로 초록의 진화 흐름도 끊습니다. 약간 불리합니다."
+   "ko": "설녀몬은 DP 10000 이상이라 니즈헤그몬의 범위(DP 5000 이하) 밖이고, 진화원 폐기로 초록의 진화 흐름도 끊습니다. 약간 불리합니다."
   },
   "nidhogg|aggro": {
    "r": 2,
@@ -204,7 +204,7 @@
    "ev": "C",
    "ja": "ルビウスドラモン本体（DP11000〜12000）には触れませんが、そこへ至るLv3〜4のラインはニーズヘッグモンで流せます。進化が先か一掃が先かの勝負で、五分です。",
    "en": "Nidhoggmon can't touch Rubeusdramon itself (DP 11000–12000), but it can sweep the Level 3–4 line leading up to it. A race between evolution and the sweep. Even.",
-   "ko": "루비우스드라몬 본체(DP 11000~12000)는 못 건드리지만, 거기까지 가는 Lv3~4 라인은 니즈헤그몬으로 쓸 수 있습니다. 진화가 먼저냐 정리가 먼저냐의 싸움이라 반반입니다."
+   "ko": "루베우스드라몬 본체(DP 11000~12000)는 못 건드리지만, 거기까지 가는 Lv3~4 라인은 니즈헤그몬으로 쓸 수 있습니다. 진화가 먼저냐 정리가 먼저냐의 싸움이라 반반입니다."
   },
   "nidhogg|imperialdramon": {
    "r": 1,
@@ -239,14 +239,14 @@
    "ev": "S",
    "ja": "アグロは進化元の少ないLv3を直接並べるため、ユキナモンの進化元破棄が刺さりにくい相手です。攻略サイトでも、ユキナモンが出る前に速く攻めるのが対策とされています。",
    "en": "Aggro plays Level 3s straight onto the field with few digivolution cards, so Yukinamon's trashing has little to hit. Guide sites list fast pressure before Yukinamon lands as the way to beat it.",
-   "ko": "어그로는 진화원이 적은 Lv3를 바로 까는 덱이라 유키나몬의 진화원 폐기가 잘 안 통합니다. 공략 사이트들도 유키나몬이 나오기 전 빠른 압박을 대처법으로 꼽습니다."
+   "ko": "어그로는 진화원이 적은 Lv3를 바로 까는 덱이라 설녀몬의 진화원 폐기가 잘 안 통합니다. 공략 사이트들도 설녀몬이 나오기 전 빠른 압박을 대처법으로 꼽습니다."
   },
   "yukinamon|rubius": {
    "r": 1,
    "ev": "S",
    "ja": "ルビウスドラモンは進化元を失うと、DPもチェック枚数も下がります。攻略サイトでも、青の進化元破棄がよく刺さる相手とされています。",
    "en": "Rubeusdramon loses DP and extra checks along with its digivolution cards, and guide sites note that Blue's source removal is very effective against it.",
-   "ko": "루비우스드라몬은 진화원을 잃으면 DP와 체크 수가 같이 떨어집니다. 공략 사이트들도 파랑의 진화원 제거가 아주 잘 듣는 상대로 봅니다."
+   "ko": "루베우스드라몬은 진화원을 잃으면 DP와 체크 수가 같이 떨어집니다. 공략 사이트들도 파랑의 진화원 제거가 아주 잘 듣는 상대로 봅니다."
   },
   "yukinamon|imperialdramon": {
    "r": 0,
@@ -260,28 +260,28 @@
    "ev": "C",
    "ja": "メタルガルルモンは進化元を2枚破棄して（デジバースト2）初めてオプションを無料で使えます。ユキナモン側の進化元破棄がその条件をすぐに崩すので、やや有利です。",
    "en": "MetalGarurumon has to trash 2 digivolution cards (Digi-Burst 2) to cast an Option for free. Yukinamon's digivolution-card trashing breaks that condition right away, so you're slightly favored.",
-   "ko": "메탈가루몬은 진화원 2장을 버려야(디지버스트 2) 옵션을 공짜로 씁니다. 유키나몬 쪽 진화원 폐기가 그 조건을 바로 무너뜨려 약간 유리합니다."
+   "ko": "메탈가루몬은 진화원 2장을 버려야(디지버스트 2) 옵션을 공짜로 씁니다. 설녀몬 쪽 진화원 폐기가 그 조건을 바로 무너뜨려 약간 유리합니다."
   },
   "yukinamon|metalgaruru": {
    "r": 1,
    "ev": "C",
    "ja": "メタルガルルモンの効果（デジバースト2）に必要な進化元を、ユキナモンやレナモンで剥がせるので、やや有利です。",
    "en": "Yukinamon and Renamon can strip the digivolution cards MetalGarurumon needs for its Digi-Burst 2, so you're slightly favored.",
-   "ko": "메탈가루몬 효과(디지버스트 2)에 필요한 진화원을 유키나몬·레나몬으로 벗겨낼 수 있어 약간 유리합니다."
+   "ko": "메탈가루몬 효과(디지버스트 2)에 필요한 진화원을 설녀몬·레나몬으로 벗겨낼 수 있어 약간 유리합니다."
   },
   "yukinamon|ultimate": {
    "r": 1,
    "ev": "C",
    "ja": "究極体コントロールはLv6を手札から直接出すため、進化元がほとんどありません。進化元の枚数でバトルに勝つユキナモンには戦いやすい相手です。ただしヴォルケニックドラモンなど、バトル外の除去には注意しましょう。",
    "en": "Ultimate Control plays Level 6s straight from hand, so they carry almost no digivolution cards, which is exactly what Yukinamon, which wins battles by source count, wants. Watch out for removal outside battle, such as Volcanicdramon.",
-   "ko": "궁극체 컨트롤은 Lv6를 패에서 바로 내 진화원이 거의 없습니다. 진화원 수로 배틀을 이기는 유키나몬에게는 상대하기 쉬운 덱입니다. 다만 볼케닉드라몬 같은 배틀 밖 제거는 조심하세요."
+   "ko": "궁극체 컨트롤은 Lv6를 패에서 바로 내 진화원이 거의 없습니다. 진화원 수로 배틀을 이기는 설녀몬에게는 상대하기 쉬운 덱입니다. 다만 볼케닉드라몬 같은 배틀 밖 제거는 조심하세요."
   },
   "aggro|rubius": {
    "r": 1,
    "ev": "C",
    "ja": "ルビウスドラモンは進化ラインが長く、毎ターン複数並ぶアグロを1体ずつ消していても追いつきません。やや有利です。",
    "en": "Rubeusdramon's evolution line is long, and deleting one Digimon at a time can't keep up with Aggro flooding several each turn. Slightly favored.",
-   "ko": "루비우스드라몬은 진화 라인이 길어, 매 턴 여러 마리를 까는 어그로를 한 마리씩 지워서는 따라잡지 못합니다. 약간 유리합니다."
+   "ko": "루베우스드라몬은 진화 라인이 길어, 매 턴 여러 마리를 까는 어그로를 한 마리씩 지워서는 따라잡지 못합니다. 약간 유리합니다."
   },
   "aggro|imperialdramon": {
    "r": 0,
@@ -316,14 +316,14 @@
    "ev": "C",
    "ja": "インペリアルドラモンのジャミング持ちは多くがDP4000以下で、ルビウスドラモンのラインの消滅効果にそのまま引っかかります。やや有利です。",
    "en": "Most of Imperialdramon's Jamming Digimon are DP 4000 or less, right in range of the Rubeusdramon line's deletion effects. Slightly favored.",
-   "ko": "황제드라몬 덱의 재밍 디지몬은 대부분 DP 4000 이하라 루비우스드라몬 라인의 소멸 효과에 그대로 걸립니다. 약간 유리합니다."
+   "ko": "황제드라몬 덱의 재밍 디지몬은 대부분 DP 4000 이하라 루베우스드라몬 라인의 소멸 효과에 그대로 걸립니다. 약간 유리합니다."
   },
   "rubius|metalgaruru-pluto": {
    "r": -1,
    "ev": "C",
    "ja": "ルビウスドラモンの除去はすべて「消滅」なので、紫の消滅時効果やトラッシュからの復活をむしろ後押ししてしまいます。やや不利です。",
    "en": "All of Rubeusdramon's removal is deletion, which actually feeds Purple's on-deletion effects and revival from the trash. Slightly unfavored.",
-   "ko": "루비우스드라몬의 제거는 전부 '소멸'이라 보라 덱의 소멸 시 효과와 트래시 부활을 오히려 돕습니다. 약간 불리합니다."
+   "ko": "루베우스드라몬의 제거는 전부 '소멸'이라 보라 덱의 소멸 시 효과와 트래시 부활을 오히려 돕습니다. 약간 불리합니다."
   },
   "rubius|metalgaruru": {
    "r": -1,
@@ -337,7 +337,7 @@
    "ev": "C",
    "ja": "ルビウスドラモンの消滅効果は基本DP4000～6000以下なので（本堂カナタや進化元で上げても）、究極体コントロールのLv6・7にはなかなか届きません。そのかわり相手が遅い間に複数枚チェックで先に削れるので、五分です。",
    "en": "Rubeusdramon's delete effects start at DP 4000–6000 or less, so even with Kanata Hondo and digivolution cards raising the cap they rarely reach Ultimate Control's Level 6s and 7s. On the other hand, multi-card checks can chip security while that deck is slow, so it's even.",
-   "ko": "루비우스드라몬의 소멸 효과는 기본 DP 4000~6000 이하라(혼도 카나타·진화원으로 늘려도) 궁극체 컨트롤의 Lv6·7에는 잘 닿지 않습니다. 대신 상대가 느린 사이 여러 장 체크로 먼저 깎을 수 있어 반반입니다."
+   "ko": "루베우스드라몬의 소멸 효과는 기본 DP 4000~6000 이하라(혼도우 카나타·진화원으로 늘려도) 궁극체 컨트롤의 Lv6·7에는 잘 닿지 않습니다. 대신 상대가 느린 사이 여러 장 체크로 먼저 깎을 수 있어 반반입니다."
   },
   "imperialdramon|metalgaruru-pluto": {
    "r": 1,

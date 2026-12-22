@@ -534,7 +534,7 @@ async function chooseBlock(G, o, atk, target, blockers) {
   return null;
 }
 function battleCompare(G, a, b) {
-  // 유키나몬: DP 대신 진화원 장수 비교
+  // 설녀몬: DP 대신 진화원 장수 비교
   const useSrc = st => { const t = top(st); return (t.no === "BD2-005") || (t.no === "SD2-05" && myTurn(G, st.owner)); };
   if (useSrc(a) || useSrc(b)) return { a: srcs(a).length, b: srcs(b).length, mode: "진화원 장수" };
   return { a: dpOf(G, a), b: dpOf(G, b), mode: "DP" };

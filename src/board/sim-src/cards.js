@@ -68,7 +68,7 @@ function makeDefs(X) {
   D["BD2-001"] = { ki: "[서로의 턴][턴 1회] 상대 디지몬의 진화원이 효과로 폐기되었을 때, 이 디지몬이 특징 「알리시온」을 가지면 1드로우.", ion: { srcTrashed: async (ctx, ev) => { if (ev.st.owner === ctx.o && alysSt(ctx.self) && once(ctx, "poko")) draw(ctx.G, ctx.p, 1, "포코몬"); } } };
   D["BD2-002"] = { k: "[등장시] 덱 위 5장 공개 → 특징 「알리시온」 파랑 카드 1장을 패에. 나머지는 덱 아래.", onPlay: async ctx => { await revealPick(ctx, 5, [{ test: c => alys(c) && C(c).colors.includes("blue"), title: "알리시온 파랑 카드" }]); } };
   D["BD2-003"] = { ki: "[공격시][턴 1회] 상대 디지몬 1체의 진화원을 아래에서 1장 폐기.", iOnAttack: async ctx => { if (once(ctx, "tenko")) await trashSrc1(ctx, 1); } };
-  D["BD2-004"] = { ki: "[공격시][턴 1회] 진화원을 가진 상대 디지몬이 없으면 이 디지몬을 액티브로.", iOnAttack: async ctx => { if (!oppField(ctx).some(s => srcs(s).length) && once(ctx, "sekka")) await activate(ctx.G, ctx.self, "셋카몬"); } };
+  D["BD2-004"] = { ki: "[공격시][턴 1회] 진화원을 가진 상대 디지몬이 없으면 이 디지몬을 액티브로.", iOnAttack: async ctx => { if (!oppField(ctx).some(s => srcs(s).length) && once(ctx, "sekka")) await activate(ctx.G, ctx.self, "눈꽃몬"); } };
   D["BD2-005"] = { k: "[진화시] 상대 디지몬 1체의 진화원을 아래에서 3장 폐기. 그 후 상대 턴 종료까지 이 디지몬은 ≪블로커≫. [서로의 턴] 시큐리티 디지몬 이외와의 배틀에서는 DP 대신 진화원 장수를 비교.",
     onEvo: async ctx => { await trashSrc1(ctx, 3); addBuff(ctx.G, ctx.self, { kw: { blocker: true } }, "opp"); } };
   D["BD2-008"] = { k: "[내 메인 페이즈 시작시] 특징 「알리시온」 내 디지몬이 있으면 메모리 +1. [메인] 이 테이머를 레스트 → 턴 종료까지 「알리시온」 파랑 내 디지몬 1체에 ≪관통≫. [시큐리티] 코스트 없이 등장.", ...secPlay,

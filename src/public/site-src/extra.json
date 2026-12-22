@@ -32,7 +32,7 @@
    {
     "ja": "青アリシオン",
     "en": "Yukinamon Ice-Snow Control",
-    "ko": "청 유키나"
+    "ko": "청 설녀(예전 표기 유키나몬)"
    }
   ],
   "aggro": [
@@ -46,7 +46,7 @@
    {
     "ja": "赤アリシオン",
     "en": "Rubeusdramon & Gemmon Blitz",
-    "ko": "적 루비우스"
+    "ko": "적 루베우스(예전 표기 루비우스드라몬)"
    }
   ],
   "imperialdramon": [
@@ -126,7 +126,7 @@
     "label": {
      "ja": "公式おすすめデッキ①「赤ルビウスドラモンデッキ」",
      "en": "Official recommended deck #1: Red Rubeusdramon",
-     "ko": "공식 추천 덱 ① 빨강 루비우스드라몬"
+     "ko": "공식 추천 덱 ① 빨강 루베우스드라몬"
     }
    }
   ],
@@ -137,7 +137,7 @@
     "label": {
      "ja": "公式おすすめデッキ②「青ユキナモンデッキ」",
      "en": "Official recommended deck #2: Blue Yukinamon",
-     "ko": "공식 추천 덱 ② 파랑 유키나몬"
+     "ko": "공식 추천 덱 ② 파랑 설녀몬"
     }
    }
   ],
@@ -776,7 +776,7 @@
         "why": {
          "ja": "進化元破棄とワンショットの青。今のユキナモン・インペリアルドラモンの延長線です。",
          "en": "Blue digivolution-card trashing plus one-turn kills. It's the next step for today's Yukinamon and Imperialdramon.",
-         "ko": "진화원 폐기와 한 방 마무리의 파랑입니다. 지금의 유키나몬·황제드라몬의 연장선입니다."
+         "ko": "진화원 폐기와 한 방 마무리의 파랑입니다. 지금의 설녀몬·황제드라몬의 연장선입니다."
         }
        },
        {
@@ -1073,9 +1073,9 @@
    },
    "items": [
     {
-     "ja": "実装日は12/23（水）。アップデートの時刻はまだ発表されていません（Game8）。",
-     "en": "Release date: 12/23 (Wed). The update time hasn't been announced yet (Game8).",
-     "ko": "출시일은 12/23(수)입니다. 업데이트 시각은 아직 발표되지 않았습니다(Game8)."
+     "ja": "実装日は12/23（水）。アップデートの時刻は12/22時点で確認できていません。",
+     "en": "Release date: 12/23 (Wed). As of 12/22, we haven't been able to confirm the update time.",
+     "ko": "출시일은 12/23(수)입니다. 업데이트 시각은 12/22 기준으로 아직 확인하지 못했습니다."
     },
     {
      "ja": "アリシオンオリジナルカード：タクティモン（BD5-008）、紫のテイマー春日部ムクロ（BD5-009）。効果は実装後に確認して載せます。",
@@ -1088,9 +1088,9 @@
      "ko": "프리미엄 패럴렐 카드: 코테몬·택티몬·오메가몬 X항체 3종."
     },
     {
-     "ja": "紙のBT5「バトル・オブ・オメガ」のカードが入ります（例：オメガモン、Game8英語版）。BD-01〜04はそれぞれ紙のBT1〜4の全カード（112〜115枚）＋オリジナル10枚だったので、BD-05も紙BT5の112枚＋オリジナル10枚になる可能性が高いです（予想）。",
-     "en": "It includes cards from paper BT5 \"Battle of Omni\" (e.g. Omnimon, per Game8 English). BD-01 to BD-04 each held every card of paper BT1–4 (112–115 cards) plus 10 originals, so BD-05 will likely be paper BT5's 112 cards plus 10 originals (our estimate).",
-     "ko": "종이판 BT5 「배틀 오브 오메가」 카드가 들어갑니다(예: 오메가몬, Game8 영문). BD-01~04는 각각 종이판 BT1~4의 모든 카드(112~115장)에 오리지널 10장을 더한 구성이었습니다. 그래서 BD-05도 종이판 BT5 112장+오리지널 10장일 가능성이 높습니다(예상)."
+     "ja": "収録カードは全122種。アリシオン番号のカード10枚（BD5-001～010）と、紙のBT5「バトル・オブ・オメガ」のカード112枚（BT5-001～112）です（Game8のカードリスト、12/18）。",
+     "en": "122 cards in all: 10 with Alysion numbers (BD5-001 to 010) and 112 from paper BT5 \"Battle of Omni\" (BT5-001 to 112), per Game8's card list (12/18).",
+     "ko": "수록 카드는 모두 122종입니다. 알리시온 번호 카드 10장(BD5-001~010)과 종이판 BT5 「배틀 오브 오메가」 카드 112장(BT5-001~112)입니다(Game8 카드 목록, 12/18)."
     },
     {
      "ja": "同じ日にランクシーズン1（13:59まで）とテイマーズカップが終わります。チケット・ジェムはカードリストを見てから使うのが安全です。",
@@ -1158,9 +1158,9 @@
       "BT5-112"
      ],
      "tag": {
-      "ja": "予想",
-      "en": "Estimate",
-      "ko": "예상"
+      "ja": "収録確定",
+      "en": "Confirmed",
+      "ko": "수록 확정"
      },
      "name": {
       "ja": "オメガモンズワルトD（SEC）",
@@ -1181,9 +1181,9 @@
       "BT5-045"
      ],
      "tag": {
-      "ja": "予想",
-      "en": "Estimate",
-      "ko": "예상"
+      "ja": "収録確定",
+      "en": "Confirmed",
+      "ko": "수록 확정"
      },
      "name": {
       "ja": "ロードナイトモン（Lv6）",
@@ -1204,9 +1204,9 @@
       "BT5-032"
      ],
      "tag": {
-      "ja": "予想",
-      "en": "Estimate",
-      "ko": "예상"
+      "ja": "収録確定",
+      "en": "Confirmed",
+      "ko": "수록 확정"
      },
      "name": {
       "ja": "ヘクセブラウモン（Lv6）",
@@ -1216,7 +1216,7 @@
      "why": {
       "ja": "アタック時、相手デジモン1体の進化元を下から2枚まで破棄。進化元のない相手デジモンがいればそのターン《ジャミング》。さらに進化元のない相手デジモンはアタックもブロックもできません。今の青ユキナモン・インペリアルドラモンの進化元破棄と相性が良いです。",
       "en": "When attacking, it trashes up to 2 digivolution cards from the bottom of 1 opponent's Digimon, and gains <Jamming> for the turn if your opponent has a Digimon with no digivolution cards. Opponent's Digimon with no digivolution cards can't attack or block. It fits the digivolution-card trashing of today's Blue Yukinamon and Imperialdramon.",
-      "ko": "어택할 때 상대 디지몬 1마리의 진화원을 아래에서 최대 2장 버립니다. 진화원이 없는 상대 디지몬이 있으면 그 턴 동안 <재밍>을 얻습니다. 또 진화원이 없는 상대 디지몬은 어택도 블록도 못 합니다. 지금의 파랑 유키나몬·황제드라몬의 진화원 폐기와 잘 맞습니다."
+      "ko": "어택할 때 상대 디지몬 1마리의 진화원을 아래에서 최대 2장 버립니다. 진화원이 없는 상대 디지몬이 있으면 그 턴 동안 <재밍>을 얻습니다. 또 진화원이 없는 상대 디지몬은 어택도 블록도 못 합니다. 지금의 파랑 설녀몬·황제드라몬의 진화원 폐기와 잘 맞습니다."
      }
     },
     {
@@ -1227,9 +1227,9 @@
       "BT5-105"
      ],
      "tag": {
-      "ja": "予想",
-      "en": "Estimate",
-      "ko": "예상"
+      "ja": "収録確定",
+      "en": "Confirmed",
+      "ko": "수록 확정"
      },
      "name": {
       "ja": "アルティメットフレア（オプション）",
@@ -1244,9 +1244,9 @@
     }
    ],
    "note": {
-    "ja": "効果は公式カードリスト（紙・英語版）で確認した内容です。アリシオンは紙のカード文面を原則としつつ一部表現を変えています（公式12/11）。「収録確定」はGame8で確認できたカード、「予想」は紙BT5の全カードが入る前提のカードです。",
-    "en": "Effects were checked against the official (paper, English) card list. Alysion follows the paper text in principle but changes some wording (official notice, 12/11). \"Confirmed\" cards were verified on Game8; \"Estimate\" cards assume all paper BT5 cards are included.",
-    "ko": "효과는 공식 카드 목록(종이판·영문)으로 확인한 내용입니다. 알리시온은 종이판 문구를 원칙으로 하되 일부 표현을 바꿉니다(공식 12/11 안내). '수록 확정'은 Game8에서 확인한 카드, '예상'은 종이판 BT5 전 카드가 들어간다는 전제의 카드입니다."
+    "ja": "効果は公式カードリスト（紙・英語版）で確認した内容です。アリシオンは紙のカード文面を原則としつつ一部表現を変えています（公式12/11）。「収録確定」はGame8のカードリストで確認したカードです。",
+    "en": "Effects were checked against the official (paper, English) card list. Alysion follows the paper text in principle but changes some wording (official notice, 12/11). \"Confirmed\" cards were verified on Game8's card list.",
+    "ko": "효과는 공식 카드 목록(종이판·영문)으로 확인한 내용입니다. 알리시온은 종이판 문구를 원칙으로 하되 일부 표현을 바꿉니다(공식 12/11 안내). '수록 확정'은 Game8 카드 목록에서 확인한 카드입니다."
    }
   }
  }
