@@ -166,6 +166,7 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
 }
 @media (max-width:380px){.brand{font-size:13px;letter-spacing:.02em;gap:7px}.langs a{padding:5px 7px;font-size:12px}}
 @media (max-width:350px){.brand{font-size:12px;letter-spacing:0;gap:5px}.brand svg{width:26px;height:26px}.hbar{gap:4px}.langs{gap:0}.langs a{padding:5px 6px}}
+@media (max-width:300px){.hbar{flex-wrap:wrap}}
 
 /* ---------- page frame ---------- */
 main.wrap{display:flex;flex-direction:column;gap:44px;padding-top:18px;padding-bottom:56px}
@@ -607,7 +608,7 @@ html[lang="en"] .nw{grid-template-columns:104px minmax(0,1fr)}
 .kcard img{width:100%;display:block;aspect-ratio:392/540}
 .d-top .tx{display:flex;flex-direction:column;gap:7px;min-width:0}
 .d-hero .chips{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.d-hero h2{font-size:clamp(23px,3vw,29px);line-height:1.28;margin:0;letter-spacing:-.01em}
+.d-hero h2{font-size:clamp(23px,3vw,29px);line-height:1.28;margin:0;letter-spacing:-.01em;overflow-wrap:anywhere}
 .d-hero .jp,.d-hero .als{color:var(--faint);font-size:13.5px;line-height:1.55}
 .summary{font-size:16.5px;margin:0;line-height:1.75}
 .d-acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
@@ -810,6 +811,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 .fbs{display:flex;flex-wrap:wrap;gap:0 22px}
 .fbs a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
 </style>
+<noscript><style>.hcta,.snav,.tfind,#nbar,#filters,#tier .fold,#tier .tbot,#community{display:none}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#app" id="skip">__SKIP__</a>
@@ -820,22 +822,22 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
   </div>
   <div class="wrap gut htx">
     <h1 id="h-title">__HEADING__</h1>
-    <p class="hsub" id="h-sub"></p>
-    <div class="hstats" id="h-stats"></div>
-    <div class="hcta" id="cta"></div>
-    <a class="season" id="season" href="#rank" hidden></a>
+    <p class="hsub" id="h-sub">__SSUB__</p>
+    <div class="hstats" id="h-stats">__SSTATS__</div>
+    <div class="hcta" id="cta">__SCTA__</div>
+    <a class="season" id="season" href="#rank"__SSEASON__</a>
   </div>
 </header>
-<nav class="snav" aria-label="Sections"><div class="wrap gut" id="snav"></div></nav>
+<nav class="snav" aria-label="Sections"><div class="wrap gut" id="snav">__SNAV__</div></nav>
 
 <main class="wrap gut" id="app">
   <nav class="subnav" id="subnav" hidden></nav>
 
   <section class="sec" id="tier" data-view="tier">
-    <div class="nbar" id="nbar" hidden></div>
-    <div class="sh"><h2 id="t-tier"></h2><small id="t-tier-upd"></small></div>
-    <details class="fold mini"><summary><span id="t-basis"></span></summary><div class="fold-b"><p class="lede" id="t-tier-basis"></p></div></details>
-    <div class="tctl"><div class="filters" role="group" id="filters"></div><div class="tfind"><label class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="tq" autocomplete="off" enterkeyhint="search"><button type="button" id="tq-x" hidden>×</button></label><div class="seg2" role="group" id="tview"></div></div></div>
+    <div class="nbar" id="nbar"__SNBAR__</div>
+    <div class="sh"><h2 id="t-tier">__STIER__</h2><small id="t-tier-upd"></small></div>
+    <details class="fold mini"><summary><span id="t-basis">__SBASIS__</span></summary><div class="fold-b"><p class="lede" id="t-tier-basis"></p></div></details>
+    <div class="tctl"><div class="filters" role="group" id="filters">__SFILTERS__</div><div class="tfind"><label class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="tq" autocomplete="off" enterkeyhint="search"><button type="button" id="tq-x" hidden>×</button></label><div class="seg2" role="group" id="tview"></div></div></div>
     <div class="tiers v-grid" id="tiers">__TIERSTATIC__</div>
     <div class="tbot"><p class="hint" id="t-tier-hint"></p><a class="btn" id="xshare" href="__XSHARE__" target="_blank" rel="noopener"></a></div>
   </section>
@@ -1121,6 +1123,7 @@ function renderTop(){
   const s0=new Date(RANK_START).getTime(),s1=new Date(RANK_END).getTime(),now=Date.now(),se=$("#season");
   if(now>=s0&&now<s1){const dl=rankDays();
     se.hidden=false;se.innerHTML=`<b>SEASON ${RANK_NO}</b><span>${esc(T("season_span"))}</span><em>${esc(dl<=0?T("rank_left0"):T("rank_left",{n:dl}))}</em><div class="sg" aria-hidden="true"><i style="flex:0 0 ${((now-s0)/(s1-s0)*100).toFixed(1)}%"></i><i></i></div>`;}
+  else se.hidden=true;
 }
 
 /* ---------- tiers ---------- */
@@ -1519,7 +1522,7 @@ function openDeck(id){
   const s=$("#sheet");const al=aliasOf(id);
   s.innerHTML=`<div class="sbar"><div class="sbar-in"><button type="button" class="back" id="close" aria-label="${esc(T("back_list"))}">${IC.back}${esc(T("list"))}</button><span class="sbar-t">${esc(d.name)}</span><span class="badge ${d.tier}">${d.tier}</span></div>`+
     `<nav class="seg" aria-label="${esc(T("jump"))}">${SECS.map(([k,l,c])=>`<button type="button" data-jump="${k}" style="--sc:var(${c})"><i></i>${esc(T(l))}</button>`).join("")}</nav></div>`+
-    `<div class="d-body"><header class="d-hero"><div class="d-top">${img(d.key)?`<button type="button" class="kcard" data-cardno="${esc(d.key)}" data-name="${esc(d.name)}" aria-label="${esc(T("zoom_of",{n:d.name}))}"><img src="${img(d.key)}" alt="${esc(d.name)}"></button>`:""}<div class="tx"><div class="chips"><span class="badge ${d.tier}">${esc(T("tier_badge",{t:d.tier}))}</span>${chgHtml(d.id)}<span class="dots">${d.colors.map(dot).join("")}</span><span class="tag">${esc(d.type)}</span><span class="trust ${esc(d.trust)}">${esc(T("trust_"+d.trust))}</span></div><h2 id="sh-name">${esc(d.name)}</h2><span class="jp">${esc(d.jp)}</span>${al.length?`<span class="als">${esc(T("aka"))} ${esc(al.join(" / "))}</span>`:""}</div></div>`+
+    `<div class="d-body"><header class="d-hero"><div class="d-top">${img(d.key)?`<button type="button" class="kcard" data-cardno="${esc(d.key)}" data-name="${esc(d.name)}" aria-label="${esc(T("zoom_of",{n:d.name}))}"><img src="${img(d.key)}" alt="${esc(d.name)}"></button>`:""}<div class="tx"><div class="chips"><span class="badge ${d.tier}">${esc(T("tier_badge",{t:d.tier}))}</span>${chgHtml(d.id)}<span class="dots">${d.colors.map(dot).join("")}</span><span class="tag">${esc(d.type)}</span><span class="trust ${esc(d.trust)}">${esc(T("trust_"+d.trust))}</span></div><h2 id="sh-name">${esc(d.name).replace(/([a-z])([A-Z])/g,"$1<wbr>$2")}</h2><span class="jp">${esc(d.jp)}</span>${al.length?`<span class="als">${esc(T("aka"))} ${esc(al.join(" / "))}</span>`:""}</div></div>`+
     `<p class="summary">${linkTerms(d.summary)}</p><div class="d-acts"><button type="button" class="btn favb" data-fav="${esc(d.id)}" aria-pressed="${isFav(d.id)}">${favBtnTxt(d.id)}</button><a class="dpl" href="deck/${esc(d.id)}${LANG==="ja"?"":"-"+LANG}.html">${esc(T("dp_page"))} \u2192</a></div>${flowHtml(d.id)}</header>`+
     blk("rec","sec-recipe","rec",T("s_recipe"),T("me_short",{m:d.main.reduce((a,c)=>a+c[1],0),e:d.eggs.reduce((a,c)=>a+c[0],0)}),codeHtml(d)+cardList(d)+hpHtml(d)+variantsHtml(d)+`<button type="button" class="btn udfrom" data-udfrom="${esc(d.id)}">${esc(T("ud_from"))}</button>`)+
     `<button type="button" class="simbtn" data-sim="${esc(d.id)}"><span class="ic">${IC.sword}</span><span>${esc(T("sim_this"))}<small>${esc(T("sim_this_s"))}</small></span></button>`+
@@ -1646,7 +1649,7 @@ function udRenderList(loading){
     `<div class="filters" role="group" aria-label="${esc(T("filter_label"))}"><button class="chip" type="button" data-udcol="" aria-pressed="${!udF.c}">${esc(T("all"))}</button>${COLORS.map(c=>`<button class="chip" type="button" data-udcol="${c}" aria-pressed="${udF.c===c}">${dot(c)}${esc(T("c_"+c))}</button>`).join("")}</div></div>`;
   if(udErr)h+=`<p class="udempty">${esc(udErr)} <button type="button" class="btn" data-udretry>${esc(T("ud_retry"))}</button></p>`;
   else if(!udList.length)h+=(loading||udBusy||udF.tier||udF.c||udF.q)?`<p class="udempty">${esc(loading||udBusy?T("ud_loading"):T("ud_none_f"))}</p>`:`<div class="udempty"><p>${esc(T("ud_none"))}</p><button type="button" class="btn pri" data-udmode="new">${esc(T("ud_none_go"))}</button></div>`;
-  h+=`<div class="udlist">`+udList.map(d=>`<article class="udi"><button type="button" class="udo" data-udopen="${d.id}"><span class="udth">${udThumbs(d)}</span><span class="udb"><span class="nm">${esc(d.title)}</span><span class="udm"><span class="dots">${(d.colors||[]).map(dot).join("")}</span>${udTier(d.tier)}<span>${esc(d.nick)}</span><span>${esc(udDate(d.created_at))}</span></span></span></button>`+
+  h+=`<div class="udlist">`+udList.map(d=>`<article class="udi"><button type="button" class="udo" data-udopen="${d.id}"><span class="udth">${udThumbs(d)}</span><span class="udb"><span class="nm">${esc(d.title)}</span><span class="udm"><span class="dots">${(d.colors||[]).filter(c=>COLORS.includes(c)).map(dot).join("")}</span>${udTier(d.tier)}<span>${esc(d.nick)}</span><span>${esc(udDate(d.created_at))}</span></span></span></button>`+
     `<div class="udc">${d.code?`<span>${esc(T("ud_code"))}</span><b>${esc(d.code)}</b>${udCodeBtn(d.code)}`:`<span>${esc(T("ud_nocode_s"))}</span><button type="button" class="btn" data-udcopy="${d.id}">${IC.copy}${esc(T("ud_copy_list_s"))}</button>`}</div></article>`).join("")+`</div>`;
   if(udMore&&!udErr)h+=`<button type="button" class="btn" data-udmore style="align-self:center"${udBusy?" disabled":""}>${esc(T(udBusy?"ud_loading":"ud_more"))}</button>`;
   const had=document.activeElement&&document.activeElement.id==="ud-q",pos=had?document.activeElement.selectionStart:0;
@@ -1685,7 +1688,7 @@ function udRenderDet(){
   else rep=`<button type="button" class="btn warn" data-udrep="ask">${esc(T("ud_rep"))}</button><span>${esc(T("ud_rep_note"))}</span>`;
   let del="";
   if(mine)del=udRep==="del"?`<span>${esc(T("ud_del_ask"))}</span><button type="button" class="btn warn" data-uddel="yes">${esc(T("ud_del_yes"))}</button><button type="button" class="btn" data-uddel="no">${esc(T("ud_cancel"))}</button>`:`<button type="button" class="btn warn" data-uddel="ask">${esc(T("ud_del"))}</button>`;
-  $("#ud-body").innerHTML=back+`<article class="uddet panel"><div><h3>${esc(d.title)}</h3><p class="udm" style="margin:6px 0 0"><span class="dots">${(d.colors||[]).map(dot).join("")}</span>${udTier(d.tier)}<span>${esc(d.nick)}</span><span>${esc(udDate(d.created_at))}</span></p></div>`+
+  $("#ud-body").innerHTML=back+`<article class="uddet panel"><div><h3>${esc(d.title)}</h3><p class="udm" style="margin:6px 0 0"><span class="dots">${(d.colors||[]).filter(c=>COLORS.includes(c)).map(dot).join("")}</span>${udTier(d.tier)}<span>${esc(d.nick)}</span><span>${esc(udDate(d.created_at))}</span></p></div>`+
     (d.body?`<p class="udbody">${esc(d.body)}</p>`:"")+
     `<div class="codebox">${d.code?codeRow(d.code,T("ud_code_note")):`<small class="hint">${esc(T("ud_nocode"))}</small>`}</div>`+
     `<div class="udact"><button type="button" class="btn" data-udcopy="${d.id}">${IC.copy}${esc(T("copy_list"))}</button><button type="button" class="btn" data-udshare="${d.id}">${esc(T("ud_share"))}</button><button type="button" class="btn" data-udedit="${d.id}">${esc(T("ud_remix"))}</button></div>`+
@@ -2020,12 +2023,12 @@ window.addEventListener("scroll",e=>{
   if(popFor&&Math.abs(popFor.getBoundingClientRect().top-popY)>24)hidePop();
   if(e.target&&e.target.id==="sheet"){let cur=SECS[0][0];for(const [k] of SECS){const el=document.getElementById(k);if(el&&el.getBoundingClientRect().top<150)cur=k;}e.target.querySelectorAll(".seg button").forEach(b=>b.classList.toggle("on",b.dataset.jump===cur));}
 },true);
-function route(first){const id=decodeURIComponent(location.hash.slice(1));
+function route(first){let id=location.hash.slice(1);try{id=decodeURIComponent(id);}catch(_){}
   if(id&&byId(id)){if(first)setView("tier",false);openDeck(id);return;}
   pushed=false;if(!$("#scrim").hidden)hideSheet();
   if(/^ud-\d+$/.test(id)){const was=view;setView("ud");udRoute(id);if(was==="ud"&&!first){const el=$("#ud");if(el.getBoundingClientRect().top<0)el.scrollIntoView();}return;}
   if(id==="ud"){setView("ud");udRoute("ud");return;}
-  if(VIEWS.includes(id)){setView(id);if(first)window.scrollTo(0,0);}else if(SEC2V[id]){setView(SEC2V[id]);const el=document.getElementById(id);if(id==="community")$("#com-fold").open=true;if(el&&id!==SEC2V[id])el.scrollIntoView();}else setView("tier");}
+  if(VIEWS.includes(id)){setView(id);if(first)window.scrollTo(0,0);}else if(Object.prototype.hasOwnProperty.call(SEC2V,id)){setView(SEC2V[id]);const el=document.getElementById(id);if(id==="community")$("#com-fold").open=true;if(el&&id!==SEC2V[id])el.scrollIntoView();}else setView("tier");}
 window.addEventListener("hashchange",()=>route(false));
 
 renderTop();renderStatic();renderRank();renderFilters();renderTview();renderTiers();renderMU();renderStart();renderCommunity();renderHistory();renderPack();renderFuture();renderCF();renderCards();
