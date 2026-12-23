@@ -241,6 +241,13 @@ const NO_EFFECT = '효과 없음';
 const KIND = { '예정': 'soon', '진행 중': 'live', '주의': 'warn', '점검 중': 'warn' };
 
 const POOLJ = JS('pool.json');  // 카드풀 전체(카드 검색 장수 표시)
+// 새 팩 카드 효과 요약(site-src/card-effects.json)을 공개용 pool.json 에 붙인다. x = {ja,en,ko:[효과, 진화원 효과]}
+function poolOut() {
+  const FX = JS('card-effects.json'), left = new Set(Object.keys(FX).filter(k => k !== '_note'));
+  const a = POOLJ.map(c => { const f = FX[c.no]; if (!f) return c; left.delete(c.no); return { ...c, cost: f.cost, dp: f.dp, x: { ja: f.ja, en: f.en, ko: f.ko } }; });
+  if (left.size) throw new Error('card-effects.json: 카드풀에 없는 번호 ' + [...left].join(', '));
+  return a;
+}
 const POOLNM = Object.fromEntries(POOLJ.map(c => [c.no, c]));
 function siteData(lang, D, segMiss) {
   const UI = {}; for (const [k, v] of Object.entries(UIJ)) if (k !== '_note') UI[k] = v[lang];
@@ -436,7 +443,7 @@ if (!DUMP) {  // sitemap.xml(3개 국어 대체 주소 포함, lastmod = 원본 
     LANGS.map(l => `  <url>\n    <loc>${U2(l)}</loc>\n    <lastmod>${lm}</lastmod>\n    <changefreq>daily</changefreq>\n${altL}\n  </url>`).join('\n') + '\n' +
     DECK_IDS.flatMap(id => LANGS.map(l => `  <url>\n    <loc>${deckUrl(id, l)}</loc>\n    <lastmod>${lm}</lastmod>\n    <changefreq>daily</changefreq>\n` + LANGS.map(k => `    <xhtml:link rel="alternate" hreflang="${k}" href="${deckUrl(id, k)}"/>`).join('\n') + `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${deckUrl(id, 'ja')}"/>\n  </url>`)).join('\n') + `\n</urlset>\n`);
 }
-if (!DUMP) { fs.copyFileSync(p.join(SRC, 'og.jpg'), p.join(OUT, 'og.jpg')); fs.copyFileSync(p.join(SRC, 'pool.json'), p.join(OUT, 'pool.json')); fs.writeFileSync(p.join(OUT, '.nojekyll'), ''); }
+if (!DUMP) { fs.copyFileSync(p.join(SRC, 'og.jpg'), p.join(OUT, 'og.jpg')); fs.writeFileSync(p.join(OUT, 'pool.json'), JSON.stringify(poolOut())); fs.writeFileSync(p.join(OUT, '.nojekyll'), ''); }
 if (allMissing.length) {
   const uniq = [...new Map(allMissing.map(m => [m.slice(0, 3).join('|'), m])).values()];
   fs.writeFileSync(p.join(I18N, '_missing.txt'), uniq.map(m => m.join('\t')).join('\n') + '\n');
