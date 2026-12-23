@@ -24,8 +24,9 @@ if (!DUMP && !process.env.SKIP_VERIFY) {
   process.stdout.write(r.stdout || ''); if (r.status !== 0) { console.error('verify-decks.js 오류 → 빌드 중단. 문구를 고친 뒤 다시 실행'); process.exit(1); }
 }
 
-const FEEDBACK_URL = 'https://github.com/digitamer96/alysion/issues';
 const X_URL = 'https://x.com/digitamer96';
+// 피드백은 X 로 받는다(2026-12-24): 누르면 @digitamer96 를 부르는 글쓰기 창이 열림
+const feedbackUrl = U => 'https://x.com/intent/post?text=' + encodeURIComponent('@digitamer96 ' + U.foot_fb_t + ' ');
 const SITE_URL = 'https://digitamer96.github.io/alysion/';
 const WITH_IMAGES = true;
 // 검색 등록 인증(2026-12-14 SEO): Google Search Console·네이버 서치어드바이저가 준 <meta> 태그를 그대로 넣는다(없으면 빈 배열)
@@ -289,7 +290,7 @@ function siteData(lang, D, segMiss) {
   const history = HISTJ.entries.map(e => ({ date: e.date, tiers: e.tiers, names: Object.fromEntries(Object.entries(e.names || {}).map(([id, n]) => [id, n[lang]])), note: e.note ? e.note[lang] : undefined }));
   const patchKind = {}; (META.patch ? META.patch.now : []).forEach((x, i) => { patchKind[D.meta.patch.now[i][0]] = KIND[x[0]] || 'base'; });
   const footer = `<h2>${UI.foot_h}</h2><p>${UI.foot_p1}</p><p>${UI.foot_p2}</p><p>${UI.foot_p3}</p>` +
-    `<div class="fbs"><a class="fb" href="${FEEDBACK_URL}" target="_blank" rel="noopener">${UI.foot_fb}</a><a class="fb" href="${X_URL}" target="_blank" rel="noopener">X @digitamer96 ↗</a></div>` +
+    `<div class="fbs"><a class="fb" href="${feedbackUrl(UI)}" target="_blank" rel="noopener">${UI.foot_fb}</a></div>` +
     `<p>${UI.foot_x} <span class="nob" lang="ja">#デジモンアリシオン</span></p><p>${UI.foot_stats}</p><small>${UI.foot_small}</small>`;
   const popup = POPUPJ && POPUPJ.on ? pick(POPUPJ, lang) : null;
   return { ui: UI, lang, ud: UD, extra: X, matchups, history, cards, poolN: POOLJ.length, newSets: EXTRA.pack.codes, footer, patchKind, noEffect: tr(NO_EFFECT), popup };
@@ -297,6 +298,12 @@ function siteData(lang, D, segMiss) {
 
 /* ---------- 덱별 정적 페이지(2026-12-15 일본 검색 유입): deck/<id>.html(일), deck/<id>-en.html, deck/<id>-ko.html ---------- */
 // 첫 화면 글자를 미리 넣어 둔다. 스크립트가 늦게 돌아도 아래 내용이 밀리지 않게(화면 밀림 방지). 스크립트가 같은 자리를 다시 그린다.
+// 머리글 이름 옆 시즌 표시. 시즌 번호·기간은 template.html 의 RANK_NO·RANK_START·RANK_END
+const cstT = k => (new RegExp('\\b' + k + '="?([^",;]+)').exec(T0) || [])[1];
+const seasonOn = Date.now() >= Date.parse(cstT('RANK_START')) && Date.now() < Date.parse(cstT('RANK_END'));
+const brandTxt = U => `<span class="brt"><span>ALYSION GUIDE</span>${seasonOn ? `<span class="ssn">${escH(U.brand_season.replace('{n}', cstT('RANK_NO')))}</span>` : ''}</span>`;
+// 운영법 단계 나누기: template.html 의 STEPFN 구역을 그대로 쓴다(한 벌만 관리)
+const stepHtml = new Function(/\/\*STEPFN\*\/([\s\S]*?)\/\*END STEPFN\*\//.exec(T0)[1] + ';return stepHtml;')();
 function firstPaint(U, SD) {
   const fill = (k, o) => escH(U[k]).replace(/\{(\w+)\}/g, (m, x) => x in o ? o[x] : m);
   const cst = k => (new RegExp('\\b' + k + '="([^"]+)"').exec(T0) || [])[1];
@@ -340,12 +347,13 @@ const NAME_BR = {
 const nbH = (lang, s) => '<span class="nb">' + escH(s).split(/([(（][^()（）]{1,14}[)）])/).map((x, i) => i % 2 ? `<wbr><span class="nob">${x.replace('ルーキー', 'ルーキー<wbr>')}</span>`
   : x.replace(new RegExp(NAME_BR[lang], 'g'), '$1<wbr>$2').replace(/[A-Za-z]+-[A-Z][a-z]+/g, '<span class="nob">$&</span>').replace(/([A-Za-z][a-z]{5,})(mon)\b/g, '$1&shy;$2')).join('') + '</span>';
 // 메인 티어표 미리 그리기(2026-12-21 검색 유입): JS 가 그리기 전에도 덱 이름·요약·덱 페이지 링크가 HTML 에 있음. JS 의 renderTiers() 가 곧바로 덮어씀
+const nameH = (lang, n) => { const m = /^(.*?)(\s*[(（][^()（）]*[)）])$/.exec(n); return m ? nbH(lang, m[1]) + `<span class="px">${nbH(lang, m[2])}</span>` : nbH(lang, n); };
 function tierStatic(lang, D) {
   const IMGSET = new Set(IMGS);
   return ['S', 'A', 'B', 'C'].map(t => { const ds = DECK_IDS.map(id => D.decks.find(x => x.id === id)).filter(d => d.tier === t); if (!ds.length) return '';
     return `<div class="tier"><div class="tl ${t}">${t}</div><div class="tiles">` + ds.map(d => `<a class="tile" href="deck/${p.basename(deckFile(d.id, lang))}">` +
-      (IMGSET.has(d.key) ? `<span class="art"><img src="cards/${d.key}.webp" alt="" loading="lazy" decoding="async"></span>` : '') +
-      `<span class="bd"><span class="row"><span class="nm">${nbH(lang, d.name)}</span></span><span class="sum">${escH(textOnly(d.summary))}</span></span></a>`).join('') + `</div></div>`; }).join('');
+      `<span class="art">${IMGSET.has(d.key) ? `<img src="cards/${d.key}.webp" alt="" loading="lazy" decoding="async">` : ''}<span class="dots">${d.colors.map(c => `<span class="dot" style="background:var(--${c})"></span>`).join('')}</span></span>` +
+      `<span class="bd"><span class="nm">${nameH(lang, d.name)}</span><span class="sub">${escH(d.type)}</span><span class="sum">${escH(textOnly(d.summary))}</span></span></a>`).join('') + `</div></div>`; }).join('');
 }
 function buildDeckPages(lang, D, SD) {
   const U = SD.ui, X = SD.extra, IMGSET = new Set(IMGS), out = [];
@@ -390,7 +398,7 @@ function buildDeckPages(lang, D, SD) {
         `<button type="button" class="sbtn" data-code="${escH(url)}" data-ok="${escH(T('share_copied'))}">${escH(T('share_copy'))}</button>` +
         `<button type="button" class="sbtn more" data-share="${escH(url)}" data-title="${escH(title)}" hidden>${escH(T('share_more'))}</button></div>`; }
     body += `<section id="play"><h2>${escH(T('s_play'))}</h2>` + L('plain', d.plain ? `<p>${stripT(d.plain)}</p>` : '') +
-      `<h3>${escH(T('steps'))}</h3><ol class="steps">${steps.map(([k, v]) => `<li><b class="k">${escH(T(k))}</b>${stripT(v)}</li>`).join('')}</ol>` +
+      `<h3>${escH(T('steps'))}</h3><ol class="stp">${steps.map(([k, v], i) => `<li><div class="stp-h"><span class="no" aria-hidden="true">${i + 1}</span><div><b>${escH(T(k))}</b><small>${escH(T(k + '_s'))}</small></div></div><div class="stp-b">${stepHtml(v, stripT)}</div></li>`).join('')}</ol>` +
       (d.keep ? `<div class="callout"><h3>${escH(T('keep'))}</h3><p>${stripT(d.keep)}</p></div>` : '') +
       (d.mistakes && d.mistakes.length ? `<div class="callout bad"><h3>${escH(T('mistakes'))}</h3><ul>${d.mistakes.map(m => `<li>${stripT(m)}</li>`).join('')}</ul></div>` : '') + `</section>`;
     body += `<section id="counter"><h2>${escH(T('s_counter'))}</h2>` + L('weak', `<ul>${d.weak.map(w => `<li>${stripT(w)}</li>`).join('')}</ul>`) +
@@ -408,9 +416,9 @@ function buildDeckPages(lang, D, SD) {
       dateModified: (/(\d{4}-\d{2}-\d{2})/.exec(D.meta.updated || META.updated || '') || [])[1], image: IMGSET.has(d.key) ? SITE_URL + 'cards/' + d.key + '.webp' : SITE_URL + 'og.jpg',
       author: { '@type': 'Person', name: 'digitamer96', url: X_URL }, about: { '@type': 'VideoGame', name: 'DIGIMON ALYSION' } },
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: U.title, item: home }, { '@type': 'ListItem', position: 2, name: T('dp_crumb'), item: home + '#tier' }, { '@type': 'ListItem', position: 3, name, item: url }] }];
-    const foot = `<p>${U.foot_p1}</p><p>${escH(T('img_credit'))}</p><p><a href="${FEEDBACK_URL}" rel="noopener">${escH(U.foot_fb)}</a> · <a href="${X_URL}" rel="noopener">X @digitamer96</a></p>`;
+    const foot = `<p>${U.foot_p1}</p><p>${escH(T('img_credit'))}</p><p><a href="${feedbackUrl(U)}" target="_blank" rel="noopener">${escH(U.foot_fb)}</a></p>`;
     const rep = { __LANG__: lang, __TITLE__: escH(title), __DESC__: escH(desc), __URL__: url, __OGIMG__: SITE_URL + 'og.jpg', __OGLOCALE__: OG_LOCALE[lang], __SITENAME__: escH(U.title),
-      __HREFLANG__: alt, __JSONLD__: jsonSafe(ld), __FONTS__: fonts.replace(/&/g, '&amp;'), __FBODY__: FONTS[lang][1], __LOGO__: LOGO, __HOME__: '../' + homeOf(lang), __LANGNAV__: nav(id),
+      __HREFLANG__: alt, __JSONLD__: jsonSafe(ld), __FONTS__: fonts.replace(/&/g, '&amp;'), __FBODY__: FONTS[lang][1], __LOGO__: LOGO, __BRANDTXT__: brandTxt(U), __HOME__: '../' + homeOf(lang), __LANGNAV__: nav(id),
       __CRUMB__: crumb, __KEYIMG__: IMGSET.has(d.key) ? `<img src="../cards/${d.key}.webp" alt="" width="250" height="350">` : '<span></span>', __EYEBROW__: escH(T('dp_eyebrow')), __HEADING__: escH(h1).replace(/([a-z])([A-Z])/g, '$1<wbr>$2'), __CHIPS__: chips,
       __AKA__: al.length ? `<p class="aka">${escH(T('dp_aka'))}${escH(al.join(' / '))}</p>` : '', __BODY__: body, __FOOT__: foot };
     const html = DTPL.replace(/__[A-Z]+__/g, m => { if (!(m in rep)) throw new Error('덱 페이지 자리 표시 값 없음: ' + m); return rep[m]; });
@@ -455,7 +463,7 @@ for (const lang of LANGS) {
     __HEADING__: escH(U.h1), __SITENAME__: escH(U.title), __SKIP__: escH(U.skip), __OGLOCALE__: OG_LOCALE[lang], __VERIFY__: VERIFY_META.map(m => m + '\n').join(''),
     __JSONLD__: jsonSafe({ '@context': 'https://schema.org', '@type': 'WebSite', name: U.page_title, alternateName: [U.title, 'DIGIMON ALYSION'], url: SITE_URL + (PAGE[lang] === 'index.html' ? '' : PAGE[lang]), inLanguage: lang, description: U.page_desc,
       dateModified: (/(\d{4}-\d{2}-\d{2})/.exec(META.updated || '') || [])[1], author: { '@type': 'Person', name: 'digitamer96', url: X_URL }, about: { '@type': 'VideoGame', name: 'DIGIMON ALYSION' } }),
-    __LOGO__: LOGO, __NAMEBR__: `new RegExp(${JSON.stringify(NAME_BR[lang])},"g")`,
+    __LOGO__: LOGO, __BRANDTXT__: brandTxt(U), __NAMEBR__: `new RegExp(${JSON.stringify(NAME_BR[lang])},"g")`,
     __TIERSTATIC__: tierStatic(lang, D), ...firstPaint(U, SD),
     __DECKLINKS__: `<details><summary><h2 id="dl-h">${escH(U.dp_index_h)}</h2></summary><ul class="dlist">${deckLinks(lang, D, 'deck/', null)}</ul></details>`,
     __META__: jsonSafe(D.meta), __DECKS__: jsonSafe(D.decks), __GLOSS__: jsonSafe(D.gloss), __IMGS__: JSON.stringify(IMGS), __SITEDATA__: jsonSafe(SD),
