@@ -24,7 +24,7 @@ const LINT=()=>{const out=new Set(),W=document.documentElement.clientWidth;
  B.sort((a,b)=>a.t-b.t);for(let i=0;i<B.length;i++)for(let j=i+1;j<B.length&&B[j].t<B[i].b;j++){const a=B[i],b=B[j];if(a.x===b.x)continue;const w=Math.min(a.r,b.r)-Math.max(a.l,b.l),h=Math.min(a.b,b.b)-Math.max(a.t,b.t);if(w>3&&h>3)out.add('글자겹침 '+nm(a.x.e)+' "'+a.x.t.slice(0,16)+'" × '+nm(b.x.e)+' "'+b.x.t.slice(0,16)+'"');}
  // 그림이 글자를 덮음
  const I=[...root.querySelectorAll('img')].filter(e=>vis(e)&&!fx(e)).map(e=>{const c=clip(e,e.getBoundingClientRect());return c&&{e,...c}}).filter(Boolean);
- for(const b of B)for(const i of I){const w=Math.min(b.r,i.r)-Math.max(b.l,i.l),h=Math.min(b.b,i.b)-Math.max(b.t,i.t);if(w>3&&h>3&&!b.x.e.closest('.cnt,.in,.n,.ph,.cd,.st,[class*=card],.cimg,.im')&&!i.e.closest('.sim'))out.add('그림겹침 '+nm(b.x.e)+' "'+b.x.t.slice(0,16)+'" × '+nm(i.e));}
+ for(const b of B)for(const i of I){const w=Math.min(b.r,i.r)-Math.max(b.l,i.l),h=Math.min(b.b,i.b)-Math.max(b.t,i.t);if(w>3&&h>3&&!b.x.e.closest('.on,.opp-s,.noart,.cnt,.in,.n,.ph,.cd,.st,[class*=card],.cimg,.im')&&!i.e.closest('.sim'))out.add('그림겹침 '+nm(b.x.e)+' "'+b.x.t.slice(0,16)+'" × '+nm(i.e));}
  // 형제 상자 겹침
  for(const p of root.querySelectorAll('main,section,article,div,ul,li,header,nav,details,button,a,p,h2,h3')){if(!vis(p)||p.closest('svg,.sim .bd'))continue;const k=[...p.children].filter(c=>vis(c)&&!['absolute','fixed','sticky'].includes(getComputedStyle(c).position)&&!inline(c)&&!c.closest('.udth')).map(c=>({c,r:c.getBoundingClientRect()})).filter(x=>x.r.width>2&&x.r.height>2);
   for(let i=0;i<k.length;i++)for(let j=i+1;j<Math.min(k.length,i+6);j++){const a=k[i].r,b=k[j].r;const w=Math.min(a.right,b.right)-Math.max(a.left,b.left),h=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);if(w>4&&h>4)out.add('상자겹침 '+nm(k[i].c)+' × '+nm(k[j].c)+' '+Math.round(w)+'x'+Math.round(h));}}
@@ -49,14 +49,14 @@ const S={
  '티어 펼침':async p=>{await p.click('#filters [data-c=""]');await p.locator('#tview button').nth(0).click();await fav(p,[]);await go(p,'');await p.evaluate(()=>document.querySelectorAll('main details').forEach(d=>d.open=true))},
  '팝업':async p=>{await go(p,'');if(await p.locator('#nb-m').count())await p.click('#nb-m')},
  '상성':async p=>go(p,'#matchup'),
- '상성 선택':async p=>{if(await p.isVisible('.mc[data-a]'))await p.locator('.mc[data-a]').nth(7).click();else{await p.selectOption('#mu-me',{index:9});await p.evaluate(()=>document.querySelectorAll('#mu-list details').forEach(d=>d.open=true))}},
+ '상성 선택':async p=>{if(await p.isVisible('[data-mume]')){await p.locator('[data-mume]').nth(7).click();await p.evaluate(()=>document.querySelectorAll('#mu-list details').forEach(d=>d.open=true))}else{await p.selectOption('#mu-me',{index:9});await p.evaluate(()=>document.querySelectorAll('#mu-list details').forEach(d=>d.open=true))}},
  '상대찾기':async p=>go(p,'#opp'),'상대찾기 고름':async p=>{for(let i=0;i<3;i++)await p.locator('#opp button[data-oadd],#opp .udpick button,#opp .cres button').nth(i*4).click().catch(()=>{});await p.waitForTimeout(200)},'전적':async p=>go(p,'#record'),'덱검색':async p=>{await go(p,'');await p.fill('#tq','그레이몬');await p.waitForTimeout(200)},
  '입문':async p=>go(p,'#start'),'화제의덱':async p=>go(p,'#community'),'새 화면 점프':async p=>{await go(p,'#fut-1')},
  '화제의덱 펼침':async p=>{await p.evaluate(()=>document.querySelectorAll('main details').forEach(d=>d.open=true))},
  '카드검색':async p=>go(p,'#cards'),
  '검색 0건':async p=>{await p.fill('#q','zzqqあああああああああああああああああああああああああ');await p.waitForTimeout(250)},
  '검색 새카드':async p=>{await p.click('#q-x');await p.click('[data-cc="new"]');await p.waitForTimeout(150)},
- '5탄정리':async p=>go(p,'#pack'),'미래시':async p=>go(p,'#future'),
+ '5탄정리':async p=>go(p,'#pack'),'미래시':async p=>go(p,'#future'),'예상 덱':async p=>go(p,'#fc-p0-0-0'),'예상 덱 펼침':async p=>{await p.evaluate(()=>document.querySelectorAll('#sheet details').forEach(d=>d.open=true))},'예상 덱 그림 없음':async p=>go(p,'#fc-f0-0-0'),
  '소식':async p=>go(p,'#info'),'소식 펼침':async p=>{await p.evaluate(()=>document.querySelectorAll('main details').forEach(d=>d.open=true))},
  '랭크':async p=>go(p,'#rank'),
  '자작덱 0건':async p=>{p.__m='zero';await go(p,'#ud');await p.waitForSelector('.udempty')},

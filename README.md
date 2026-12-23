@@ -6,7 +6,7 @@
 
 - サイト / Site / 사이트: https://digitamer96.github.io/alysion/ (日本語) · [English](https://digitamer96.github.io/alysion/en.html) · [한국어](https://digitamer96.github.io/alysion/ko.html)
 - X: [@digitamer96](https://x.com/digitamer96) · #デジモンアリシオン
-- フィードバック / Feedback / 피드백: [Issues](https://github.com/digitamer96/alysion/issues)
+- フィードバック / Feedback / 피드백: [X @digitamer96](https://x.com/digitamer96)
 
 ## 注意事項 / Notice / 고지
 

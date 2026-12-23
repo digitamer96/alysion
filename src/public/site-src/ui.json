@@ -905,9 +905,9 @@
   "ko": "티어·레시피·운영법은 공개된 공략 사이트(Game8, Gamerch, MetaAlysion 등)를 교차 확인해 직접 요약한 것이며, 각 덱과 섹션에 출처 링크를 달았습니다. 원문을 옮겨 싣지 않습니다. 대전 연습은 규칙을 단순화한 비공식 시뮬레이터라 실제 게임과 결과가 다를 수 있습니다."
  },
  "foot_fb": {
-  "ja": "フィードバックを送る ↗",
-  "en": "Send feedback ↗",
-  "ko": "피드백 보내기 ↗"
+  "ja": "Xでフィードバックを送る（@digitamer96）↗",
+  "en": "Send feedback on X (@digitamer96) ↗",
+  "ko": "X로 피드백 보내기 (@digitamer96) ↗"
  },
  "foot_x": {
   "ja": "毎朝、今日のティア表をXに投稿しています。",
@@ -920,9 +920,9 @@
   "ko": "방문 수만 세는 통계(GoatCounter, 쿠키 없음)를 씁니다."
  },
  "foot_small": {
-  "ja": "誤った情報や削除のご依頼は、フィードバックのリンクからお知らせください。",
-  "en": "Please report mistakes or removal requests through the feedback link.",
-  "ko": "틀린 정보나 삭제 요청은 피드백 링크로 알려 주세요."
+  "ja": "誤った情報や削除のご依頼も、Xの @digitamer96 までお知らせください。",
+  "en": "Please report mistakes or removal requests to @digitamer96 on X as well.",
+  "ko": "틀린 정보나 삭제 요청도 X @digitamer96 로 알려 주세요."
  },
  "nav_info": {
   "ja": "お知らせ・資料",
@@ -2238,5 +2238,50 @@
   "ja": "Game8の記事に載っているコード（このリストと同じ構成）",
   "en": "Code from the Game8 article (same build as this list)",
   "ko": "Game8 기사에 실린 코드 (이 리스트와 같은 구성)"
+ },
+ "foot_fb_t": {
+  "ja": "アリシオンガイドへのフィードバック：",
+  "en": "Feedback for ALYSION GUIDE:",
+  "ko": "알리시온 가이드 피드백:"
+ },
+ "brand_season": {
+  "ja": "シーズン{n}",
+  "en": "Season {n}",
+  "ko": "시즌 {n}"
+ },
+ "fc_list": {
+  "ja": "レシピあり",
+  "en": "Deck list",
+  "ko": "레시피 있음"
+ },
+ "fc_hint": {
+  "ja": "デッキを押すと、予想の理由とレシピが開きます。",
+  "en": "Tap a deck to see why it is ranked there and open its deck lists.",
+  "ko": "덱을 누르면 예상 이유와 레시피가 열립니다."
+ },
+ "st_mull_s": {
+  "ja": "最初の手札を見て、引き直すか決める",
+  "en": "Look at your opening hand and decide whether to redraw",
+  "ko": "첫 패를 보고 바꿀지 정하기"
+ },
+ "st_early_s": {
+  "ja": "場を整えて、次の進化に備える",
+  "en": "Set up your board and get ready to digivolve",
+  "ko": "필드를 갖추고 다음 진화 준비하기"
+ },
+ "st_mid_s": {
+  "ja": "主力のデジモンを出して、流れをつかむ",
+  "en": "Bring out your key Digimon and take control",
+  "ko": "핵심 디지몬을 내서 흐름 잡기"
+ },
+ "st_late_s": {
+  "ja": "相手の場を崩して、とどめの準備をする",
+  "en": "Break their board and line up the finish",
+  "ko": "상대 필드를 무너뜨리고 마무리 준비하기"
+ },
+ "st_win_s": {
+  "ja": "このデッキが勝つ形",
+  "en": "What winning looks like with this deck",
+  "ko": "이 덱이 이기는 모습"
  }
 }

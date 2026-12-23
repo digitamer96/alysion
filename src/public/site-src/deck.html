@@ -66,6 +66,9 @@ img{max-width:100%;height:auto}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:max(10px,env(safe-area-inset-top,0px));padding-bottom:6px}
 .brand{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-family:var(--f-disp);font-weight:700;font-size:15px;letter-spacing:.06em;color:#fff;text-decoration:none;white-space:nowrap}
 .brand svg{width:32px;height:32px;flex:none}
+.brand .brt{display:flex;align-items:center;gap:10px;line-height:1.25}
+.ssn{font-size:13px;font-weight:700;letter-spacing:.04em;color:#fff;background:var(--s-f);border-radius:5px;padding:3px 9px}
+@media (max-width:640px){.brand .brt{flex-direction:column;align-items:flex-start;gap:1px}.ssn{background:none;padding:0;font-size:12px;color:var(--flame)}}
 .langs{display:flex;gap:2px}
 .langs a{position:relative;color:var(--ink-mute);text-decoration:none;font-size:13px;font-weight:600;padding:5px 10px;border-radius:var(--r-s);line-height:1.4;white-space:nowrap}
 .langs a::after{content:"";position:absolute;inset:-9px 0}
@@ -113,13 +116,29 @@ li{margin:0 0 8px}
 .cgrid li.noimg .n{position:static;display:inline-block;margin-bottom:4px}
 .open{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;text-decoration:none;background:var(--ink);color:#fff;font-weight:700;line-height:1.45;border-radius:var(--radius);padding:14px 18px;margin:0 0 16px;min-height:52px}
 .open:hover{background:var(--ink-2)}
-.steps{list-style:none;padding:0}
-.steps li{position:relative;padding:0 0 16px 24px;margin:0}
-.steps li:last-child{padding-bottom:0}
-.steps li::before{content:"";position:absolute;left:0;top:9px;width:11px;height:11px;border-radius:2px;background:var(--accent-f);transform:skewX(-18deg)}
-.steps li::after{content:"";position:absolute;left:5px;top:26px;bottom:-3px;width:1px;background:var(--line)}
-.steps li:last-child::after{display:none}
-.steps b.k{display:block;font-size:15.5px}
+.stp{list-style:none;padding:0;display:flex;flex-direction:column;gap:10px}
+.stp>li{margin:0;border:1px solid var(--line);border-radius:var(--r-s);overflow:hidden}
+.stp-h{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--surface-2);border-bottom:1px solid var(--line)}
+.stp-h .no{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:6px;background:var(--accent-f);color:#fff;font:700 19px/1 var(--f-disp)}
+.stp-h b{display:block;font-size:16.5px;line-height:1.4}
+.stp-h small{display:block;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.stp-b{display:flex;flex-direction:column;gap:12px;padding:14px 16px 16px}
+.ck{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ck li{position:relative;padding-left:24px;margin:0}
+.ck li::before{content:"";position:absolute;left:3px;top:.52em;width:7px;height:11px;border:solid var(--accent);border-width:0 2.5px 2.5px 0;transform:rotate(42deg);transform-origin:50% 40%}
+.lb-l{margin:0;display:flex;flex-direction:column;gap:8px}
+.lb-l>div{display:grid;grid-template-columns:116px minmax(0,1fr);gap:4px 14px;padding:10px 14px;border-radius:var(--r-s);background:var(--surface-2)}
+.lb-l>.goal{background:none;border-left:4px solid var(--accent-f);border-radius:0;padding:4px 14px 4px 12px;font-weight:600}
+.lb-l>.do{background:var(--accent-soft)}
+.lb-l>.bad{background:var(--bad-soft)}.lb-l>.bad dt{color:var(--bad)}
+.lb-l ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.lb-l ul li{position:relative;margin:0;padding-left:20px}
+.lb-l ul li::before{content:"";position:absolute;left:3px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.lb-l dt{font-weight:700}
+.lb-l dd{margin:0;display:flex;flex-direction:column;gap:6px}
+.stp-b p{margin:0}
+.sn{font-size:13.5px;line-height:1.65;color:var(--faint)}
+@media (max-width:640px){.lb-l>div{grid-template-columns:minmax(0,1fr)}.stp-b{padding:13px 13px 15px}}
 .callout{background:var(--surface-2);border-radius:var(--r-s);padding:14px 18px;margin:12px 0}
 .callout>:last-child{margin-bottom:0}
 .callout.bad{background:var(--bad-soft)}
@@ -149,7 +168,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;padding:8px 0}
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="__HOME__">__LOGO__ALYSION GUIDE</a>
+    <a class="brand" href="__HOME__">__LOGO____BRANDTXT__</a>
     <nav class="langs" aria-label="Language">__LANGNAV__</nav>
   </div>
   <div class="wrap">
