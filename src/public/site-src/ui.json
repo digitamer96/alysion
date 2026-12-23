@@ -639,6 +639,11 @@
   "en": "Close",
   "ko": "닫기"
  },
+ "lb_nofx": {
+  "ja": "効果はカード画像でご確認ください。",
+  "en": "See the card image for its effect.",
+  "ko": "효과는 카드 그림에서 확인해 주세요."
+ },
  "card_zoom": {
   "ja": "カードの拡大表示",
   "en": "Card viewer",

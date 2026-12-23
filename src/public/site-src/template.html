@@ -156,7 +156,7 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
   .hstats span:nth-child(n+3){display:none}
   .snav{position:fixed;top:auto;left:0;right:0;bottom:0;padding-bottom:env(safe-area-inset-bottom,0px);border-top:1px solid var(--ink-line)}
   .snav .wrap{gap:0;padding-left:4px;padding-right:4px}
-  .snav a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:4px;min-height:var(--nav-h);padding:0 1px;font-size:11.5px;line-height:1.15;text-align:center}
+  .snav a{flex:1 1 0;min-width:max-content;flex-direction:column;justify-content:center;gap:4px;min-height:var(--nav-h);padding:0 1px;font-size:11.5px;line-height:1.15;text-align:center}
   .snav a:first-child{margin-left:0}
   .snav a svg{width:21px;height:21px}
   .snav a.on::after{top:-1px;bottom:auto;left:22%;right:22%}
@@ -724,6 +724,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 /* ---------- card zoom ---------- */
 .lb{position:fixed;inset:0;z-index:85;background:rgba(5,8,15,.94);display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:16px;padding:64px 16px 24px;cursor:zoom-out;overflow-y:auto}
 .lb img{flex:none;max-width:min(370px,86vw);max-height:62vh;width:auto;height:auto;border-radius:12px}
+@media (max-width:699px){.lb img{max-height:50vh}}
 .lb .info{color:#fff;text-align:center;max-width:520px;display:flex;flex-direction:column;gap:7px;cursor:default}
 .lb .info b{font-size:18px}
 .lb .info small{color:#c2cad8;font-size:14px}
@@ -1374,15 +1375,18 @@ let cq="",cc=null,climit=30,fullIn=false;
 const SETO=["BD","SD","BT","ST","P"];
 const setKey=no=>{const m=/^([A-Z]+)(\d*)-(\d+)$/.exec(no)||[];const i=SETO.indexOf(m[1]);return [i<0?9:i,+m[2]||0,+m[3]||0];};
 function fullCards(){
-  if(fullIn)return;
-  udLoadPool().then(()=>{if(fullIn)return;fullIn=true;const have=new Set(CARDS.map(c=>c.no));
-    POOL.forEach(c=>{if(!have.has(c.no))CARDS.push({no:c.no,n:c[LANG]||c.ja,jp:c.ja,en:c.en,ko:c.ko,c:c.c,t:c.t,lv:c.lv,cost:null,dp:null,k:"",ki:"",d:[],_s:c._s});});
+  if(fullIn)return Promise.resolve();
+  return udLoadPool().then(()=>{if(fullIn)return;fullIn=true;const have=new Set(CARDS.map(c=>c.no));
+    POOL.forEach(c=>{if(!have.has(c.no))CARDS.push({no:c.no,n:c[LANG]||c.ja,jp:c.ja,en:c.en,ko:c.ko,c:c.c,t:c.t,lv:c.lv,...poolFx(c),d:[]});});CARDS.forEach(cardKey);
     CARDS.sort((a,b)=>{const x=setKey(a.no),y=setKey(b.no);return x[0]-y[0]||x[1]-y[1]||x[2]-y[2];});
     $("#t-cards-n").textContent=T("cards_n",{n:CARDS.length});renderCF();renderCards();}).catch(()=>{});
 }
+/* pool.json: x = [effect, inherited effect] per language, only for cards whose text we have written up */
+const poolFx=c=>{const x=c.x&&c.x[LANG];return {cost:c.cost??null,dp:c.dp??null,k:x?(x[0]||(x[1]?"":S.noEffect)):"",ki:x?x[1]:""};};
 const isNew=c=>S.newSets.some(p=>c.no.startsWith(p+"-"));
-CARDS.forEach(c=>{c._s=norm([c.no,c.jp,c.en,c.ko,c.k,c.ki,(c.tr||"")].join(" "));});
-function cardHits(){const q=norm(cq);return CARDS.filter(c=>(!cc||c.c.includes(cc)||(cc==="tamer"&&c.t==="tamer")||(cc==="option"&&c.t==="option")||(cc==="new"&&isNew(c)))&&(!q||c._s.includes(q)));}
+const cardKey=c=>{c._n=norm([c.no,c.jp,c.en,c.ko].join(" "));c._s=c._n+norm([c.k,c.ki,(c.tr||"")].join(" "));};
+CARDS.forEach(cardKey);
+function cardHits(){const q=norm(cq);return CARDS.filter(c=>(!cc||c.c.includes(cc)||(cc==="tamer"&&c.t==="tamer")||(cc==="option"&&c.t==="option")||(cc==="new"&&isNew(c)))&&(!q||c._s.includes(q))).sort((a,b)=>q?b._n.includes(q)-a._n.includes(q):0);}
 function csEmpty(){
   const q=norm(cq);const bg=s=>{const o=new Set();for(let i=0;i<s.length-1;i++)o.add(s.slice(i,i+2));return o;};
   const qb=bg(q);let sug=[];
@@ -1556,21 +1560,29 @@ function showPop(btn){popY=btn.getBoundingClientRect().top;
 }
 function hidePop(){pop.hidden=true;popFor=null;}
 let lbFrom=null;
-function openLb(btn){
-  const no=btn.dataset.cardno;const c=CARDS.find(x=>x.no===no);
-  if(!img(no)&&!c)return;
-  const lb=$("#lb");const im=lb.querySelector("img");
-  if(img(no)){im.src=img(no);im.hidden=false;}else{im.removeAttribute("src");im.hidden=true;}
-  im.alt=btn.dataset.name||no;
-  let h=`<b>${esc(c?c.n:(btn.dataset.name||no))}</b><small>${esc(no)}${c&&LANG!=="ja"&&c.jp?" · "+esc(c.jp):""}</small>`;
+function lbInfo(no,name){
+  const c=CARDS.find(x=>x.no===no);
+  let h=`<b>${esc(c?c.n:(name||no))}</b><small>${esc(no)}${c&&LANG!=="ja"&&c.jp?" · "+esc(c.jp):""}</small>`;
   if(c){
     const st=[c.lv?`Lv.${c.lv}`:"",c.cost!=null?T("cost",{n:c.cost}):"",c.dp?`DP ${c.dp}`:""].filter(Boolean).join(" · ");
     h+=`<small>${c.c.map(x=>esc(T("c_"+x))).join("/")} · ${esc(T("type_"+(c.t==="digimon"?"d":c.t==="tamer"?"t":c.t==="option"?"o":"egg")))}${st?" · "+esc(st):""}</small>`;
-    const eff=[c.k&&c.k!==S.noEffect?c.k:"",c.ki?T("inherit")+" "+c.ki:""].filter(Boolean).join("\n");
-    if(eff)h+=`<p>${esc(eff).replace(/\n/g,"<br>")}</p>`;
+    /* one line per timing: break where a new [timing] or keyword starts after a finished sentence */
+    const lines=t=>t.replace(/([.。≫])\s*(?=\[|≪[^≪≫]+≫[.。])/g,"$1\n");
+    const eff=[c.k?lines(c.k):"",c.ki?T("inherit")+"\n"+lines(c.ki):""].filter(Boolean).join("\n");
+    h+=eff?`<p>${esc(eff).replace(/\n/g,"<br>")}</p>`:`<small>${esc(T("lb_nofx"))}</small>`;
     if(c.d&&c.d.length)h+=`<small>${esc(T("used_in"))}</small><div class="uses">${c.d.filter(byId).map(id=>`<button type="button" data-open="${esc(id)}">${esc(byId(id).name)}</button>`).join("")}</div>`;
   }
-  lb.querySelector(".info").innerHTML=h;
+  return h;
+}
+function openLb(btn){
+  const no=btn.dataset.cardno;
+  if(!img(no)&&!CARDS.some(x=>x.no===no))return;
+  const lb=$("#lb");const im=lb.querySelector("img");
+  if(img(no)){im.src=img(no);im.hidden=false;}else{im.removeAttribute("src");im.hidden=true;}
+  im.alt=btn.dataset.name||no;
+  lb.dataset.no=no;lb.querySelector(".info").innerHTML=lbInfo(no,btn.dataset.name);
+  /* a card outside the shipped list: fetch the pool, then fill in its text if the viewer still shows it */
+  if(!CARDS.some(x=>x.no===no))fullCards().then(()=>{if(!lb.hidden&&lb.dataset.no===no)lb.querySelector(".info").innerHTML=lbInfo(no,btn.dataset.name);});
   lb.hidden=false;lbFrom=btn;$("#lb-x").focus({preventScroll:true});
 }
 function closeLb(){$("#lb").hidden=true;if(lbFrom&&document.contains(lbFrom))lbFrom.focus({preventScroll:true});lbFrom=null;}
