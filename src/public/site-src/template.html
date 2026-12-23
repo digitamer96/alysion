@@ -1564,7 +1564,7 @@ function lbInfo(no,name){
     const st=[c.lv?`Lv.${c.lv}`:"",c.cost!=null?T("cost",{n:c.cost}):"",c.dp?`DP ${c.dp}`:""].filter(Boolean).join(" · ");
     h+=`<small>${c.c.map(x=>esc(T("c_"+x))).join("/")} · ${esc(T("type_"+(c.t==="digimon"?"d":c.t==="tamer"?"t":c.t==="option"?"o":"egg")))}${st?" · "+esc(st):""}</small>`;
     /* one line per timing: break where a new [timing] or keyword starts after a finished sentence */
-    const lines=t=>t.replace(/([.。≫])\s*(?=\[)/g,"$1\n");
+    const lines=t=>t.replace(/([.。≫])\s*(?=\[|≪[^≪≫]+≫[.。])/g,"$1\n");
     const eff=[c.k?lines(c.k):"",c.ki?T("inherit")+"\n"+lines(c.ki):""].filter(Boolean).join("\n");
     h+=eff?`<p>${esc(eff).replace(/\n/g,"<br>")}</p>`:`<small>${esc(T("lb_nofx"))}</small>`;
     if(c.d&&c.d.length)h+=`<small>${esc(T("used_in"))}</small><div class="uses">${c.d.filter(byId).map(id=>`<button type="button" data-open="${esc(id)}">${esc(byId(id).name)}</button>`).join("")}</div>`;
