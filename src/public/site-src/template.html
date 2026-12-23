@@ -6,6 +6,9 @@
 <title>__TITLE__</title>
 <meta name="description" content="__DESC__">
 <meta name="robots" content="index,follow">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="icon-180.png">
 <meta name="theme-color" content="#0b0f18">
 <meta property="og:type" content="website">
 <meta property="og:title" content="__TITLE__">
@@ -63,6 +66,11 @@ img{max-width:100%}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .vhide{display:none!important}
 .nob{white-space:nowrap}
+.nb{word-break:keep-all;overflow-wrap:anywhere}
+.nb .nob{display:inline-block;max-width:100%;white-space:normal}
+.jump{display:flex;flex-wrap:wrap;gap:4px 20px;margin-bottom:-18px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
+.near{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}
 .skip{position:absolute;left:8px;top:-80px;z-index:200;background:var(--surface);color:var(--fg);padding:10px 14px;border-radius:var(--r-s);box-shadow:var(--shadow);font-weight:700;text-decoration:none}
 .skip:focus{top:8px}
 
@@ -80,7 +88,9 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
 .hero{background:var(--ink);color:#fff}
 .hbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:max(10px,env(safe-area-inset-top,0px));padding-bottom:6px}
 .brand{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-family:var(--f-disp);font-weight:700;font-size:15px;letter-spacing:.06em;color:#fff;text-decoration:none;white-space:nowrap}
-.brand i{width:16px;height:16px;flex:none;background:linear-gradient(115deg,var(--flame) 0 48%,transparent 48% 54%,var(--ice) 54%);clip-path:polygon(24% 0,100% 0,76% 100%,0 100%)}
+.brand svg{width:32px;height:32px;flex:none}
+.hstats b{white-space:nowrap}
+#com-fold h2{margin:0;font-size:17px}
 .langs{display:flex;gap:2px}
 .langs a{position:relative;color:var(--ink-mute);text-decoration:none;font-size:13px;font-weight:600;padding:5px 10px;border-radius:var(--r-s);line-height:1.4;white-space:nowrap}
 .langs a::after{content:"";position:absolute;inset:-9px 0}
@@ -146,7 +156,7 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
   .hstats span:nth-child(n+3){display:none}
   .snav{position:fixed;top:auto;left:0;right:0;bottom:0;padding-bottom:env(safe-area-inset-bottom,0px);border-top:1px solid var(--ink-line)}
   .snav .wrap{gap:0;padding-left:4px;padding-right:4px}
-  .snav a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:4px;min-height:var(--nav-h);padding:0 1px;font-size:11.5px;line-height:1.15;text-align:center}
+  .snav a{flex:1 1 0;min-width:max-content;flex-direction:column;justify-content:center;gap:4px;min-height:var(--nav-h);padding:0 1px;font-size:11.5px;line-height:1.15;text-align:center}
   .snav a:first-child{margin-left:0}
   .snav a svg{width:21px;height:21px}
   .snav a.on::after{top:-1px;bottom:auto;left:22%;right:22%}
@@ -155,12 +165,14 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
   .subnav a{flex:none;padding:0 14px}
 }
 @media (max-width:380px){.brand{font-size:13px;letter-spacing:.02em;gap:7px}.langs a{padding:5px 7px;font-size:12px}}
+@media (max-width:350px){.brand{font-size:12px;letter-spacing:0;gap:5px}.brand svg{width:26px;height:26px}.hbar{gap:4px}.langs{gap:0}.langs a{padding:5px 6px}}
 
 /* ---------- page frame ---------- */
 main.wrap{display:flex;flex-direction:column;gap:44px;padding-top:18px;padding-bottom:56px}
 main.wrap>.subnav{margin-bottom:-20px}
 section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;min-width:0}
-.sh{display:flex;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}
+/* class names below are also used inside the practice game (.sim), so keep these rules out of it */
+.sh:where(:not(.sim *)){display:flex;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}
 .sh h2{margin:0;font-size:clamp(22px,2.6vw,27px);font-weight:700;letter-spacing:-.01em;line-height:1.3}
 .sh small{font-size:13px;color:var(--faint)}
 .lede{margin:0;color:var(--muted);font-size:15px;line-height:1.75;max-width:46em}
@@ -197,20 +209,20 @@ section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;m
 .badge.S,.flb.S{background:var(--s-f)}.badge.A,.flb.A{background:var(--a-f)}.badge.B,.flb.B{background:var(--b-f)}.badge.C,.flb.C,.flb.out{background:var(--c-f)}
 .chg{font-size:12px;font-weight:700;border-radius:5px;padding:1px 6px;line-height:1.5;white-space:nowrap}
 .chg.up{background:var(--b-soft);color:var(--b)}.chg.down{background:var(--bad-soft);color:var(--bad)}.chg.new{background:var(--accent-soft);color:var(--accent)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:6px 16px;border-radius:var(--r-s);border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.35;cursor:pointer}
-.btn:hover{border-color:var(--faint);background:var(--surface-2)}
-.btn.pri{background:var(--accent-f);border-color:var(--accent-f);color:#fff}
-.btn.pri:hover{background:color-mix(in srgb,var(--accent-f) 86%,#000)}
-.btn.warn{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var(--line))}
-.btn[disabled]{opacity:.5;cursor:default}
-.btn svg{width:16px;height:16px;flex:none}
+.btn:where(:not(.sim *)){display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:6px 16px;border-radius:var(--r-s);border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;font-weight:600;font-size:14.5px;line-height:1.35;cursor:pointer}
+.btn:where(:not(.sim *)):hover{border-color:var(--faint);background:var(--surface-2)}
+.btn:where(:not(.sim *)).pri{background:var(--accent-f);border-color:var(--accent-f);color:#fff}
+.btn:where(:not(.sim *)).pri:hover{background:color-mix(in srgb,var(--accent-f) 86%,#000)}
+.btn:where(:not(.sim *)).warn{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var(--line))}
+.btn:where(:not(.sim *))[disabled]{opacity:.5;cursor:default}
+.btn:where(:not(.sim *)) svg{width:16px;height:16px;flex:none}
 .lnk{border:0;background:none;padding:6px 0;margin:0;min-height:32px;color:var(--accent);font-weight:600;cursor:pointer;text-align:left;display:inline-flex;align-items:center;gap:7px;vertical-align:baseline}
 .lnk:hover{text-decoration:underline;text-underline-offset:3px}
-.term{background:none;border:0;border-bottom:1.5px dotted color-mix(in srgb,var(--accent) 75%,transparent);padding:0;margin:0;display:inline;cursor:help;color:inherit;font:inherit;line-height:inherit;text-align:inherit}
+.term{border-bottom:1.5px dotted color-mix(in srgb,var(--accent) 75%,transparent);cursor:help}
 .term:hover{color:var(--accent)}
-.seg2{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:3px;gap:2px}
-.seg2 button{border:0;background:none;border-radius:5px;min-height:38px;padding:0 14px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap}
-.seg2 button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.seg2:where(:not(.sim *)){display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:3px;gap:2px}
+.seg2:where(:not(.sim *)) button{border:0;background:none;border-radius:5px;min-height:38px;padding:0 14px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap}
+.seg2:where(:not(.sim *)) button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 
 /* ---------- tier board: S gets the most room, C the least ---------- */
 .tctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
@@ -228,11 +240,11 @@ section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;m
 .tile{position:relative;display:flex;flex-direction:column;min-width:0;padding:0;border:1px solid var(--line);border-radius:var(--r-s);background:var(--surface);color:inherit;text-align:left;text-decoration:none;cursor:pointer;overflow:hidden}
 .tile:hover{border-color:var(--faint)}
 .tile:hover .nm{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
-.tile .art{display:block;flex:none;height:96px;overflow:hidden;background:var(--surface-2)}
+.tile .art{position:relative;display:block;flex:none;height:96px;overflow:hidden;background:var(--surface-2)}
 .tile .art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 24%;transform:scale(1.18);transform-origin:50% 30%}
 .tile .bd{display:flex;flex-direction:column;gap:5px;padding:9px 11px 11px;min-width:0;flex:1}
 .tile .row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 7px;min-width:0}
-.tile .nm{order:-1;flex:1 0 100%;font-weight:700;font-size:15px;line-height:1.4;min-width:0}
+.tile .nm{overflow-wrap:anywhere;order:-1;flex:1 0 100%;font-weight:700;font-size:15px;line-height:1.4;min-width:0}
 .tile .sum{font-size:13.5px;line-height:1.6;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .tile .meta{display:flex;flex-wrap:wrap;gap:5px}
 .tile .tag{background:none;padding:0;white-space:normal}
@@ -269,15 +281,20 @@ section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;m
   .v-grid .tl.S+.tiles .nm{font-size:15px}
   .v-grid .tl.S+.tiles .sum{display:none}
   .tile .art{height:78px}
+  /* an odd last card fills the row instead of leaving a hole beside it */
+  .v-grid .tl:is(.S,.A)+.tiles .tile:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}
+  .v-grid .tl:is(.S,.A)+.tiles .tile:last-child:nth-child(odd) .art{width:calc(50% - 4px);height:auto;min-height:96px}
+  .v-grid .tl:is(.S,.A)+.tiles .tile:last-child:nth-child(odd) .art img{position:absolute;inset:0}
+  .v-grid .tl:is(.S,.A)+.tiles .tile:last-child:nth-child(odd) .bd{justify-content:center}
+  html:lang(en) :is(.cgrid,.cres,.udpick) .cn{font-size:12.5px;letter-spacing:-.015em}
   .tile .bd{padding:8px 9px 9px;gap:4px}
   .tile .nm{font-size:14px}
   .tile .tag{font-size:12px}
   :lang(ja) .tile .nm{font-feature-settings:"palt" 1;letter-spacing:-.01em}
   html:lang(ja) .v-grid .tl.S+.tiles .nm{font-size:14px}
-  .v-grid .tl:is(.B,.C)+.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .v-grid .tl:is(.B,.C)+.tiles .art,.v-grid .tl:is(.B,.C)+.tiles .art img{width:46px}
-  .v-grid .tl:is(.B,.C)+.tiles .art{min-height:62px}
-  .v-grid .tl:is(.B,.C)+.tiles .nm{font-size:13.5px}
+  .v-grid .tl:is(.B,.C)+.tiles{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+  .v-grid .tl:is(.B,.C)+.tiles .art,.v-grid .tl:is(.B,.C)+.tiles .art img{width:60px}
+  .v-grid .tl:is(.B,.C)+.tiles .art{min-height:64px}
   .v-list .tiles,.fav-g .tiles{grid-template-columns:1fr}
   .v-list .art{width:70px}
   .tfind{width:100%}
@@ -411,7 +428,7 @@ table.mu{border-collapse:separate;border-spacing:0;font-size:13px;min-width:100%
 summary.mrow{cursor:pointer}
 summary.mrow::-webkit-details-marker{display:none}
 :is(summary.mrow,div.mrow.na) .rl{flex:none;min-width:86px;text-align:center}
-.mrow .mn{min-width:0;font-weight:600;line-height:1.4;display:flex;align-items:center;gap:8px}
+.mrow .mn{overflow-wrap:anywhere;min-width:0;font-weight:600;line-height:1.4;display:flex;align-items:center;gap:8px}
 .mbody{padding:2px 14px 16px;display:flex;flex-direction:column;gap:10px}
 .mbody p{margin:0}
 @media (max-width:759px){.mu-wrap,#mu-legend,.mu-lede-d{display:none}.mu-list,.mu-lede-m{display:block}}
@@ -459,6 +476,8 @@ table.cp{width:100%;border-collapse:collapse}
 .fev{font-size:13.5px;line-height:1.6;color:var(--muted)}
 /* release line: what is out, what is next */
 .fline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:4px}
+.fline a{color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:2px}
+.fline li:hover b{text-decoration:underline;text-underline-offset:3px}
 .fline li{padding:14px 26px 14px 24px;background:var(--surface-2);background:color-mix(in srgb,var(--ice) 16%,var(--surface));clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%);display:flex;flex-direction:column;gap:2px;min-width:0;line-height:1.5}
 .fline li.out{background:var(--s-f);color:#fff}
 .fline b{font-size:16px}
@@ -469,7 +488,7 @@ table.cp{width:100%;border-collapse:collapse}
 .fsch .k{flex:none;min-width:4.6em;text-align:center;font-size:12.5px;font-weight:700;border-radius:5px;padding:1px 8px;background:var(--b-soft);color:var(--b)}
 .fsch .k.g{background:var(--warn-soft);color:var(--warn)}
 @media (max-width:640px){
-  .fline{grid-template-columns:1fr}
+  .fline{grid-template-columns:repeat(3,minmax(0,1fr))}
   .fline li{clip-path:none;padding:11px 14px;border-radius:var(--r-s)}
   .ftier{grid-template-columns:minmax(0,1fr);gap:8px}
   .ftier .tl{justify-content:flex-start;padding:5px 14px;font-size:20px;border-radius:5px;justify-self:start}
@@ -561,7 +580,7 @@ html[lang="en"] .nw{grid-template-columns:104px minmax(0,1fr)}
 /* ---------- popovers, toast ---------- */
 .pop{position:fixed;z-index:96;max-width:min(340px,calc(100vw - 24px));background:var(--fg);color:var(--bg);border-radius:var(--r-s);padding:12px 15px;font-size:14.5px;line-height:1.65;box-shadow:var(--shadow)}
 .pop b{display:block;font-size:15px;margin-bottom:2px}
-.toast{position:fixed;left:50%;bottom:calc(var(--nav-h) + max(20px,env(safe-area-inset-bottom,0px)));transform:translateX(-50%);z-index:97;width:max-content;max-width:calc(100vw - 32px);background:var(--fg);color:var(--bg);border-radius:var(--r-s);padding:11px 18px;font-size:14.5px;font-weight:600;line-height:1.5;text-align:center;box-shadow:var(--shadow)}
+.toast:where(:not(.sim *)){position:fixed;left:50%;bottom:calc(var(--nav-h) + max(20px,env(safe-area-inset-bottom,0px)));transform:translateX(-50%);z-index:97;width:max-content;max-width:calc(100vw - 32px);background:var(--fg);color:var(--bg);border-radius:var(--r-s);padding:11px 18px;font-size:14.5px;font-weight:600;line-height:1.5;text-align:center;box-shadow:var(--shadow)}
 
 /* ---------- deck sheet ---------- */
 .scrim{position:fixed;inset:0;background:rgba(5,8,15,.68);z-index:60;display:flex;justify-content:center}
@@ -618,7 +637,7 @@ html[lang="en"] .nw{grid-template-columns:104px minmax(0,1fr)}
 .blk-h h3{margin:0;font-size:21px;line-height:1.35}
 .blk-h small{display:block;font-size:13.5px;color:var(--faint);font-weight:500;margin-top:2px}
 .blk-b{padding:14px 22px 22px;display:flex;flex-direction:column;gap:20px}
-.lead{font-size:16.5px;margin:0}
+.lead:where(:not(.sim *)){font-size:16.5px;margin:0}
 .sub-h{font-size:15px;font-weight:700;color:var(--fg);margin:0 0 9px;line-height:1.45}
 .tl-list{list-style:none;margin:0;padding:0}
 .tl-list li{position:relative;padding:0 0 18px 24px}
@@ -648,7 +667,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 .total,.corebar{font-size:14.5px;color:var(--muted);margin:0}
 .total b,.corebar b{color:var(--fg)}
 .total+.corebar{margin-top:-14px}
-.cnt,.udpick .in{position:absolute;right:5px;bottom:5px;background:rgba(5,8,15,.88);color:#fff;font:700 15px/1 var(--f-disp);padding:5px 7px;border-radius:4px}
+.cnt:where(:not(.sim *)),.udpick .in{position:absolute;right:5px;bottom:5px;background:rgba(5,8,15,.88);color:#fff;font:700 15px/1 var(--f-disp);padding:5px 7px;border-radius:4px}
 .unv{color:var(--accent);font-size:11px;margin-left:1px}
 .cgrid li{min-width:0}
 .fx{display:inline-block;font-size:12px;font-weight:600;line-height:1.4;padding:1px 6px;border-radius:4px;border:1px dashed var(--faint);color:var(--muted);margin-top:4px}
@@ -727,7 +746,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 .pu-x{position:absolute;top:10px;right:10px;width:46px;height:46px;border-radius:var(--r-s);border:0;background:none;color:var(--muted);font-size:26px;line-height:1;cursor:pointer}
 .pu-x:hover{background:var(--surface-2)}
 .pu-more{align-self:flex-start;font-weight:700;padding:6px 0}
-.pu-a{display:flex;gap:8px;margin-top:4px}
+.pu-a{display:flex;gap:8px;margin-top:4px;position:sticky;bottom:-20px;background:var(--surface);padding:10px 0 20px;margin-bottom:-20px}
 .pu-a button{flex:1;min-height:48px;border-radius:var(--r-s);font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--surface)}
 .pu-a button.pri{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 
@@ -743,6 +762,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 .udth>*+*{margin-left:-24px}
 .udb{display:flex;flex-direction:column;gap:5px;min-width:0}
 .udb .nm{font-weight:700;font-size:16px;line-height:1.4;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.udm span{overflow-wrap:anywhere;min-width:0}
 .udm{font-size:13.5px;color:var(--faint);display:flex;flex-wrap:wrap;gap:4px 9px;align-items:center}
 .udtier{font-weight:700;font-size:13px;line-height:1.5;border-radius:5px;padding:1px 8px}
 .udtier.S{background:var(--s-soft);color:var(--s)}.udtier.A{background:var(--a-soft);color:var(--a)}.udtier.B{background:var(--b-soft);color:var(--b)}.udtier.C{background:var(--c-soft);color:var(--c)}
@@ -796,7 +816,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 <a class="skip" href="#app" id="skip">__SKIP__</a>
 <header class="hero">
   <div class="wrap gut hbar">
-    <a class="brand" href="./" aria-label="__TITLE__"><i aria-hidden="true"></i>ALYSION GUIDE</a>
+    <a class="brand" href="./" aria-label="__TITLE__">__LOGO__ALYSION GUIDE</a>
     <nav class="langs" aria-label="Language">__LANGNAV__</nav>
   </div>
   <div class="wrap gut htx">
@@ -819,6 +839,10 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
     <div class="tctl"><div class="filters" role="group" id="filters"></div><div class="tfind"><label class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="tq" autocomplete="off" enterkeyhint="search"><button type="button" id="tq-x" hidden>×</button></label><div class="seg2" role="group" id="tview"></div></div></div>
     <div class="tiers v-grid" id="tiers">__TIERSTATIC__</div>
     <div class="tbot"><p class="hint" id="t-tier-hint"></p><a class="btn" id="xshare" href="__XSHARE__" target="_blank" rel="noopener"></a></div>
+  </section>
+
+  <section class="sec" id="community" data-view="tier">
+    <details class="fold" id="com-fold"><summary><h2 id="t-com"></h2><small id="t-com-n"></small></summary><div class="fold-b"><p class="lede" id="t-com-lede"></p><div class="grid2" id="com"></div></div></details>
   </section>
 
   <section class="sec" id="matchup" data-view="matchup">
@@ -863,12 +887,6 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
     <p class="hint" id="rec-src"></p>
   </section>
 
-  <section class="sec" id="community" data-view="community">
-    <div class="sh"><h2 id="t-com"></h2></div>
-    <p class="lede" id="t-com-lede"></p>
-    <div class="grid2" id="com"></div>
-  </section>
-
   <section class="sec" id="ud" data-view="ud">
     <div class="sh"><h2 id="t-ud"></h2></div>
     <p class="lede" id="t-ud-lede"></p>
@@ -885,19 +903,24 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 
   <section class="sec" id="future" data-view="future">
     <div class="sh"><h2 id="t-fut"></h2><small id="t-fut-chk"></small></div>
-    <div id="fut-now" style="display:flex;flex-direction:column;gap:32px"></div>
-    <p class="lede" id="fut-basis"></p>
+    <p class="lede" id="t-fut-lede"></p>
     <ol class="fline" id="fut-line"></ol>
-    <div class="panel"><ul class="fsch" id="fut-sch"></ul></div>
-    <div id="fut" style="display:flex;flex-direction:column;gap:32px"></div>
-    <p class="hint" id="fut-src"></p>
   </section>
 
-  <section class="sec" id="pack" data-view="pack">
-    <div class="sh"><h2 id="t-pack"></h2></div>
+  <section class="sec" id="pack" data-view="future">
+    <div class="sh"><h2 id="t-pack"></h2><span class="fbadge" id="pack-badge"></span></div>
+    <div id="fut-now" style="display:flex;flex-direction:column;gap:32px"></div>
     <p class="lede" id="pack-basis"></p>
     <div id="packb" style="display:flex;flex-direction:column;gap:32px"></div>
     <p class="hint" id="pack-src"></p>
+  </section>
+
+  <section class="sec" id="next" data-view="future">
+    <div class="sh"><h2 id="t-next"></h2><span class="est" id="next-badge"></span></div>
+    <p class="lede" id="fut-basis"></p>
+    <div class="panel"><ul class="fsch" id="fut-sch"></ul></div>
+    <div id="fut" style="display:flex;flex-direction:column;gap:32px"></div>
+    <p class="hint" id="fut-src"></p>
   </section>
 
   <section class="sec" id="cards" data-view="cards">
@@ -911,6 +934,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
     </div>
   </section>
 
+  <nav class="jump" id="jump" data-view="info"></nav>
   <section class="sec" id="rank" data-view="info"></section>
 
   <section class="sec" id="patch" data-view="info">
@@ -1000,19 +1024,38 @@ function linkTerms(html){
   const seen=new Set();
   return html.split(/(<[^>]+>)/).map(part=>{
     if(part.startsWith("<"))return part;
-    return part.replace(termRe,m=>{const c=canon(m);if(!c||!GLOSS[c]||seen.has(c))return m;seen.add(c);return `<button type="button" class="term" data-t="${esc(c)}">${m}</button>`;});
+    return part.replace(termRe,m=>{const c=canon(m);if(!c||!GLOSS[c]||seen.has(c))return m;seen.add(c);return `<span role="button" tabindex="0" class="term" data-t="${esc(c)}">${m}</span>`;});
   }).join("");
 }
+/* keep card and pack codes (BT5-109, BD-05) on one line, and Korean middle dots on the line they end:
+   an invisible word joiner goes into the rendered text, and is taken out again when text is copied */
+const WJ="\u2060",CODE_RE=/\b([A-Z]{1,2}\d{0,2})-(\d{2,3})\b/g;
+function keepCodes(root){
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
+  while(n=w.nextNode()){
+    const t=n.nodeValue;if(t.length<8||t.includes(WJ)||!n.parentElement||n.parentElement.closest(".sim,script,style,textarea,option,svg"))continue;
+    let v=t.replace(CODE_RE,"$1"+WJ+"-"+WJ+"$2");
+    if(LANG==="ko")v=v.replace(/(\S)·(?=\S)/g,"$1"+WJ+"·");
+    if(v!==t)n.nodeValue=v;
+  }
+}
+document.addEventListener("copy",e=>{const t=String(getSelection());if(t.includes(WJ)&&e.clipboardData){e.clipboardData.setData("text/plain",t.split(WJ).join(""));e.preventDefault();}});
+keepCodes(document.body);
+new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType===1&&n.isConnected)keepCodes(n);}))).observe(document.body,{childList:true,subtree:true});
+/* deck and card names: allow line breaks only where a name naturally splits (Metal|Greymon) */
+const NAME_BR=__NAMEBR__;
+const nb=s=>`<span class="nb">${esc(s).split(/([(（][^()（）]{1,14}[)）])/).map((p,i)=>i%2?`<wbr><span class="nob">${p}</span>`:p.replace(NAME_BR,"$1<wbr>$2").replace(/[A-Za-z]+-[A-Z][a-z]+/g,'<span class="nob">$&</span>').replace(/([A-Za-z][a-z]{5,})(mon)\b/g,"$1&shy;$2")).join("")}</span>`;
 const plain=s=>String(s||"").replace(/\{\{|\}\}/g,"");
 const srcA=s=>s.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ");
 
 /* long news text: start each circled number on a new line */
 const brNum=h=>h.replace(/\s+(?=[\u2460-\u2473])/g,"<br>");
 /* readability (2026-12-17): split long single paragraphs into short ones by sentence */
-const SENT={ko:/(?<=\uB2E4\.|\uC694\.)\s+(?=[^\s<])/g,ja:/(?<=\u3002)(?=[^\s<\u300D\uFF09)])/g,en:/(?<=[a-z0-9%)\]]\.)\s+(?=[A-Z0-9"'(])/g};
+/* sentence ends, marked without lookbehind (Safari before 16.4 cannot parse it and would lose the whole script) */
+const SENT={ko:[/(\uB2E4\.|\uC694\.)\s+(?=[^\s<])/g],ja:[/(\u3002)(?=[^\s<\u300D\uFF09)])/g],en:[/([a-z0-9%)\]]\.)\s+(?=[A-Z0-9"'(])/g]};
 function paras(h,cls,mx){
   if(/[\u2460-\u2473]/.test(h))return brNum(h);
-  const re=SENT[LANG]||SENT.en;const parts=h.split(re);if(parts.length<(mx?2:3))return h;
+  const re=(SENT[LANG]||SENT.en)[0];const parts=h.replace(re,"$1\u0001").split("\u0001");if(parts.length<(mx?2:3))return h;
   const max=mx?(LANG==="en"?mx*1.9:mx):(LANG==="en"?230:120);const out=[];let cur="";
   for(const x of parts){const len=x.replace(/<[^>]+>/g,"").length;if(cur&&(cur.replace(/<[^>]+>/g,"").length+len>max)){out.push(cur);cur=x;}else cur=cur?cur+(LANG==="ja"?"":" ")+x:x;}
   if(cur)out.push(cur);
@@ -1033,11 +1076,11 @@ const chgHtml=id=>{const c=change(id);return c?`<span class="chg ${c.k}" title="
 const aliasOf=id=>(X.aliases[id]||[]);
 
 /* ---------- views (tabs) ---------- */
-const VIEWS=["tier","matchup","opp","record","start","community","ud","cards","pack","future","info"];
-const VNAV={tier:"nav_tier",matchup:"nav_mu",opp:"nav_opp",record:"nav_wl",start:"nav_start",community:"nav_com",ud:"nav_ud",cards:"nav_cards",pack:"nav_pack",future:"nav_fut",info:"nav_info"};
-const GRP=[["tier",["tier"],"nav_tier"],["matchup",["matchup","opp","record"],"nav_mu"],["start",["start"],"nav_start"],["community",["community","ud","cards","pack"],"nav_decks"],["future",["future"],"nav_fut"],["info",["info"],"nav_news"]];
+const VIEWS=["tier","matchup","opp","record","start","ud","cards","future","info"];
+const VNAV={tier:"nav_tier",matchup:"nav_mu",opp:"nav_opp",record:"nav_wl",start:"nav_start",ud:"nav_ud",cards:"nav_cards",future:"nav_fut",info:"nav_info"};
+const GRP=[["tier",["tier"],"nav_tier"],["matchup",["matchup","opp","record"],"nav_mu"],["start",["start"],"nav_start"],["ud",["ud"],"nav_decks"],["cards",["cards"],"nav_card"],["future",["future"],"nav_fut"],["info",["info"],"nav_news"]];
 const grpOf=v=>GRP.find(g=>g[1].includes(v))||GRP[0];
-const SEC2V={};document.querySelectorAll("[data-view]").forEach(s=>{if(s.id)SEC2V[s.id]=s.dataset.view;});
+const SEC2V={};document.querySelectorAll("[data-view]").forEach(s=>{if(s.id)SEC2V[s.id]=s.dataset.view;});SEC2V["fut-0"]=SEC2V["fut-1"]=SEC2V["fut-2"]="future";
 let view="tier";
 const langBase=[...document.querySelectorAll(".langs a")].map(a=>[a,a.getAttribute("href").split("#")[0]]);
 function setView(v,scroll){
@@ -1045,7 +1088,7 @@ function setView(v,scroll){
   const ch=v!==view;view=v;
   document.querySelectorAll("[data-view]").forEach(s=>s.classList.toggle("vhide",s.dataset.view!==v));
   $(".hero").classList.toggle("slim",v!=="tier");
-  const G=grpOf(v);const sb=$("#subnav");if(G[1].length>1&&G[0]!=="matchup"){sb.hidden=false;sb.setAttribute("aria-label",T(G[2]));sb.innerHTML=G[1].map(x=>`<a href="#${x}" data-tab="${x}"${x===v?' aria-current="page" class="on"':""}>${esc(T(VNAV[x]))}</a>`).join("");}else{sb.hidden=true;sb.innerHTML="";}
+  const G=grpOf(v);const sb=$("#subnav");if(G[1].length>1&&G[0]!=="matchup"){sb.hidden=false;sb.setAttribute("aria-label",T(G[2]));sb.innerHTML=G[1].map(x=>`<a href="#${x}" data-tab="${x}"${x===v?' aria-current="page" class="on"':""}>${esc(T(VNAV[x]))}</a>`).join("");const on=sb.querySelector(".on");if(on)sb.scrollLeft=on.offsetLeft-(sb.clientWidth-on.offsetWidth)/2;}else{sb.hidden=true;sb.innerHTML="";}
   document.querySelectorAll("#snav a").forEach(a=>{const on=a.dataset.nav===G[0];a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");if(on){const w=a.parentElement;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.clientWidth/2});}});
   langBase.forEach(([a,b])=>a.setAttribute("href",b+(v==="tier"?"":"#"+v)));
   if(scroll!==false&&ch)window.scrollTo(0,0);
@@ -1074,7 +1117,7 @@ function renderTop(){
   $("#h-sub").textContent=T("subtitle");
   $("#h-stats").innerHTML=[T("stat_upd",{d:`<b>${esc(META.updated.replace(/ KST$/,""))}</b>`}),T("stat_decks",{n:`<b>${DECKS.length}</b>`}),T("stat_cards",{n:`<b>${S.poolN}</b>`})].map(x=>`<span>${x}</span>`).join("");
   const nav=GRP.map(g=>[g[0],g[2]]);
-  $("#snav").innerHTML=nav.map(([id,k])=>`<a href="#${id}" data-nav="${id}">${TI[id==="community"?"ud":id]||""}<span>${esc(T(k)).replace("\u30FB","\u30FB<wbr>").replace(" &amp; "," &amp;<wbr> ")}</span></a>`).join("");
+  $("#snav").innerHTML=nav.map(([id,k])=>`<a href="#${id}" data-nav="${id}">${TI[id]||""}<span>${esc(T(k)).replace("\u30FB","\u30FB<wbr>").replace(" &amp; "," &amp;<wbr> ")}</span></a>`).join("");
   $("#cta").innerHTML=`<button type="button" class="pri" data-sim="" title="${esc(T("cta_sim_s"))}">${IC.sword}${esc(T("cta_sim"))}</button><a href="#opp">${esc(T("nav_opp"))}</a><a href="#record">${esc(T("nav_wl"))}</a>`;
   const s0=new Date(RANK_START).getTime(),s1=new Date(RANK_END).getTime(),now=Date.now(),se=$("#season");
   if(now>=s0&&now<s1){const dl=rankDays();
@@ -1090,7 +1133,7 @@ function renderFilters(){
     used.map(c=>`<button class="chip" type="button" data-c="${c}" aria-pressed="${filter===c}">${dot(c)}${esc(T("c_"+c))}</button>`).join("");
 }
 /* board (art) or list (with summaries) */
-const norm=s=>String(s||"").toLowerCase().normalize("NFKC").replace(/[\s・·\-‐－:：.,()（）「」]/g,"").replace(/[ァ-ヶ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-0x60));
+const norm=s=>String(s||"").split(WJ).join("").toLowerCase().normalize("NFKC").replace(/[\s・·\-‐－:：.,()（）「」]/g,"").replace(/[ァ-ヶ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-0x60));
 let tview=(()=>{try{return localStorage.getItem("tview")==="list"?"list":"grid";}catch(_){return "grid";}})();
 function renderTview(){
   $("#tiers").className="tiers v-"+tview;$("#tview").setAttribute("aria-label",T("tv_label"));
@@ -1120,7 +1163,7 @@ function flowHtml(id){
 }
 function tileHtml(d,fav,sub){
   const al=aliasOf(d.id).join(" / ");const f=isFav(d.id);
-  return `<button type="button" class="tile" data-id="${esc(d.id)}">${img(d.key)?`<span class="art"><img src="${img(d.key)}" alt="" loading="lazy" decoding="async"></span>`:""}<span class="bd"><span class="row"><span class="dots">${d.colors.map(dot).join("")}</span><span class="nm">${esc(d.name)}</span>${fav?`<span class="badge ${d.tier} tb">${d.tier}</span>`:chgHtml(d.id)}${f&&!fav?`<span class="fstar" aria-label="${esc(T("fav_on"))}">\u2605</span>`:""}</span>${al?`<span class="al">${esc(al)}</span>`:""}${sub?`<span class="sum fl">${esc(sub)}</span>`:fav?`<span class="sum fl">${favLine(d.id)}</span>`:`<span class="sum">${esc(plain(d.summary))}</span>`}<span class="meta"><span class="tag">${esc(d.type)}</span>${d.trust!=="mid"?`<span class="trust ${esc(d.trust)}">${esc(T("trust_"+d.trust))}</span>`:""}</span></span><span class="go" aria-hidden="true">\u203a</span></button>`;
+  return `<button type="button" class="tile" data-id="${esc(d.id)}">${img(d.key)?`<span class="art"><img src="${img(d.key)}" alt="" loading="lazy" decoding="async"></span>`:""}<span class="bd"><span class="row"><span class="dots">${d.colors.map(dot).join("")}</span><span class="nm">${nb(d.name)}</span>${fav?`<span class="badge ${d.tier} tb">${d.tier}</span>`:chgHtml(d.id)}${f&&!fav?`<span class="fstar" aria-label="${esc(T("fav_on"))}">\u2605</span>`:""}</span>${al?`<span class="al">${esc(al)}</span>`:""}${sub?`<span class="sum fl">${esc(sub)}</span>`:fav?`<span class="sum fl">${favLine(d.id)}</span>`:`<span class="sum">${esc(plain(d.summary))}</span>`}<span class="meta"><span class="tag">${esc(d.type)}</span>${d.trust!=="mid"?`<span class="trust ${esc(d.trust)}">${esc(T("trust_"+d.trust))}</span>`:""}</span></span><span class="go" aria-hidden="true">\u203a</span></button>`;
 }
 /* deck search: names and nicknames first, then decks that run a matching card */
 let tq0="";
@@ -1212,23 +1255,23 @@ function renderMUList(){
   if(!muMe||!ids.includes(muMe)||ids.includes(lsGet2("me","")))muMe=ids.includes(myDeck())?myDeck():(favs().find(x=>ids.includes(x))||muMe||ids[0]);
   const opts=ids.map(id=>`<option value="${esc(id)}"${id===muMe?" selected":""}>${esc(byId(id).name)}</option>`).join("");
   const rows=ids.filter(b=>b!==muMe).map(b=>{const m=mu(muMe,b);const B=byId(b);
-    if(!m)return `<li><div class="mrow na"><span class="rl na">?</span><span class="mn"><span class="dots">${B.colors.map(dot).join("")}</span>${esc(B.name)}</span></div></li>`;
+    if(!m)return `<li><div class="mrow na"><span class="rl na">?</span><span class="mn"><span class="dots">${B.colors.map(dot).join("")}</span>${nb(B.name)}</span></div></li>`;
     const r=String(m.r);
-    return `<li><details class="mrow-d"><summary class="mrow"><span class="rl ${RL[r]}">${RSYM[r]} ${esc(T("r_"+r))}</span><span class="mn"><span class="dots">${B.colors.map(dot).join("")}</span>${esc(B.name)}</span></summary><div class="mbody">${muBody(muMe,b)}</div></details></li>`;}).join("");
+    return `<li><details class="mrow-d"><summary class="mrow"><span class="rl ${RL[r]}">${RSYM[r]} ${esc(T("r_"+r))}</span><span class="mn"><span class="dots">${B.colors.map(dot).join("")}</span>${nb(B.name)}</span></summary><div class="mbody">${muBody(muMe,b)}</div></details></li>`;}).join("");
   box.innerHTML=`<label class="mu-me"><span>${esc(T("mu_me"))}</span><select id="mu-me">${opts}</select></label><ul class="mu-rows">${rows}</ul><p class="hint">${esc(T("mu_sim_note",{n:MU.simN}))}</p>`;
 }
 /* ---------- start / budget ---------- */
-function deckLink(id){const d=byId(id);if(!d)return esc(id);return `<button type="button" class="lnk" data-open="${esc(id)}"><span class="dots">${d.colors.map(dot).join("")}</span>${esc(d.name)}</button>`;}
+function deckLink(id){const d=byId(id);if(!d)return esc(id);return `<button type="button" class="lnk" data-open="${esc(id)}"><span class="dots">${d.colors.map(dot).join("")}</span>${nb(d.name)}</button>`;}
 function renderStart(){
   $("#rec-start").innerHTML=X.recs.start.filter(r=>byId(r.deck)).map((r,i)=>{const d=byId(r.deck);const cp=num(d.cp);
-    return `<div class="card"><div class="hd"><span class="rank">${i+1}</span>${img(d.key)?`<img src="${img(d.key)}" alt="${esc(d.name)}" loading="lazy">`:""}<div style="min-width:0"><h3><span class="dots">${d.colors.map(dot).join("")}</span>${esc(d.name)} <span class="badge ${d.tier}">${d.tier}</span></h3><span class="hint">${esc(T("cp_label"))} ${cp?fmt(cp):"—"}</span></div></div><p>${linkTerms(esc(r.why))}</p><div class="tbot" style="justify-content:flex-start"><button type="button" class="btn" data-open="${esc(d.id)}">${esc(T("open_guide"))}</button>${firstCode(d)?`<button type="button" class="btn" data-code="${esc(firstCode(d))}">${IC.copy}${esc(T("copy_code"))}</button>`:""}</div></div>`;}).join("");
+    return `<div class="card"><div class="hd"><span class="rank">${i+1}</span>${img(d.key)?`<img src="${img(d.key)}" alt="${esc(d.name)}" loading="lazy">`:""}<div style="min-width:0"><h3><span class="dots">${d.colors.map(dot).join("")}</span>${nb(d.name)} <span class="badge ${d.tier}">${d.tier}</span></h3><span class="hint">${esc(T("cp_label"))} ${cp?fmt(cp):"—"}</span></div></div><p>${linkTerms(esc(r.why))}</p><div class="tbot" style="justify-content:flex-start"><button type="button" class="btn" data-open="${esc(d.id)}">${esc(T("open_guide"))}</button>${firstCode(d)?`<button type="button" class="btn" data-code="${esc(firstCode(d))}">${IC.copy}${esc(T("copy_code"))}</button>`:""}</div></div>`;}).join("");
   const rows=DECKS.map(d=>({d,cp:num(d.cp)})).filter(x=>x.cp).sort((a,b)=>a.cp-b.cp||TRANK[a.d.tier]-TRANK[b.d.tier]);
   const max=Math.max(...rows.map(x=>x.cp));
   $("#budget").innerHTML=`<thead><tr><th>${esc(T("col_deck"))}</th><th>${esc(T("col_tier"))}</th><th style="text-align:right">${esc(T("cp_label"))}</th><th class="hide-m"><span class="vh">${esc(T("col_bar"))}</span></th></tr></thead><tbody>`+
     rows.map(x=>`<tr><td>${deckLink(x.d.id)}</td><td><span class="badge ${x.d.tier}">${x.d.tier}</span></td><td class="n">${fmt(x.cp)}</td><td class="hide-m" style="width:30%"><div class="bar"><i style="width:${Math.round(x.cp/max*100)}%"></i></div></td></tr>`).join("")+`</tbody>`;
   const noCp=DECKS.filter(d=>!num(d.cp)).map(d=>d.name);
   $("#t-budget-note").textContent=T("budget_note")+(noCp.length?" "+T("budget_nocp",{list:noCp.join(", ")}):"");
-  $("#rec-avoid").innerHTML=X.recs.avoid.filter(r=>byId(r.deck)).map(r=>`<li>${deckLink(r.deck)} — ${linkTerms(esc(r.why))}</li>`).join("");
+  $("#rec-avoid").innerHTML=X.recs.avoid.filter(r=>byId(r.deck)).map(r=>`<li>${deckLink(r.deck)}<br>${linkTerms(esc(r.why))}</li>`).join("");
   $("#rec-src").innerHTML=T("src_label")+" "+X.recs.src.map(([n,u,d])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a> (${esc(d)})`).join(" · ");
 }
 
@@ -1240,10 +1283,11 @@ function keyChip(no,name){
 const cardName=no=>{const c=CARDS.find(x=>x.no===no);if(c)return c.n;const f=X.future&&X.future.names&&X.future.names[no];return f||no;};
 function recipeHtml(r){
   const m=r.main.reduce((a,c)=>a+c[1],0),e=r.eggs.reduce((a,c)=>a+c[1],0);
-  const li=c=>`<li>${cimg(c[0],c[2],c[1])}<span class="cn">${esc(c[2])}</span><span class="cno">${esc(c[0])}</span></li>`;
+  const li=c=>`<li>${cimg(c[0],c[2],c[1])}<span class="cn">${nb(c[2])}</span><span class="cno">${esc(c[0])}</span></li>`;
   return `<p class="total">${T(r.cp?"recipe_total":"me_short",{m:`<b>${m}</b>`,e:`<b>${e}</b>`,cp:esc(r.cp||"")})}</p><div class="grp"><h4><span>${esc(T("g_egg"))}</span><span>${e}</span></h4><ul class="cgrid">${r.eggs.map(li).join("")}</ul></div><div class="grp"><h4><span>${esc(T("g_main"))}</span><span>${m}</span></h4><ul class="cgrid">${r.main.map(li).join("")}</ul></div>`;
 }
 function renderCommunity(){
+  $("#t-com-n").textContent=X.community.length;
   $("#com").innerHTML=X.community.map(c=>{
     const st=`<span class="status ${c.status}">${esc(T("st_"+c.status))}</span>`;
     const close=(c.closest||[]).filter(byId);
@@ -1251,7 +1295,7 @@ function renderCommunity(){
       (c.recipe?`<details class="vari"><summary><b>${esc(T("show_recipe"))}</b><span>${esc(c.recipe.src[0])} · ${esc(c.recipe.src[2])}</span></summary><div class="vari-b">${recipeHtml(c.recipe)}</div></details>`:"")+
       `<p>${paras(linkTerms(esc(c.desc)))}</p>`+
       (c.keys&&c.keys.length?`<div><p class="hint" style="margin-bottom:6px">${esc(T("key_cards"))}</p><div class="keys">${c.keys.map(n=>keyChip(n,cardName(n))).join("")}</div></div>`:"")+
-      (close.length?`<p class="hint">${esc(T("closest"))} ${close.map(deckLink).join(" · ")}</p>`:"")+
+      (close.length?`<p class="hint near"><span>${esc(T("closest"))}</span>${close.map(deckLink).join("")}</p>`:"")+
       (c.howto&&c.howto.length?`<details class="vari hw"><summary><b>${esc(T("howto"))}</b><span>${c.howto.length}</span></summary><div class="vari-b"><ul class="ul">${c.howto.map(h=>`<li>${linkTerms(esc(h))}</li>`).join("")}</ul></div></details>`:"")+
       `<p class="hint">${esc(T("src_label"))} ${c.src.map(([n,u,d])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a> (${esc(d)})`).join(" · ")}</p></div>`;
   }).join("");
@@ -1302,21 +1346,23 @@ const ftiers=s=>s.tiers.map(t=>`<div class="ftier"><div class="tl ${t.tier}">${t
 const srcLine=a=>T("src_label")+" "+a.map(([n,u,d])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a> (${esc(d)})`).join(" \u00b7 ");
 function renderPack(){
   const P=X.pack,N=P.now;
-  $("#t-pack").textContent=P.title;$("#pack-basis").innerHTML=paras(esc(P.basis),"lede");
-  $("#packb").innerHTML=`<div class="fset"><h3>${esc(N.label)}<span class="fbadge">${esc(N.badge)}</span></h3><div class="panel"><ul class="fnowl">${N.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div></div>`+
-    `<div class="fset"><h3>${esc(N.hot_label)}</h3><div class="fcards">${N.hot.map(d=>fcard(d,d.tag)).join("")}</div><p class="hint">${esc(N.note)}</p></div>`;
+  $("#t-pack").textContent=P.title;$("#pack-badge").textContent=N.badge;$("#pack-basis").innerHTML=paras(esc(P.basis),"lede");
+  $("#packb").innerHTML=`<div class="panel"><ul class="fnowl">${N.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`+
+    `<details class="fold"><summary><span>${esc(N.hot_label)}</span><small>${N.hot.length}</small></summary><div class="fold-b"><div class="fcards">${N.hot.map(d=>fcard(d,d.tag)).join("")}</div><p class="hint">${esc(N.note)}</p></div></details>`;
   $("#pack-src").innerHTML=srcLine(P.src);
   // tier forecast for the pack that is already out: shown first on the preview tab until real data replaces it (sets = [])
   $("#fut-now").innerHTML=P.sets.map(s=>`<div class="fset"><h3>${esc(s.label)}<span class="est">${esc(T("fut_est"))}</span></h3>${s.lead?`<div class="panel">${paras(esc(s.lead))}</div>`:""}${ftiers(s)}${s.note?`<p class="hint">${esc(s.note)}</p>`:""}${s.src?`<p class="hint">${srcLine(s.src)}</p>`:""}</div>`).join("");
   $("#fut-now").hidden=!P.sets.length;
 }
 function renderFuture(){
+  $("#jump").setAttribute("aria-label",T("jump_l"));$("#jump").innerHTML=[["rank","jump_rank"],["patch","jump_patch"],["spend","jump_spend"],["more","jump_more"]].map(([h,k])=>`<a href="#${h}" data-jumpto>${esc(T(k))}</a>`).join("");
   const F=X.future;
   $("#t-fut-chk").textContent=T("checked",{d:F.checked});
   $("#fut-basis").innerHTML=paras(esc(F.basis),"lede");
-  $("#fut-line").innerHTML=F.line.map(l=>`<li${l.out?' class="out"':""}><b>${esc(l.name)}</b><span>${esc(l.when)}</span></li>`).join("");
+  $("#t-next").textContent=T("fut_next_h");$("#next-badge").textContent=T("fut_est");$("#t-fut-lede").textContent=T("fut_lede");
+  let up=0;$("#fut-line").innerHTML=F.line.map(l=>`<li${l.out?' class="out"':""}><a href="#${l.out?"pack":"fut-"+up++}" data-jumpto><b>${esc(l.name)}</b><span>${esc(l.when)}</span></a></li>`).join("");
   $("#fut-sch").innerHTML=F.items.map(i=>`<li><span class="k${i.sure?"":" g"}">${esc(T(i.sure?"fut_sure":"fut_est"))}</span><span>${esc(i.t)}</span></li>`).join("");
-  $("#fut").innerHTML=F.sets.map(s=>`<div class="fset"><h3>${esc(s.label)}<span class="est">${esc(T("fut_est"))}</span></h3>${s.lead?`<p class="lede">${esc(s.lead)}</p>`:""}${ftiers(s)}</div>`).join("");
+  $("#fut").innerHTML=F.sets.map((s,i)=>`<div class="fset" id="fut-${i}"><h3>${esc(s.label)}<span class="est">${esc(T("fut_est"))}</span></h3>${s.lead?`<p class="lede">${esc(s.lead)}</p>`:""}${ftiers(s)}</div>`).join("");
   $("#fut-src").innerHTML=srcLine(F.src);
 }
 
@@ -1354,7 +1400,7 @@ function renderCards(){
   const hits=cardHits();
   $("#cres-n").textContent=T("cres_n",{n:hits.length});
   if(!hits.length&&cq){$("#cres").innerHTML=csEmpty();$("#cmore").hidden=true;$("#q-x").hidden=!cq;return;}
-  $("#cres").innerHTML=hits.slice(0,climit).map(c=>`<button type="button" data-cardno="${esc(c.no)}" data-name="${esc(c.n)}"><span class="im">${img(c.no)?`<img src="${img(c.no)}" alt="${esc(c.n)} ${esc(c.no)}" loading="lazy" decoding="async">`:`<span class="ph" style="background:${CBG[c.c[0]]||"#eee"};color:#222">${esc(c.n)}</span>`}</span><span class="cn">${esc(c.n)}</span><span class="cno">${esc(c.no)}</span></button>`).join("");
+  $("#cres").innerHTML=hits.slice(0,climit).map(c=>`<button type="button" data-cardno="${esc(c.no)}" data-name="${esc(c.n)}"><span class="im">${img(c.no)?`<img src="${img(c.no)}" alt="${esc(c.n)} ${esc(c.no)}" loading="lazy" decoding="async">`:`<span class="ph" style="background:${CBG[c.c[0]]||"#eee"};color:#222">${nb(c.n)}</span>`}</span><span class="cn">${nb(c.n)}</span><span class="cno">${esc(c.no)}</span></button>`).join("");
   const more=hits.length-climit;$("#cmore").hidden=more<=0;$("#cmore").textContent=T("more_n",{n:more});
   $("#q-x").hidden=!cq;
 }
@@ -1414,7 +1460,7 @@ function cardList(d,noCopy){
   return `<p class="total">${T("recipe_total",{m:`<b>${mT}</b>`,e:`<b>${eT}</b>`,cp:esc(d.cp||"—")})}${mT!==50?` <span class="trust low">${esc(T("not50"))}</span>`:""}</p>`+
     (noCopy?"":`<p class="corebar">${d.recipeDate?esc(T("recipe_date",{d:d.recipeDate}))+" · ":""}${core?T(core.n===1?"core_sum1":"core_sum",{c:`<b>${d.main.filter(c=>core.set.has(c[2])).reduce((a,c)=>a+c[1],0)}</b>`,f:`<b>${d.main.filter(c=>!core.set.has(c[2])).reduce((a,c)=>a+c[1],0)}</b>`,n:core.n,k:core.need}):esc(T("core_none"))}</p>`)+
     groups.map(([g,cs])=>`<div class="grp"><h4><span>${esc(g)}</span><span>${cs.reduce((a,c)=>a+c[0],0)}</span></h4><ul class="cgrid">`+
-      cs.map(c=>{const fl=core&&g!==T("g_egg")&&!core.set.has(c[1]);return `<li${fl?' class="flex"':""}>${cimg(c[1],c[2],c[0])}<span class="cn">${esc(c[2])}${UNV.has(c[1])?`<sup class="unv" title="${esc(T("unv"))}">＊</sup>`:""}</span><span class="cno">${esc(c[1])}</span>${fl?`<span class="fx">${esc(T("flex_tag"))}</span>`:""}</li>`;}).join("")+`</ul></div>`).join("")+
+      cs.map(c=>{const fl=core&&g!==T("g_egg")&&!core.set.has(c[1]);return `<li${fl?' class="flex"':""}>${cimg(c[1],c[2],c[0])}<span class="cn">${nb(c[2])}${UNV.has(c[1])?`<sup class="unv" title="${esc(T("unv"))}">＊</sup>`:""}</span><span class="cno">${esc(c[1])}</span>${fl?`<span class="fx">${esc(T("flex_tag"))}</span>`:""}</li>`;}).join("")+`</ul></div>`).join("")+
     `<p class="hint">${esc(T("tap_zoom"))}${cs0(d)?" "+esc(T("unv_note")):""}</p>`+
     (noCopy?"":`<div><button type="button" class="btn" data-copylist="${esc(d.id)}">${IC.copy}${esc(T("copy_list"))}</button></div>`);
 }
@@ -1644,7 +1690,7 @@ function udRenderDet(){
   if(d.err){$("#ud-body").innerHTML=back+`<p class="udempty">${esc(d.err)}</p>`;return;}
   const mine=lsGet("ud-mine",{})[d.id],reported=lsGet("ud-rep",[]).includes(d.id);
   const main=d.main.slice().sort((a,b)=>byOrd(a[0],b[0]));
-  const grid=udGroups(d.eggs,main).map(([g,cs])=>`<div class="grp"><h4><span>${esc(g)}</span><span>${cs.reduce((a,c)=>a+c[1],0)}</span></h4><ul class="cgrid">${cs.map(([no,n])=>`<li>${cimg(no,pn(no),n)}<span class="cn">${esc(pn(no))}</span><span class="cno">${esc(no)}</span></li>`).join("")}</ul></div>`).join("");
+  const grid=udGroups(d.eggs,main).map(([g,cs])=>`<div class="grp"><h4><span>${esc(g)}</span><span>${cs.reduce((a,c)=>a+c[1],0)}</span></h4><ul class="cgrid">${cs.map(([no,n])=>`<li>${cimg(no,pn(no),n)}<span class="cn">${nb(pn(no))}</span><span class="cno">${esc(no)}</span></li>`).join("")}</ul></div>`).join("");
   let rep;
   if(reported)rep=`<span>${esc(T("ud_rep_done"))}</span>`;
   else if(udRep==="ask")rep=`<span>${esc(T("ud_rep_ask"))}</span><button type="button" class="btn warn" data-udrep="yes">${esc(T("ud_rep_yes"))}</button><button type="button" class="btn" data-udrep="no">${esc(T("ud_cancel"))}</button>`;
@@ -1682,13 +1728,13 @@ function udDeckHtml(){
   const all=[...Object.entries(DR.eggs),...Object.entries(DR.main)].sort((a,b)=>byOrd(a[0],b[0]));
   if(!all.length)return `<p class="hint">${esc(T("ud_empty_deck"))}</p>`;
   const gs=udGroups(Object.entries(DR.eggs),Object.entries(DR.main).sort((a,b)=>byOrd(a[0],b[0])));
-  return gs.filter(g=>g[1].length).map(([g,cs])=>`<div class="grp"><h4><span>${esc(g)}</span><span>${cs.reduce((a,c)=>a+c[1],0)}</span></h4><ul class="cgrid">${cs.map(([no,n])=>`<li>${cimg(no,pn(no),n)}<span class="udpm"><button type="button" data-udsub="${esc(no)}" aria-label="${esc(T("ud_minus",{n:pn(no)}))}">−</button><button type="button" data-udadd="${esc(no)}" aria-label="${esc(T("ud_plus",{n:pn(no)}))}">+</button></span><span class="cn">${esc(pn(no))}</span></li>`).join("")}</ul></div>`).join("");
+  return gs.filter(g=>g[1].length).map(([g,cs])=>`<div class="grp"><h4><span>${esc(g)}</span><span>${cs.reduce((a,c)=>a+c[1],0)}</span></h4><ul class="cgrid">${cs.map(([no,n])=>`<li>${cimg(no,pn(no),n)}<span class="udpm"><button type="button" data-udsub="${esc(no)}" aria-label="${esc(T("ud_minus",{n:pn(no)}))}">−</button><button type="button" data-udadd="${esc(no)}" aria-label="${esc(T("ud_plus",{n:pn(no)}))}">+</button></span><span class="cn">${nb(pn(no))}</span></li>`).join("")}</ul></div>`).join("");
 }
 function udHits(){const q=norm(bq);return POOL.filter(c=>(!bc||c.c.includes(bc))&&(!bt||c.t===bt)&&(!q||c._s.includes(q)));}
 function udPickHtml(){
   const hs=udHits();
   return `<p class="hint">${esc(T("cres_n",{n:hs.length}))} · ${esc(T("ud_pick_hint"))}</p><div class="udpick">`+hs.slice(0,blim).map(c=>{const n=(DR.eggs[c.no]||0)+(DR.main[c.no]||0);
-    return `<button type="button" data-udadd="${esc(c.no)}" aria-label="${esc(T("ud_plus",{n:c[LANG]||c.ja}))}"><span class="im">${pimg(c.no)?`<img src="${pimg(c.no)}" alt="${esc(c[LANG]||c.ja)} ${esc(c.no)}" loading="lazy" decoding="async">`:`<span class="ph" style="background:${CBG[c.c[0]]||"#eee"};color:#222">${esc(c[LANG]||c.ja)}</span>`}${n?`<span class="in">${n}</span>`:""}</span><span class="cn">${esc(c[LANG]||c.ja)}</span><span class="cno">${esc(c.no)}</span></button>`;}).join("")+`</div>`+
+    return `<button type="button" data-udadd="${esc(c.no)}" aria-label="${esc(T("ud_plus",{n:c[LANG]||c.ja}))}"><span class="im">${pimg(c.no)?`<img src="${pimg(c.no)}" alt="${esc(c[LANG]||c.ja)} ${esc(c.no)}" loading="lazy" decoding="async">`:`<span class="ph" style="background:${CBG[c.c[0]]||"#eee"};color:#222">${esc(c[LANG]||c.ja)}</span>`}${n?`<span class="in">${n}</span>`:""}</span><span class="cn">${nb(c[LANG]||c.ja)}</span><span class="cno">${esc(c.no)}</span></button>`;}).join("")+`</div>`+
     (hs.length>blim?`<button type="button" class="btn" data-udbmore style="align-self:center">${esc(T("more_n",{n:hs.length-blim}))}</button>`:"");
 }
 function udRefreshB(){const s=$("#ud-stat");if(!s)return;s.outerHTML=udStat();$("#ud-deck").innerHTML=udDeckHtml();$("#ud-pick").innerHTML=udPickHtml();udErrsShow(false);}
@@ -1971,6 +2017,7 @@ document.addEventListener("click",e=>{
   const tile=t.closest(".tile");if(tile){showDeck(tile.dataset.id);return;}
   const op=t.closest("[data-open]");if(op){showDeck(op.dataset.open);return;}
   const mc=t.closest(".mc[data-a]");if(mc){muSel=mc.dataset.a+"|"+mc.dataset.b;document.querySelectorAll(".mc[aria-pressed]").forEach(b=>b.setAttribute("aria-pressed",String(b===mc)));renderMUDet();if(window.innerWidth<900)$("#mu-det").scrollIntoView({behavior:"smooth",block:"nearest"});return;}
+  const jt=t.closest("[data-jumpto]");if(jt){const el=document.getElementById(jt.getAttribute("href").slice(1));if(el){e.preventDefault();try{history.replaceState(null,"",jt.getAttribute("href"));}catch(_){}el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});}return;}
   const jb=t.closest("[data-jump]");if(jb){const el=document.getElementById(jb.dataset.jump);if(el)el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return;}
   if(t.closest("#close")||t.closest("#home")||t.id==="scrim"){closeDeck();return;}
   const cb=t.closest("[data-code]");if(cb){copyText(cb.dataset.code,T("copied_code",{c:cb.dataset.code}));return;}
@@ -1980,7 +2027,7 @@ document.addEventListener("click",e=>{
 });
 let qTm=null;
 $("#q").addEventListener("input",e=>{clearTimeout(qTm);qTm=setTimeout(()=>{cq=e.target.value;climit=30;renderCards();},120);});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!$("#lb").hidden)closeLb();else if(!pop.hidden)hidePop();else if(!$("#scrim").hidden)closeDeck();}});
+document.addEventListener("keydown",e=>{const tm=e.target.closest&&e.target.closest(".term");if(tm&&(e.key==="Enter"||e.key===" ")){e.preventDefault();tm.click();return;}if(e.key==="Escape"){if(!$("#lb").hidden)closeLb();else if(!pop.hidden)hidePop();else if(!$("#scrim").hidden)closeDeck();}});
 window.addEventListener("scroll",e=>{
   if(popFor&&Math.abs(popFor.getBoundingClientRect().top-popY)>24)hidePop();
   if(e.target&&e.target.id==="sheet"){let cur=SECS[0][0];for(const [k] of SECS){const el=document.getElementById(k);if(el&&el.getBoundingClientRect().top<150)cur=k;}e.target.querySelectorAll(".seg button").forEach(b=>b.classList.toggle("on",b.dataset.jump===cur));}
@@ -1990,7 +2037,7 @@ function route(first){const id=decodeURIComponent(location.hash.slice(1));
   pushed=false;if(!$("#scrim").hidden)hideSheet();
   if(/^ud-\d+$/.test(id)){const was=view;setView("ud");udRoute(id);if(was==="ud"&&!first){const el=$("#ud");if(el.getBoundingClientRect().top<0)el.scrollIntoView();}return;}
   if(id==="ud"){setView("ud");udRoute("ud");return;}
-  if(VIEWS.includes(id)){setView(id);if(first)window.scrollTo(0,0);}else if(SEC2V[id]){setView(SEC2V[id]);const el=document.getElementById(id);if(el&&id!==SEC2V[id])el.scrollIntoView();}else setView("tier");}
+  if(VIEWS.includes(id)){setView(id);if(first)window.scrollTo(0,0);}else if(SEC2V[id]){setView(SEC2V[id]);const el=document.getElementById(id);if(id==="community")$("#com-fold").open=true;if(el&&id!==SEC2V[id])el.scrollIntoView();}else setView("tier");}
 window.addEventListener("hashchange",()=>route(false));
 
 renderTop();renderStatic();renderRank();renderFilters();renderTview();renderTiers();renderMU();renderStart();renderCommunity();renderHistory();renderPack();renderFuture();renderCF();renderCards();

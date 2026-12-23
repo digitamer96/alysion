@@ -10,5 +10,5 @@ mkdir -p "$S/board/cards" && cp "$R"/cards/*.webp "$S/board/cards/"
 cd "$S/public" && node make-public.js
 # 3) 결과를 저장소 맨 위로 (Claude 쪽 publish.sh 와 같은 파일 목록)
 cp index.html en.html ko.html sim.js sim-en.js sim-ko.js og.jpg pool.json sitemap.xml "$R/"
-cp site-src/404.html "$R/" && rm -rf "$R/cards" && cp -r cards "$R/" && rm -rf "$R/deck" && cp -r deck "$R/" && touch "$R/.nojekyll"
+cp site-src/404.html site-src/logo.svg site-src/icon.svg site-src/icon-96.png site-src/icon-180.png "$R/" && rm -rf "$R/cards" && cp -r cards "$R/" && rm -rf "$R/deck" && cp -r deck "$R/" && touch "$R/.nojekyll"
 echo "완료: 저장소 맨 위 파일이 새로 만들어졌습니다. git diff 로 확인 후 커밋하세요."
