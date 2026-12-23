@@ -186,7 +186,7 @@
     "en": "Yellow Security Control (Recovery)",
     "ko": "노랑 시큐리티 컨트롤 (시큐컨)"
    },
-   "status": "mention",
+   "status": "listed",
    "desc": {
     "ja": "リカバリーでセキュリティを積み直し、セキュリティに仕込んだオプションやテイマーで相手のアタックを返すデッキです。Game8が12/09のTier表に「セキュリティコントロール」として初めて載せ、12/11にレシピが公開されたため、いまはティア表の「黄赤セキュリティコントロール（セキュコン）」に正式に載せています。レシピと対策はそちらを見てください。",
     "en": "Rebuilds security with Recovery and punishes attacks with Options and Tamers hidden in security. Game8 first listed it as \"Security Control\" on 12/09 and published the recipe on 12/11, so it's now a full entry on our tier list as \"Yellow-Red Security Control (SecCon)\". See that entry for the recipe and counterplay.",
@@ -200,6 +200,7 @@
     "ST1-16"
    ],
    "closest": [
+    "seccon",
     "ultimate",
     "wargreymon"
    ],
