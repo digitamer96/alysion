@@ -1153,7 +1153,7 @@ const SIM_MAKE_AI=makeAI;
 .sim button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .sim .topb{display:flex;align-items:center;gap:8px;padding:10px max(12px,env(safe-area-inset-left)) 8px;border-bottom:1px solid var(--line);background:var(--surface);flex:none}
 .sim .topb .t{flex:1;min-width:0;text-align:center;font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sim .topb .t small{display:block;font-weight:500;font-size:11.5px;color:var(--muted)}
+.sim .topb .t small{display:block;overflow:hidden;text-overflow:ellipsis;font-weight:500;font-size:11.5px;color:var(--muted)}
 .sim .tb{border:1px solid var(--line);background:var(--surface-2);border-radius:10px;padding:7px 11px;font-size:13.5px;font-weight:600;display:inline-flex;align-items:center;gap:4px;min-height:36px}
 .sim .tb svg{width:16px;height:16px}
 .sim .scroll{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
@@ -1184,7 +1184,7 @@ const SIM_MAKE_AI=makeAI;
 .sim .go button[disabled]{opacity:.45}
 
 .sim .board{flex:1;display:flex;flex-direction:column;min-height:0;max-width:560px;width:100%;margin:0 auto}
-.sim .zone{padding:6px 10px;display:flex;flex-direction:column;gap:5px;flex:0 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden}
+.sim .zone{padding:6px 10px;display:flex;flex-direction:column;gap:5px;flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden}
 .sim .zone.cl{background:color-mix(in srgb,var(--claude) 6%,var(--bg))}
 .sim .zone.me{background:color-mix(in srgb,var(--mine) 6%,var(--bg))}
 .sim .who{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);flex-wrap:wrap}
@@ -1292,7 +1292,7 @@ const SIM_MAKE_AI=makeAI;
 .sim .terms h4{font-size:12px;color:var(--muted);margin:0 0 4px;font-weight:700}
 .sim .terms div{padding:7px 0;border-top:1px solid var(--line)}
 .sim .terms b{margin-right:6px}
-.sim .toast{position:fixed;left:50%;top:calc(60px + env(safe-area-inset-top));transform:translateX(-50%);z-index:8;background:var(--fg);color:var(--bg);font-size:13.5px;line-height:1.5;padding:10px 14px;border-radius:12px;width:max-content;max-width:min(92vw,420px);box-shadow:var(--shadow);animation:simUp .18s}
+.sim .toast{position:fixed;left:50%;top:calc(60px + env(safe-area-inset-top));bottom:auto;transform:translateX(-50%);z-index:8;background:var(--fg);color:var(--bg);font-size:13.5px;line-height:1.5;padding:10px 14px;border-radius:12px;width:max-content;max-width:min(92vw,420px);box-shadow:var(--shadow);animation:simUp .18s}
 .sim .toast b{display:block;margin-bottom:1px}
 .sim .tb.ic{padding:7px;width:36px;justify-content:center}
 .sim .tb.ic svg{width:18px;height:18px}

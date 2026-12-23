@@ -79,11 +79,6 @@
   "en": "Start",
   "ko": "입문 추천"
  },
- "nav_com": {
-  "ja": "話題のデッキ",
-  "en": "Community decks",
-  "ko": "화제의 덱"
- },
  "nav_hist": {
   "ja": "ティアの変化",
   "en": "Tier changes",
@@ -165,9 +160,9 @@
   "ko": "처음 만들 덱"
  },
  "sec_com": {
-  "ja": "話題のデッキ名",
-  "en": "Decks people talk about",
-  "ko": "자주 보이는 덱 이름"
+  "ja": "ティア表にないデッキ名",
+  "en": "Not on the tier list?",
+  "ko": "티어표에 없는 덱 이름"
  },
  "sec_hist": {
   "ja": "ティアの変化",
@@ -175,9 +170,9 @@
   "ko": "티어 변동 기록"
  },
  "sec_fut": {
-  "ja": "未来視：これから来るデッキ",
-  "en": "Next up: decks to expect",
-  "ko": "미래시: 앞으로 나올 덱"
+  "ja": "未来視：新しい弾とこれからの弾",
+  "en": "Next up: the new pack and what comes after",
+  "ko": "미래시: 새 팩과 다음 팩"
  },
  "sec_cards": {
   "ja": "カード検索",
@@ -1452,7 +1447,7 @@
  "nav_decks": {
   "ja": "デッキ",
   "en": "Decks",
-  "ko": "덱·카드"
+  "ko": "자작덱"
  },
  "nav_news": {
   "ja": "お知らせ",
@@ -1804,11 +1799,6 @@
   "en": "Digimon Alysion: {n} ({t} tier) deck recipe, deck code & how to play",
   "ko": "디지몬 알리시온 {n} ({t}티어) 덱 레시피·덱 코드·운영법"
  },
- "nav_pack": {
-  "ja": "5弾まとめ",
-  "en": "Pack 5 guide",
-  "ko": "5탄 정리"
- },
  "fut_sure": {
   "ja": "確定",
   "en": "Confirmed",
@@ -1838,6 +1828,46 @@
   "ja": "BD-05の新カード",
   "en": "New in BD-05",
   "ko": "BD-05 새 카드"
+ },
+ "fut_next_h": {
+  "ja": "まだ出ていない弾の予想",
+  "en": "Packs that aren't out yet",
+  "ko": "아직 나오지 않은 팩 예상"
+ },
+ "fut_lede": {
+  "ja": "出たばかりの弾と、これから出る弾の注目デッキです。弾を押すとその場所へ移動します。",
+  "en": "Decks to watch in the newest pack and the ones still to come. Tap a pack to jump to it.",
+  "ko": "막 나온 팩과 앞으로 나올 팩에서 눈여겨볼 덱입니다. 팩을 누르면 그 자리로 갑니다."
+ },
+ "jump_l": {
+  "ja": "このページの項目",
+  "en": "On this page",
+  "ko": "이 페이지의 항목"
+ },
+ "jump_rank": {
+  "ja": "ランク",
+  "en": "Ranked",
+  "ko": "랭크"
+ },
+ "jump_patch": {
+  "ja": "アップデート",
+  "en": "Patch notes",
+  "ko": "패치 노트"
+ },
+ "jump_spend": {
+  "ja": "課金",
+  "en": "Spending",
+  "ko": "과금"
+ },
+ "jump_more": {
+  "ja": "用語・出典",
+  "en": "Glossary & sources",
+  "ko": "용어·출처"
+ },
+ "nav_card": {
+  "ja": "カード",
+  "en": "Cards",
+  "ko": "카드"
  },
  "nav_opp": {
   "ja": "相手デッキ診断",

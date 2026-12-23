@@ -179,8 +179,15 @@ function nameOf(lang, no, jp) {
   if (lang === 'en') { const n = EN[no]; if (!n) throw new Error('영어 카드명 없음: ' + no + ' ' + (jp || '')); return n; }
   const n = (DB[no] && DB[no].kr) || KO_NAMES[no]; if (!n) throw new Error('한국어 카드명 없음: ' + no); return n;
 }
+// 한국어 페이지 문장 부호: 원본에 섞여 들어오는 일본식 낫표를 작은따옴표로(카드 이름 키 jp 는 그대로)
+function koMarks(o) {
+  if (typeof o === 'string') return HANGUL.test(o) ? o.replace(/[「『]/g, "'").replace(/[」』]/g, "'") : o;
+  if (Array.isArray(o)) return o.map(koMarks);
+  if (o && typeof o === 'object') return Object.fromEntries(Object.entries(o).map(([k, v]) => [k, koMarks(v)]));
+  return o;
+}
 function data(lang) {
-  if (lang === 'ko') return { decks: KODECKS, meta: KOMETA, gloss: GLOSS, miss: [] };
+  if (lang === 'ko') return { decks: koMarks(KODECKS), meta: koMarks(KOMETA), gloss: GLOSS, miss: [] };
   const li = LI[lang], miss = [];
   const decks = JSON.parse(JSON.stringify(DECKS)), meta = JSON.parse(JSON.stringify(META));
   for (const [path, v] of Object.entries(TR)) { const [root, ...rest] = path.split('/'); setPath(root === 'decks' ? decks : meta, rest.join('/'), v[li]); }
@@ -273,7 +280,7 @@ function siteData(lang, D, segMiss) {
   const patchKind = {}; (META.patch ? META.patch.now : []).forEach((x, i) => { patchKind[D.meta.patch.now[i][0]] = KIND[x[0]] || 'base'; });
   const footer = `<h2>${UI.foot_h}</h2><p>${UI.foot_p1}</p><p>${UI.foot_p2}</p><p>${UI.foot_p3}</p>` +
     `<div class="fbs"><a class="fb" href="${FEEDBACK_URL}" target="_blank" rel="noopener">${UI.foot_fb}</a><a class="fb" href="${X_URL}" target="_blank" rel="noopener">X @digitamer96 ↗</a></div>` +
-    `<p>${UI.foot_x} <span lang="ja">#デジモンアリシオン</span></p><p>${UI.foot_stats}</p><small>${UI.foot_small}</small>`;
+    `<p>${UI.foot_x} <span class="nob" lang="ja">#デジモンアリシオン</span></p><p>${UI.foot_stats}</p><small>${UI.foot_small}</small>`;
   const popup = POPUPJ && POPUPJ.on ? pick(POPUPJ, lang) : null;
   return { ui: UI, lang, ud: UD, extra: X, matchups, history, cards, poolN: POOLJ.length, newSets: EXTRA.pack.codes, footer, patchKind, noEffect: tr(NO_EFFECT), popup };
 }
@@ -294,13 +301,23 @@ function deckLinks(lang, D, prefix, cur) {  // prefix: 메인 페이지 'deck/',
   return DECK_IDS.filter(id => id !== cur).map(id => { const d = D.decks.find(x => x.id === id);
     return `<li><a href="${prefix}${p.basename(deckFile(id, lang))}" style="--tc:var(--${d.tier.toLowerCase()})"><b>${d.tier}</b>${escH(d.name)}</a></li>`; }).join('');
 }
+// 덱·카드 이름은 뜻이 나뉘는 곳에서만 줄을 바꾼다(라이즈|그레이몬, メタル|グレイモン, Metal|Greymon). 괄호·하이픈으로 묶인 말은 한 줄로
+// 머리글 로고(직접 그린 투구 그림). 원본: site-src/logo.svg, 탭 아이콘: icon.svg·icon-96.png·icon-180.png
+const LOGO = fs.readFileSync(p.join(SRC, 'logo.svg'), 'utf8').trim().replace('<svg xmlns="http://www.w3.org/2000/svg"', '<svg aria-hidden="true" focusable="false"');
+const NAME_BR = {
+  ja: '([一-龥ァ-ヶー]{2})(グレイモン|ガルルモン|ドラモン|カブテリモン|エンジェモン|エンジェウーモン|ヘッグモン|レオモン|コントロール|ブリガード|ラッシュ|フォース|ヘブンズ|エスパーダ|ジャベリン|モン)',
+  ko: '([가-힣]{2})(그레이몬|가루몬|드라몬|캅테리몬|엔젤몬|엔젤우몬|레오몬)',
+  en: '([a-z]{2})([A-Z][a-z]{3,})',
+};
+const nbH = (lang, s) => '<span class="nb">' + escH(s).split(/([(（][^()（）]{1,14}[)）])/).map((x, i) => i % 2 ? `<wbr><span class="nob">${x}</span>`
+  : x.replace(new RegExp(NAME_BR[lang], 'g'), '$1<wbr>$2').replace(/[A-Za-z]+-[A-Z][a-z]+/g, '<span class="nob">$&</span>').replace(/([A-Za-z][a-z]{5,})(mon)\b/g, '$1&shy;$2')).join('') + '</span>';
 // 메인 티어표 미리 그리기(2026-12-21 검색 유입): JS 가 그리기 전에도 덱 이름·요약·덱 페이지 링크가 HTML 에 있음. JS 의 renderTiers() 가 곧바로 덮어씀
 function tierStatic(lang, D) {
   const IMGSET = new Set(IMGS);
   return ['S', 'A', 'B', 'C'].map(t => { const ds = DECK_IDS.map(id => D.decks.find(x => x.id === id)).filter(d => d.tier === t); if (!ds.length) return '';
     return `<div class="tier"><div class="tl ${t}">${t}</div><div class="tiles">` + ds.map(d => `<a class="tile" href="deck/${p.basename(deckFile(d.id, lang))}">` +
       (IMGSET.has(d.key) ? `<span class="art"><img src="cards/${d.key}.webp" alt="" loading="lazy" decoding="async"></span>` : '') +
-      `<span class="bd"><span class="row"><span class="nm">${escH(d.name)}</span></span><span class="sum">${escH(textOnly(d.summary))}</span></span></a>`).join('') + `</div></div>`; }).join('');
+      `<span class="bd"><span class="row"><span class="nm">${nbH(lang, d.name)}</span></span><span class="sum">${escH(textOnly(d.summary))}</span></span></a>`).join('') + `</div></div>`; }).join('');
 }
 function buildDeckPages(lang, D, SD) {
   const U = SD.ui, X = SD.extra, IMGSET = new Set(IMGS), out = [];
@@ -308,8 +325,8 @@ function buildDeckPages(lang, D, SD) {
   const nav = id => LANGS.map(l => `<a href="${p.basename(deckFile(id, l))}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LABEL[l]}</a>`).join('');
   const fonts = `https://fonts.googleapis.com/css2?family=${FONTS[lang][0]}&family=Chakra+Petch:wght@600;700&display=swap`;
   const cimg = (no, name, n) => IMGSET.has(no)
-    ? `<li><img src="../cards/${no}.webp" alt="${escH(name)}" width="250" height="350" loading="lazy" decoding="async"><span class="n">×${n}</span><span class="nm">${escH(name)}</span><span class="no">${no}</span></li>`
-    : `<li class="noimg"><span class="n">×${n}</span><span class="nm">${escH(name)}</span><span class="no">${no}</span></li>`;
+    ? `<li><img src="../cards/${no}.webp" alt="${escH(name)}" width="250" height="350" loading="lazy" decoding="async"><span class="n">×${n}</span><span class="nm">${nbH(lang, name)}</span><span class="no">${no}</span></li>`
+    : `<li class="noimg"><span class="n">×${n}</span><span class="nm">${nbH(lang, name)}</span><span class="no">${no}</span></li>`;
   const cards = (eggs, main) => {
     const groups = [[T('g_egg'), eggs.map(e => [e[0], e[1], e[3]])]];
     ['d', 't', 'o'].forEach(k => { const g = main.filter(c => c[0] === k).map(c => [c[1], c[2], c[4]]); if (g.length) groups.push([T('type_' + k), g]); });
@@ -365,7 +382,7 @@ function buildDeckPages(lang, D, SD) {
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: U.title, item: home }, { '@type': 'ListItem', position: 2, name: T('dp_crumb'), item: home + '#tier' }, { '@type': 'ListItem', position: 3, name, item: url }] }];
     const foot = `<p>${U.foot_p1}</p><p>${escH(T('img_credit'))}</p><p><a href="${FEEDBACK_URL}" rel="noopener">${escH(U.foot_fb)}</a> · <a href="${X_URL}" rel="noopener">X @digitamer96</a></p>`;
     const rep = { __LANG__: lang, __TITLE__: escH(title), __DESC__: escH(desc), __URL__: url, __OGIMG__: SITE_URL + 'og.jpg', __OGLOCALE__: OG_LOCALE[lang], __SITENAME__: escH(U.title),
-      __HREFLANG__: alt, __JSONLD__: jsonSafe(ld), __FONTS__: fonts.replace(/&/g, '&amp;'), __FBODY__: FONTS[lang][1], __HOME__: '../' + homeOf(lang), __LANGNAV__: nav(id),
+      __HREFLANG__: alt, __JSONLD__: jsonSafe(ld), __FONTS__: fonts.replace(/&/g, '&amp;'), __FBODY__: FONTS[lang][1], __LOGO__: LOGO, __HOME__: '../' + homeOf(lang), __LANGNAV__: nav(id),
       __CRUMB__: crumb, __KEYIMG__: IMGSET.has(d.key) ? `<img src="../cards/${d.key}.webp" alt="" width="250" height="350">` : '<span></span>', __EYEBROW__: escH(T('dp_eyebrow')), __HEADING__: escH(h1), __CHIPS__: chips,
       __AKA__: al.length ? `<p class="aka">${escH(T('dp_aka'))}${escH(al.join(' / '))}</p>` : '', __BODY__: body, __FOOT__: foot };
     const html = DTPL.replace(/__[A-Z]+__/g, m => { if (!(m in rep)) throw new Error('덱 페이지 자리 표시 값 없음: ' + m); return rep[m]; });
@@ -410,6 +427,7 @@ for (const lang of LANGS) {
     __HEADING__: escH(U.h1), __SITENAME__: escH(U.title), __SKIP__: escH(U.skip), __OGLOCALE__: OG_LOCALE[lang], __VERIFY__: VERIFY_META.map(m => m + '\n').join(''),
     __JSONLD__: jsonSafe({ '@context': 'https://schema.org', '@type': 'WebSite', name: U.page_title, alternateName: [U.title, 'DIGIMON ALYSION'], url: SITE_URL + (PAGE[lang] === 'index.html' ? '' : PAGE[lang]), inLanguage: lang, description: U.page_desc,
       dateModified: (/(\d{4}-\d{2}-\d{2})/.exec(META.updated || '') || [])[1], author: { '@type': 'Person', name: 'digitamer96', url: X_URL }, about: { '@type': 'VideoGame', name: 'DIGIMON ALYSION' } }),
+    __LOGO__: LOGO, __NAMEBR__: `new RegExp(${JSON.stringify(NAME_BR[lang])},"g")`,
     __TIERSTATIC__: tierStatic(lang, D),
     __DECKLINKS__: `<details><summary><h2 id="dl-h">${escH(U.dp_index_h)}</h2></summary><ul class="dlist">${deckLinks(lang, D, 'deck/', null)}</ul></details>`,
     __META__: jsonSafe(D.meta), __DECKS__: jsonSafe(D.decks), __GLOSS__: jsonSafe(D.gloss), __IMGS__: JSON.stringify(IMGS), __SITEDATA__: jsonSafe(SD),
