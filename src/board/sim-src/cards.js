@@ -137,6 +137,8 @@ function makeDefs(X) {
     onPlay: async ctx => { const S = P(ctx).sec; if (!S.length) return; const c = await choose(ctx.G, ctx.p, { title: "시큐리티에서 패에 넣을 카드", items: S.map(c => ({ label: krName(c), val: c, card: c, score: (C(c).colors.includes("yellow") ? 10 : 0) + (C(c).lv || 2) })) }); if (!c) return; S.splice(S.indexOf(c), 1); P(ctx).hand.push(c); log(ctx.G, `${who(ctx.G, ctx.p)} 시큐리티 1장을 패에`, "eff", ctx.p); if (C(c).colors.includes("yellow")) recover(ctx.G, ctx.p, 1); X.shuffle(S); } };
   D["BT2-003"] = { ki: "[상대 턴] 이 디지몬이 레스트 상태인 동안 내 시큐리티 디지몬 DP +1000." };
   D["BT2-033"] = { k: "효과 없음" };
+  D["ST3-04"] = { ki: "[내 턴][턴 1회] 상대 디지몬이 DP 0이 되어 소멸했을 때 메모리 +1.", ion: { deleted: async (ctx, ev) => { if (T(ctx) && ev.owner === ctx.o && ev.dp0 && once(ctx, "dp0mem")) await memAdd(ctx.G, ctx.p, 1); } } };
+  D["BT4-038"] = { k: "≪속공≫", kw: { rush: true } };
   D["BT2-034"] = { k: "[소멸시] 내 시큐리티가 3장 이하면 리커버리 +1(덱).", onDelete: async ctx => { if (secN(ctx) <= 3) recover(ctx.G, ctx.p, 1); } };
   D["BT2-035"] = { ki: "[공격시] 노랑 내 테이머가 3체 이상이면 1드로우.", iOnAttack: async ctx => { if (tamerCount(ctx, "yellow") >= 3) draw(ctx.G, ctx.p, 1, "지오그레이몬"); } };
   D["BT2-038"] = { k: "[진화시] 패에서 노랑 테이머 1장을 코스트 없이 등장(그 테이머의 등장시 효과는 발휘 안 함).", ki: "[내 턴] 노랑 내 테이머가 3체 이상인 동안 시큐리티 어택 +1.", onEvo: async ctx => { await playFromHand(ctx, c => isType(c, "tamer") && C(c).colors.includes("yellow"), "코스트 없이 등장시킬 노랑 테이머", { noOnPlay: true }); }, isa: ctx => T(ctx) && tamerCount(ctx, "yellow") >= 3 ? 1 : 0 };

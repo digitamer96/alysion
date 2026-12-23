@@ -75,6 +75,13 @@ sh src/build-site.sh
 10. 공식 로고·공식 이미지 사용 금지(카드 이미지는 Game8 이미지, 비상업, 권리사 요청 시 `WITH_IMAGES=false` 로 즉시 삭제). 광고·후원 버튼 없음(보류 결정).
 11. 권리 표기·비공식 고지·X 링크·#デジモンアリシオン·X 공유 버튼은 `make-public.js` 가 넣는다. 손대지 않는다.
 
+**시즌 2 디자인 (2026-12-23, 운영자 요청 '디자인 다 개편')**
+- 색은 BD-05 오메가몬에서 딴 검정(`--ink`) + 주황(`--flame`)·파랑(`--ice`). 흰 글씨가 올라가는 바탕은 `-f` 로 끝나는 색(`--s-f`, `--accent-f` 등)만 쓴다(명암비 때문).
+- `template.html` 의 CSS는 한 벌이다. 끝에 덮어쓰기 블록을 붙이지 말고 해당 규칙을 고친다. `deck.html` 은 같은 색 변수를 복사해 쓴다.
+- 티어표는 카드 그림 표(기본)와 '설명' 보기 두 가지. 하단 메뉴는 6개: 티어표·상성표·입문 추천·덱·카드·미래시·소식.
+- **미래시**(`#future`) = 아직 안 나온 팩의 예상 덱. **5탄 정리**(`#pack`, 덱·카드 안) = 이미 나온 최신 팩. 내용은 `extra.json` 의 `future`·`pack`. 관리 방법: `docs/ai-handoff/daily-5-future.md`.
+- 시즌이 바뀌면 `template.html` 의 `RANK_NO`·`RANK_START`·`RANK_END` 를 고친다(머리의 시즌 막대, 랭크 안내가 함께 바뀜).
+
 **일하는 방식**
 12. 운영자가 "적용해"라고 하면 다음 자동 갱신을 기다리지 말고 **바로 병합·배포**까지 한다.
 13. 공개하면 **확인할 페이지 주소(바뀐 페이지 링크)** 를 항상 같이 알려 준다. 예: https://digitamer96.github.io/alysion/ko.html#tier
@@ -92,6 +99,7 @@ sh src/build-site.sh
 | 시각(KST) | 작업 | 자세한 절차 |
 |---|---|---|
 | 07:43 | 원본 갱신: 4개 출처 티어 점수 계산, 레시피 교차 검수, 패치노트·과금, 덱 코드 | `docs/ai-handoff/daily-1-board-update.md` |
+| 08:06 | 미래시 확인: 새 팩 소식, 예상 덱, 나온 팩을 '정리'로 옮기기 | `docs/ai-handoff/daily-5-future.md` |
 | 08:27 | 공개 사이트 반영: 번역 추가 → 빌드 → `main` 푸시 → Pages 배포 확인 | `docs/ai-handoff/daily-2-publish.md` |
 | 08:44 | 유저 자작덱 게시판 1차 관리(문제 글 숨기기만, 삭제는 운영자) | `docs/ai-handoff/daily-3-moderation.md` |
 | 09:13 | 방문 통계(GoatCounter) 수집 | `docs/ai-handoff/daily-4-stats.md` |
