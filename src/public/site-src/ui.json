@@ -1930,9 +1930,9 @@
   "ko": "아래에서 상대가 낸 카드를 고르세요."
  },
  "opp_emp2": {
-  "ja": "最初はデジタマとLv.3だけで十分です。2〜3枚選ぶと、しぼり込めます。",
-  "en": "The Digi-Egg and a Lv.3 are a good start. Two or three cards narrow it down.",
-  "ko": "처음엔 디지타마와 Lv.3이면 충분합니다. 2~3장 고르면 좁혀집니다."
+  "ja": "最初はデジタマとLv3だけで十分です。2〜3枚選ぶと、しぼり込めます。",
+  "en": "The Digi-Egg and a Level 3 are a good start. Two or three cards narrow it down.",
+  "ko": "처음엔 디지타마와 Lv3이면 충분합니다. 2~3장 고르면 좁혀집니다."
  },
  "opp_rm": {
   "ja": "{n}を外す",
@@ -1975,9 +1975,9 @@
   "ko": "내 덱({n}) 입장"
  },
  "opp_big": {
-  "ja": "警戒したいカード（Lv.6以上・オプション）",
-  "en": "Watch out for (Lv.6+ and Options)",
-  "ko": "조심할 카드 (Lv.6 이상·옵션)"
+  "ja": "警戒したいカード（Lv6以上・オプション）",
+  "en": "Watch out for (Level 6+ and Options)",
+  "ko": "조심할 카드 (Lv6 이상·옵션)"
  },
  "opp_log": {
   "ja": "戦績に記録",
@@ -1985,9 +1985,9 @@
   "ko": "전적에 기록"
  },
  "opp_lv6": {
-  "ja": "Lv.6以上",
-  "en": "Lv.6+",
-  "ko": "Lv.6 이상"
+  "ja": "Lv6以上",
+  "en": "Level 6+",
+  "ko": "Lv6 이상"
  },
  "opp_none": {
   "ja": "条件に合うカードがありません。",
