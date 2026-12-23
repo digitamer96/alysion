@@ -269,6 +269,9 @@ function siteData(lang, D, segMiss) {
   }).sort((a, b) => a.no.localeCompare(b.no, 'en', { numeric: true }));
   // 추가 데이터: 3개 국어 → 이 언어, 커뮤니티 레시피·키 카드 이름 채우기
   const X = pick(EXTRA, lang);
+  // 출처 이름 가운데 기사 제목이 아니라 우리가 붙인 설명은 언어에 맞춘다
+  const noticeSrc = { ja: 'DCinside（ゲーム内のお知らせ）', en: 'DCinside (in-game notice, Korean)', ko: '디시 갤러리(게임 내 공지 캡처)' };
+  for (const list of [X.pack.src, X.future.src]) (list || []).forEach(e => { if (e[0] === noticeSrc.ja) e[0] = noticeSrc[lang]; });
   X.future.names = Object.fromEntries(Object.entries(EXTRA.future.names).map(([no, a]) => [no, a[{ ja: 0, en: 1, ko: 2 }[lang]]]));
   // 5탄 정리의 예상 덱: 카드 번호만 적힌 리스트에 이 언어 카드 이름을 채운다
   for (const s of X.pack.sets || []) for (const t of s.tiers) for (const d of t.decks) {
@@ -293,6 +296,24 @@ function siteData(lang, D, segMiss) {
 }
 
 /* ---------- 덱별 정적 페이지(2026-12-15 일본 검색 유입): deck/<id>.html(일), deck/<id>-en.html, deck/<id>-ko.html ---------- */
+// 첫 화면 글자를 미리 넣어 둔다. 스크립트가 늦게 돌아도 아래 내용이 밀리지 않게(화면 밀림 방지). 스크립트가 같은 자리를 다시 그린다.
+function firstPaint(U, SD) {
+  const fill = (k, o) => escH(U[k]).replace(/\{(\w+)\}/g, (m, x) => x in o ? o[x] : m);
+  const cst = k => (new RegExp('\\b' + k + '="([^"]+)"').exec(T0) || [])[1];
+  const now = Date.now(), inSeason = now >= Date.parse(cst('RANK_START')) && now < Date.parse(cst('RANK_END'));
+  const no = (/\bRANK_NO=(\d+)/.exec(T0) || [])[1], pu = SD.popup;
+  const nav = [['tier', 'nav_tier'], ['matchup', 'nav_mu'], ['start', 'nav_start'], ['ud', 'nav_decks'], ['cards', 'nav_card'], ['future', 'nav_fut'], ['info', 'nav_news']];
+  return {
+    __SSUB__: escH(U.subtitle),
+    __SSTATS__: [fill('stat_upd', { d: `<b>${escH(String(META.updated).replace(/ KST$/, ''))}</b>` }), fill('stat_decks', { n: `<b>${DECKS.length}</b>` }), fill('stat_cards', { n: `<b>${SD.poolN}</b>` })].map(x => `<span>${x}</span>`).join(''),
+    __SCTA__: `<button type="button" class="pri">${escH(U.cta_sim)}</button><a href="#opp">${escH(U.nav_opp)}</a><a href="#record">${escH(U.nav_wl)}</a>`,
+    __SSEASON__: inSeason ? `><b>SEASON ${no}</b><span>${escH(U.season_span)}</span><em>&nbsp;</em><div class="sg" aria-hidden="true"><i></i></div>` : ' hidden>',
+    __SNAV__: nav.map(([id, k]) => `<a href="#${id}"><span>${escH(U[k])}</span></a>`).join(''),
+    __SNBAR__: pu && pu.title && !(pu.until && now > Date.parse(pu.until + 'T23:59:59+09:00')) ? `>${pu.badge ? `<span class="nb-b">${escH(pu.badge)}</span>` : ''}<span class="nb-t">${escH(pu.title)}</span><button type="button" class="nb-m">${escH(U.nb_more)} ›</button>` : ' hidden>',
+    __STIER__: escH(U.sec_tier), __SBASIS__: escH(U.tier_basis_h),
+    __SFILTERS__: `<button class="chip" type="button" aria-pressed="true">${escH(U.all)} ${DECKS.length}</button>`,
+  };
+}
 const DTPL = fs.readFileSync(p.join(SRC, 'deck.html'), 'utf8');
 if (HANGUL.test(DTPL)) throw new Error('site-src/deck.html 에 한국어가 있음');
 const TIER_ORDER = { S: 0, A: 1, B: 2, C: 3 };
@@ -309,14 +330,14 @@ function deckLinks(lang, D, prefix, cur) {  // prefix: 메인 페이지 'deck/',
     return `<li><a href="${prefix}${p.basename(deckFile(id, lang))}" style="--tc:var(--${d.tier.toLowerCase()})"><b>${d.tier}</b>${escH(d.name)}</a></li>`; }).join('');
 }
 // 덱·카드 이름은 뜻이 나뉘는 곳에서만 줄을 바꾼다(라이즈|그레이몬, メタル|グレイモン, Metal|Greymon). 괄호·하이픈으로 묶인 말은 한 줄로
-// 머리글 로고(직접 그린 투구 그림). 원본: site-src/logo.svg, 탭 아이콘: icon.svg·icon-96.png·icon-180.png
-const LOGO = fs.readFileSync(p.join(SRC, 'logo.svg'), 'utf8').trim().replace('<svg xmlns="http://www.w3.org/2000/svg"', '<svg aria-hidden="true" focusable="false"');
+// 머리글 로고(직접 그린 로고 그림). 원본: site-src/logo.svg, 탭 아이콘: icon.svg·icon-96.png·icon-180.png
+const LOGO = fs.readFileSync(p.join(SRC, 'logo.svg'), 'utf8').trim().replace(/<metadata>[\s\S]*?<\/metadata>/g, '').replace(/ xmlns:c2pa="[^"]*"/, '').replace('<svg xmlns="http://www.w3.org/2000/svg"', '<svg aria-hidden="true" focusable="false"');
 const NAME_BR = {
   ja: '([一-龥ァ-ヶー]{2})(グレイモン|ガルルモン|ドラモン|カブテリモン|エンジェモン|エンジェウーモン|ヘッグモン|レオモン|コントロール|ブリガード|ラッシュ|フォース|ヘブンズ|エスパーダ|ジャベリン|モン)',
   ko: '([가-힣]{2})(그레이몬|가루몬|드라몬|캅테리몬|엔젤몬|엔젤우몬|레오몬)',
   en: '([a-z]{2})([A-Z][a-z]{3,})',
 };
-const nbH = (lang, s) => '<span class="nb">' + escH(s).split(/([(（][^()（）]{1,14}[)）])/).map((x, i) => i % 2 ? `<wbr><span class="nob">${x}</span>`
+const nbH = (lang, s) => '<span class="nb">' + escH(s).split(/([(（][^()（）]{1,14}[)）])/).map((x, i) => i % 2 ? `<wbr><span class="nob">${x.replace('ルーキー', 'ルーキー<wbr>')}</span>`
   : x.replace(new RegExp(NAME_BR[lang], 'g'), '$1<wbr>$2').replace(/[A-Za-z]+-[A-Z][a-z]+/g, '<span class="nob">$&</span>').replace(/([A-Za-z][a-z]{5,})(mon)\b/g, '$1&shy;$2')).join('') + '</span>';
 // 메인 티어표 미리 그리기(2026-12-21 검색 유입): JS 가 그리기 전에도 덱 이름·요약·덱 페이지 링크가 HTML 에 있음. JS 의 renderTiers() 가 곧바로 덮어씀
 function tierStatic(lang, D) {
@@ -390,7 +411,7 @@ function buildDeckPages(lang, D, SD) {
     const foot = `<p>${U.foot_p1}</p><p>${escH(T('img_credit'))}</p><p><a href="${FEEDBACK_URL}" rel="noopener">${escH(U.foot_fb)}</a> · <a href="${X_URL}" rel="noopener">X @digitamer96</a></p>`;
     const rep = { __LANG__: lang, __TITLE__: escH(title), __DESC__: escH(desc), __URL__: url, __OGIMG__: SITE_URL + 'og.jpg', __OGLOCALE__: OG_LOCALE[lang], __SITENAME__: escH(U.title),
       __HREFLANG__: alt, __JSONLD__: jsonSafe(ld), __FONTS__: fonts.replace(/&/g, '&amp;'), __FBODY__: FONTS[lang][1], __LOGO__: LOGO, __HOME__: '../' + homeOf(lang), __LANGNAV__: nav(id),
-      __CRUMB__: crumb, __KEYIMG__: IMGSET.has(d.key) ? `<img src="../cards/${d.key}.webp" alt="" width="250" height="350">` : '<span></span>', __EYEBROW__: escH(T('dp_eyebrow')), __HEADING__: escH(h1), __CHIPS__: chips,
+      __CRUMB__: crumb, __KEYIMG__: IMGSET.has(d.key) ? `<img src="../cards/${d.key}.webp" alt="" width="250" height="350">` : '<span></span>', __EYEBROW__: escH(T('dp_eyebrow')), __HEADING__: escH(h1).replace(/([a-z])([A-Z])/g, '$1<wbr>$2'), __CHIPS__: chips,
       __AKA__: al.length ? `<p class="aka">${escH(T('dp_aka'))}${escH(al.join(' / '))}</p>` : '', __BODY__: body, __FOOT__: foot };
     const html = DTPL.replace(/__[A-Z]+__/g, m => { if (!(m in rep)) throw new Error('덱 페이지 자리 표시 값 없음: ' + m); return rep[m]; });
     if (lang !== 'ko') { const left = html.replace(/<nav class="langs"[\s\S]*?<\/nav>/, '').match(/.{0,30}[가-힣]+.{0,30}/g) || []; allMissing.push(...left.map(x => [lang, 'deck-page-left', x])); }
@@ -435,7 +456,7 @@ for (const lang of LANGS) {
     __JSONLD__: jsonSafe({ '@context': 'https://schema.org', '@type': 'WebSite', name: U.page_title, alternateName: [U.title, 'DIGIMON ALYSION'], url: SITE_URL + (PAGE[lang] === 'index.html' ? '' : PAGE[lang]), inLanguage: lang, description: U.page_desc,
       dateModified: (/(\d{4}-\d{2}-\d{2})/.exec(META.updated || '') || [])[1], author: { '@type': 'Person', name: 'digitamer96', url: X_URL }, about: { '@type': 'VideoGame', name: 'DIGIMON ALYSION' } }),
     __LOGO__: LOGO, __NAMEBR__: `new RegExp(${JSON.stringify(NAME_BR[lang])},"g")`,
-    __TIERSTATIC__: tierStatic(lang, D),
+    __TIERSTATIC__: tierStatic(lang, D), ...firstPaint(U, SD),
     __DECKLINKS__: `<details><summary><h2 id="dl-h">${escH(U.dp_index_h)}</h2></summary><ul class="dlist">${deckLinks(lang, D, 'deck/', null)}</ul></details>`,
     __META__: jsonSafe(D.meta), __DECKS__: jsonSafe(D.decks), __GLOSS__: jsonSafe(D.gloss), __IMGS__: JSON.stringify(IMGS), __SITEDATA__: jsonSafe(SD),
   };

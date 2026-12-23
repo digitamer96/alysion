@@ -59,7 +59,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-body);fon
 @supports (word-break:auto-phrase){:lang(ja) :is(h1,h2,h3){word-break:auto-phrase}}
 @supports (text-autospace:normal){:lang(ja){text-autospace:normal}}
 p,li,dd{text-wrap:pretty}
-h1,h2,h3{text-wrap:balance}
+h1,h2,h3{text-wrap:balance;overflow-wrap:anywhere}
 :lang(en) :is(p,li,dd){line-height:1.62}
 a{color:var(--accent);text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
@@ -145,6 +145,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;padding:8px 0}
 @media (max-width:600px){.hero{grid-template-columns:96px minmax(0,1fr);gap:16px;padding:12px 0 20px}section{padding:17px 16px}.cgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px}}
 @media (max-width:380px){.brand{font-size:13px;letter-spacing:.02em;gap:7px}.langs a{padding:5px 7px;font-size:12px}}
 @media (max-width:350px){.brand{font-size:12px;letter-spacing:0;gap:5px}.brand svg{width:26px;height:26px}.hbar{gap:4px}.langs{gap:0}.langs a{padding:5px 6px}}
+@media (max-width:300px){.hbar{flex-wrap:wrap}}
 .code~.code{margin-top:12px}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
@@ -161,7 +162,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;padding:8px 0}
       <img src="../cards/BT4-089.webp" alt="" width="250" height="350">
       <div>
         <p class="eyebrow">Digimon Alysion · Deck guide</p>
-        <h1>Purple MetalGarurumon &amp; Plutomon Deck: Recipe &amp; Guide</h1>
+        <h1>Purple Metal<wbr>Garurumon &amp; Plutomon Deck: Recipe &amp; Guide</h1>
         <div class="chips"><span class="chip t" style="--tf:var(--c-f)">Tier C</span><span class="dot" style="background:var(--purple)" title="Purple"></span><span class="chip">Control</span></div>
         <p class="aka">Also called: Purple Plutomon</p>
       </div>
