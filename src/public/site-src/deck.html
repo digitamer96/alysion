@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>__TITLE__</title>
 <meta name="description" content="__DESC__">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="../icon-180.png">
 <meta name="theme-color" content="#0b0f18">
 <meta property="og:type" content="article">
 <meta property="og:title" content="__TITLE__">
@@ -62,7 +65,7 @@ img{max-width:100%;height:auto}
 .top{background:var(--ink);color:#fff}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:max(10px,env(safe-area-inset-top,0px));padding-bottom:6px}
 .brand{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-family:var(--f-disp);font-weight:700;font-size:15px;letter-spacing:.06em;color:#fff;text-decoration:none;white-space:nowrap}
-.brand i{width:16px;height:16px;flex:none;background:linear-gradient(115deg,var(--flame) 0 48%,transparent 48% 54%,var(--ice) 54%);clip-path:polygon(24% 0,100% 0,76% 100%,0 100%)}
+.brand svg{width:32px;height:32px;flex:none}
 .langs{display:flex;gap:2px}
 .langs a{position:relative;color:var(--ink-mute);text-decoration:none;font-size:13px;font-weight:600;padding:5px 10px;border-radius:var(--r-s);line-height:1.4;white-space:nowrap}
 .langs a::after{content:"";position:absolute;inset:-9px 0}
@@ -103,6 +106,7 @@ li{margin:0 0 8px}
 .cgrid li{margin:0;position:relative;font-size:13.5px;line-height:1.4}
 .cgrid img{display:block;width:100%;aspect-ratio:392/540;object-fit:cover;border-radius:6px;background:var(--surface-2)}
 .cgrid .n{position:absolute;top:5px;right:5px;background:rgba(5,8,15,.88);color:#fff;font:700 15px/1 var(--f-disp);border-radius:4px;padding:5px 7px}
+.nob{white-space:nowrap}.nb{word-break:keep-all;overflow-wrap:anywhere}.nb .nob{display:inline-block;max-width:100%;white-space:normal}
 .cgrid .nm{display:block;margin-top:6px;font-weight:600}
 .cgrid .no{color:var(--faint);font-size:12px}
 .cgrid li.noimg{background:var(--surface-2);border-radius:6px;padding:8px}
@@ -136,13 +140,15 @@ summary{cursor:pointer;font-weight:600;min-height:44px;padding:8px 0}
 .toast.on{opacity:1;visibility:visible}
 @media (max-width:600px){.hero{grid-template-columns:96px minmax(0,1fr);gap:16px;padding:12px 0 20px}section{padding:17px 16px}.cgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px}}
 @media (max-width:380px){.brand{font-size:13px;letter-spacing:.02em;gap:7px}.langs a{padding:5px 7px;font-size:12px}}
+@media (max-width:350px){.brand{font-size:12px;letter-spacing:0;gap:5px}.brand svg{width:26px;height:26px}.hbar{gap:4px}.langs{gap:0}.langs a{padding:5px 6px}}
+.code~.code{margin-top:12px}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="__HOME__"><i aria-hidden="true"></i>ALYSION GUIDE</a>
+    <a class="brand" href="__HOME__">__LOGO__ALYSION GUIDE</a>
     <nav class="langs" aria-label="Language">__LANGNAV__</nav>
   </div>
   <div class="wrap">
