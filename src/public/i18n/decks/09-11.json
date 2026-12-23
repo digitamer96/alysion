@@ -1,4 +1,5 @@
 {
+"decks/11/variants/2/name": ["Game8 12/23 version (with new cards from BD-05 on)", "Game8 12/23版（BD-05以降の新カード入り）"],
 "decks/9/name": ["Black Diaboromon","黒ディアボロモン"],
 "decks/9/type": ["Token swarm","トークン展開"],
 "decks/9/trustNote": ["Single source: Game8. Of its 54 cards, counting the 4 Tsumemon as Digi-Eggs gives exactly 50 main. Game8's own ratings disagree: Tier 2 on its tier list, Tier 4 on the deck page.","出典はGame8のみです。54枚のうちツメモン4枚をデジタマとみなすと、メインがちょうど50枚になります。Game8自身の評価も、ティア表では2ティア、デッキページではTier4と食い違っています。"],
@@ -25,6 +26,7 @@
 "decks/9/vs/2/1": ["Effects that delete several Digimon based on DP work well.","DP基準で複数体を消す効果がよく効きます。"],
 "decks/9/votes/0/2": ["Not on the list","表に未掲載"],
 "decks/9/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/9/votes/1/2": ["1 of 334 Master-rank decks (tied #21)","マスター到達デッキ334件中1件（同率21位）"],
 "decks/9/votes/2/2": ["Not on the list","表に未掲載"],
 "decks/9/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/9/votes/3/2": ["Not on the list","表に未掲載"],
@@ -58,6 +60,7 @@
 "decks/10/vs/2/1": ["Cut their security before the trash fills up.","トラッシュがたまる前にセキュリティを削っておきましょう。"],
 "decks/10/variants/0/name": ["Gamerch sample (correct 50-card main deck)","Gamerch 見本（メインがちょうど50枚）"],
 "decks/10/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/10/votes/1/2": ["No entry of its own among the 334 (either in “Other” (12 decks) or absent)","334件中に独立した項目なし（その他12件に含まれるか、該当なし）"],
 "decks/10/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/10/votes/3/2": ["Not on the list","表に未掲載"],
 "decks/11/name": ["Multicolor Mega Control","多色究極体コントロール"],
@@ -102,6 +105,7 @@
 "decks/11/variants/1/name": ["CardNexus Master-rank sample (Red-Black, 12/11)","CardNexus マスター到達見本（赤黒、12/11）"],
 "decks/11/variants/1/src/0": ["CardNexus Master-rank deck (ピライ)","CardNexus マスター到達デッキ（ピライ）"],
 "decks/11/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/11/votes/1/2": ["38 of 334 Master-rank decks (#2)","マスター到達デッキ334件中38件（2位）"],
 "decks/11/votes/2/2": ["Tier1 (similar deck: Red RagnaLoardmon Control)","Tier1（類似デッキ：赤ラグナロードモンコントロール）"],
 "decks/11/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/11/votes/5/0": ["DCinside gallery","DCinside ギャラリー"],
@@ -121,8 +125,5 @@
 "decks/11/votes/12/0": ["CardNexus Master-rank deck","CardNexus マスター到達デッキ"],
 "decks/11/votes/12/2": ["Reached Master (ピライ, deck code 101144906). A mainly red-black build with Spinomon, HiAndromon and Millenniummon; added as a sample","マスター到達（ピライ、デッキコード101144906）。スピノモン・ハイアンドロモン・ミレニアモンを入れた赤黒中心の型で、見本に追加"],
 "decks/11/votes/13/0": ["DCinside gallery","DCinside ギャラリー"],
-"decks/11/votes/13/2": ["Went from Diamond I to Master with a Mega Control build that mixes in Purple (530257; Piedmon is the ace). Reading is on hold because only part of the deck screen is visible","紫を混ぜた究極体コントロールでダイヤIからマスターに到達（530257、ピエモンをエースにした型）。デッキ画面が一部しか見えないため判読保留"],
-"decks/9/votes/1/2": ["1 of 334 Master-rank decks (tied #21)","マスター到達デッキ334件中1件（同率21位）"],
-"decks/10/votes/1/2": ["No entry of its own among the 334 (either in “Other” (12 decks) or absent)","334件中に独立した項目なし（その他12件に含まれるか、該当なし）"],
-"decks/11/votes/1/2": ["38 of 334 Master-rank decks (#2)","マスター到達デッキ334件中38件（2位）"]
+"decks/11/votes/13/2": ["Went from Diamond I to Master with a Mega Control build that mixes in Purple (530257; Piedmon is the ace). Reading is on hold because only part of the deck screen is visible","紫を混ぜた究極体コントロールでダイヤIからマスターに到達（530257、ピエモンをエースにした型）。デッキ画面が一部しか見えないため判読保留"]
 }

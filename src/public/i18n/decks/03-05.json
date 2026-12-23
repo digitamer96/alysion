@@ -33,6 +33,7 @@
 "decks/3/variants/1/name": ["DCinside Master-rank sample (12/19)","DCinside マスター到達見本（12/19）"],
 "decks/3/variants/1/src/0": ["DCinside Digimon TCG gallery","DCinside デジモンTCGギャラリー"],
 "decks/3/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/3/votes/1/2": ["26 of 334 Master-rank decks (tied #4)","マスター到達デッキ334件中26件（同率4位）"],
 "decks/3/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/3/votes/7/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/3/votes/7/2": ["Reached Master (posted as “Blue Ali”, deck code 100449983)","マスター到達（投稿名「青アリ」、デッキコード100449983）"],
@@ -86,6 +87,7 @@
 "decks/4/variants/1/name": ["Gamerch sample","Gamerch 見本"],
 "decks/4/variants/2/name": ["Game8 free-to-play sample","Game8 無課金見本"],
 "decks/4/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/4/votes/1/2": ["26 of 334 Master-rank decks (tied #4)","マスター到達デッキ334件中26件（同率4位）"],
 "decks/4/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/4/votes/7/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/4/votes/7/2": ["Reached Master","マスター到達"],
@@ -136,6 +138,7 @@
 "decks/5/variants/2/name": ["DCinside Master-rank sample (12/21)","DCinside マスター到達見本（12/21）"],
 "decks/5/variants/2/src/0": ["DCinside Digimon TCG gallery","DCinside デジモンTCGギャラリー"],
 "decks/5/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/5/votes/1/2": ["11 of 334 Master-rank decks (#10)","マスター到達デッキ334件中11件（10位）"],
 "decks/5/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/5/votes/7/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/5/votes/7/2": ["Reached Master (posted as “Red Ali”)","マスター到達（投稿名「赤アリ」）"],
@@ -144,8 +147,5 @@
 "decks/5/votes/9/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/5/votes/9/2": ["Reached Master free-to-play with “Red Ali” (525072)","無課金の赤アリでマスター到達（525072）"],
 "decks/5/votes/10/0": ["DCinside gallery","DCinside ギャラリー"],
-"decks/5/votes/10/2": ["Reached Master with 94 wins using only Red Rubeusdramon (“Red Ali”) (530421, added as a sample). The poster says Yellow WarGreymon is manageable, Security Control and Purple decks are favorable, and Multicolor Mega Control and Blue-Green Aggro are matchups to write off. Went 0-2 in Tamers Cup Final Group A","赤ルビウスドラモン（赤アリ）だけで94勝してマスター到達（530421、見本に追加）。黄ウォーグレイモンとは戦え、セキュリティコントロール・紫デッキには有利、多色究極体コントロール・青緑アグロは捨てる相性という評価。テイマーズカップ決勝Aグループは0勝2敗"],
-"decks/3/votes/1/2": ["26 of 334 Master-rank decks (tied #4)","マスター到達デッキ334件中26件（同率4位）"],
-"decks/4/votes/1/2": ["26 of 334 Master-rank decks (tied #4)","マスター到達デッキ334件中26件（同率4位）"],
-"decks/5/votes/1/2": ["11 of 334 Master-rank decks (#10)","マスター到達デッキ334件中11件（10位）"]
+"decks/5/votes/10/2": ["Reached Master with 94 wins using only Red Rubeusdramon (“Red Ali”) (530421, added as a sample). The poster says Yellow WarGreymon is manageable, Security Control and Purple decks are favorable, and Multicolor Mega Control and Blue-Green Aggro are matchups to write off. Went 0-2 in Tamers Cup Final Group A","赤ルビウスドラモン（赤アリ）だけで94勝してマスター到達（530421、見本に追加）。黄ウォーグレイモンとは戦え、セキュリティコントロール・紫デッキには有利、多色究極体コントロール・青緑アグロは捨てる相性という評価。テイマーズカップ決勝Aグループは0勝2敗"]
 }
