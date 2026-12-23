@@ -11,11 +11,12 @@
      - 형식: 한 줄에 `"키": ["영어", "일본어"]` (순서 주의).
      - 디지몬·카드 이름은 지역 공식명. 지어내지 않음. 오타·띄어쓰기·괄호 짝을 두 번 검수.
    - 자세한 요령: `build-tips.md`.
+   - **올리기 전 검수**: `qa-checklist.md` 의 A(매일 5분)를 한다. 실패가 있으면 고친 뒤 올린다.
 3. `git status` 에 변경이 있을 때만 작성자 `digitamer96 <363517865+digitamer96@users.noreply.github.com>` 로 "Daily update YYYY-MM-DD" 커밋 → `git push origin main` (네트워크 오류 시 최대 4번 재시도). 변경 없으면 커밋 안 함.
 4. 1~2분 뒤 `gh api "repos/digitamer96/alysion/actions/runs?per_page=1"` 로 "pages build and deployment" 가 success 인지 확인.
 5. 공개 문구의 3개 국어는 일본어 → 영어 → 한국어 순서. 권리 표기·비공식 고지·X 링크·해시태그·X 공유 버튼은 make-public.js 가 넣으니 손대지 않음.
 6. 결과 한두 줄 요약: 반영 여부(푸시·배포 성공/변경 없음/실패 이유), 새로 번역한 문구 수, 확인 못 한 것, 확인 링크 https://digitamer96.github.io/alysion/ko.html
 
 ## Claude 쪽 원래 순서 (참고)
-make-public.js (공유 폴더) → `publish.sh` 가 `site/` 로 복사(이때 `export-src.sh` 가 원본을 `site/src/` 로 내보냄) → 저장소 클론에서 `git rm -rq . && cp -r site/. .` → 커밋·푸시.
+make-public.js (공유 폴더) → `publish.sh` 가 `site/` 로 복사(이때 `export-src.sh` 가 원본을 `site/src/` 로 내보냄) → `site/` 에서 서버를 켜고 `qa-checklist.md` A 검수(도구는 공유 폴더 `repo-tools/qa/`) → 저장소 클론에서 `git rm -rq . && cp -r site/. .` → 커밋·푸시.
 2026-12-18부터 이 작업은 시작할 때 `python3 import-from-repo.py <클론>` 으로 다른 AI가 `src/` 에 올린 변경을 먼저 가져옵니다.

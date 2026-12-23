@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0"><iframe id="f" style="border:0;width:1280px;height:900px"></iframe><script>
+const f=document.getElementById('f'),Z=ms=>new Promise(r=>setTimeout(r,ms));let F=[],N=0;
+const open_=async u=>{f.src='about:blank';await Z(30);await new Promise(r=>{f.onload=()=>{if(f.contentWindow.location.href!=='about:blank')r()};f.src=u});await Z(250)};
+const D=()=>f.contentDocument,W=()=>f.contentWindow,$=s=>D().querySelector(s),$$=s=>[...D().querySelectorAll(s)];
+const vis=e=>{if(!e)return false;const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&W().getComputedStyle(e).visibility!=='hidden'};
+const jsErr=()=>W().__e.filter(x=>!/8102|fonts\.g/.test(x));
+const over=()=>{const w=D().documentElement.clientWidth,o=[];if(D().documentElement.scrollWidth>w+1)o.push('문서 '+D().documentElement.scrollWidth+'>'+w);
+ $$('main *,header *,#sheet *,.sim *').forEach(e=>{const r=e.getBoundingClientRect();if(!r.width||!r.height||(r.right<=w+1&&r.left>=-1))return;let q=e.parentElement;while(q&&q!==D().body){if(/auto|scroll|hidden|clip/.test(W().getComputedStyle(q).overflowX))return;q=q.parentElement}
+  if(!e.closest('.vh'))o.push(e.tagName+'.'+(e.className.baseVal??e.className)+' '+Math.round(r.left)+'~'+Math.round(r.right))});return o.slice(0,3)};
+async function T(n,fn){N++;try{const r=await fn();if(r===false)throw Error('거짓');if(Array.isArray(r)&&r.length)throw Error(r.join('; '))}catch(e){F.push(n+' | '+String(e.message).slice(0,240))}}
+const inp=(e,v)=>{e.value=v;e.dispatchEvent(new (W().Event)('input',{bubbles:true}));e.dispatchEvent(new (W().Event)('change',{bubbles:true}))};
+async function run(langs,widths,func){F=[];N=0;
+for(const l of langs)for(const w of widths){f.style.width=w+'px';f.style.height=(w<500?800:w<1100?1000:900)+'px';const t=l+'/'+w+' ';
+ for(const v of ['tier','matchup','opp','record','start','ud','cards','future','fut-1','info','community']){await open_(l+'#'+v);if(v==='ud')await Z(500);if(v==='community'||v==='info')$$('main details').forEach(d=>d.open=true);await Z(60);
+  await T(t+v+' 넘침',over);await T(t+v+' 비었음',()=>$$('main section').some(s=>vis(s)&&s.innerText.trim().length>30));await T(t+v+' JS오류',jsErr)}
+ if(func){await open_(l);const A=JSON.parse($('#data-decks').textContent);
+ await T(t+'타일',()=>$$('#tiers .tile[data-id]').length===A.length);
+ await T(t+'필터',async()=>{$('#filters [data-c="red"]').click();await Z(60);const ok=$$('#tiers .tile[data-id]').length===A.filter(d=>d.colors.includes('red')).length;$('#filters [data-c=""]').click();return ok});
+ for(const d of A)await T(t+'덱 '+d.id,async()=>{W().location.hash=d.id;await Z(120);if(!vis($('#sheet #sec-recipe')))throw Error('안열림');const s=$('#sheet');if(s.scrollWidth>s.clientWidth+1)throw Error('시트 넘침');return over()});
+ await T(t+'즐겨찾기',async()=>{$('#sheet [data-fav]').click();$('#close').click();await Z(600);if(vis($('#scrim')))throw Error('시트 안닫힘');if($$('.fav-g .tile').length!==1)throw Error('내 덱');const o=over();$('.fav-g .tile').click();await Z(300);$('#sheet [data-fav]').click();$('#close').click();await Z(500);if($$('.fav-g .tile').length)throw Error('해제');return o});
+ await T(t+'덱 검색',async()=>{inp($('#tq'),'zzzz');await Z(250);const n=$$('#tiers .tile[data-id]').filter(vis).length;inp($('#tq'),'');if(n)throw Error('0건 아님 '+n)});
+ await open_(l+'#cards');await T(t+'카드 검색',async()=>{inp($('#q'),'BT1-010');await Z(300);if($$('#cres button').filter(vis).length!==1)throw Error('1장 아님');$('#cres button').click();await Z(200);if(!vis($('#lb img')))throw Error('확대');$('#lb-x').click();await Z(350);if(vis($('#lb')))throw Error('닫기')});
+ await open_(l+'#opp');await T(t+'상대 찾기',async()=>{const c=$$('#opp button').filter(e=>e.querySelector('img')&&vis(e));c[0].click();await Z(150);return $('#opp-res').innerText.length>10&&over().length===0});
+ await open_(l);await T(t+'대전 연습',async()=>{$$('[data-sim]').find(vis).click();for(let i=0;i<40&&!$('.sim .go button');i++)await Z(150);$('.sim .go button').click();await Z(1800);if(!vis($('.sim .zone.me')))throw Error('판 없음');return over()});
+ await T(t+'기능 JS오류',jsErr);
+ const suf=l.startsWith('index')?'':l.startsWith('en')?'-en':'-ko';for(const d of A.slice(0,func>1?99:4)){await open_('deck/'+d.id+suf+'.html');await T(t+'덱페이지 '+d.id,()=>over().concat(jsErr()))}}
+}return {n:N,f:F}}
+</script>
