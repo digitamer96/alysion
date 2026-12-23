@@ -30,4 +30,5 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
 
+http.server.ThreadingHTTPServer.request_queue_size = 256  # 기본 5개면 파이어폭스가 그림을 한꺼번에 받을 때 연결이 끊겨 시험이 멈춘다
 http.server.ThreadingHTTPServer(('', 8101), lambda *a: Handler(*a, directory=ROOT)).serve_forever()
