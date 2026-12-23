@@ -27,6 +27,7 @@
 ```sh
 python3 -m http.server 8100            # 저장소 맨 위에서 켜 둔다
 node src/qa/conditions.js
+node src/qa/cells.js                  # 덱 칸 크기가 모두 같은지(화면 15종, 약 8분)
 L=ko W=360,390 SHOT=1 node src/qa/lint.js
 L=ko.html node src/qa/ft.js            # 언어 하나에 3~8분
 # 파이어폭스·사파리 계열

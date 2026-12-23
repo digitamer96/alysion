@@ -652,9 +652,9 @@ html[lang="en"] .nw{grid-template-columns:104px minmax(0,1fr)}
 .lb-l>.goal{background:none;border-left:4px solid var(--accent-f);border-radius:0;padding:4px 14px 4px 12px;font-weight:600}
 .lb-l>.do{background:var(--accent-soft)}
 .lb-l>.bad{background:var(--bad-soft)}.lb-l>.bad dt{color:var(--bad)}
-.lb-l ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;counter-reset:n}
-.lb-l ol li{position:relative;margin:0;padding-left:32px;counter-increment:n}
-.lb-l ol li::before{content:counter(n);position:absolute;left:0;top:.18em;width:22px;height:22px;border-radius:50%;background:var(--accent-f);color:#fff;font:700 13px/22px var(--f-disp);text-align:center}
+.lb-l ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.lb-l ul li{position:relative;margin:0;padding-left:20px}
+.lb-l ul li::before{content:"";position:absolute;left:3px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
 .lb-l dt{font-weight:700;line-height:1.6}
 .lb-l dd{margin:0;display:flex;flex-direction:column;gap:6px}
 .stp-b p,.callout p.sn{margin:0}
@@ -833,7 +833,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 <a class="skip" href="#app" id="skip">__SKIP__</a>
 <header class="hero">
   <div class="wrap gut hbar">
-    <a class="brand" href="./" aria-label="__TITLE__">__LOGO____BRANDTXT__</a>
+    <a class="brand" href="./">__LOGO____BRANDTXT__</a>
     <nav class="langs" aria-label="Language">__LANGNAV__</nav>
   </div>
   <div class="wrap gut htx">
@@ -1350,6 +1350,7 @@ const fcard=(d,tag)=>`<div class="card"><h3>${d.colors.length?`<span class="dots
 const FC={};
 const ftiers=(s,k)=>`<div class="tiers v-grid">${s.tiers.map((t,a)=>`<div class="tier"><div class="tl ${t.tier}">${t.tier}</div><div class="tiles">${t.decks.map((d,i)=>{const id=`fc-${k}-${a}-${i}`;FC[id]=[d,t.tier,s.label];return cell({attr:`data-fc="${id}"`,name:d.name,key:d.keys.find(img)||d.keys[0],colors:d.colors,sub:(d.lists||[]).length?T("fc_list"):""});}).join("")}</div></div>`).join("")}</div>`;
 function openFc(id){
+  clearTimeout(closeTm);
   const [d,t,label]=FC[id];if($("#scrim").hidden){const a=document.activeElement;deckFrom=a&&a!==document.body?a:null;}
   $("#sheet").innerHTML=`<div class="sbar"><div class="sbar-in"><button type="button" class="back" id="close" aria-label="${esc(T("back_list"))}">${IC.back}${esc(T("list"))}</button><span class="sbar-t">${esc(d.name)}</span><span class="badge ${t}">${t}</span></div></div>`+
     `<div class="d-body fc-b"><div class="fc-h"><span class="badge ${t}">${esc(T("tier_badge",{t}))}</span><span class="est">${esc(T("fut_est"))}</span><span class="hint">${esc(label)}</span></div><h2 id="sh-name">${nb(d.name)}</h2>`+
@@ -1512,7 +1513,7 @@ function stepHtml(raw,fmt){
   /* what each label is for: goal, numbered actions, warning; the rest are plain notes (ko / en / ja) */
   const kind=l=>/^(\ud560 \uc77c|Do this|\u3084\u308b\u3053\u3068)$/i.test(l)?"do":/^(\ubaa9\ud45c|Goal|\u76ee\u6a19)$/i.test(l)?"goal":/^(\uc8fc\uc758|Watch out|\u6ce8\u610f)$/i.test(l)?"bad":"";
   let h=ul(stepSents(p[0])),dl="";
-  for(let i=1;i<p.length;i+=2){const a=stepSents(p[i+1]||""),m=a.filter(x=>!note(x)),n=a.filter(note);const k=kind(p[i].trim());dl+=`<div${k?` class="${k}"`:""}><dt>${fmt(p[i])}</dt><dd>${k==="do"&&m.length>1?`<ol>${m.map(x=>`<li>${fmt(x)}</li>`).join("")}</ol>`:m.map(x=>`<p>${fmt(x)}</p>`).join("")}${n.map(x=>`<p class="sn">${fmt(x)}</p>`).join("")}</dd></div>`;}
+  for(let i=1;i<p.length;i+=2){const a=stepSents(p[i+1]||""),m=a.filter(x=>!note(x)),n=a.filter(note);const k=kind(p[i].trim());dl+=`<div${k?` class="${k}"`:""}><dt>${fmt(p[i])}</dt><dd>${k==="do"&&m.length>1?`<ul>${m.map(x=>`<li>${fmt(x)}</li>`).join("")}</ul>`:m.map(x=>`<p>${fmt(x)}</p>`).join("")}${n.map(x=>`<p class="sn">${fmt(x)}</p>`).join("")}</dd></div>`;}
   return h+(dl?`<dl class="lb-l">${dl}</dl>`:"");
 }
 /*END STEPFN*/
@@ -1564,7 +1565,7 @@ function hpHtml(d){
   return `<div class="hp"><h4>${esc(T("hp_h"))}</h4><p class="hint">${esc(T("hp_lede"))}</p><label class="hp-sel"><span class="vh">${esc(T("hp_pick"))}</span><select data-hp="1">${opts.map(o=>`<option value="${o[2]}">${esc(o[1])} \u00b7 ${esc(T("hp_n",{n:o[2]}))}</option>`).join("")}</select></label><div class="hp-out" aria-live="polite"><div><span>${esc(T("hp_p1"))}</span><b class="hp1">${pct(p1)}</b></div><div><span>${esc(T("hp_p2"))}</span><b class="hp2">${pct(p2)}</b></div></div><p class="hint">${esc(T("hp_note"))}</p></div>`;
 }
 function openDeck(id){
-  const d=byId(id);if(!d)return;if($("#scrim").hidden){const a=document.activeElement;deckFrom=a&&a!==document.body?a:null;}
+  const d=byId(id);if(!d)return;clearTimeout(closeTm);if($("#scrim").hidden){const a=document.activeElement;deckFrom=a&&a!==document.body?a:null;}
   const s=$("#sheet");const al=aliasOf(id);
   s.innerHTML=`<div class="sbar"><div class="sbar-in"><button type="button" class="back" id="close" aria-label="${esc(T("back_list"))}">${IC.back}${esc(T("list"))}</button><span class="sbar-t">${esc(d.name)}</span><span class="badge ${d.tier}">${d.tier}</span></div>`+
     `<nav class="seg" aria-label="${esc(T("jump"))}">${SECS.map(([k,l,c])=>`<button type="button" data-jump="${k}" style="--sc:var(${c})"><i></i>${esc(T(l))}</button>`).join("")}</nav></div>`+
@@ -1586,8 +1587,9 @@ function openDeck(id){
 function showDeck(id){if(location.hash==="#"+id){openDeck(id);return;}pushed=true;location.hash=id;}
 function hideSheet(){$("#scrim").hidden=true;document.body.style.overflow="";hidePop();if(deckFrom&&document.contains(deckFrom))deckFrom.focus({preventScroll:true});deckFrom=null;}
 function clearHash(){try{history.replaceState(null,"",location.pathname+location.search+(view==="tier"?"":"#"+view));}catch(_){}}
+let closeTm=null;
 function closeDeck(){
-  if(pushed){pushed=false;history.back();setTimeout(()=>{if(!$("#scrim").hidden){hideSheet();clearHash();}},350);}
+  if(pushed){pushed=false;history.back();clearTimeout(closeTm);closeTm=setTimeout(()=>{if(!$("#scrim").hidden){hideSheet();clearHash();}},350);}
   else{hideSheet();clearHash();}
 }
 

@@ -419,7 +419,7 @@ function buildDeckPages(lang, D, SD) {
     const foot = `<p>${U.foot_p1}</p><p>${escH(T('img_credit'))}</p><p><a href="${feedbackUrl(U)}" target="_blank" rel="noopener">${escH(U.foot_fb)}</a></p>`;
     const rep = { __LANG__: lang, __TITLE__: escH(title), __DESC__: escH(desc), __URL__: url, __OGIMG__: SITE_URL + 'og.jpg', __OGLOCALE__: OG_LOCALE[lang], __SITENAME__: escH(U.title),
       __HREFLANG__: alt, __JSONLD__: jsonSafe(ld), __FONTS__: fonts.replace(/&/g, '&amp;'), __FBODY__: FONTS[lang][1], __LOGO__: LOGO, __BRANDTXT__: brandTxt(U), __HOME__: '../' + homeOf(lang), __LANGNAV__: nav(id),
-      __CRUMB__: crumb, __KEYIMG__: IMGSET.has(d.key) ? `<img src="../cards/${d.key}.webp" alt="" width="250" height="350">` : '<span></span>', __EYEBROW__: escH(T('dp_eyebrow')), __HEADING__: escH(h1).replace(/([a-z])([A-Z])/g, '$1<wbr>$2'), __CHIPS__: chips,
+      __CRUMB__: crumb, __KEYIMG__: IMGSET.has(d.key) ? `<img src="../cards/${d.key}.webp" alt="" width="250" height="350">` : '<span></span>', __EYEBROW__: escH(T('dp_eyebrow')), __HEADING__: escH(h1).replace(/([a-z]{4,})([A-Z])/g, '$1<wbr>$2'), __CHIPS__: chips,
       __AKA__: al.length ? `<p class="aka">${escH(T('dp_aka'))}${escH(al.join(' / '))}</p>` : '', __BODY__: body, __FOOT__: foot };
     const html = DTPL.replace(/__[A-Z]+__/g, m => { if (!(m in rep)) throw new Error('덱 페이지 자리 표시 값 없음: ' + m); return rep[m]; });
     if (lang !== 'ko') { const left = html.replace(/<nav class="langs"[\s\S]*?<\/nav>/, '').match(/.{0,30}[가-힣]+.{0,30}/g) || []; allMissing.push(...left.map(x => [lang, 'deck-page-left', x])); }
