@@ -1,7 +1,7 @@
 {
  "_note": "메인 팝업(공지). on=false 면 안 뜸. id 를 바꾸면 '다시 보지 않기'를 누른 사람에게도 다시 뜸. until(KST 날짜)이 지나면 자동으로 안 뜸. 문구는 {ja,en,ko}. more+go 를 넣으면 해당 섹션(예: patch)으로 가는 링크가 붙음.",
  "on": true,
- "id": "season2-live-1223",
+ "id": "season2-events-1224",
  "until": "2026-12-30",
  "badge": {
   "ja": "アップデート",
@@ -9,40 +9,40 @@
   "ko": "업데이트"
  },
  "title": {
-  "ja": "シーズン2・BD-05スタート（12/23）",
-  "en": "Season 2 and BD-05 are live (12/23)",
-  "ko": "시즌 2·BD-05 시작 (12/23)"
+  "ja": "シーズン2のイベントと締め切り",
+  "en": "Season 2 events and deadlines",
+  "ko": "시즌 2 이벤트와 마감일"
  },
  "lead": {
-  "ja": "12/23 20:00にメンテナンスが終わり、シーズン2と新パックBD-05が始まりました。",
-  "en": "The maintenance ended at 20:00 on 12/23, and Season 2 and new pack BD-05 are now live.",
-  "ko": "12/23 20:00에 점검이 끝나고 시즌 2와 새 팩 BD-05가 시작됐습니다."
+  "ja": "シーズン2と新パックBD-05が始まりました。BD-05チケットがもらえるイベントを、締め切りの早い順にまとめました。",
+  "en": "Season 2 and new pack BD-05 are live. Here's where to get BD-05 tickets, earliest deadline first.",
+  "ko": "시즌 2와 새 팩 BD-05가 시작됐습니다. BD-05 티켓을 받는 이벤트를 마감이 빠른 순서로 모았습니다."
  },
  "items": [
   {
-   "ja": "ランクシーズン2は2027/1/27（水）10:59まで",
-   "en": "Ranked Season 2 runs until 10:59 on Wed, Jan 27, 2027",
-   "ko": "랭크 시즌 2는 2027/1/27(수) 10:59까지"
+   "ja": "ワールドチャレンジ：12/31 13:59まで。全員でチケット最大15枚",
+   "en": "Worldwide Challenge: until 12/31 13:59. Up to 15 tickets for everyone",
+   "ko": "월드 챌린지: 12/31 13:59까지. 전원 티켓 최대 15장"
   },
   {
-   "ja": "BD-05は全122種。注目カードは「未来視」タブへ",
-   "en": "BD-05 has 122 cards. See the \"Next up\" tab for the ones to watch",
-   "ko": "BD-05는 모두 122종. 주목 카드는 '미래시' 탭에"
+   "ja": "ハッピーホリデー：1/5 13:59まで。ランクマッチでデータを集め、チケット最大10枚と交換",
+   "en": "Happy Holiday: until 1/5 13:59. Trade Ranked Match data for up to 10 tickets",
+   "ko": "해피 홀리데이: 1/5 13:59까지. 랭크 매치에서 모은 데이터를 티켓 최대 10장과 교환"
   },
   {
-   "ja": "メモリーブースト！！は1枚500コイン。ST-07・ST-08にも6種が1枚ずつ",
-   "en": "Memory Boost! costs 500 Coins a copy; ST-07 and ST-08 also include 1 of each",
-   "ko": "메모리 부스트!!는 1장 500코인. ST-07·ST-08에도 6종이 1장씩"
+   "ja": "BD-05リリース記念ミッション：1/27 10:59まで。今すぐ7枚もらえます",
+   "en": "BD-05 release missions: until 1/27 10:59. 7 tickets available now",
+   "ko": "BD-05 출시 기념 미션: 1/27 10:59까지. 지금 바로 7장"
   },
   {
-   "ja": "延長の補償コイン500は、メールで1/22 19:55まで受け取り可",
-   "en": "Claim 500 Coins for the extension from your mail by 1/22 19:55",
-   "ko": "연장 보상 코인 500은 메일에서 1/22 19:55까지"
+   "ja": "延長の補償コイン500：メールで1/22 19:55まで",
+   "en": "500 Coins for the maintenance extension: in your mail until 1/22 19:55",
+   "ko": "점검 연장 보상 코인 500개: 메일에서 1/22 19:55까지"
   },
   {
-   "ja": "BT5-109はシーズン4以降に規制予定",
-   "en": "BT5-109 is due for a ban or restriction from Season 4 or later",
-   "ko": "BT5-109는 시즌 4 이후 금지·제한 예정"
+   "ja": "ランクシーズン2：1/27（水）10:59まで",
+   "en": "Ranked Season 2: until 10:59 on Wed, 1/27",
+   "ko": "랭크 시즌 2: 1/27(수) 10:59까지"
   }
  ],
  "note": {
@@ -59,19 +59,19 @@
  "src": [
   [
    {
-    "ja": "Game8（最新情報）",
-    "en": "Game8 (latest news, Japanese)",
-    "ko": "Game8(최신 정보)"
+    "ja": "公式のお知らせ",
+    "en": "Official notice (Japanese)",
+    "ko": "공식 공지(일본어)"
    },
-   "https://game8.jp/digimonalysion"
+   "https://www.digimon-alysion.com/jp/news/015.php"
   ],
   [
    {
-    "ja": "DCinside（ゲーム内のお知らせ）",
-    "en": "DCinside (in-game notice, Korean)",
-    "ko": "디시 갤러리(게임 내 공지 캡처)"
+    "ja": "Game8（アップデート情報）",
+    "en": "Game8 (update summary, Japanese)",
+    "ko": "Game8(업데이트 정리)"
    },
-   "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=531449"
+   "https://game8.jp/digimonalysion/727887"
   ]
  ]
 }
