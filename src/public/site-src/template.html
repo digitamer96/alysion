@@ -96,7 +96,10 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
 .hcta{grid-column:2;grid-row:1/span 3;align-self:end}
 .hcta button{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 20px;border:0;border-radius:var(--r-s);background:#fff;color:var(--ink);font-size:15px;font-weight:700;cursor:pointer;white-space:nowrap}
 .hcta button:hover{background:#dfe7f7}
-.hcta svg{width:18px;height:18px}
+.hcta svg{width:18px;height:18px;flex:none}
+.hcta{display:flex;gap:8px}
+.hcta a{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border:1px solid var(--ink-line);border-radius:var(--r-s);background:var(--ink-2);color:#fff;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
+.hcta a:hover{border-color:var(--ink-mute)}
 /* season gauge: spent days in flame, days left in ice */
 .season{grid-column:1/-1!important;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 16px;margin-top:20px;color:#fff;text-decoration:none;font-size:13.5px;line-height:1.5}
 .season b{font-family:var(--f-disp);font-size:17px;letter-spacing:.03em;white-space:nowrap}
@@ -134,8 +137,9 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
   .htx>h1{grid-column:1/-1}
   .hsub,.season span{display:none}
   .hstats{align-self:center;margin-top:8px;gap:0 14px}
-  .hcta{grid-row:auto;align-self:center;margin-top:8px}
-  .hcta button{min-height:44px;padding:0 14px;font-size:14.5px}
+  .hcta{grid-column:1/-1!important;grid-row:auto;margin-top:10px}
+  .hcta :is(button,a){flex:1 1 auto;justify-content:center;min-height:44px;padding:0 8px;font-size:14px}
+  .hcta button{gap:6px}
   .season{grid-template-columns:auto 1fr;margin-top:12px}
   #t-tier-upd{display:none}
   .season em{justify-self:end}
@@ -210,6 +214,11 @@ section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;m
 
 /* ---------- tier board: S gets the most room, C the least ---------- */
 .tctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.tfind{display:flex;align-items:center;gap:8px}
+.tfind .sbox{flex:1;min-width:0;width:250px}
+.tfind .sbox input{padding:9px 0;min-height:44px}
+.tfind .seg2{flex:none}
+.tnone{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .tiers{display:flex;flex-direction:column;gap:10px}
 .tier{display:grid;grid-template-columns:64px minmax(0,1fr);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .tl{display:flex;justify-content:center;padding-top:14px;color:#fff;font:700 40px/1 var(--f-disp)}
@@ -270,8 +279,7 @@ section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;m
   .v-grid .tl:is(.B,.C)+.tiles .nm{font-size:13.5px}
   .v-list .tiles,.fav-g .tiles{grid-template-columns:1fr}
   .v-list .art{width:70px}
-  .tctl .seg2{width:100%}
-  .tctl .seg2 button{flex:1}
+  .tfind{width:100%}
 }
 
 /* ---------- history ---------- */
@@ -284,6 +292,75 @@ section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;m
 .hist .ch{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 7px;font-size:14px;background:var(--surface-2);border-radius:var(--r-s);padding:4px 10px}
 .hist .ch b{font-weight:600}
 @media (max-width:640px){.hist li,.log li{grid-template-columns:1fr!important;gap:5px!important}}
+
+/* ---------- opponent finder ---------- */
+.opp-res{display:flex;flex-direction:column;gap:10px;min-height:212px}
+.opp-emp{flex:1;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:18px 20px;border:1px dashed var(--faint);border-radius:var(--radius);color:var(--muted)}
+.opp-emp b{color:var(--fg);font-size:16px}
+.opp-seen{display:flex;align-items:center;gap:8px;overflow-x:auto;padding:2px;scrollbar-width:thin}
+.opp-seen button{flex:none}
+.opp-s{position:relative;width:46px;padding:0;border:0;border-radius:5px;background:var(--surface-2);cursor:pointer;line-height:0}
+.opp-s img,.opp-s .ph{display:block;width:46px;aspect-ratio:392/540;object-fit:cover;border-radius:5px;font-size:9px;line-height:1.2;overflow:hidden}
+.opp-s i{position:absolute;right:0;top:0;width:20px;height:20px;border-radius:0 5px 0 5px;background:var(--ink);color:#fff;font:700 14px/20px var(--f-disp);text-align:center}
+.opp-l{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden}
+.opp-l li+li{border-top:1px solid var(--line)}
+.opp-l summary.mrow .hit{flex:none;font-size:13px;font-weight:700;color:var(--good);font-variant-numeric:tabular-nums;white-space:nowrap}
+.opp-l summary.mrow .mn{flex:1;flex-wrap:wrap;gap:2px 8px}
+.opp-l .only{font-size:12px;font-weight:600;color:var(--accent)}
+.opp-b{display:flex;flex-direction:column;gap:14px;padding:4px 16px 18px}
+.opp-b .sub-h{margin:0 0 6px}
+.opp-b ul.list{margin:0}
+.opp-b .keys{display:flex;gap:8px;overflow-x:auto;padding:2px}
+.opp-b .cimg{flex:none;width:72px}
+.opp-b .acts{display:flex;flex-wrap:wrap;gap:8px}
+/* takes no room; only shows once the result box has scrolled away */
+.opp-dock{position:sticky;top:60px;z-index:20;height:0;margin-bottom:-12px}
+.opp-bar{display:flex;visibility:hidden;align-items:center;gap:10px;min-height:46px;padding:4px 6px 4px 14px;border-radius:var(--r-s);background:var(--ink);color:#fff;font-size:14px;font-weight:600;box-shadow:var(--shadow)}
+.opp-dock.on .opp-bar{visibility:visible}
+.opp-bar span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.opp-bar button{flex:none;min-height:38px;padding:0 12px;border:1px solid var(--ink-line);border-radius:5px;background:var(--ink-2);color:#fff;font-size:13.5px;font-weight:600;cursor:pointer;white-space:nowrap}
+.opp-pick button{position:relative}
+.opp-pick button[aria-pressed="true"] .im{box-shadow:0 0 0 3px var(--accent)}
+.opp-pick button[aria-pressed="true"] .im::after{content:"\2713";position:absolute;right:4px;top:4px;width:26px;height:26px;border-radius:50%;background:var(--accent-f);color:#fff;font:700 15px/26px var(--f-body);text-align:center}
+@media (min-width:760px){.cres.opp-pick{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}}
+@media (max-width:759px){.opp-dock{top:8px}.cres.opp-pick{grid-template-columns:repeat(4,minmax(0,1fr))}#opp .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:2px 18px}#opp .filters::-webkit-scrollbar{display:none}#opp .filters .chip{flex:none}}
+
+/* ---------- win-loss log ---------- */
+.wl-new{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+.wl-new label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:600;color:var(--muted);min-width:0}
+.wl-new select,.wl-f select,.wl-bk textarea{width:100%;min-width:0;min-height:48px;font-size:16px;font-weight:600;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--surface);color:var(--fg)}
+.wl-new .seg2{display:flex}
+.wl-new .seg2 button{flex:1;min-height:42px}
+.wl-go{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wl-go button{min-height:52px;border:0;border-radius:var(--r-s);color:#fff;font-size:17px;font-weight:700;cursor:pointer}
+.wl-go .w,.wl-d.W{background:var(--a-f)}.wl-go .l,.wl-d.L{background:var(--c-f)}
+.wl-go button:hover{filter:brightness(1.1)}
+.wl-body{display:flex;flex-direction:column;gap:14px}
+.wl-f{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.wl-f select{width:auto;flex:1;max-width:340px;min-height:46px;font-size:16px}
+.wl-sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.wl-sum div{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;min-width:0}
+.wl-sum span{display:block;font-size:13px;color:var(--faint);line-height:1.45}
+.wl-sum b{display:block;font-size:22px;line-height:1.35;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wl-sum small{font-size:13px;color:var(--muted)}
+.wl-ops,.wl-log{list-style:none;margin:0;padding:0}
+.wl-ops li{display:grid;grid-template-columns:minmax(0,1fr) auto 52px;align-items:center;gap:2px 12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.wl-ops li:last-child,.wl-log li:last-child{border-bottom:0}
+.wl-ops em,.wl-ops strong{font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.wl-ops em{color:var(--muted);font-size:14px}
+.wl-ops .bar{grid-column:1/-1}
+.wl-log li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);min-width:0}
+.wl-d{flex:none;min-width:34px;padding:2px 6px;border-radius:5px;color:#fff;font-weight:700;font-size:13px;text-align:center;white-space:nowrap}
+.wl-log p{flex:1;min-width:0;margin:0;line-height:1.45;font-size:14.5px}
+.wl-log p b{font-weight:600}
+.wl-log small{display:block;color:var(--faint);font-size:12.5px}
+.wl-log .x{flex:none;width:44px;height:44px;border:0;background:none;color:var(--faint);font-size:20px;cursor:pointer}
+.wl-h{margin:0 0 6px;font-size:16px}
+.wl-act{display:flex;flex-wrap:wrap;gap:8px}
+.wl-bk{display:flex;flex-direction:column;gap:12px}
+.wl-bk textarea{min-height:76px;padding:10px 12px;font-size:16px;font-weight:400;resize:vertical}
+@media (max-width:640px){.wl-new .full{grid-column:1/-1}.wl-sum{grid-template-columns:1fr 1fr}.wl-sum b{font-size:20px}}
+@media (min-width:641px){.wl-new{grid-template-columns:1fr 1fr 230px 220px;align-items:end}.wl-new .wl-go button{min-height:48px}}
 
 /* ---------- matchups ---------- */
 .mu-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
@@ -348,7 +425,7 @@ summary.mrow::-webkit-details-marker{display:none}
 .kc.noimg{min-height:36px;padding:4px 11px;cursor:default;background:var(--surface-2)}
 .kc small{color:var(--faint);font-size:12px;white-space:nowrap}
 .status{font-size:12.5px;font-weight:700;line-height:1.5;border-radius:5px;padding:2px 8px}
-.status.recipe{background:var(--b-soft);color:var(--b)}.status.norecipe{background:var(--warn-soft);color:var(--warn)}.status.mention{background:var(--c-soft);color:var(--c)}
+.status.recipe{background:var(--b-soft);color:var(--b)}.status.norecipe{background:var(--warn-soft);color:var(--warn)}.status.listed{background:var(--b-soft);color:var(--b)}.status.mention{background:var(--c-soft);color:var(--c)}
 table.cp{width:100%;border-collapse:collapse}
 .cp th,.cp td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}
 .cp th{font-size:13px;color:var(--faint);font-weight:600}
@@ -727,7 +804,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
     <div class="nbar" id="nbar" hidden></div>
     <div class="sh"><h2 id="t-tier"></h2><small id="t-tier-upd"></small></div>
     <details class="fold mini"><summary><span id="t-basis"></span></summary><div class="fold-b"><p class="lede" id="t-tier-basis"></p></div></details>
-    <div class="tctl"><div class="filters" role="group" id="filters"></div><div class="seg2" role="group" id="tview"></div></div>
+    <div class="tctl"><div class="filters" role="group" id="filters"></div><div class="tfind"><label class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="tq" autocomplete="off" enterkeyhint="search"><button type="button" id="tq-x" hidden>×</button></label><div class="seg2" role="group" id="tview"></div></div></div>
     <div class="tiers v-grid" id="tiers">__TIERSTATIC__</div>
     <div class="tbot"><p class="hint" id="t-tier-hint"></p><a class="btn" id="xshare" href="__XSHARE__" target="_blank" rel="noopener"></a></div>
   </section>
@@ -741,6 +818,27 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
       <div class="mu-det" id="mu-det" aria-live="polite"></div>
     </div>
     <div class="mu-list" id="mu-list"></div>
+  </section>
+
+  <section class="sec" id="opp" data-view="opp">
+    <div class="sh"><h2 id="t-opp"></h2></div>
+    <p class="lede" id="t-opp-lede"></p>
+    <div class="opp-res" id="opp-res"></div>
+    <div class="search">
+      <div class="opp-dock" id="opp-dock"><div class="opp-bar" id="opp-bar" hidden></div></div>
+      <label class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="oq" autocomplete="off" enterkeyhint="search"></label>
+      <div class="filters" id="opp-cf" role="group"></div>
+      <div class="filters" id="opp-tf" role="group"></div>
+      <div class="cres opp-pick" id="opp-pick"></div>
+      <button type="button" class="btn" id="opp-more" hidden style="align-self:center"></button>
+    </div>
+  </section>
+
+  <section class="sec" id="record" data-view="record">
+    <div class="sh"><h2 id="t-wl"></h2></div>
+    <p class="lede" id="t-wl-lede"></p>
+    <div class="panel wl-new" id="wl-new"></div>
+    <div id="wl-body" class="wl-body"></div>
   </section>
 
   <section class="sec" id="start" data-view="start">
@@ -921,9 +1019,9 @@ const chgHtml=id=>{const c=change(id);return c?`<span class="chg ${c.k}" title="
 const aliasOf=id=>(X.aliases[id]||[]);
 
 /* ---------- views (tabs) ---------- */
-const VIEWS=["tier","matchup","start","community","ud","cards","pack","future","info"];
-const VNAV={tier:"nav_tier",matchup:"nav_mu",start:"nav_start",community:"nav_com",ud:"nav_ud",cards:"nav_cards",pack:"nav_pack",future:"nav_fut",info:"nav_info"};
-const GRP=[["tier",["tier"],"nav_tier"],["matchup",["matchup"],"nav_mu"],["start",["start"],"nav_start"],["community",["community","ud","cards","pack"],"nav_decks"],["future",["future"],"nav_fut"],["info",["info"],"nav_news"]];
+const VIEWS=["tier","matchup","opp","record","start","community","ud","cards","pack","future","info"];
+const VNAV={tier:"nav_tier",matchup:"nav_mu",opp:"nav_opp",record:"nav_wl",start:"nav_start",community:"nav_com",ud:"nav_ud",cards:"nav_cards",pack:"nav_pack",future:"nav_fut",info:"nav_info"};
+const GRP=[["tier",["tier"],"nav_tier"],["matchup",["matchup","opp","record"],"nav_mu"],["start",["start"],"nav_start"],["community",["community","ud","cards","pack"],"nav_decks"],["future",["future"],"nav_fut"],["info",["info"],"nav_news"]];
 const grpOf=v=>GRP.find(g=>g[1].includes(v))||GRP[0];
 const SEC2V={};document.querySelectorAll("[data-view]").forEach(s=>{if(s.id)SEC2V[s.id]=s.dataset.view;});
 let view="tier";
@@ -938,6 +1036,9 @@ function setView(v,scroll){
   langBase.forEach(([a,b])=>a.setAttribute("href",b+(v==="tier"?"":"#"+v)));
   if(scroll!==false&&ch)window.scrollTo(0,0);
   if(v==="cards")fullCards();
+  if(v==="opp")oppInit();
+  if(v==="record")renderWL();
+  if(v==="matchup")renderMUList();
   if(v==="ud"){udInit();if(!/^#ud-\d+$/.test(location.hash)&&udCur){udCur=null;if(POOL){udRender();if(udMode==="list"&&!udList.length&&!udBusy)udLoad(true);}}}
 }
 const TI=(()=>{const s=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;return{
@@ -960,7 +1061,7 @@ function renderTop(){
   $("#h-stats").innerHTML=[T("stat_upd",{d:`<b>${esc(META.updated.replace(/ KST$/,""))}</b>`}),T("stat_decks",{n:`<b>${DECKS.length}</b>`}),T("stat_cards",{n:`<b>${S.poolN}</b>`})].map(x=>`<span>${x}</span>`).join("");
   const nav=GRP.map(g=>[g[0],g[2]]);
   $("#snav").innerHTML=nav.map(([id,k])=>`<a href="#${id}" data-nav="${id}">${TI[id==="community"?"ud":id]||""}<span>${esc(T(k)).replace("\u30FB","\u30FB<wbr>").replace(" &amp; "," &amp;<wbr> ")}</span></a>`).join("");
-  $("#cta").innerHTML=`<button type="button" class="pri" data-sim="" title="${esc(T("cta_sim_s"))}">${IC.sword}${esc(T("cta_sim"))}</button>`;
+  $("#cta").innerHTML=`<button type="button" class="pri" data-sim="" title="${esc(T("cta_sim_s"))}">${IC.sword}${esc(T("cta_sim"))}</button><a href="#opp">${esc(T("nav_opp"))}</a><a href="#record">${esc(T("nav_wl"))}</a>`;
   const s0=new Date(RANK_START).getTime(),s1=new Date(RANK_END).getTime(),now=Date.now(),se=$("#season");
   if(now>=s0&&now<s1){const dl=rankDays();
     se.hidden=false;se.innerHTML=`<b>SEASON ${RANK_NO}</b><span>${esc(T("season_span"))}</span><em>${esc(dl<=0?T("rank_left0"):T("rank_left",{n:dl}))}</em><div class="sg" aria-hidden="true"><i style="flex:0 0 ${((now-s0)/(s1-s0)*100).toFixed(1)}%"></i><i></i></div>`;}
@@ -975,6 +1076,7 @@ function renderFilters(){
     used.map(c=>`<button class="chip" type="button" data-c="${c}" aria-pressed="${filter===c}">${dot(c)}${esc(T("c_"+c))}</button>`).join("");
 }
 /* board (art) or list (with summaries) */
+const norm=s=>String(s||"").toLowerCase().normalize("NFKC").replace(/[\s・·\-‐－:：.,()（）「」]/g,"").replace(/[ァ-ヶ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-0x60));
 let tview=(()=>{try{return localStorage.getItem("tview")==="list"?"list":"grid";}catch(_){return "grid";}})();
 function renderTview(){
   $("#tiers").className="tiers v-"+tview;$("#tview").setAttribute("aria-label",T("tv_label"));
@@ -1002,11 +1104,29 @@ function flowHtml(id){
   if(pts.length===1&&pts[0].t)return `<div class="flow"><h3>${esc(T("flow_h"))}</h3><p class="flow-same"><span class="flb ${pts[0].t}">${pts[0].t}</span>${esc(T("flow_same",{d:md(pts[0].d),t:pts[0].t}))}</p></div>`;
   return `<div class="flow"><h3>${esc(T("flow_h"))}</h3><ol class="flow-l">${pts.map(p=>`<li><span class="flb ${p.t||"out"}">${p.t||"\u2013"}</span><time>${esc(md(p.d))}</time></li>`).join("")}</ol><p class="hint">${esc(T("flow_note",{d:first}))}</p></div>`;
 }
-function tileHtml(d,fav){
+function tileHtml(d,fav,sub){
   const al=aliasOf(d.id).join(" / ");const f=isFav(d.id);
-  return `<button type="button" class="tile" data-id="${esc(d.id)}">${img(d.key)?`<span class="art"><img src="${img(d.key)}" alt="" loading="lazy" decoding="async"></span>`:""}<span class="bd"><span class="row"><span class="dots">${d.colors.map(dot).join("")}</span><span class="nm">${esc(d.name)}</span>${fav?`<span class="badge ${d.tier} tb">${d.tier}</span>`:chgHtml(d.id)}${f&&!fav?`<span class="fstar" aria-label="${esc(T("fav_on"))}">\u2605</span>`:""}</span>${al?`<span class="al">${esc(al)}</span>`:""}${fav?`<span class="sum fl">${favLine(d.id)}</span>`:`<span class="sum">${esc(plain(d.summary))}</span>`}<span class="meta"><span class="tag">${esc(d.type)}</span>${d.trust!=="mid"?`<span class="trust ${esc(d.trust)}">${esc(T("trust_"+d.trust))}</span>`:""}</span></span><span class="go" aria-hidden="true">\u203a</span></button>`;
+  return `<button type="button" class="tile" data-id="${esc(d.id)}">${img(d.key)?`<span class="art"><img src="${img(d.key)}" alt="" loading="lazy" decoding="async"></span>`:""}<span class="bd"><span class="row"><span class="dots">${d.colors.map(dot).join("")}</span><span class="nm">${esc(d.name)}</span>${fav?`<span class="badge ${d.tier} tb">${d.tier}</span>`:chgHtml(d.id)}${f&&!fav?`<span class="fstar" aria-label="${esc(T("fav_on"))}">\u2605</span>`:""}</span>${al?`<span class="al">${esc(al)}</span>`:""}${sub?`<span class="sum fl">${esc(sub)}</span>`:fav?`<span class="sum fl">${favLine(d.id)}</span>`:`<span class="sum">${esc(plain(d.summary))}</span>`}<span class="meta"><span class="tag">${esc(d.type)}</span>${d.trust!=="mid"?`<span class="trust ${esc(d.trust)}">${esc(T("trust_"+d.trust))}</span>`:""}</span></span><span class="go" aria-hidden="true">\u203a</span></button>`;
+}
+/* deck search: names and nicknames first, then decks that run a matching card */
+let tq0="";
+function deckHits(){
+  const q=norm(tq0),byName=[],byCard=[];
+  TIERS.forEach(t=>DECKS.filter(d=>d.tier===t&&(!filter||d.colors.includes(filter))).forEach(d=>{
+    if([d.name,d.jp,d.id,...aliasOf(d.id)].some(x=>norm(x).includes(q))){byName.push([d,aliasOf(d.id).join(" / ")||plain(d.summary)]);return;}
+    const cs=[...d.eggs.map(e=>[e[3],e[0],e[1],e[2]]),...d.main.map(c=>[c[4],c[1],c[2],c[3]])].filter(c=>norm(c[0]).includes(q)||norm(c[2]).includes(q)||norm(c[3]).includes(q));
+    if(cs.length)byCard.push([d,cs.map(c=>c[0]+" \u00d7"+c[1]).join(", ")]);
+  }));
+  return [byName,byCard];
+}
+function renderHits(){
+  const [n,c]=deckHits();
+  const g=(h,a)=>a.length?`<div class="tier fav-g"><div class="fav-h">${esc(h)}</div><div class="tiles">${a.map(([d,s])=>tileHtml(d,true,s)).join("")}</div></div>`:"";
+  $("#tiers").innerHTML=(g(T("tq_name"),n)+g(T("tq_card"),c))||`<div class="panel tnone"><b>${esc(T("tq_none",{q:tq0}))}</b><p class="hint">${esc(T(filter?"tq_none_c":"tq_none_h"))}</p><a class="btn" href="#opp">${esc(T("nav_opp"))}</a></div>`;
 }
 function renderTiers(){
+  $("#tq-x").hidden=!tq0;
+  if(norm(tq0)){renderHits();return;}
   $("#tiers").innerHTML=TIERS.map(t=>{
     const ds=DECKS.filter(d=>d.tier===t&&(!filter||d.colors.includes(filter)));
     if(!ds.length)return "";
@@ -1060,6 +1180,10 @@ function renderMUDet(){
 
 /* mobile matchup list (2026-12-17): pick your deck, see every opponent */
 let muMe=null;
+/* the deck you play, shared by the matchup list, opponent finder and win-loss log */
+const myDeck=()=>{const v=lsGet2("me","");return byId(v)?v:(favs().find(byId)||"");};
+const setMyDeck=id=>{try{localStorage.setItem("me",JSON.stringify(id));}catch(_){}};
+const deckOpts=(sel)=>TIERS.map(t=>{const ds=DECKS.filter(d=>d.tier===t);return ds.length?`<optgroup label="${t}">${ds.map(d=>`<option value="${esc(d.id)}"${d.id===sel?" selected":""}>${esc(d.name)}</option>`).join("")}</optgroup>`:"";}).join("");
 function muBody(a,b){
   const m=mu(a,b);if(!m)return "";
   const ev=[];
@@ -1071,7 +1195,7 @@ function muBody(a,b){
 function renderMUList(){
   const box=$("#mu-list");if(!box)return;
   const ids=MU.decks.filter(byId);if(!ids.length){box.innerHTML="";return;}
-  if(!muMe||!ids.includes(muMe))muMe=ids[0];
+  if(!muMe||!ids.includes(muMe)||ids.includes(lsGet2("me","")))muMe=ids.includes(myDeck())?myDeck():(favs().find(x=>ids.includes(x))||muMe||ids[0]);
   const opts=ids.map(id=>`<option value="${esc(id)}"${id===muMe?" selected":""}>${esc(byId(id).name)}</option>`).join("");
   const rows=ids.filter(b=>b!==muMe).map(b=>{const m=mu(muMe,b);const B=byId(b);
     if(!m)return `<li><div class="mrow na"><span class="rl na">?</span><span class="mn"><span class="dots">${B.colors.map(dot).join("")}</span>${esc(B.name)}</span></div></li>`;
@@ -1191,7 +1315,6 @@ function fullCards(){
     $("#t-cards-n").textContent=T("cards_n",{n:CARDS.length});renderCF();renderCards();}).catch(()=>{});
 }
 const isNew=c=>S.newSets.some(p=>c.no.startsWith(p+"-"));
-const norm=s=>String(s||"").toLowerCase().normalize("NFKC").replace(/[\s・·\-‐－:：.,()（）「」]/g,"").replace(/[ァ-ヶ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-0x60));
 CARDS.forEach(c=>{c._s=norm([c.no,c.jp,c.en,c.ko,c.k,c.ki,(c.tr||"")].join(" "));});
 function cardHits(){const q=norm(cq);return CARDS.filter(c=>(!cc||c.c.includes(cc)||(cc==="tamer"&&c.t==="tamer")||(cc==="option"&&c.t==="option")||(cc==="new"&&isNew(c)))&&(!q||c._s.includes(q)));}
 function csEmpty(){
@@ -1220,6 +1343,8 @@ function renderStatic(){
   const set=(id,k,v)=>{const e=$(id);if(e)e.textContent=T(k,v);};
   set("#t-tier","sec_tier");set("#t-mu","sec_mu");set("#t-start","sec_start");set("#t-com","sec_com");set("#t-hist","sec_hist");set("#t-fut","sec_fut");set("#t-cards","sec_cards");set("#t-patch","sec_patch");set("#t-spend","sec_spend");set("#t-more","sec_more");
   set("#t-mu-lede","mu_lede");set("#t-mu-lede-m","mu_lede_m");set("#t-start-lede","start_lede");set("#t-com-lede","com_lede");set("#t-hist-lede","hist_lede");
+  set("#t-opp","nav_opp");set("#t-opp-lede","opp_lede");set("#t-wl","nav_wl");set("#t-wl-lede","wl_lede");
+  for(const [i,k] of [["#tq","tq_ph"],["#oq","opp_ph"]]){$(i).placeholder=T(k);$(i).setAttribute("aria-label",T(k));}$("#tq-x").setAttribute("aria-label",T("clear"));
   set("#t-budget","budget_h");set("#t-avoid","avoid_h");set("#t-patch-past","patch_past");set("#t-spend-tips","spend_tips");set("#t-spend-src","spend_src");set("#t-gloss","gloss_h");set("#t-src","src_h");set("#t-log","log_h");
   $("#t-tier-upd").textContent=T("upd_at",{d:String(META.updated).replace(/ KST$/," "+T("tz"))});
   $("#t-tier-basis").textContent=META.tierBasis;$("#t-basis").textContent=T("tier_basis_h");
@@ -1643,6 +1768,163 @@ function udRoute(id){
 }
 const SITE_URL_BASE=()=>location.origin+location.pathname;
 
+/* ---------- opponent finder: tap the cards you saw, get the likely deck and how to beat it ---------- */
+let oCards=null,oSeen=[],oc="",ot="",oq="",olim=24,oBusy=false;
+const OW={S:4,A:3,B:2,C:1};
+function oppBuild(){
+  const m=new Map();
+  const put=(d,no,n,cnt,main)=>{let c=m.get(no);if(!c){const p=PBY[no]||CARDS.find(x=>x.no===no)||{};c={no,n,c:p.c||[],t:p.t||"digimon",lv:p.lv||0,s:norm([no,n,p.ja||p.jp,p.en,p.ko].join(" ")),d:new Map(),w:0};m.set(no,c);}
+    if(!c.d.has(d.id)){c.d.set(d.id,main?1:.5);c.w+=OW[d.tier]*(main?1:.5);}};
+  DECKS.forEach(d=>{d.eggs.forEach(e=>put(d,e[1],e[3],e[0],true));d.main.forEach(c=>put(d,c[2],c[4],c[1],true));
+    (d.variants||[]).forEach(v=>{(v.eggs||[]).forEach(e=>put(d,e[1],e[3],e[0],false));(v.main||[]).forEach(c=>put(d,c[2],c[4],c[1],false));});});
+  const k=c=>c.t==="egg"?0:c.t==="digimon"?(c.lv||1):c.t==="tamer"?20:21;
+  oCards=[...m.values()].sort((a,b)=>k(a)-k(b)||b.w-a.w||a.no.localeCompare(b.no,"en",{numeric:true}));
+}
+function oppInit(){
+  if(oCards){renderOpp();return;}
+  if(oBusy)return;oBusy=true;
+  const go=()=>{oBusy=false;oppBuild();renderOpp();};
+  udLoadPool().then(go,go);
+}
+function oppRank(){
+  const seen=oSeen.map(no=>oCards.find(c=>c.no===no)).filter(Boolean);
+  return DECKS.map(d=>{let s=0,hit=0,only=0;seen.forEach(c=>{const w=c.d.get(d.id);if(w){hit++;s+=w*Math.log(1+DECKS.length/c.d.size);if(c.d.size===1)only++;}});return {d,s,hit,only};})
+    .filter(x=>x.hit).sort((a,b)=>b.s-a.s||TRANK[a.d.tier]-TRANK[b.d.tier]);
+}
+const lvOf=no=>{const c=PBY[no]||CARDS.find(x=>x.no===no);return c&&c.lv||0;};
+function oppBody(d){
+  const me=myDeck(),m=me&&me!==d.id?mu(me,d.id):null;
+  const big=d.main.filter(c=>(c[0]==="d"&&lvOf(c[2])>=6)||c[0]==="o");
+  return `<div class="opp-b"><div><p class="sub-h">${esc(T("counter_sum"))}</p><ul class="list">${d.counter.map(w=>`<li>${linkTerms(w)}</li>`).join("")}</ul></div>`+
+    (m?`<div><p class="sub-h">${esc(T("opp_mu",{n:byId(me).name}))} <span class="rl ${RL[String(m.r)]}">${RSYM[String(m.r)]} ${esc(T("r_"+m.r))}</span></p><p style="margin:0">${paras(linkTerms(esc(m.t)))}</p></div>`:"")+
+    (big.length?`<div><p class="sub-h">${esc(T("opp_big"))}</p><div class="keys">${big.map(c=>cimg(c[2],c[4],c[1])).join("")}</div></div>`:"")+
+    `<div class="acts"><button type="button" class="btn pri" data-open="${esc(d.id)}">${esc(T("open_guide"))}</button><button type="button" class="btn" data-wlop="${esc(d.id)}">${esc(T("opp_log"))}</button></div></div>`;
+}
+function renderOppRes(){
+  const box=$("#opp-res"),bar=$("#opp-bar");
+  if(!oSeen.length){box.innerHTML=`<div class="opp-emp"><b>${esc(T("opp_emp"))}</b><span>${esc(T("opp_emp2"))}</span></div>`;bar.hidden=true;return;}
+  const r=oppRank(),n=oSeen.length;
+  const seen=oSeen.map(no=>{const c=oCards.find(x=>x.no===no);return `<button type="button" class="opp-s" data-oppc="${esc(no)}" aria-label="${esc(T("opp_rm",{n:c.n}))}">${img(no)?`<img src="${img(no)}" alt="">`:`<span class="ph">${esc(c.n)}</span>`}<i aria-hidden="true">\u00d7</i></button>`;}).join("");
+  box.innerHTML=`<div class="opp-seen">${seen}<button type="button" class="btn" data-oppclear="1">${esc(T("opp_clear"))}</button></div><ul class="opp-l">`+
+    r.slice(0,4).map((x,i)=>`<li><details class="mrow-d" data-oppd="${esc(x.d.id)}"${i===0&&(r.length===1||x.s>r[1].s*1.25)?" open":""}><summary class="mrow"><span class="badge ${x.d.tier}">${x.d.tier}</span><span class="mn"><span class="dots">${x.d.colors.map(dot).join("")}</span>${esc(x.d.name)}${x.only?`<span class="only">${esc(T("opp_only"))}</span>`:""}</span><span class="hit">${esc(T("opp_hit",{h:x.hit,n}))}</span></summary>${oppBody(x.d)}</details></li>`).join("")+
+    `</ul><p class="hint">${esc(T("opp_note"))}</p>`;
+  bar.hidden=false;bar.innerHTML=`<span>${esc(T("opp_top",{d:r[0].d.name,h:r[0].hit,n}))}</span><button type="button" data-oppgo="1">${esc(T("opp_go"))}</button>`;
+}
+const OTY=["","egg","3","4","5","6","tamer","option"];
+function renderOppPick(){
+  const q=norm(oq);
+  $("#opp-cf").innerHTML=`<button class="chip" type="button" data-oppcol="" aria-pressed="${!oc}">${esc(T("all"))}</button>`+COLORS.map(c=>`<button class="chip" type="button" data-oppcol="${c}" aria-pressed="${oc===c}">${dot(c)}${esc(T("c_"+c))}</button>`).join("");
+  $("#opp-tf").innerHTML=OTY.map(t=>`<button class="chip" type="button" data-oppty="${t}" aria-pressed="${ot===t}">${esc(t===""?T("all"):t==="6"?T("opp_lv6"):/^\d$/.test(t)?"Lv."+t:T("type_"+t))}</button>`).join("");
+  const hits=oCards.filter(c=>(!oc||c.c.includes(oc))&&(!ot||(/^\d$/.test(ot)?c.t==="digimon"&&(ot==="6"?c.lv>=6:c.lv===+ot):c.t===ot))&&(!q||c.s.includes(q)));
+  $("#opp-pick").innerHTML=hits.length?hits.slice(0,olim).map(c=>`<button type="button" data-oppc="${esc(c.no)}" aria-pressed="${oSeen.includes(c.no)}"><span class="im">${img(c.no)?`<img src="${img(c.no)}" alt="${esc(c.n)} ${esc(c.no)}" loading="lazy" decoding="async">`:`<span class="ph">${esc(c.no)}</span>`}</span><span class="cn">${esc(c.n)}</span></button>`).join(""):`<div class="cs-empty"><p class="cs-h">${esc(T("opp_none"))}</p><p class="hint">${esc(T("opp_none_h"))}</p></div>`;
+  const more=hits.length-olim;$("#opp-more").hidden=more<=0;$("#opp-more").textContent=T("more_n",{n:more});
+}
+const oppDock=()=>{if(view==="opp")$("#opp-dock").classList.toggle("on",$("#opp-res").getBoundingClientRect().bottom<90);};
+window.addEventListener("scroll",oppDock,{passive:true});
+function renderOpp(){renderOppRes();renderOppPick();}
+function oppToggle(no){
+  const i=oSeen.indexOf(no);if(i>=0)oSeen.splice(i,1);else oSeen.push(no);
+  /* keep the grid under the finger still while the result box above it grows */
+  const el=$("#opp-pick"),y=el.getBoundingClientRect().top;renderOppRes();
+  el.querySelectorAll("[data-oppc]").forEach(b=>b.setAttribute("aria-pressed",String(oSeen.includes(b.dataset.oppc))));
+  const dy=el.getBoundingClientRect().top-y;if(dy&&y<innerHeight-120&&i<0)window.scrollBy(0,dy);
+  oppDock();
+}
+
+/* ---------- win-loss log (kept in this browser only) ---------- */
+let wlScope="season",wlMe="",wlOp="",wlF="",wlLim=10;
+const wlAll=()=>{const v=lsGet2("wl",[]);return Array.isArray(v)?v.filter(wlOk):[];};
+const wlOk=e=>!!e&&Number.isFinite(e.t)&&typeof e.me==="string"&&typeof e.op==="string"&&/^[a-z0-9-]{0,40}$/.test(e.me+e.op)&&(e.r==="W"||e.r==="L")&&(!e.f||e.f===1||e.f===2);
+const wlSave=a=>{try{localStorage.setItem("wl",JSON.stringify(a.slice(-2000)));return true;}catch(_){toast(T("wl_e_save"));return false;}};
+const wlName=id=>{if(!id||id==="other")return T("wl_other");const d=byId(id);if(d)return d.name;for(let i=HIST.length-1;i>=0;i--)if(HIST[i].names&&HIST[i].names[id])return HIST[i].names[id];return id;};
+const wlPct=(w,l)=>w+l?Math.round(w/(w+l)*100)+"%":"\u2014";
+const wlWL=(w,l)=>T("wl_wl",{w,l});
+function wlView(){const s0=new Date(RANK_START).getTime(),s1=new Date(RANK_END).getTime();return wlAll().filter(e=>(wlScope==="all"||(e.t>=s0&&e.t<s1))&&(!wlMe||e.me===wlMe));}
+function wlForm(){
+  const me=myDeck();
+  $("#wl-new").innerHTML=`<label class="full">${esc(T("mu_me"))}<select id="wl-me"><option value="other"${me?"":" selected"}>${esc(T("wl_other"))}</option>${deckOpts(me)}</select></label>`+
+    `<label class="full">${esc(T("wl_op"))}<select id="wl-op"><option value="other"${wlOp?"":" selected"}>${esc(T("wl_other"))}</option>${deckOpts(wlOp)}</select></label>`+
+    `<div class="full"><div class="seg2" role="group" aria-label="${esc(T("wl_turn"))}">${[["1","wl_f1"],["2","wl_f2"]].map(([v,k])=>`<button type="button" data-wlf="${v}" aria-pressed="${wlF===v}">${esc(T(k))}</button>`).join("")}</div></div>`+
+    `<div class="full wl-go"><button type="button" class="w" data-wladd="W">${esc(T("wl_win"))}</button><button type="button" class="l" data-wladd="L">${esc(T("wl_loss"))}</button></div>`;
+}
+function renderWL(){wlForm();wlBody();}
+function wlBody(){
+  const all=wlAll(),v=wlView(),box=$("#wl-body");
+  const bk=`<details class="fold"${all.length?"":" hidden"}><summary><span>${esc(T("wl_bk"))}</span></summary><div class="fold-b wl-bk"><p class="hint">${esc(T("wl_bk_note"))}</p><div class="wl-act"><button type="button" class="btn" data-wlexp="1">${IC.copy}${esc(T("wl_exp"))}</button><button type="button" class="btn warn" data-wlclear="1">${esc(T("wl_clear"))}</button></div></div></details>`+
+    `<details class="fold"><summary><span>${esc(T("wl_imp_h"))}</span></summary><div class="fold-b wl-bk"><textarea id="wl-imp" aria-label="${esc(T("wl_imp_h"))}" placeholder="${esc(T("wl_imp_ph"))}"></textarea><div class="wl-act"><button type="button" class="btn" data-wlimp="1">${esc(T("wl_imp"))}</button></div></div></details>`;
+  if(!all.length){box.innerHTML=`<p class="hint">${esc(T("wl_none"))}</p>`+bk;return;}
+  const mes=[...new Set(all.map(e=>e.me))];if(wlMe&&!mes.includes(wlMe))wlMe="";
+  const W=a=>a.filter(e=>e.r==="W").length,w=W(v),l=v.length-w;
+  const f1=v.filter(e=>e.f===1),f2=v.filter(e=>e.f===2);
+  let st=0;const sorted=v.slice().sort((a,b)=>b.t-a.t);if(sorted.length)for(const e of sorted){if(e.r===sorted[0].r)st++;else break;}
+  const ops={};v.forEach(e=>{const o=ops[e.op]=ops[e.op]||[0,0];o[e.r==="W"?0:1]++;});
+  const rows=Object.entries(ops).sort((a,b)=>(b[1][0]+b[1][1])-(a[1][0]+a[1][1])||b[1][1]-a[1][1]);
+  const worst=rows.filter(([id,[a,b]])=>byId(id)&&b>a&&a+b>=3).sort((a,b)=>(b[1][1]-b[1][0])-(a[1][1]-a[1][0]))[0];
+  const card=(h,b,s)=>`<div><span>${esc(h)}</span><b>${esc(b)}</b>${s?`<small>${esc(s)}</small>`:""}</div>`;
+  const dt=t=>new Date(t).toLocaleString(LANG==="ja"?"ja-JP":LANG==="ko"?"ko-KR":"en-US",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
+  box.innerHTML=`<div class="wl-f"><div class="seg2" role="group" aria-label="${esc(T("wl_scope"))}">${[["season",T("wl_season",{n:RANK_NO})],["all",T("wl_allt")]].map(([k,x])=>`<button type="button" data-wlscope="${k}" aria-pressed="${wlScope===k}">${esc(x)}</button>`).join("")}</div>${mes.length>1?`<select id="wl-mef" aria-label="${esc(T("mu_me"))}"><option value="">${esc(T("wl_mes"))}</option>${mes.map(m=>`<option value="${esc(m)}"${m===wlMe?" selected":""}>${esc(wlName(m))}</option>`).join("")}</select>`:""}</div>`+
+    (v.length?`<div class="wl-sum">${card(T("wl_rate"),wlPct(w,l),wlWL(w,l))}${card(T("wl_streak"),sorted[0].r==="W"?T("wl_sw",{n:st}):T("wl_sl",{n:st}))}${card(T("wl_f1"),wlPct(W(f1),f1.length-W(f1)),f1.length?wlWL(W(f1),f1.length-W(f1)):"")}${card(T("wl_f2"),wlPct(W(f2),f2.length-W(f2)),f2.length?wlWL(W(f2),f2.length-W(f2)):"")}</div>`+
+      (worst?`<div class="callout bad"><p class="sub-h">${esc(T("wl_worst"))}</p><b>${esc(byId(worst[0]).name)}</b> ${esc(wlWL(worst[1][0],worst[1][1]))} <button type="button" class="lnk" data-wlhow="${esc(worst[0])}">${esc(T("wl_how"))} \u2192</button></div>`:"")+
+      `<div class="panel"><h3 class="wl-h">${esc(T("wl_byop"))}</h3><ul class="wl-ops">${rows.map(([id,[a,b]])=>`<li>${byId(id)?deckLink(id):`<span>${esc(wlName(id))}</span>`}<em>${esc(wlWL(a,b))}</em><strong>${wlPct(a,b)}</strong><div class="bar" aria-hidden="true"><i style="width:${Math.round(a/(a+b)*100)}%"></i></div></li>`).join("")}</ul></div>`+
+      `<div class="panel"><h3 class="wl-h">${esc(T("wl_recent"))}</h3><ul class="wl-log">${sorted.slice(0,wlLim).map(e=>`<li><span class="wl-d ${e.r}">${esc(T(e.r==="W"?"wl_win":"wl_loss"))}</span><p><b>vs ${esc(wlName(e.op))}</b><small>${esc([dt(e.t),wlName(e.me),e.f?T("wl_f"+e.f):""].filter(Boolean).join(" \u00b7 "))}</small></p><button type="button" class="x" data-wldel="${e.t}" aria-label="${esc(T("wl_del",{n:wlName(e.op)}))}">\u00d7</button></li>`).join("")}</ul>${sorted.length>wlLim?`<button type="button" class="btn" data-wlmore="1">${esc(T("more_n",{n:sorted.length-wlLim}))}</button>`:""}</div>`+
+      `<div class="wl-act"><button type="button" class="btn" data-wlshare="1">${IC.x}${esc(T("wl_share"))}</button></div>`
+    :`<p class="hint">${esc(T("wl_none_s"))}</p>`)+bk;
+}
+function wlAdd(r){
+  const all=wlAll();let t=Date.now();while(all.some(e=>e.t===t))t++;
+  const e={t,me:$("#wl-me").value,op:$("#wl-op").value,r};if(wlF)e.f=+wlF;
+  if(!wlSave([...all,e]))return;
+  wlScope=t<new Date(RANK_END).getTime()&&t>=new Date(RANK_START).getTime()?wlScope:"all";
+  if(wlMe&&wlMe!==e.me)wlMe="";
+  wlOp="";wlF="";oSeen=[];renderWL();toast(T(r==="W"?"wl_ok_w":"wl_ok_l",{n:wlName(e.op)}));
+}
+function wlImport(){
+  let a=null;try{a=JSON.parse($("#wl-imp").value.trim());}catch(_){}
+  const ok=Array.isArray(a)?a.filter(wlOk).map(e=>{const o={t:e.t,me:e.me,op:e.op,r:e.r};if(e.f)o.f=e.f;return o;}):[];
+  if(!ok.length){toast(T("wl_imp_bad"));return;}
+  const all=wlAll(),have=new Set(all.map(e=>e.t));const add=ok.filter(e=>!have.has(e.t)&&have.add(e.t));
+  if(wlSave([...all,...add].sort((x,y)=>x.t-y.t))){renderWL();toast(T("wl_imp_ok",{n:add.length}));}
+}
+function wlShare(){
+  const v=wlView(),w=v.filter(e=>e.r==="W").length,l=v.length-w,c={};v.forEach(e=>{c[e.me]=(c[e.me]||0)+1;});
+  const top=Object.entries(c).sort((a,b)=>b[1]-a[1])[0][0];
+  const x=T("wl_share_t",{s:wlScope==="season"?T("wl_season",{n:RANK_NO}):T("wl_allt"),r:wlWL(w,l),p:wlPct(w,l),d:wlName(top)});
+  window.open("https://x.com/intent/post?text="+encodeURIComponent(x)+"&url="+encodeURIComponent(SITE_URL_BASE()),"_blank","noopener");
+}
+document.addEventListener("click",e=>{
+  const t=e.target;if(!t.closest)return;const q=s=>t.closest(s);let b;
+  if(b=q("[data-wlop]")){wlOp=b.dataset.wlop;location.hash="record";return;}
+  if(b=q("[data-wlhow]")){const id=b.dataset.wlhow;showDeck(id);setTimeout(()=>{const s=$("#sec-counter");if(s)s.scrollIntoView();},80);return;}
+  if(q("#tq-x")){tq0="";$("#tq").value="";renderTiers();$("#tq").focus();return;}
+  if(q("#opp")){
+    if(b=q("[data-oppc]")){oppToggle(b.dataset.oppc);return;}
+    if(q("[data-oppclear]")){oSeen=[];renderOpp();return;}
+    if(q("[data-oppgo]")){$("#opp-res").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return;}
+    if(b=q("[data-oppcol]")){oc=b.dataset.oppcol;olim=24;renderOppPick();return;}
+    if(b=q("[data-oppty]")){ot=b.dataset.oppty;olim=24;renderOppPick();return;}
+    if(q("#opp-more")){olim+=24;renderOppPick();return;}
+    return;
+  }
+  if(!q("#record"))return;
+  if(b=q("[data-wlf]")){wlF=wlF===b.dataset.wlf?"":b.dataset.wlf;$("#wl-new").querySelectorAll("[data-wlf]").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.wlf===wlF)));return;}
+  if(b=q("[data-wladd]")){wlAdd(b.dataset.wladd);return;}
+  if(b=q("[data-wlscope]")){wlScope=b.dataset.wlscope;wlLim=10;wlBody();return;}
+  if(b=q("[data-wldel]")){const id=+b.dataset.wldel;if(wlSave(wlAll().filter(x=>x.t!==id))){wlBody();toast(T("wl_deld"));}return;}
+  if(q("[data-wlmore]")){wlLim+=30;wlBody();return;}
+  if(q("[data-wlshare]")){wlShare();return;}
+  if(q("[data-wlexp]")){copyText(JSON.stringify(wlAll()),T("wl_exp_ok"));return;}
+  if(q("[data-wlimp]")){wlImport();return;}
+  if(b=q("[data-wlclear]")){if(b.dataset.sure){if(wlSave([])){wlMe="";renderWL();toast(T("wl_deld"));}}else{b.dataset.sure="1";b.textContent=T("wl_clear_sure");setTimeout(()=>{if(document.contains(b)){delete b.dataset.sure;b.textContent=T("wl_clear");}},3000);}return;}
+});
+let tqTm=null,oqTm=null;
+document.addEventListener("input",e=>{const t=e.target;
+  if(t.id==="tq"){clearTimeout(tqTm);tqTm=setTimeout(()=>{tq0=t.value.trim();renderTiers();},120);}
+  else if(t.id==="oq"){clearTimeout(oqTm);oqTm=setTimeout(()=>{oq=t.value;olim=24;renderOppPick();},120);}
+});
+document.addEventListener("change",e=>{const t=e.target;
+  if(t.id==="wl-me")setMyDeck(t.value);else if(t.id==="wl-op")wlOp=t.value==="other"?"":t.value;else if(t.id==="wl-mef"){wlMe=t.value;wlLim=10;wlBody();}
+});
+
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
   const t=e.target;
@@ -1687,7 +1969,7 @@ renderTop();renderStatic();renderRank();renderFilters();renderTview();renderTier
 const totop=$("#totop");totop.setAttribute("aria-label",T("to_top"));totop.title=T("to_top");
 totop.addEventListener("click",()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
 let tq=false;window.addEventListener("scroll",()=>{if(tq)return;tq=true;requestAnimationFrame(()=>{tq=false;totop.classList.toggle("show",scrollY>900);});},{passive:true});
-document.addEventListener("change",e=>{if(e.target&&e.target.dataset&&e.target.dataset.hp){const k=+e.target.value;const [a,b]=hpCalc(k);const w=e.target.closest(".hp");w.querySelector(".hp1").textContent=pct(a);w.querySelector(".hp2").textContent=pct(b);return;}if(e.target&&e.target.id==="mu-me"){muMe=e.target.value;renderMUList();const s=$("#mu-me");if(s)s.focus();}});
+document.addEventListener("change",e=>{if(e.target&&e.target.dataset&&e.target.dataset.hp){const k=+e.target.value;const [a,b]=hpCalc(k);const w=e.target.closest(".hp");w.querySelector(".hp1").textContent=pct(a);w.querySelector(".hp2").textContent=pct(b);return;}if(e.target&&e.target.id==="mu-me"){muMe=e.target.value;setMyDeck(muMe);renderMUList();const s=$("#mu-me");if(s)s.focus();}});
 const sn=$("#snav");const snEnd=()=>$(".snav").classList.toggle("end",sn.scrollLeft+sn.clientWidth>=sn.scrollWidth-4);sn.addEventListener("scroll",snEnd,{passive:true});window.addEventListener("resize",snEnd);
 /* ---------- notice popup ---------- */
 const PU=S.popup;const puKey=PU?"alysion-pu:"+PU.id:"";

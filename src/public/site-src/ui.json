@@ -1838,5 +1838,340 @@
   "ja": "BD-05の新カード",
   "en": "New in BD-05",
   "ko": "BD-05 새 카드"
+ },
+ "nav_opp": {
+  "ja": "相手デッキ診断",
+  "en": "Find opponent's deck",
+  "ko": "상대 덱 찾기"
+ },
+ "nav_wl": {
+  "ja": "戦績",
+  "en": "Match log",
+  "ko": "내 전적"
+ },
+ "tq_ph": {
+  "ja": "デッキ名・カード名",
+  "en": "Deck or card name",
+  "ko": "덱·카드 이름"
+ },
+ "tq_name": {
+  "ja": "デッキ名",
+  "en": "Decks",
+  "ko": "덱 이름"
+ },
+ "tq_card": {
+  "ja": "このカードを使うデッキ",
+  "en": "Decks running this card",
+  "ko": "이 카드를 쓰는 덱"
+ },
+ "tq_none": {
+  "ja": "「{q}」に合うデッキはありません。",
+  "en": "No decks match \"{q}\".",
+  "ko": "'{q}'에 맞는 덱이 없습니다."
+ },
+ "tq_none_h": {
+  "ja": "相手のデッキ名がわからないときは、見たカードから探せます。",
+  "en": "Don't know the deck's name? Find it from the cards you saw.",
+  "ko": "상대 덱 이름을 모르면, 본 카드로 찾을 수 있습니다."
+ },
+ "tq_none_c": {
+  "ja": "色の絞り込みを「すべて」に戻すと、見つかるかもしれません。",
+  "en": "Try switching the color filter back to All.",
+  "ko": "색 필터를 '전체'로 바꾸면 나올 수 있습니다."
+ },
+ "opp_lede": {
+  "ja": "相手が出したカードを押すと、近いデッキと対策が出ます。対戦中でもすぐ使えます。",
+  "en": "Tap the cards your opponent played to see the closest decks and how to beat them, even mid-match.",
+  "ko": "상대가 낸 카드를 누르면 가까운 덱과 상대법이 나옵니다. 대전 중에도 바로 쓸 수 있습니다."
+ },
+ "opp_ph": {
+  "ja": "カード名・番号",
+  "en": "Card name or number",
+  "ko": "카드 이름·번호"
+ },
+ "opp_emp": {
+  "ja": "下から、相手が出したカードを選んでください。",
+  "en": "Pick the cards your opponent played below.",
+  "ko": "아래에서 상대가 낸 카드를 고르세요."
+ },
+ "opp_emp2": {
+  "ja": "最初はデジタマとLv.3だけで十分です。2〜3枚選ぶと、しぼり込めます。",
+  "en": "The Digi-Egg and a Lv.3 are a good start. Two or three cards narrow it down.",
+  "ko": "처음엔 디지타마와 Lv.3이면 충분합니다. 2~3장 고르면 좁혀집니다."
+ },
+ "opp_rm": {
+  "ja": "{n}を外す",
+  "en": "Remove {n}",
+  "ko": "{n} 빼기"
+ },
+ "opp_clear": {
+  "ja": "リセット",
+  "en": "Reset",
+  "ko": "초기화"
+ },
+ "opp_hit": {
+  "ja": "{h}/{n}枚一致",
+  "en": "{h}/{n} match",
+  "ko": "{n}장 중 {h}장"
+ },
+ "opp_only": {
+  "ja": "専用カードあり",
+  "en": "Has a card only this deck runs",
+  "ko": "이 덱만 쓰는 카드 있음"
+ },
+ "opp_note": {
+  "ja": "ティア表のデッキのレシピと見本に照らした目安です。自分で組んだデッキには合わないことがあります。",
+  "en": "A guide based on the recipes and sample lists on our tier list. Homebrew decks may not fit.",
+  "ko": "티어표 덱의 레시피·견본과 비교한 참고용입니다. 직접 짠 덱은 안 맞을 수 있습니다."
+ },
+ "opp_top": {
+  "ja": "{d}（{h}/{n}枚）",
+  "en": "{d} ({h}/{n})",
+  "ko": "{d} ({n}장 중 {h}장)"
+ },
+ "opp_go": {
+  "ja": "対策を見る",
+  "en": "How to beat it",
+  "ko": "상대법 보기"
+ },
+ "opp_mu": {
+  "ja": "自分のデッキ（{n}）から見ると",
+  "en": "From your deck ({n})",
+  "ko": "내 덱({n}) 입장"
+ },
+ "opp_big": {
+  "ja": "警戒したいカード（Lv.6以上・オプション）",
+  "en": "Watch out for (Lv.6+ and Options)",
+  "ko": "조심할 카드 (Lv.6 이상·옵션)"
+ },
+ "opp_log": {
+  "ja": "戦績に記録",
+  "en": "Log this match",
+  "ko": "전적에 기록"
+ },
+ "opp_lv6": {
+  "ja": "Lv.6以上",
+  "en": "Lv.6+",
+  "ko": "Lv.6 이상"
+ },
+ "opp_none": {
+  "ja": "条件に合うカードがありません。",
+  "en": "No cards match.",
+  "ko": "조건에 맞는 카드가 없습니다."
+ },
+ "opp_none_h": {
+  "ja": "ティア表のデッキに入っているカードだけが並びます。色や種類を「すべて」に戻してみてください。",
+  "en": "Only cards used by decks on the tier list appear here. Try setting color and type back to All.",
+  "ko": "티어표 덱에 들어간 카드만 나옵니다. 색과 종류를 '전체'로 바꿔 보세요."
+ },
+ "wl_lede": {
+  "ja": "1戦ごとに勝ち負けを押すだけ。勝率と、苦手な相手がわかります。",
+  "en": "Tap Win or Loss after each match to see your win rate and toughest opponents.",
+  "ko": "한 판마다 승패만 누르세요. 내 승률과 자주 지는 상대가 보입니다."
+ },
+ "wl_op": {
+  "ja": "相手のデッキ",
+  "en": "Opponent's deck",
+  "ko": "상대 덱"
+ },
+ "wl_other": {
+  "ja": "その他・不明",
+  "en": "Other / unknown",
+  "ko": "기타·모름"
+ },
+ "wl_turn": {
+  "ja": "先攻・後攻（任意）",
+  "en": "Turn order (optional)",
+  "ko": "선공·후공(선택)"
+ },
+ "wl_f1": {
+  "ja": "先攻",
+  "en": "Went first",
+  "ko": "선공"
+ },
+ "wl_f2": {
+  "ja": "後攻",
+  "en": "Went second",
+  "ko": "후공"
+ },
+ "wl_win": {
+  "ja": "勝ち",
+  "en": "Win",
+  "ko": "승"
+ },
+ "wl_loss": {
+  "ja": "負け",
+  "en": "Loss",
+  "ko": "패"
+ },
+ "wl_wl": {
+  "ja": "{w}勝{l}敗",
+  "en": "{w}W {l}L",
+  "ko": "{w}승 {l}패"
+ },
+ "wl_rate": {
+  "ja": "勝率",
+  "en": "Win rate",
+  "ko": "승률"
+ },
+ "wl_streak": {
+  "ja": "いまの流れ",
+  "en": "Current streak",
+  "ko": "현재 흐름"
+ },
+ "wl_sw": {
+  "ja": "{n}連勝",
+  "en": "{n} won",
+  "ko": "{n}연승"
+ },
+ "wl_sl": {
+  "ja": "{n}連敗",
+  "en": "{n} lost",
+  "ko": "{n}연패"
+ },
+ "wl_scope": {
+  "ja": "期間",
+  "en": "Period",
+  "ko": "기간"
+ },
+ "wl_season": {
+  "ja": "シーズン{n}",
+  "en": "Season {n}",
+  "ko": "시즌 {n}"
+ },
+ "wl_allt": {
+  "ja": "全期間",
+  "en": "All time",
+  "ko": "전체 기간"
+ },
+ "wl_mes": {
+  "ja": "すべてのデッキ",
+  "en": "All my decks",
+  "ko": "내 덱 전체"
+ },
+ "wl_worst": {
+  "ja": "いちばん苦手な相手",
+  "en": "Your toughest opponent",
+  "ko": "가장 자주 지는 상대"
+ },
+ "wl_how": {
+  "ja": "対策を見る",
+  "en": "How to beat it",
+  "ko": "상대법 보기"
+ },
+ "wl_byop": {
+  "ja": "相手デッキ別",
+  "en": "By opponent",
+  "ko": "상대 덱별"
+ },
+ "wl_recent": {
+  "ja": "最近の対戦",
+  "en": "Recent matches",
+  "ko": "최근 대전"
+ },
+ "wl_del": {
+  "ja": "{n}戦の記録を削除",
+  "en": "Delete match vs {n}",
+  "ko": "{n}전 기록 삭제"
+ },
+ "wl_deld": {
+  "ja": "削除しました。",
+  "en": "Deleted.",
+  "ko": "지웠습니다."
+ },
+ "wl_none": {
+  "ja": "まだ記録がありません。対戦が終わったら、上の「勝ち」「負け」を押してください。",
+  "en": "No matches yet. After a game, tap Win or Loss above.",
+  "ko": "아직 기록이 없습니다. 대전이 끝나면 위의 '승'이나 '패'를 누르세요."
+ },
+ "wl_none_s": {
+  "ja": "この期間の記録はありません。",
+  "en": "No matches in this period.",
+  "ko": "이 기간에는 기록이 없습니다."
+ },
+ "wl_ok_w": {
+  "ja": "勝ちを記録しました：{n}",
+  "en": "Win logged: vs {n}",
+  "ko": "승리 기록: vs {n}"
+ },
+ "wl_ok_l": {
+  "ja": "負けを記録しました：{n}",
+  "en": "Loss logged: vs {n}",
+  "ko": "패배 기록: vs {n}"
+ },
+ "wl_share": {
+  "ja": "戦績をXで共有",
+  "en": "Share on X",
+  "ko": "X에 전적 공유"
+ },
+ "wl_share_t": {
+  "ja": "デジモンアリシオン {s}の戦績\n{r}（勝率{p}）\n使用デッキ：{d}\n#デジモンアリシオン",
+  "en": "My DIGIMON ALYSION record, {s}\n{r} ({p} win rate)\nDeck: {d}\n#デジモンアリシオン",
+  "ko": "디지몬 알리시온 {s} 전적\n{r} (승률 {p})\n쓴 덱: {d}\n#デジモンアリシオン"
+ },
+ "wl_bk": {
+  "ja": "バックアップ・全削除",
+  "en": "Back up or delete all",
+  "ko": "백업·전체 삭제"
+ },
+ "wl_bk_note": {
+  "ja": "記録はこのブラウザにだけ保存されます。Safariではしばらく開かないと消えることがあるため、ときどきコピーしてメモなどに残してください。",
+  "en": "Your log is saved only in this browser. Safari may erase it if you don't visit for a while, so copy it to your notes now and then.",
+  "ko": "기록은 이 브라우저에만 저장됩니다. Safari는 한동안 안 열면 지워질 수 있으니, 가끔 복사해 메모장에 남겨 두세요."
+ },
+ "wl_exp": {
+  "ja": "記録をコピー",
+  "en": "Copy my log",
+  "ko": "기록 복사"
+ },
+ "wl_exp_ok": {
+  "ja": "記録をコピーしました。メモなどに貼り付けて保存してください。",
+  "en": "Log copied. Paste it into your notes to keep it.",
+  "ko": "기록을 복사했습니다. 메모장에 붙여 넣어 보관하세요."
+ },
+ "wl_clear": {
+  "ja": "すべて削除",
+  "en": "Delete all",
+  "ko": "전부 지우기"
+ },
+ "wl_clear_sure": {
+  "ja": "もう一度押すと削除",
+  "en": "Tap again to delete",
+  "ko": "한 번 더 누르면 삭제"
+ },
+ "wl_imp_h": {
+  "ja": "バックアップから復元",
+  "en": "Restore from a backup",
+  "ko": "백업에서 되살리기"
+ },
+ "wl_imp_ph": {
+  "ja": "コピーした記録を貼り付け",
+  "en": "Paste your copied log",
+  "ko": "복사해 둔 기록 붙여 넣기"
+ },
+ "wl_imp": {
+  "ja": "復元する",
+  "en": "Restore",
+  "ko": "되살리기"
+ },
+ "wl_imp_ok": {
+  "ja": "{n}戦を復元しました。",
+  "en": "Restored {n} matches.",
+  "ko": "{n}판을 되살렸습니다."
+ },
+ "wl_imp_bad": {
+  "ja": "読み込めません。コピーした記録をそのまま貼り付けてください。",
+  "en": "Couldn't read that. Paste the copied log exactly as it was.",
+  "ko": "읽을 수 없습니다. 복사한 기록을 그대로 붙여 넣어 주세요."
+ },
+ "wl_e_save": {
+  "ja": "保存できませんでした。プライベートブラウズを解除してお試しください。",
+  "en": "Couldn't save. Try again outside private browsing.",
+  "ko": "저장하지 못했습니다. 개인정보 보호 모드를 끄고 다시 해 보세요."
+ },
+ "st_listed": {
+  "ja": "ティア表に掲載",
+  "en": "On the tier list",
+  "ko": "티어표에 수록"
  }
 }
