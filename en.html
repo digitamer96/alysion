@@ -458,7 +458,7 @@ summary.mrow::-webkit-details-marker{display:none}
 .status.recipe{background:var(--b-soft);color:var(--b)}.status.norecipe{background:var(--warn-soft);color:var(--warn)}.status.listed{background:var(--b-soft);color:var(--b)}.status.mention{background:var(--c-soft);color:var(--c)}
 table.cp{width:100%;border-collapse:collapse}
 .cp th,.cp td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}
-.cp th{font-size:13px;color:var(--faint);font-weight:600}
+.cp th{white-space:nowrap;font-size:13px;color:var(--faint);font-weight:600}
 .cp td.n{font-weight:600;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .cp tr:last-child td{border-bottom:0}
 .cp .lnk{color:var(--fg)}
@@ -1051,7 +1051,7 @@ keepCodes(document.body);
 new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType===1&&n.isConnected)keepCodes(n);}))).observe(document.body,{childList:true,subtree:true});
 /* deck and card names: allow line breaks only where a name naturally splits (Metal|Greymon) */
 const NAME_BR=new RegExp("([a-z]{2})([A-Z][a-z]{3,})","g");
-const nb=s=>`<span class="nb">${esc(s).split(/([(（][^()（）]{1,14}[)）])/).map((p,i)=>i%2?`<wbr><span class="nob">${p}</span>`:p.replace(NAME_BR,"$1<wbr>$2").replace(/[A-Za-z]+-[A-Z][a-z]+/g,'<span class="nob">$&</span>').replace(/([A-Za-z][a-z]{5,})(mon)\b/g,"$1&shy;$2")).join("")}</span>`;
+const nb=s=>`<span class="nb">${esc(s).split(/([(（][^()（）]{1,14}[)）])/).map((p,i)=>i%2?`<wbr><span class="nob">${p.replace("ルーキー","ルーキー<wbr>")}</span>`:p.replace(NAME_BR,"$1<wbr>$2").replace(/[A-Za-z]+-[A-Z][a-z]+/g,'<span class="nob">$&</span>').replace(/([A-Za-z][a-z]{5,})(mon)\b/g,"$1&shy;$2")).join("")}</span>`;
 const plain=s=>String(s||"").replace(/\{\{|\}\}/g,"");
 const srcA=s=>s.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ");
 
@@ -1899,7 +1899,7 @@ function renderOppPick(){
   $("#opp-cf").innerHTML=`<button class="chip" type="button" data-oppcol="" aria-pressed="${!oc}">${esc(T("all"))}</button>`+COLORS.map(c=>`<button class="chip" type="button" data-oppcol="${c}" aria-pressed="${oc===c}">${dot(c)}${esc(T("c_"+c))}</button>`).join("");
   $("#opp-tf").innerHTML=OTY.map(t=>`<button class="chip" type="button" data-oppty="${t}" aria-pressed="${ot===t}">${esc(t===""?T("all"):t==="6"?T("opp_lv6"):/^\d$/.test(t)?"Lv."+t:T("type_"+t))}</button>`).join("");
   const hits=oCards.filter(c=>(!oc||c.c.includes(oc))&&(!ot||(/^\d$/.test(ot)?c.t==="digimon"&&(ot==="6"?c.lv>=6:c.lv===+ot):c.t===ot))&&(!q||c.s.includes(q)));
-  $("#opp-pick").innerHTML=hits.length?hits.slice(0,olim).map(c=>`<button type="button" data-oppc="${esc(c.no)}" aria-pressed="${oSeen.includes(c.no)}"><span class="im">${img(c.no)?`<img src="${img(c.no)}" alt="${esc(c.n)} ${esc(c.no)}" loading="lazy" decoding="async">`:`<span class="ph">${esc(c.no)}</span>`}</span><span class="cn">${esc(c.n)}</span></button>`).join(""):`<div class="cs-empty"><p class="cs-h">${esc(T("opp_none"))}</p><p class="hint">${esc(T("opp_none_h"))}</p></div>`;
+  $("#opp-pick").innerHTML=hits.length?hits.slice(0,olim).map(c=>`<button type="button" data-oppc="${esc(c.no)}" aria-pressed="${oSeen.includes(c.no)}"><span class="im">${img(c.no)?`<img src="${img(c.no)}" alt="${esc(c.n)} ${esc(c.no)}" loading="lazy" decoding="async">`:`<span class="ph">${esc(c.no)}</span>`}</span><span class="cn">${nb(c.n)}</span></button>`).join(""):`<div class="cs-empty"><p class="cs-h">${esc(T("opp_none"))}</p><p class="hint">${esc(T("opp_none_h"))}</p></div>`;
   const more=hits.length-olim;$("#opp-more").hidden=more<=0;$("#opp-more").textContent=T("more_n",{n:more});
 }
 const oppDock=()=>{if(view==="opp")$("#opp-dock").classList.toggle("on",$("#opp-res").getBoundingClientRect().bottom<90);};

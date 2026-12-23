@@ -330,14 +330,14 @@ function deckLinks(lang, D, prefix, cur) {  // prefix: 메인 페이지 'deck/',
     return `<li><a href="${prefix}${p.basename(deckFile(id, lang))}" style="--tc:var(--${d.tier.toLowerCase()})"><b>${d.tier}</b>${escH(d.name)}</a></li>`; }).join('');
 }
 // 덱·카드 이름은 뜻이 나뉘는 곳에서만 줄을 바꾼다(라이즈|그레이몬, メタル|グレイモン, Metal|Greymon). 괄호·하이픈으로 묶인 말은 한 줄로
-// 머리글 로고(직접 그린 투구 그림). 원본: site-src/logo.svg, 탭 아이콘: icon.svg·icon-96.png·icon-180.png
+// 머리글 로고(직접 그린 로고 그림). 원본: site-src/logo.svg, 탭 아이콘: icon.svg·icon-96.png·icon-180.png
 const LOGO = fs.readFileSync(p.join(SRC, 'logo.svg'), 'utf8').trim().replace(/<metadata>[\s\S]*?<\/metadata>/g, '').replace(/ xmlns:c2pa="[^"]*"/, '').replace('<svg xmlns="http://www.w3.org/2000/svg"', '<svg aria-hidden="true" focusable="false"');
 const NAME_BR = {
   ja: '([一-龥ァ-ヶー]{2})(グレイモン|ガルルモン|ドラモン|カブテリモン|エンジェモン|エンジェウーモン|ヘッグモン|レオモン|コントロール|ブリガード|ラッシュ|フォース|ヘブンズ|エスパーダ|ジャベリン|モン)',
   ko: '([가-힣]{2})(그레이몬|가루몬|드라몬|캅테리몬|엔젤몬|엔젤우몬|레오몬)',
   en: '([a-z]{2})([A-Z][a-z]{3,})',
 };
-const nbH = (lang, s) => '<span class="nb">' + escH(s).split(/([(（][^()（）]{1,14}[)）])/).map((x, i) => i % 2 ? `<wbr><span class="nob">${x}</span>`
+const nbH = (lang, s) => '<span class="nb">' + escH(s).split(/([(（][^()（）]{1,14}[)）])/).map((x, i) => i % 2 ? `<wbr><span class="nob">${x.replace('ルーキー', 'ルーキー<wbr>')}</span>`
   : x.replace(new RegExp(NAME_BR[lang], 'g'), '$1<wbr>$2').replace(/[A-Za-z]+-[A-Z][a-z]+/g, '<span class="nob">$&</span>').replace(/([A-Za-z][a-z]{5,})(mon)\b/g, '$1&shy;$2')).join('') + '</span>';
 // 메인 티어표 미리 그리기(2026-12-21 검색 유입): JS 가 그리기 전에도 덱 이름·요약·덱 페이지 링크가 HTML 에 있음. JS 의 renderTiers() 가 곧바로 덮어씀
 function tierStatic(lang, D) {
