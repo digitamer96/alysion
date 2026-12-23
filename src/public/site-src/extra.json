@@ -1197,9 +1197,9 @@
    "ko": "5탄 BD-05 정리"
   },
   "basis": {
-   "ja": "5弾「BD-05 BATTLE OF OMNI」は12/23（水）に登場しました（Game8）。カードの効果は、アリシオンの日本語カードで確認しています。デッキ予想は、同じカードが使われた2021年の紙の環境（遊々亭の環境まとめ）から読んだものです。アリシオン独自のカードもあるので、実際の環境は変わる可能性があります。",
-   "en": "Pack 5, \"BD-05 BATTLE OF OMNI,\" came out on 12/23 (Wed) (per Game8). Card effects are checked against the Japanese Alysion cards. The deck forecast is read from the 2021 paper meta, where the same cards were played (Yuyu-tei's environment reviews). Alysion also has its own original cards, so the real meta may differ.",
-   "ko": "5탄 'BD-05 BATTLE OF OMNI'가 12/23(수)에 나왔습니다(Game8). 카드 효과는 알리시온 일본어 카드로 확인했습니다. 덱 예상은 같은 카드가 쓰였던 2021년 종이판 환경(유유테이 환경 정리)을 바탕으로 했습니다. 알리시온 오리지널 카드도 있어 실제 환경은 다를 수 있습니다."
+   "ja": "5弾「BD-05 BATTLE OF OMNI」は12/23（水）に登場しました（Game8）。ここでは新カードの要点をまとめています。強くなりそうなデッキの予想は「未来視」の一番上にあります。カードの効果は、アリシオンの日本語カードで確認しています。",
+   "en": "Pack 5, \"BD-05 BATTLE OF OMNI,\" came out on 12/23 (Wed) (per Game8). This page covers the key new cards. Our forecast of the strongest decks is at the top of the Next up tab. Card effects are checked against the Japanese Alysion cards.",
+   "ko": "5탄 'BD-05 BATTLE OF OMNI'가 12/23(수)에 나왔습니다(Game8). 여기서는 새 카드의 핵심을 정리했습니다. 강할 것 같은 덱 예상은 ‘미래시’ 탭 맨 위에 있습니다. 카드 효과는 알리시온 일본어 카드로 확인했습니다."
   },
   "now": {
    "badge": {
@@ -1440,9 +1440,19 @@
   "sets": [
    {
     "label": {
-     "ja": "BD-05で増えそうなデッキ（紙BT5の環境から）",
-     "en": "Decks BD-05 may bring (from the paper BT5 meta)",
-     "ko": "BD-05로 늘어날 덱 (종이판 BT5 환경 기준)"
+     "ja": "第5弾（BD-05）の予想ティアとデッキリスト",
+     "en": "Pack 5 (BD-05): tier forecast and deck lists",
+     "ko": "5탄(BD-05) 예상 티어와 덱 리스트"
+    },
+    "lead": {
+     "ja": "12/23時点の予想です。実戦データの集計ではありません。Sは紙の大会とGame8の両方で上位、Aは片方で上位、BはGame8のTier2～3、Cは紙で実績があり、Game8には載っていないデッキです。実戦データが集まり次第、本体のティア表を第5弾環境に更新し、この予想は外します。根拠は次の2つです。 ①2021年、紙の第5弾環境の大会結果。 ②Game8が第5弾の実装直後に出したTier表。",
+     "en": "This is a forecast as of 12/23, not a count of real matches. S = near the top both in paper events and on Game8. A = near the top in one of them. B = Tier 2-3 on Game8. C = did well in paper but isn't on Game8. Once enough real data is in, we'll move the main tier list to the pack 5 meta and take this forecast down. It is based on two things: ① Tournament results from the 2021 paper BT5 meta. ② The tier list Game8 posted right after pack 5 launched.",
+     "ko": "12/23 기준이며, 실전 집계가 아니라 예상입니다. S는 종이판 대회와 Game8에서 모두 상위, A는 한쪽에서 상위, B는 Game8 Tier2~3, C는 종이판 성적은 있지만 Game8에 없는 덱입니다. 실전 자료가 모이면 메인 티어표를 5탄 환경으로 바꾸고 이 예상은 내립니다. 근거는 두 가지입니다. ① 2021년 종이판 5탄 환경의 대회 결과. ② Game8이 5탄 출시 직후 올린 티어표."
+    },
+    "note": {
+     "ja": "どのリストもメイン50枚・同名番号4枚まで・制限カード1枚を確認済み。紙版のカードも、番号はすべてアリシオンに収録されています。デッキコードはGame8の記事のもので、ゲーム内での読み込みは試していません。",
+     "en": "Every list was checked for 50 main-deck cards, at most 4 per card number and 1 copy of restricted cards. All card numbers in the paper lists exist in Alysion too. Deck codes come from the Game8 articles; we have not tested them in the game.",
+     "ko": "모든 리스트는 메인 50장, 같은 번호 4장 이하, 제한 카드 1장을 확인했습니다. 종이판 리스트의 카드도 번호 기준으로 모두 알리시온에 있습니다. 덱 코드는 Game8 기사에 실린 것이고, 게임에서 불러오기는 시험하지 못했습니다."
     },
     "tiers": [
      {
@@ -1458,76 +1468,601 @@
          "ko": "노랑 로드나이트몬"
         },
         "keys": [
-         "BT5-045"
+         "BT5-045",
+         "BT5-042",
+         "BT4-091"
         ],
+        "ev": {
+         "ja": "紙2021年：海外大会の上位48枠中18枠｜Game8：Tier1",
+         "en": "Paper 2021: 18 of 48 top spots overseas | Game8: Tier 1",
+         "ko": "종이판 2021: 해외 대회 상위 48자리 중 18자리 | Game8: Tier1"
+        },
         "why": {
-         "ja": "紙の5弾環境で最強の順当進化と評されたデッキ。展開が速く除去も強い。",
-         "en": "Called the strongest straight-evolution deck of the paper BT5 meta: fast setup and strong removal.",
-         "ko": "종이판 5탄 환경에서 가장 강한 정석 진화 덱으로 꼽혔습니다. 전개가 빠르고 제거도 강합니다."
-        }
+         "ja": "ロードナイトモンはアタック時、手札のナイトモンなどをコストなしで登場させます。出したナイトモンをスラッシュエンジェモン、カオスモン：ヴァロドゥルアームへ進化させ、相手のDPを一気に下げて倒します。弱点は手札切れと、除去オプションです。",
+         "en": "When LordKnightmon attacks, it plays Knightmon or a similar card from hand for free. That Knightmon then digivolves into SlashAngemon and Chaosmon: Valdur Arm, shrinking and deleting Digimon as it goes. Its weak points are running out of cards and removal Options.",
+         "ko": "로드나이트몬은 어택할 때 손패의 나이트몬 등을 코스트 없이 등장시킵니다. 나온 나이트몬을 슬래쉬엔젤몬, 카오스몬: 발두르 암으로 진화시키며 상대 DP를 크게 깎아 쓰러뜨립니다. 약점은 손패 부족과 제거 옵션입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/862912",
+           "2026/12/23"
+          ],
+          "code": "101959355",
+          "eggs": [
+           [
+            "BT5-003",
+            4
+           ],
+           [
+            "BT3-003",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "P-028",
+            4
+           ],
+           [
+            "BT1-045",
+            2
+           ],
+           [
+            "BT5-035",
+            4
+           ],
+           [
+            "ST3-04",
+            2
+           ],
+           [
+            "BT4-038",
+            2
+           ],
+           [
+            "BT4-042",
+            4
+           ],
+           [
+            "ST3-07",
+            3
+           ],
+           [
+            "BT3-037",
+            4
+           ],
+           [
+            "BT4-046",
+            4
+           ],
+           [
+            "BT5-042",
+            4
+           ],
+           [
+            "BT1-057",
+            1
+           ],
+           [
+            "BT5-045",
+            4
+           ],
+           [
+            "BT1-062",
+            3
+           ],
+           [
+            "BT4-091",
+            2
+           ],
+           [
+            "BT1-087",
+            3
+           ],
+           [
+            "BT4-104",
+            2
+           ],
+           [
+            "P-037",
+            2
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "遊々亭の記事で紹介（ウォーグレイモン入り）",
+           "en": "From a Yuyu-tei article (with WarGreymon)",
+           "ko": "유유테이 기사에 소개 (워그레이몬 포함)"
+          },
+          "src": [
+           {
+            "ja": "遊々亭",
+            "en": "Yuyu-tei (JP)",
+            "ko": "유유테이 (일본어)"
+           },
+           "https://yuyu-tei.jp/show/digi/content/16648",
+           "2021/05/25"
+          ],
+          "eggs": [
+           [
+            "BT3-003",
+            4
+           ],
+           [
+            "BT4-003",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "ST3-02",
+            3
+           ],
+           [
+            "BT1-045",
+            3
+           ],
+           [
+            "BT4-038",
+            4
+           ],
+           [
+            "BT5-035",
+            4
+           ],
+           [
+            "ST3-07",
+            3
+           ],
+           [
+            "BT3-037",
+            4
+           ],
+           [
+            "BT4-042",
+            4
+           ],
+           [
+            "BT3-039",
+            3
+           ],
+           [
+            "BT4-046",
+            3
+           ],
+           [
+            "BT5-042",
+            3
+           ],
+           [
+            "BT1-062",
+            3
+           ],
+           [
+            "BT4-048",
+            3
+           ],
+           [
+            "BT5-045",
+            3
+           ],
+           [
+            "BT1-087",
+            3
+           ],
+           [
+            "BT4-104",
+            4
+           ]
+          ]
+         }
+        ]
        },
        {
         "colors": [
-         "black",
-         "yellow"
+         "yellow",
+         "red"
         ],
         "name": {
-         "ja": "黒黄アグロ",
-         "en": "Black-Yellow Aggro",
-         "ko": "흑황 어그로"
+         "ja": "セキュリティコントロール（セキュコン）",
+         "en": "Security Control (SecCon)",
+         "ko": "시큐리티 컨트롤 (시큐컨)"
         },
         "keys": [
-         "BT5-099",
-         "BT5-105"
+         "BT5-112",
+         "ST7-12",
+         "BT2-039"
         ],
+        "ev": {
+         "ja": "紙2021年：海外大会の上位48枠中6枠｜Game8：Tier1",
+         "en": "Paper 2021: 6 of 48 top spots overseas | Game8: Tier 1",
+         "ko": "종이판 2021: 해외 대회 상위 48자리 중 6자리 | Game8: Tier1"
+        },
         "why": {
-         "ja": "スパイラルマスカレードとアルティメットフレアの2枚の除去で、アグロを環境レベルに押し上げました。",
-         "en": "Spiral Masquerade and Ultimate Flare gave aggro the removal it needed to become a top deck.",
-         "ko": "스파이럴 마스커레이드·얼티메이트 플레어 두 장의 제거가 어그로를 환경 덱으로 끌어올렸습니다."
-        }
+         "ja": "ホーリードラモンなどでセキュリティを回復し、アトミックブラスターやガイアフォースで攻めを受け止めます。オメガモン ズワルトDEFEATは、セキュリティからめくれるとコストなしで登場。弱点は、デジモンを並べた一斉攻撃です。",
+         "en": "It rebuilds security with cards like Magnadramon and stops attacks with Atomic Blaster and Gaia Force. Omnimon Zwart Defeat is played for free when it is revealed from security. Its weak point is a wide board attacking all at once.",
+         "ko": "홀리드라몬 등으로 시큐리티를 회복하고, 아토믹 블래스터·가이아 포스로 공격을 받아냅니다. 오메가몬 즈왈트 DEFEAT는 시큐리티에서 공개되면 코스트 없이 등장합니다. 약점은 디지몬을 여럿 늘어놓은 일제 공격입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/853178",
+           "2026/12/23"
+          ],
+          "code": "101960838",
+          "eggs": [
+           [
+            "BT2-001",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "ST7-03",
+            3
+           ],
+           [
+            "BT4-115",
+            3
+           ],
+           [
+            "ST8-06",
+            4
+           ],
+           [
+            "BT1-060",
+            4
+           ],
+           [
+            "BT2-066",
+            1
+           ],
+           [
+            "BT2-020",
+            2
+           ],
+           [
+            "BT2-039",
+            4
+           ],
+           [
+            "BT5-112",
+            4
+           ],
+           [
+            "BT4-096",
+            3
+           ],
+           [
+            "BT5-093",
+            3
+           ],
+           [
+            "BT3-098",
+            1
+           ],
+           [
+            "BT4-100",
+            3
+           ],
+           [
+            "ST1-16",
+            4
+           ],
+           [
+            "BT5-105",
+            3
+           ],
+           [
+            "BT5-095",
+            4
+           ],
+           [
+            "ST7-12",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "日本の店舗大会 1位",
+           "en": "1st, store event (Japan)",
+           "ko": "일본 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/05/15"
+          ],
+          "eggs": [
+           [
+            "ST1-01",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT4-115",
+            4
+           ],
+           [
+            "ST7-06",
+            4
+           ],
+           [
+            "BT1-060",
+            4
+           ],
+           [
+            "BT2-039",
+            4
+           ],
+           [
+            "BT2-041",
+            4
+           ],
+           [
+            "BT4-091",
+            2
+           ],
+           [
+            "BT5-112",
+            2
+           ],
+           [
+            "BT1-107",
+            3
+           ],
+           [
+            "BT4-100",
+            3
+           ],
+           [
+            "BT5-095",
+            4
+           ],
+           [
+            "ST1-16",
+            4
+           ],
+           [
+            "ST7-12",
+            4
+           ],
+           [
+            "BT1-087",
+            4
+           ],
+           [
+            "BT2-087",
+            4
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "green"
+        ],
+        "name": {
+         "ja": "緑ニーズヘッグモン（デジバースト）",
+         "en": "Green Nidhoggmon (Digi-Burst)",
+         "ko": "초록 니즈헤그몬 (디지버스트)"
+        },
+        "keys": [
+         "BT4-062",
+         "BT5-056",
+         "BT5-050"
+        ],
+        "ev": {
+         "ja": "紙2021年：海外大会の上位48枠中8枠（緑全体）｜Game8：Tier1",
+         "en": "Paper 2021: 8 of 48 top spots overseas (all green) | Game8: Tier 1",
+         "ko": "종이판 2021: 해외 대회 상위 48자리 중 8자리 (초록 전체) | Game8: Tier1"
+        },
+        "why": {
+         "ja": "ニーズヘッグモンが進化したときの≪デジバースト4≫で、レスト状態の相手デジモンをまとめてデッキの下へ戻します。新カードのラフレシモンは、デジバーストするたび（ターンに1回）相手1体のアタックとブロックを封じます。弱点は、進化元がそろうまで遅いことです。",
+         "en": "When Nidhoggmon digivolves, its <Digi-Burst 4> sends all of the opponent's suspended Digimon to the bottom of the deck. The new Rafflesimon stops 1 opposing Digimon from attacking or blocking when you Digi-Burst (once per turn). Its weak point is being slow until the digivolution cards are stacked.",
+         "ko": "니즈헤그몬이 진화할 때 쓰는 <디지버스트 4>로 레스트 상태인 상대 디지몬을 모두 덱 아래로 되돌립니다. 새 카드 라플레시몬은 디지버스트를 쓰면(턴에 1번) 상대 1마리의 어택과 블록을 막습니다. 약점은 진화원이 모일 때까지 느리다는 점입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/836557",
+           "2026/12/23"
+          ],
+          "code": "101960364",
+          "eggs": [
+           [
+            "BT5-004",
+            4
+           ],
+           [
+            "BT3-004",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "P-032",
+            4
+           ],
+           [
+            "BT3-046",
+            3
+           ],
+           [
+            "BT2-042",
+            4
+           ],
+           [
+            "BT1-064",
+            4
+           ],
+           [
+            "BT1-071",
+            3
+           ],
+           [
+            "BT5-050",
+            4
+           ],
+           [
+            "BT1-072",
+            4
+           ],
+           [
+            "BT2-047",
+            1
+           ],
+           [
+            "BT3-054",
+            4
+           ],
+           [
+            "BT4-059",
+            3
+           ],
+           [
+            "BT3-058",
+            2
+           ],
+           [
+            "BT4-062",
+            3
+           ],
+           [
+            "BD5-003",
+            1
+           ],
+           [
+            "BT5-056",
+            2
+           ],
+           [
+            "BT4-090",
+            2
+           ],
+           [
+            "BT1-089",
+            3
+           ],
+           [
+            "BT3-103",
+            1
+           ],
+           [
+            "P-038",
+            2
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "日本の店舗大会 1位",
+           "en": "1st, store event (Japan)",
+           "ko": "일본 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/05/08"
+          ],
+          "eggs": [
+           [
+            "BT2-004",
+            1
+           ],
+           [
+            "BT5-004",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-064",
+            4
+           ],
+           [
+            "BT2-042",
+            4
+           ],
+           [
+            "BT4-052",
+            1
+           ],
+           [
+            "P-032",
+            4
+           ],
+           [
+            "BT1-071",
+            4
+           ],
+           [
+            "BT5-050",
+            3
+           ],
+           [
+            "ST4-08",
+            4
+           ],
+           [
+            "BT2-047",
+            1
+           ],
+           [
+            "BT3-054",
+            4
+           ],
+           [
+            "BT4-059",
+            4
+           ],
+           [
+            "BT4-062",
+            4
+           ],
+           [
+            "P-025",
+            3
+           ],
+           [
+            "BT1-084",
+            2
+           ],
+           [
+            "BT1-089",
+            3
+           ],
+           [
+            "P-038",
+            4
+           ],
+           [
+            "ST4-15",
+            1
+           ]
+          ]
+         }
+        ]
        }
       ]
      },
      {
       "tier": "A",
       "decks": [
-       {
-        "colors": [
-         "green"
-        ],
-        "name": {
-         "ja": "緑セントニーズ（デジバースト軸）",
-         "en": "Green MegaGargomon/Nidhoggmon (Digi-Burst)",
-         "ko": "초록 세인트·니즈 (디지버스트)"
-        },
-        "keys": [
-         "BT5-056"
-        ],
-        "why": {
-         "ja": "今のニーズヘッグモンにラフレシモンなどが加わる形。一掃と素早い再展開が武器です。",
-         "en": "Today's Nidhoggmon gains Rafflesimon and friends. Mass removal plus fast redeployment.",
-         "ko": "지금의 니즈헤그몬에 라플레시몬 등이 더해지는 형태입니다. 일괄 제거와 빠른 재전개가 무기입니다."
-        }
-       },
-       {
-        "colors": [
-         "white",
-         "yellow"
-        ],
-        "name": {
-         "ja": "セキュリティコントロール",
-         "en": "Security Control",
-         "ko": "시큐리티 컨트롤 (시큐컨)"
-        },
-        "keys": [
-         "BT5-112"
-        ],
-        "why": {
-         "ja": "デッキ上からのリカバリーとセキュリティ操作で粘るコントロール。紙ではオメガモンズワルトDEFEATが軸でした。",
-         "en": "A control deck that stalls with Recovery from the top of the deck and security manipulation; in paper it was built around Omnimon Zwart Defeat.",
-         "ko": "덱 위 리커버리와 시큐리티 조작으로 버티는 컨트롤입니다. 종이판에서는 오메가몬 즈왈트 DEFEAT가 중심이었습니다."
-        }
-       },
        {
         "colors": [
          "purple"
@@ -1538,13 +2073,607 @@
          "ko": "보라 카오스듀크몬"
         },
         "keys": [
-         "BT5-081"
+         "BT5-081",
+         "BT5-087",
+         "BT5-109"
         ],
+        "ev": {
+         "ja": "紙2021年：海外大会の上位48枠中4枠（紫全体）｜Game8：Tier1",
+         "en": "Paper 2021: 4 of 48 top spots overseas (all purple) | Game8: Tier 1",
+         "ko": "종이판 2021: 해외 대회 상위 48자리 중 4자리 (보라 전체) | Game8: Tier1"
+        },
         "why": {
-         "ja": "強力な除去と復活による立て直しが持ち味。準備が遅いのが弱点です。",
-         "en": "Strong removal and recovery through revival, held back by a slow setup.",
-         "ko": "강한 제거와 부활로 다시 일어서는 덱입니다. 준비가 느린 게 약점입니다."
-        }
+         "ja": "カオスデュークモンは進化時、自分の他のデジモン1体と引き換えに、Lv5以下の相手1体を消滅させます。倒れた分は、トラッシュから紫のLv3を出して補います（ターンに1回）。弱点は準備の遅さ。「究極合体デジモンへの融合！」は、シーズン4以降に禁止か制限の予定です。",
+         "en": "When it digivolves, ChaosGallantmon trades 1 of your other Digimon for 1 opposing Lv5 or lower Digimon, then refills the board with a purple Lv3 from the trash (once per turn). Its weak point is a slow setup. Note that Mega Digimon Fusion! is due to be banned or restricted from Season 4 or later.",
+         "ko": "카오스듀크몬은 진화할 때 내 다른 디지몬 1마리를 소멸시켜 Lv5 이하 상대 1마리를 소멸시킵니다. 빈자리는 트래시의 보라 Lv3을 등장시켜 채웁니다(턴에 1번). 약점은 느린 준비입니다. ‘궁극합체 디지몬으로 융합!’은 시즌 4 이후 금지나 제한이 될 예정입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/862914",
+           "2026/12/23"
+          ],
+          "code": "101960887",
+          "eggs": [
+           [
+            "BT5-006",
+            1
+           ],
+           [
+            "BT3-006",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-070",
+            2
+           ],
+           [
+            "BT2-069",
+            4
+           ],
+           [
+            "BT3-077",
+            3
+           ],
+           [
+            "BT3-076",
+            3
+           ],
+           [
+            "BT5-071",
+            3
+           ],
+           [
+            "BT2-074",
+            4
+           ],
+           [
+            "BT2-072",
+            4
+           ],
+           [
+            "ST6-08",
+            4
+           ],
+           [
+            "BT2-077",
+            2
+           ],
+           [
+            "BT5-079",
+            4
+           ],
+           [
+            "BT2-078",
+            2
+           ],
+           [
+            "BT5-081",
+            4
+           ],
+           [
+            "BT5-087",
+            3
+           ],
+           [
+            "BT5-093",
+            3
+           ],
+           [
+            "BT5-109",
+            2
+           ],
+           [
+            "P-040",
+            3
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "日本の店舗大会 1位",
+           "en": "1st, store event (Japan)",
+           "ko": "일본 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/05/09"
+          ],
+          "eggs": [
+           [
+            "BT5-006",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-067",
+            1
+           ],
+           [
+            "BT2-068",
+            2
+           ],
+           [
+            "BT2-069",
+            2
+           ],
+           [
+            "BT2-070",
+            3
+           ],
+           [
+            "BT3-076",
+            1
+           ],
+           [
+            "BT5-071",
+            4
+           ],
+           [
+            "BT2-072",
+            2
+           ],
+           [
+            "BT2-074",
+            4
+           ],
+           [
+            "BT3-083",
+            2
+           ],
+           [
+            "ST6-08",
+            2
+           ],
+           [
+            "BT2-077",
+            1
+           ],
+           [
+            "BT3-085",
+            1
+           ],
+           [
+            "BT3-088",
+            2
+           ],
+           [
+            "BT5-079",
+            4
+           ],
+           [
+            "BT2-111",
+            1
+           ],
+           [
+            "BT5-081",
+            4
+           ],
+           [
+            "BT5-082",
+            3
+           ],
+           [
+            "BT5-087",
+            3
+           ],
+           [
+            "BT5-112",
+            2
+           ],
+           [
+            "BT2-090",
+            1
+           ],
+           [
+            "BT5-093",
+            1
+           ],
+           [
+            "BT5-091",
+            1
+           ],
+           [
+            "P-040",
+            2
+           ],
+           [
+            "BT5-109",
+            1
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "yellow",
+         "green"
+        ],
+        "name": {
+         "ja": "黄緑アグロ",
+         "en": "Yellow-Green Aggro",
+         "ko": "황녹 어그로"
+        },
+        "keys": [
+         "BT5-099",
+         "BT5-035",
+         "BT2-049"
+        ],
+        "ev": {
+         "ja": "紙2021年：海外大会の上位48枠中8枠｜Game8：Tier2",
+         "en": "Paper 2021: 8 of 48 top spots overseas | Game8: Tier 2",
+         "ko": "종이판 2021: 해외 대회 상위 48자리 중 8자리 | Game8: Tier2"
+        },
+        "why": {
+         "ja": "登場コストの軽いLv3を並べて、数で押し切ります。スパイラルマスカレードは、自分のデジモンが多いほど相手のDPを大きく下げます。弱点は、登場コスト3以下をまとめて消すアルティメットフレアのような全体除去です。",
+         "en": "It floods the board with cheap Lv3 Digimon and wins on numbers. The more Digimon you have, the more DP Spiral Masquerade takes away. Its weak point is mass removal such as Ultimate Flare, which deletes everything with a play cost of 3 or less.",
+         "ko": "등장 코스트가 싼 Lv3을 늘어놓고 수로 밀어붙입니다. 스파이럴 마스커레이드는 내 디지몬이 많을수록 상대 DP를 더 크게 깎습니다. 약점은 등장 코스트 3 이하를 모두 소멸시키는 얼티메이트 플레어 같은 전체 제거입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/862913",
+           "2026/12/23"
+          ],
+          "code": "101960061",
+          "eggs": [
+           [
+            "BT5-003",
+            4
+           ],
+           [
+            "BT3-003",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "BT4-038",
+            3
+           ],
+           [
+            "P-028",
+            4
+           ],
+           [
+            "BT5-033",
+            3
+           ],
+           [
+            "BT5-035",
+            4
+           ],
+           [
+            "ST3-02",
+            2
+           ],
+           [
+            "BT4-007",
+            4
+           ],
+           [
+            "BT4-036",
+            4
+           ],
+           [
+            "BT1-046",
+            2
+           ],
+           [
+            "BT4-050",
+            4
+           ],
+           [
+            "BT3-034",
+            4
+           ],
+           [
+            "BT3-044",
+            4
+           ],
+           [
+            "BT3-037",
+            2
+           ],
+           [
+            "BT2-049",
+            4
+           ],
+           [
+            "BT4-104",
+            2
+           ],
+           [
+            "BT5-099",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "シンガポールの店舗大会 1位",
+           "en": "1st, store event (Singapore)",
+           "ko": "싱가포르 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/04/11"
+          ],
+          "eggs": [
+           [
+            "BT1-006",
+            1
+           ],
+           [
+            "BT3-003",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-045",
+            4
+           ],
+           [
+            "BT1-046",
+            3
+           ],
+           [
+            "BT3-034",
+            3
+           ],
+           [
+            "BT4-036",
+            4
+           ],
+           [
+            "BT5-035",
+            4
+           ],
+           [
+            "P-028",
+            4
+           ],
+           [
+            "ST3-02",
+            4
+           ],
+           [
+            "BT3-037",
+            4
+           ],
+           [
+            "BT4-104",
+            4
+           ],
+           [
+            "BT5-099",
+            4
+           ],
+           [
+            "BT2-049",
+            4
+           ],
+           [
+            "BT3-044",
+            4
+           ],
+           [
+            "BT4-050",
+            4
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "purple"
+        ],
+        "name": {
+         "ja": "紫リリスモン（リリスズワルト）",
+         "en": "Purple Lilithmon (Lilith Zwart)",
+         "ko": "보라 리리스몬 (리리즈왈트)"
+        },
+        "keys": [
+         "BT3-091",
+         "BT5-087",
+         "BT4-111"
+        ],
+        "ev": {
+         "ja": "紙2021年：日本の店舗大会で優勝、海外サイトの評価はTier1.5｜Game8：Tier2",
+         "en": "Paper 2021: won store events in Japan, rated Tier 1.5 by an overseas site | Game8: Tier 2",
+         "ko": "종이판 2021: 일본 매장 대회 우승, 해외 사이트 평가 Tier1.5 | Game8: Tier2"
+        },
+        "why": {
+         "ja": "リリスモンは、オプションを使うとメモリー+2（ターンに1回）。トラッシュが10枚以上なら、進化時に紫のオプションを2枚まで回収できます。増やしたメモリーでオメガモン ズワルトへつなぎます。弱点は序盤の速攻と、自分のデッキ切れです。",
+         "en": "Lilithmon gains 2 memory when you use an Option (once per turn), and with 10+ cards in the trash it returns up to 2 purple Options to hand when digivolving. That memory carries you into Omnimon Zwart. Its weak points are early rushes and decking yourself out.",
+         "ko": "리리스몬은 옵션을 쓰면 메모리 +2(턴에 1번), 트래시가 10장 이상이면 진화할 때 보라 옵션을 2장까지 되찾아 옵니다. 불린 메모리로 오메가몬 즈왈트까지 잇습니다. 약점은 초반 속공과 내 덱이 먼저 바닥나는 것입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/851415",
+           "2026/12/23"
+          ],
+          "code": "101960509",
+          "eggs": [
+           [
+            "BT3-006",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-069",
+            4
+           ],
+           [
+            "BT2-068",
+            4
+           ],
+           [
+            "BT3-077",
+            2
+           ],
+           [
+            "BT4-079",
+            4
+           ],
+           [
+            "BT2-072",
+            2
+           ],
+           [
+            "BT3-083",
+            4
+           ],
+           [
+            "ST6-08",
+            4
+           ],
+           [
+            "BT3-088",
+            4
+           ],
+           [
+            "BT5-079",
+            4
+           ],
+           [
+            "BT3-091",
+            4
+           ],
+           [
+            "BT5-087",
+            4
+           ],
+           [
+            "BT5-091",
+            3
+           ],
+           [
+            "BT4-111",
+            3
+           ],
+           [
+            "BT5-109",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "日本の店舗大会 1位",
+           "en": "1st, store event (Japan)",
+           "ko": "일본 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/04/25"
+          ],
+          "eggs": [
+           [
+            "BT2-008",
+            1
+           ],
+           [
+            "BT3-006",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-070",
+            3
+           ],
+           [
+            "BT3-077",
+            3
+           ],
+           [
+            "BT4-079",
+            3
+           ],
+           [
+            "BT5-071",
+            2
+           ],
+           [
+            "BT2-072",
+            4
+           ],
+           [
+            "BT3-083",
+            3
+           ],
+           [
+            "ST6-08",
+            4
+           ],
+           [
+            "BT2-077",
+            2
+           ],
+           [
+            "BT3-088",
+            2
+           ],
+           [
+            "BT5-079",
+            4
+           ],
+           [
+            "BT3-091",
+            4
+           ],
+           [
+            "BT5-082",
+            2
+           ],
+           [
+            "BT5-087",
+            4
+           ],
+           [
+            "BT2-090",
+            1
+           ],
+           [
+            "BT5-093",
+            3
+           ],
+           [
+            "BT4-111",
+            3
+           ],
+           [
+            "P-040",
+            1
+           ],
+           [
+            "BT5-109",
+            2
+           ]
+          ]
+         }
+        ]
        }
       ]
      },
@@ -1556,19 +2685,736 @@
          "blue"
         ],
         "name": {
-         "ja": "青ヘクセブラウモン／インペ",
-         "en": "Blue Hexeblaumon / Imperialdramon",
-         "ko": "파랑 헥세블라우몬·황제드라몬"
+         "ja": "青アルフォースブイドラモン",
+         "en": "Blue UlforceVeedramon",
+         "ko": "파랑 알포스브이드라몬"
         },
         "keys": [
-         "BT5-032"
+         "BT2-032",
+         "ST8-10",
+         "P-012"
         ],
+        "ev": {
+         "ja": "紙2021年：日本の店舗大会で優勝｜Game8：Tier2",
+         "en": "Paper 2021: won store events in Japan | Game8: Tier 2",
+         "ko": "종이판 2021: 일본 매장 대회 우승 | Game8: Tier2"
+        },
         "why": {
-         "ja": "進化元破棄とワンショットの青。今のユキナモン・インペリアルドラモンの延長線です。",
-         "en": "Blue digivolution-card trashing plus one-turn kills. It's the next step for today's Yukinamon and Imperialdramon.",
-         "ko": "진화원 폐기와 한 방 마무리의 파랑입니다. 지금의 설녀몬·황제드라몬의 연장선입니다."
-        }
+         "ja": "アルフォースブイドラモン（BT2-032）は、自分のターンに青のテイマーがレストするとアクティブになり、連続でアタックします。Game8版はBD-05のカードなし。紙版は、ST-08のカードを多く使った形です。弱点は、テイマーがそろうまで動けないことです。",
+         "en": "UlforceVeedramon (BT2-032) unsuspends whenever a blue Tamer of yours suspends on your turn, so it attacks again and again. The Game8 list uses no BD-05 cards, while the paper list leans on ST-08. Its weak point is needing Tamers in play first.",
+         "ko": "알포스브이드라몬(BT2-032)은 내 턴에 파랑 테이머가 레스트하면 액티브가 되어 연속으로 어택합니다. Game8 리스트는 BD-05 카드 없이 짠 것이고, 종이판 리스트는 ST-08 카드를 많이 씁니다. 약점은 테이머가 모일 때까지 힘을 못 쓴다는 점입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/852512",
+           "2026/12/22"
+          ],
+          "code": "100383155",
+          "eggs": [
+           [
+            "BT1-003",
+            1
+           ],
+           [
+            "BT2-002",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-028",
+            2
+           ],
+           [
+            "BT4-023",
+            2
+           ],
+           [
+            "BT3-021",
+            4
+           ],
+           [
+            "BT2-021",
+            4
+           ],
+           [
+            "BT1-037",
+            3
+           ],
+           [
+            "ST2-07",
+            2
+           ],
+           [
+            "BT4-025",
+            3
+           ],
+           [
+            "BT3-025",
+            2
+           ],
+           [
+            "BT2-026",
+            2
+           ],
+           [
+            "BT2-028",
+            4
+           ],
+           [
+            "BT4-032",
+            2
+           ],
+           [
+            "BT2-032",
+            4
+           ],
+           [
+            "BT1-084",
+            1
+           ],
+           [
+            "BT3-093",
+            2
+           ],
+           [
+            "BT2-086",
+            4
+           ],
+           [
+            "P-012",
+            3
+           ],
+           [
+            "ST2-16",
+            2
+           ],
+           [
+            "ST2-13",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "日本の店舗大会 1位",
+           "en": "1st, store event (Japan)",
+           "ko": "일본 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/05/01"
+          ],
+          "eggs": [
+           [
+            "BT1-003",
+            1
+           ],
+           [
+            "ST8-01",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-028",
+            4
+           ],
+           [
+            "ST8-02",
+            4
+           ],
+           [
+            "ST8-03",
+            2
+           ],
+           [
+            "ST8-04",
+            4
+           ],
+           [
+            "BT4-024",
+            3
+           ],
+           [
+            "BT5-026",
+            3
+           ],
+           [
+            "ST2-07",
+            2
+           ],
+           [
+            "ST8-05",
+            2
+           ],
+           [
+            "BT2-028",
+            4
+           ],
+           [
+            "ST8-08",
+            4
+           ],
+           [
+            "BT2-032",
+            4
+           ],
+           [
+            "ST8-10",
+            3
+           ],
+           [
+            "BT5-088",
+            2
+           ],
+           [
+            "P-012",
+            4
+           ],
+           [
+            "P-036",
+            2
+           ],
+           [
+            "ST2-13",
+            3
+           ]
+          ]
+         }
+        ]
        },
+       {
+        "colors": [
+         "green"
+        ],
+        "name": {
+         "ja": "緑グランクワガーモン",
+         "en": "Green GranKuwagamon",
+         "ko": "초록 그랜쿠가몬"
+        },
+        "keys": [
+         "P-025",
+         "BT4-090"
+        ],
+        "ev": {
+         "ja": "紙2021年：海外サイトの評価はTier1.5｜Game8：Tier2",
+         "en": "Paper 2021: rated Tier 1.5 by an overseas site | Game8: Tier 2",
+         "ko": "종이판 2021: 해외 사이트 평가 Tier1.5 | Game8: Tier2"
+        },
+        "why": {
+         "ja": "コストを軽くしながらLv6まで一気に進化します。グランクワガーモンは進化元を2枚破棄するたびに≪セキュリティアタック+1≫を与え、カオスモンは進化時にアクティブになります。弱点は、進化元の破棄と≪退化≫です。",
+         "en": "It races up to Lv6 with reduced digivolution costs. GranKuwagamon gives <Security Attack +1> each time it trashes 2 of its digivolution cards, and Chaosmon unsuspends when digivolving. Its weak points are digivolution-card trashing and <De-Digivolve>.",
+         "ko": "코스트를 줄이며 Lv6까지 빠르게 진화합니다. 그랜쿠가몬은 진화원을 2장 버릴 때마다 <시큐리티 어택 +1>을 주고, 카오스몬은 진화할 때 액티브가 됩니다. 약점은 진화원 파기와 <퇴화>입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/862915",
+           "2026/12/23"
+          ],
+          "code": "101959539",
+          "eggs": [
+           [
+            "BT5-004",
+            4
+           ],
+           [
+            "BT4-004",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "P-032",
+            4
+           ],
+           [
+            "BT1-064",
+            4
+           ],
+           [
+            "BT2-042",
+            4
+           ],
+           [
+            "BT1-074",
+            2
+           ],
+           [
+            "BT5-050",
+            4
+           ],
+           [
+            "ST4-08",
+            4
+           ],
+           [
+            "BT1-072",
+            2
+           ],
+           [
+            "BT3-054",
+            4
+           ],
+           [
+            "BT4-059",
+            3
+           ],
+           [
+            "BT2-047",
+            1
+           ],
+           [
+            "BT3-058",
+            3
+           ],
+           [
+            "P-025",
+            4
+           ],
+           [
+            "BT4-090",
+            4
+           ],
+           [
+            "BT1-089",
+            3
+           ],
+           [
+            "BT3-103",
+            1
+           ],
+           [
+            "P-038",
+            3
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "red"
+        ],
+        "name": {
+         "ja": "赤シャウトモンDX",
+         "en": "Red Shoutmon DX",
+         "ko": "빨강 샤우트몬 DX"
+        },
+        "keys": [
+         "BT5-019",
+         "BT5-017",
+         "BT5-014"
+        ],
+        "ev": {
+         "ja": "紙2021年：海外の地区大会でトップ8｜Game8：Tier3",
+         "en": "Paper 2021: top 8 at an overseas regional | Game8: Tier 3",
+         "ko": "종이판 2021: 해외 지역 대회 8강 | Game8: Tier3"
+        },
+        "why": {
+         "ja": "≪進撃≫と≪セキュリティアタック+1≫を1体に重ねて、一気に勝負を決めるデッキです。シャウトモンDXは進化時、進化元のオメガシャウトモンかジークグレイモン1枚ごとに、DP5000以下の相手1体を消滅させます。弱点は、育てた1体を止められると立て直しにくいことです。",
+         "en": "It stacks <Blitz> and <Security Attack +1> on one Digimon to finish in a single push. When Shoutmon DX digivolves, it also deletes 1 opposing Digimon with 5000 DP or less for each OmniShoutmon or ZeigGreymon under it. Its weak point is recovering once that one attacker is stopped.",
+         "ko": "<진격>과 <시큐리티 어택 +1>을 1마리에 겹쳐 한 번에 승부를 내는 덱입니다. 샤우트몬 DX는 진화할 때, 진화원의 오메가샤우트몬·지크그레이몬 1장마다 DP 5000 이하 상대 1마리를 소멸시킵니다. 약점은 키운 1마리가 막히면 다시 일어서기 어렵다는 점입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/860968",
+           "2026/12/23"
+          ],
+          "code": "101959406",
+          "eggs": [
+           [
+            "BT2-001",
+            1
+           ],
+           [
+            "ST1-01",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-010",
+            2
+           ],
+           [
+            "BT5-007",
+            3
+           ],
+           [
+            "BT5-009",
+            4
+           ],
+           [
+            "ST1-03",
+            4
+           ],
+           [
+            "BT4-011",
+            2
+           ],
+           [
+            "ST1-07",
+            4
+           ],
+           [
+            "ST1-06",
+            2
+           ],
+           [
+            "BD5-002",
+            3
+           ],
+           [
+            "BT4-015",
+            3
+           ],
+           [
+            "BT4-017",
+            1
+           ],
+           [
+            "BT5-014",
+            4
+           ],
+           [
+            "BT5-019",
+            4
+           ],
+           [
+            "BT5-017",
+            4
+           ],
+           [
+            "BT5-086",
+            3
+           ],
+           [
+            "BT3-112",
+            1
+           ],
+           [
+            "BT1-085",
+            3
+           ],
+           [
+            "ST1-16",
+            1
+           ],
+           [
+            "P-035",
+            2
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "シンガポールの店舗大会 1位",
+           "en": "1st, store event (Singapore)",
+           "ko": "싱가포르 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/05/02"
+          ],
+          "eggs": [
+           [
+            "BT5-001",
+            1
+           ],
+           [
+            "ST1-01",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-009",
+            1
+           ],
+           [
+            "BT5-009",
+            4
+           ],
+           [
+            "ST1-03",
+            4
+           ],
+           [
+            "ST7-02",
+            4
+           ],
+           [
+            "BT1-019",
+            4
+           ],
+           [
+            "BT5-012",
+            2
+           ],
+           [
+            "ST1-07",
+            4
+           ],
+           [
+            "BT1-114",
+            1
+           ],
+           [
+            "BT4-017",
+            2
+           ],
+           [
+            "BT5-014",
+            4
+           ],
+           [
+            "ST7-08",
+            1
+           ],
+           [
+            "BT5-017",
+            4
+           ],
+           [
+            "BT5-019",
+            4
+           ],
+           [
+            "BT5-086",
+            3
+           ],
+           [
+            "BT5-111",
+            2
+           ],
+           [
+            "BT1-085",
+            2
+           ],
+           [
+            "P-035",
+            1
+           ],
+           [
+            "ST7-11",
+            3
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "red"
+        ],
+        "name": {
+         "ja": "赤グレイモンアグロ",
+         "en": "Red Greymon Aggro",
+         "ko": "빨강 그레이몬 어그로"
+        },
+        "keys": [
+         "P-010",
+         "ST7-06",
+         "ST7-12"
+        ],
+        "ev": {
+         "ja": "紙2021年：日本の店舗大会で優勝｜Game8：Tier3",
+         "en": "Paper 2021: won store events in Japan | Game8: Tier 3",
+         "ko": "종이판 2021: 일본 매장 대회 우승 | Game8: Tier3"
+        },
+        "why": {
+         "ja": "アグモンとグレイモンで序盤から攻め続けます。グレイモン（P-010）は、進化元に「アグモン」があると≪セキュリティアタック+1≫。除去オプションはセキュリティからも働きます。弱点は、DPの高い大型デジモンです。",
+         "en": "It attacks from the first turns with Agumon and Greymon. Greymon (P-010) has <Security Attack +1> while \"Agumon\" is in its digivolution cards, and the removal Options also work from security. Its weak point is big Digimon with high DP.",
+         "ko": "아구몬과 그레이몬으로 초반부터 계속 공격합니다. 그레이몬(P-010)은 진화원에 ‘아구몬’이 있으면 <시큐리티 어택 +1>을 얻고, 제거 옵션은 시큐리티에서도 발동합니다. 약점은 DP가 높은 대형 디지몬입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/863455",
+           "2026/12/23"
+          ],
+          "code": "101959676",
+          "eggs": [
+           [
+            "ST1-01",
+            1
+           ],
+           [
+            "BT5-001",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-011",
+            2
+           ],
+           [
+            "BT1-010",
+            4
+           ],
+           [
+            "P-009",
+            4
+           ],
+           [
+            "BT5-007",
+            4
+           ],
+           [
+            "ST7-02",
+            4
+           ],
+           [
+            "P-010",
+            4
+           ],
+           [
+            "BD5-002",
+            3
+           ],
+           [
+            "BT5-010",
+            4
+           ],
+           [
+            "ST7-06",
+            4
+           ],
+           [
+            "BT2-039",
+            2
+           ],
+           [
+            "BT4-092",
+            4
+           ],
+           [
+            "ST1-16",
+            4
+           ],
+           [
+            "BT5-095",
+            3
+           ],
+           [
+            "ST7-12",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "日本の店舗大会 1位",
+           "en": "1st, store event (Japan)",
+           "ko": "일본 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/05/16"
+          ],
+          "eggs": [
+           [
+            "BT2-001",
+            1
+           ],
+           [
+            "BT5-001",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-009",
+            1
+           ],
+           [
+            "BT4-007",
+            4
+           ],
+           [
+            "P-009",
+            4
+           ],
+           [
+            "ST1-02",
+            1
+           ],
+           [
+            "ST1-03",
+            4
+           ],
+           [
+            "ST7-02",
+            4
+           ],
+           [
+            "BT1-019",
+            4
+           ],
+           [
+            "BT4-011",
+            2
+           ],
+           [
+            "P-010",
+            4
+           ],
+           [
+            "ST7-06",
+            4
+           ],
+           [
+            "BT4-092",
+            3
+           ],
+           [
+            "BT5-092",
+            1
+           ],
+           [
+            "BT5-095",
+            3
+           ],
+           [
+            "ST1-16",
+            4
+           ],
+           [
+            "ST7-12",
+            4
+           ],
+           [
+            "BT2-039",
+            3
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tier": "C",
+      "decks": [
        {
         "colors": [
          "black"
@@ -1579,16 +3425,185 @@
          "ko": "검정 컨트롤 (크레니엄몬)"
         },
         "keys": [
-         "BT3-075"
+         "BT3-075",
+         "BT5-105"
         ],
+        "ev": {
+         "ja": "紙2021年：海外大会の上位48枠中2枠（黒全体）｜Game8：掲載なし",
+         "en": "Paper 2021: 2 of 48 top spots overseas (all black) | Game8: not listed",
+         "ko": "종이판 2021: 해외 대회 상위 48자리 중 2자리 (검정 전체) | Game8: 미수록"
+        },
         "why": {
-         "ja": "ブロッカーと除去で盤面を抑えるコントロール。今のゼファーガモンが近い形です。",
-         "en": "Blockers and removal hold the board; today's Zephagamon is the closest match.",
-         "ko": "블로커와 제거로 필드를 누르는 컨트롤입니다. 지금의 제퍼가몬이 가까운 형태입니다."
-        }
+         "ja": "クレニアムモンがいる間、自分の≪ブロッカー≫は相手の効果で消滅しません。壁を並べ、アルティメットフレアで小型をまとめて消します。弱点は、消滅させずにDPを下げてくる黄と、デッキの下へ戻す緑です。",
+         "en": "While Craniamon is in play, your <Blocker> Digimon can't be deleted by the opponent's effects. Hold the line and clear small Digimon with Ultimate Flare. Its weak points are yellow, which shrinks DP, and green, which returns Digimon to the deck.",
+         "ko": "크레니엄몬이 있는 동안 내 <블로커>는 상대 효과로 소멸하지 않습니다. 벽을 세우고 얼티메이트 플레어로 작은 디지몬을 한꺼번에 치웁니다. 약점은 DP를 깎는 노랑과 덱 아래로 되돌리는 초록입니다."
+        },
+        "lists": [
+         {
+          "k": "paper",
+          "note": {
+           "ja": "日本の店舗大会 1位",
+           "en": "1st, store event (Japan)",
+           "ko": "일본 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/05/09"
+          ],
+          "eggs": [
+           [
+            "BT3-002",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT3-021",
+            4
+           ],
+           [
+            "ST8-06",
+            3
+           ],
+           [
+            "ST5-11",
+            4
+           ],
+           [
+            "BT2-064",
+            2
+           ],
+           [
+            "BT2-066",
+            2
+           ],
+           [
+            "BT3-072",
+            4
+           ],
+           [
+            "BT3-075",
+            2
+           ],
+           [
+            "BT4-073",
+            3
+           ],
+           [
+            "BT5-069",
+            1
+           ],
+           [
+            "BT2-083",
+            2
+           ],
+           [
+            "BT3-112",
+            3
+           ],
+           [
+            "BT5-111",
+            2
+           ],
+           [
+            "BT5-112",
+            4
+           ],
+           [
+            "BT5-105",
+            4
+           ],
+           [
+            "ST2-15",
+            4
+           ],
+           [
+            "BT2-089",
+            4
+           ],
+           [
+            "BT5-093",
+            2
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "blue"
+        ],
+        "name": {
+         "ja": "青ヘクセブラウモン",
+         "en": "Blue Hexeblaumon",
+         "ko": "파랑 헥세블라우몬"
+        },
+        "keys": [
+         "BT5-032",
+         "BT5-028"
+        ],
+        "ev": {
+         "ja": "紙2021年：海外の地区大会で優勝1回｜Game8：掲載なし",
+         "en": "Paper 2021: won 1 overseas regional | Game8: not listed",
+         "ko": "종이판 2021: 해외 지역 대회 우승 1회 | Game8: 미수록"
+        },
+        "why": {
+         "ja": "相手の進化元を破棄し、進化元のないデジモンのアタックとブロックを封じます。今の青ユキナモンや青緑インペリアルドラモンに入る形も考えられます。検算できるリストが見つからなかったため、レシピは載せていません。",
+         "en": "It trashes digivolution cards, and opposing Digimon left with none can't attack or block. It could also slot into today's Blue Yukinamon or Blue-Green Imperialdramon. We couldn't find a list whose card counts we could verify, so there's no recipe here.",
+         "ko": "상대의 진화원을 버리고, 진화원이 없는 디지몬의 어택과 블록을 막습니다. 지금의 파랑 설녀몬이나 청록 황제드라몬에 넣는 형태도 생각할 수 있습니다. 장수를 검산할 수 있는 리스트를 찾지 못해 레시피는 싣지 않았습니다."
+        },
+        "lists": []
        }
       ]
      }
+    ],
+    "src": [
+     [
+      {
+       "ja": "Game8 Tier表",
+       "en": "Game8 tier list (JP)",
+       "ko": "Game8 티어표 (일본어)"
+      },
+      "https://game8.jp/digimonalysion/727884",
+      "2026/12/23"
+     ],
+     [
+      {
+       "ja": "Digimon Card Meta（紙BT5のデッキ集）",
+       "en": "Digimon Card Meta (paper BT5 lists)",
+       "ko": "Digimon Card Meta (종이판 BT5 덱 모음)"
+      },
+      "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+      "2021/04–05"
+     ],
+     [
+      {
+       "ja": "Digimon Card Meta（紙BT5のTier評価）",
+       "en": "Digimon Card Meta (paper BT5 tiers)",
+       "ko": "Digimon Card Meta (종이판 BT5 티어 평가)"
+      },
+      "https://digimonmeta.com/2021/07/20/battle-of-omega-a-preparation-for-bt5-english-format/",
+      "2021/07/20"
+     ],
+     [
+      {
+       "ja": "DigimonCard.io（海外の地区大会の集計）",
+       "en": "DigimonCard.io (overseas regionals)",
+       "ko": "DigimonCard.io (해외 지역 대회 집계)"
+      },
+      "https://digimoncard.io/article/analyzing-the-results-from-bandai-s-august-regionals-22/",
+      "2021/08"
+     ],
+     [
+      {
+       "ja": "DCinside（弾ごとのティアデッキ）",
+       "en": "DCinside (tier decks by set)",
+       "ko": "디시인사이드 (탄별 티어 덱)"
+      },
+      "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=302083",
+      "2025/03/21"
+     ]
     ]
    }
   ],

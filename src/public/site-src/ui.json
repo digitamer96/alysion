@@ -2188,5 +2188,20 @@
   "ja": "相手のデッキがわからないときは、カードから診断",
   "en": "Not sure what they're playing? Find it by card",
   "ko": "상대 덱을 모르겠다면 카드로 찾기"
+ },
+ "pk_aly": {
+  "ja": "アリシオン版レシピ",
+  "en": "Alysion recipe",
+  "ko": "알리시온 레시피"
+ },
+ "pk_paper": {
+  "ja": "紙2021年のリスト",
+  "en": "2021 paper list",
+  "ko": "종이판 2021년 리스트"
+ },
+ "pk_code": {
+  "ja": "Game8の記事に載っているコード（このリストと同じ構成）",
+  "en": "Code from the Game8 article (same build as this list)",
+  "ko": "Game8 기사에 실린 코드 (이 리스트와 같은 구성)"
  }
 }
