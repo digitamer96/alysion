@@ -642,17 +642,806 @@
   ]
  },
  "future": {
+  "checked": "12/23",
   "basis": {
-   "ja": "5弾「BD-05 BATTLE OF OMNI」は12/23（水）に登場しました（Game8）。上は確定した内容と注目カードで、効果はアリシオンの日本語カードで確認しています。下のデッキ予想は、紙で同じカードが使われた2021年当時の環境（遊々亭の環境まとめ）から読んだものです。アリシオン独自のカードもあるので、実際の環境は変わる可能性があります。6弾はまだ発表がありません。",
-   "en": "Pack 5, \"BD-05 BATTLE OF OMNI,\" came out on 12/23 (Wed) (per Game8). Above are the confirmed facts and cards to watch, with effects checked against the Japanese Alysion cards. The deck forecast below is read from the 2021 paper meta, where the same cards were played (Yuyu-tei's environment reviews). Alysion also has its own original cards, so the real meta may differ. Pack 6 hasn't been announced yet.",
-   "ko": "5탄 「BD-05 BATTLE OF OMNI」가 12/23(수)에 나왔습니다(Game8). 위에는 확정된 내용과 주목 카드를 실었고, 효과는 알리시온 일본어 카드로 확인했습니다. 아래 덱 예상은 같은 카드가 쓰였던 2021년 종이판 환경(유유테이 환경 정리)을 바탕으로 했습니다. 알리시온 오리지널 카드도 있어 실제 환경은 다를 수 있습니다. 6탄은 아직 발표가 없습니다."
+   "ja": "まだアリシオンに来ていないパックのデッキを、先に紹介します。アリシオンのパックは、これまで紙のデジモンカードと同じ順番で出ています。そこで、2021年の紙の環境（遊々亭の環境まとめ）をもとに予想しました。公式の発表ではないので、カードの内容や順番は変わる可能性があります。",
+   "en": "Here are decks from packs that haven't reached Alysion yet. So far, Alysion packs have followed the order of the paper Digimon Card Game, so this forecast is based on the 2021 paper meta (Yuyu-tei's environment reviews). None of it is official, and cards or order may change.",
+   "ko": "아직 알리시온에 나오지 않은 팩의 덱을 미리 소개합니다. 알리시온 팩은 지금까지 종이판 디지몬 카드와 같은 순서로 나왔습니다. 그래서 2021년 종이판 환경(유유테이 환경 정리)을 바탕으로 예상했습니다. 공식 발표가 아니므로 카드 내용과 순서는 바뀔 수 있습니다."
+  },
+  "line": [
+   {
+    "out": true,
+    "name": {
+     "ja": "5弾 BD-05",
+     "en": "Pack 5: BD-05",
+     "ko": "5탄 BD-05"
+    },
+    "when": {
+     "ja": "12/23 登場",
+     "en": "Out since 12/23",
+     "ko": "12/23 출시"
+    }
+   },
+   {
+    "name": {
+     "ja": "6弾",
+     "en": "Pack 6",
+     "ko": "6탄"
+    },
+    "when": {
+     "ja": "未発表",
+     "en": "Not announced",
+     "ko": "발표 전"
+    }
+   },
+   {
+    "name": {
+     "ja": "7弾",
+     "en": "Pack 7",
+     "ko": "7탄"
+    },
+    "when": {
+     "ja": "未発表",
+     "en": "Not announced",
+     "ko": "발표 전"
+    }
+   }
+  ],
+  "items": [
+   {
+    "sure": true,
+    "t": {
+     "ja": "シーズン2は1/27（水）10:59に終わります。",
+     "en": "Season 2 ends on Wed, Jan 27 at 10:59 (UTC+9).",
+     "ko": "시즌 2는 1/27(수) 10:59에 끝납니다."
+    }
+   },
+   {
+    "sure": false,
+    "t": {
+     "ja": "BD-05はシーズン2と同じ日に出ました。6弾も、次のシーズンが始まる1月末ごろに来る可能性があります。",
+     "en": "BD-05 arrived the same day as Season 2, so Pack 6 may also come with the next season, around the end of January.",
+     "ko": "BD-05는 시즌 2와 같은 날 나왔습니다. 6탄도 다음 시즌이 시작되는 1월 말쯤 나올 수 있습니다."
+    }
+   },
+   {
+    "sure": true,
+    "t": {
+     "ja": "「究極合体デジモンへの融合！」（BT5-109）は、シーズン4以降に禁止または制限カードになる予定です。",
+     "en": "\"Mega Digimon Fusion!\" (BT5-109) is due to be banned or restricted from Season 4 or later.",
+     "ko": "'궁극합체 디지몬으로 융합!'(BT5-109)은 시즌 4 이후 금지 또는 제한 카드가 될 예정입니다."
+    }
+   }
+  ],
+  "sets": [
+   {
+    "label": {
+     "ja": "6弾：紙BT6「ダブルダイヤモンド」",
+     "en": "Pack 6: paper BT6 \"Double Diamond\"",
+     "ko": "6탄: 종이판 BT6 '더블 다이아몬드'"
+    },
+    "tiers": [
+     {
+      "tier": "S",
+      "decks": [
+       {
+        "colors": [
+         "purple"
+        ],
+        "name": {
+         "ja": "ベルスターモン（コントロール／アグロ）",
+         "en": "BeelStarmon (control / aggro)",
+         "ko": "베르스타몬 (컨트롤·어그로)"
+        },
+        "keys": [
+         "BT6-112"
+        ],
+        "why": {
+         "ja": "紙で最初の大型公式大会（DC1グランプリ）の決勝がベルスターモン同士。試合が長引くほど安く強くなります。",
+         "en": "The final of paper's first big official event (DC-1 Grand Prix) was a BeelStarmon mirror. The longer the game, the cheaper and stronger it gets.",
+         "ko": "종이판 첫 대형 공식 대회(DC-1 그랑프리) 결승이 베르스타몬끼리였습니다. 게임이 길어질수록 싸지고 강해집니다."
+        }
+       },
+       {
+        "colors": [
+         "red"
+        ],
+        "name": {
+         "ja": "赤ジエスモン",
+         "en": "Red Jesmon",
+         "ko": "빨강 제스몬"
+        },
+        "keys": [
+         "BT6-016"
+        ],
+        "why": {
+         "ja": "6弾のカードパワーの象徴とされたデッキ。決まったときの爆発力はとても高いです。",
+         "en": "Considered the symbol of BT6's card power, with a huge ceiling when it gets going.",
+         "ko": "6탄 카드 파워의 상징으로 불린 덱입니다. 제대로 굴러가면 폭발력이 매우 큽니다."
+        }
+       }
+      ]
+     },
+     {
+      "tier": "A",
+      "decks": [
+       {
+        "colors": [
+         "red"
+        ],
+        "name": {
+         "ja": "赤絆（アグモン -勇気の絆-）",
+         "en": "Red Bond (Agumon - Bond of Bravery)",
+         "ko": "빨강 유대 (아구몬 -용기의 유대-)"
+        },
+        "keys": [
+         "BT6-018"
+        ],
+        "why": {
+         "ja": "グレイモン系ビートの土台に、絆がフィニッシャーとして加わります。今の赤ウォーグレイモンが近い形です。",
+         "en": "The Greymon beatdown core gains Bond as its finisher; today's Red WarGreymon is the closest match.",
+         "ko": "그레이몬 계열 비트다운에 유대 카드가 마무리 역할로 더해집니다. 지금의 빨강 워그레이몬이 가까운 형태입니다."
+        }
+       },
+       {
+        "colors": [
+         "purple",
+         "white"
+        ],
+        "name": {
+         "ja": "リリスモン＋ズワルト",
+         "en": "Lilithmon + Zwart",
+         "ko": "리리스몬 + 즈왈트"
+        },
+        "keys": [
+         "BT3-091",
+         "BT5-087"
+        ],
+        "why": {
+         "ja": "遅いデッキにはとても強いと評価されたコントロール。",
+         "en": "A control deck said to be brutal against slow decks.",
+         "ko": "느린 덱 상대로 매우 강하다고 평가된 컨트롤입니다."
+        }
+       }
+      ]
+     },
+     {
+      "tier": "B",
+      "decks": [
+       {
+        "colors": [
+         "blue"
+        ],
+        "name": {
+         "ja": "青絆（ガブモン -友情の絆-）",
+         "en": "Blue Bond (Gabumon - Bond of Friendship)",
+         "ko": "파랑 유대 (파피몬 -우정의 유대-)"
+        },
+        "keys": [
+         "BT6-030"
+        ],
+        "why": {
+         "ja": "紙では強化パック（クラシックコレクション）の後に最上位になりました。そのパックがアリシオンに来ないなら、一段下と見ます。",
+         "en": "In paper it only reached the top after the Classic Collection set. If that set doesn't come to Alysion, expect it a step lower.",
+         "ko": "종이판에서는 강화 팩(클래식 컬렉션) 이후에야 최상위가 됐습니다. 그 팩이 알리시온에 오지 않으면 한 단계 아래로 봅니다."
+        }
+       },
+       {
+        "colors": [
+         "green"
+        ],
+        "name": {
+         "ja": "緑エンシェントトロイアモン",
+         "en": "Green AncientTroymon",
+         "ko": "초록 에이션트트로이몬"
+        },
+        "keys": [
+         "BT6-054"
+        ],
+        "why": {
+         "ja": "ジエスモンや青絆に圧をかけられる緑。突出はしていない評価です。",
+         "en": "A green deck that pressures Jesmon and Blue Bond, though not overpowered.",
+         "ko": "제스몬·파랑 유대를 압박할 수 있는 초록입니다. 압도적이진 않다는 평가입니다."
+        }
+       }
+      ]
+     }
+    ],
+    "lead": {
+     "ja": "紙では「絆」のカードとジエスモンが登場し、除去中心だった環境が変わりました。",
+     "en": "In paper, the \"Bond\" cards and Jesmon arrived here and ended a removal-heavy meta.",
+     "ko": "종이판에서는 '유대' 카드와 제스몬이 나오면서 제거 중심이던 환경이 바뀌었습니다."
+    }
+   },
+   {
+    "label": {
+     "ja": "7弾：紙BT7「ネクストアドベンチャー」",
+     "en": "Pack 7: paper BT7 \"Next Adventure\"",
+     "ko": "7탄: 종이판 BT7 '넥스트 어드벤처'"
+    },
+    "lead": {
+     "ja": "テイマーをデジモンに進化させる「ハイブリッド体」が主役になった弾です。",
+     "en": "This set put Hybrids, Digimon that digivolve from your Tamers, at the center of the game.",
+     "ko": "테이머를 디지몬으로 진화시키는 '하이브리드체'가 주역이 된 팩입니다."
+    },
+    "tiers": [
+     {
+      "tier": "S",
+      "decks": [
+       {
+        "colors": [
+         "blue"
+        ],
+        "name": {
+         "ja": "青ハイブリッド",
+         "en": "Blue Hybrid",
+         "ko": "파랑 하이브리드"
+        },
+        "keys": [
+         "BT7-029",
+         "BT7-025"
+        ],
+        "why": {
+         "ja": "紙の7弾環境で王者と呼ばれたデッキ。テイマーとLv3が多くて安定し、手札に戻す効果で相手の盤面を崩します。",
+         "en": "Called the king of the paper BT7 meta. Plenty of Tamers and Lv3s keep it consistent, and it breaks boards by returning Digimon to hand.",
+         "ko": "종이판 7탄 환경에서 왕자로 불린 덱입니다. 테이머와 Lv3가 많아 안정적이고, 손패로 되돌리는 효과로 상대 필드를 무너뜨립니다."
+        }
+       }
+      ]
+     },
+     {
+      "tier": "A",
+      "decks": [
+       {
+        "colors": [
+         "yellow"
+        ],
+        "name": {
+         "ja": "黄ハイブリッド",
+         "en": "Yellow Hybrid",
+         "ko": "노랑 하이브리드"
+        },
+        "keys": [
+         "BT7-038"
+        ],
+        "why": {
+         "ja": "リカバリーと除去が豊富な、コントロールの基本形。長期戦になりやすく、時間がかかるのが弱点です。",
+         "en": "The standard control deck, rich in Recovery and removal. Games run long, which is its weak point.",
+         "ko": "리커버리와 제거가 풍부한 컨트롤의 기본형입니다. 게임이 길어지기 쉬운 게 약점입니다."
+        }
+       },
+       {
+        "colors": [
+         "purple",
+         "white"
+        ],
+        "name": {
+         "ja": "リリスモン＋ズワルト",
+         "en": "Lilithmon + Zwart",
+         "ko": "리리스몬 + 즈왈트"
+        },
+        "keys": [
+         "BT3-091",
+         "BT5-087"
+        ],
+        "why": {
+         "ja": "6弾から続くコンボデッキ。黄ハイブリッドに強く、コンボが決まれば多くのデッキを倒しきれます。",
+         "en": "A combo deck carried over from Pack 6. Strong into Yellow Hybrid, and it can finish most decks once the combo lands.",
+         "ko": "6탄에서 이어지는 콤보 덱입니다. 노랑 하이브리드에 강하고, 콤보가 맞으면 많은 덱을 끝낼 수 있습니다."
+        }
+       },
+       {
+        "colors": [
+         "red"
+        ],
+        "name": {
+         "ja": "赤ジエスモン",
+         "en": "Red Jesmon",
+         "ko": "빨강 제스몬"
+        },
+        "keys": [
+         "BT6-016"
+        ],
+        "why": {
+         "ja": "使う人は減っても、強さは健在と評価されました。必須カードが少なく、構築の自由度が高いデッキです。",
+         "en": "Fewer people played it, but it was still rated strong. Few must-have cards means lots of room to build.",
+         "ko": "쓰는 사람은 줄었지만 강함은 여전하다는 평가였습니다. 필수 카드가 적어 구성이 자유롭습니다."
+        }
+       }
+      ]
+     },
+     {
+      "tier": "B",
+      "decks": [
+       {
+        "colors": [
+         "red"
+        ],
+        "name": {
+         "ja": "赤ハイブリッド",
+         "en": "Red Hybrid",
+         "ko": "빨강 하이브리드"
+        },
+        "keys": [
+         "BT7-016"
+        ],
+        "why": {
+         "ja": "環境の中心ではないものの、知らないと一気に負ける攻め手を持っています。",
+         "en": "Not a centerpiece of the meta, but its burst can beat you on the spot if you don't know it.",
+         "ko": "환경의 중심은 아니지만, 모르고 만나면 한 번에 질 수 있는 공격력이 있습니다."
+        }
+       },
+       {
+        "colors": [
+         "green"
+        ],
+        "name": {
+         "ja": "緑ハイブリッド",
+         "en": "Green Hybrid",
+         "ko": "초록 하이브리드"
+        },
+        "keys": [
+         "BT7-051",
+         "BT7-054"
+        ],
+        "why": {
+         "ja": "1ターンで重いデジモンまで届く伏兵。大型の除去もこなします。",
+         "en": "A dark horse that can reach heavy Digimon in a single turn and remove big targets.",
+         "ko": "한 턴에 무거운 디지몬까지 닿는 복병입니다. 대형 디지몬도 제거합니다."
+        }
+       },
+       {
+        "colors": [
+         "black"
+        ],
+        "name": {
+         "ja": "黒ドルゴラモン",
+         "en": "Black Dorugoramon",
+         "ko": "검정 도루고라몬"
+        },
+        "keys": [
+         "BT7-065"
+        ],
+        "why": {
+         "ja": "進化ルートが太く、引きの事故が起きにくいデッキ。使用者は少なめでした。",
+         "en": "A thick evolution line makes it hard to brick. Few people played it.",
+         "ko": "진화 경로가 넓어 패가 꼬이는 일이 적은 덱입니다. 쓰는 사람은 적었습니다."
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "src": [
+   [
+    "Game8 新弾（新パック）はいつ？",
+    "https://game8.jp/digimonalysion/857749",
+    "2026/12/18"
+   ],
+   [
+    "DCinside（ゲーム内のお知らせ）",
+    "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=531449",
+    "2026/12/23"
+   ],
+   [
+    "遊々亭 6弾のデッキを色々組んでみた話",
+    "https://yuyu-tei.jp/show/digi/content/16770",
+    "2021/06/18"
+   ],
+   [
+    "遊々亭 6弾、クラシック環境まとめ",
+    "https://yuyu-tei.jp/show/digi/content/17140",
+    "2021/08/26"
+   ],
+   [
+    "遊々亭 BT7環境まとめ",
+    "https://yuyu-tei.jp/show/digi/content/17587",
+    "2021/11/19"
+   ],
+   [
+    "遊々亭 2021年の振り返り",
+    "https://yuyu-tei.jp/index.php/show/digi/content/17765",
+    "2021/12/23"
+   ]
+  ],
+  "names": {
+   "BT5-045": [
+    "ロードナイトモン",
+    "LordKnightmon",
+    "로드나이트몬"
+   ],
+   "BT5-099": [
+    "スパイラルマスカレード",
+    "Spiral Masquerade",
+    "스파이럴 마스커레이드"
+   ],
+   "BT5-105": [
+    "アルティメットフレア",
+    "Ultimate Flare",
+    "얼티메이트 플레어"
+   ],
+   "BT5-056": [
+    "ラフレシモン",
+    "Rafflesimon",
+    "라플레시몬"
+   ],
+   "BT5-112": [
+    "オメガモンズワルトDEFEAT",
+    "Omnimon Zwart Defeat",
+    "오메가몬 즈왈트 DEFEAT"
+   ],
+   "BT5-081": [
+    "カオスデュークモン",
+    "ChaosGallantmon",
+    "카오스듀크몬"
+   ],
+   "BT5-032": [
+    "ヘクセブラウモン",
+    "Hexeblaumon",
+    "헥세블라우몬"
+   ],
+   "BT3-075": [
+    "クレニアムモン",
+    "Craniamon",
+    "크레니엄몬"
+   ],
+   "BT6-112": [
+    "ベルスターモン",
+    "BeelStarmon",
+    "베르스타몬"
+   ],
+   "BT6-016": [
+    "ジエスモン",
+    "Jesmon",
+    "제스몬"
+   ],
+   "BT6-018": [
+    "アグモン -勇気の絆-",
+    "Agumon - Bond of Bravery",
+    "아구몬 -용기의 유대-"
+   ],
+   "BT3-091": [
+    "リリスモン",
+    "Lilithmon",
+    "리리스몬"
+   ],
+   "BT5-087": [
+    "オメガモンズワルト",
+    "Omnimon Zwart",
+    "오메가몬 즈왈트"
+   ],
+   "BT6-030": [
+    "ガブモン -友情の絆-",
+    "Gabumon - Bond of Friendship",
+    "파피몬 -우정의 유대-"
+   ],
+   "BT6-054": [
+    "エンシェントトロイアモン",
+    "AncientTroymon",
+    "에이션트트로이몬"
+   ],
+   "BT5-086": [
+    "オメガモン",
+    "Omnimon",
+    "오메가몬"
+   ],
+   "BT5-111": [
+    "オメガモンX抗体",
+    "Omnimon (X Antibody)",
+    "오메가몬 X항체"
+   ],
+   "BD5-008": [
+    "タクティモン",
+    "Tactimon",
+    "택티몬"
+   ],
+   "BD5-009": [
+    "春日部ムクロ",
+    "Mukuro Kasukabe",
+    "카스카베 무쿠로"
+   ],
+   "BT5-109": [
+    "究極合体デジモンへの融合！",
+    "Mega Digimon Fusion!",
+    "궁극합체 디지몬으로 융합!"
+   ],
+   "BT7-029": [
+    "マグナガルルモン",
+    "MagnaGarurumon",
+    "매그너가루몬"
+   ],
+   "BT7-025": [
+    "ベオウルフモン",
+    "Beowolfmon",
+    "베오울프몬"
+   ],
+   "BT7-038": [
+    "ジェットシルフィーモン",
+    "JetSilphymon",
+    "제트실피드몬"
+   ],
+   "BT7-016": [
+    "カイゼルグレイモン",
+    "EmperorGreymon",
+    "카이젤그레이몬"
+   ],
+   "BT7-051": [
+    "ライノカブテリモン",
+    "RhinoKabuterimon",
+    "라이노캅테리몬"
+   ],
+   "BT7-054": [
+    "エンシェントビートモン",
+    "AncientBeetlemon",
+    "에이션트비트몬"
+   ],
+   "BT7-065": [
+    "ドルゴラモン",
+    "Dorugoramon",
+    "도루고라몬"
+   ]
+  }
+ },
+ "pack": {
+  "codes": [
+   "BD5",
+   "BT5",
+   "ST7",
+   "ST8"
+  ],
+  "title": {
+   "ja": "5弾 BD-05 まとめ",
+   "en": "BD-05 guide",
+   "ko": "5탄 BD-05 정리"
+  },
+  "basis": {
+   "ja": "5弾「BD-05 BATTLE OF OMNI」は12/23（水）に登場しました（Game8）。カードの効果は、アリシオンの日本語カードで確認しています。デッキ予想は、同じカードが使われた2021年の紙の環境（遊々亭の環境まとめ）から読んだものです。アリシオン独自のカードもあるので、実際の環境は変わる可能性があります。",
+   "en": "Pack 5, \"BD-05 BATTLE OF OMNI,\" came out on 12/23 (Wed) (per Game8). Card effects are checked against the Japanese Alysion cards. The deck forecast is read from the 2021 paper meta, where the same cards were played (Yuyu-tei's environment reviews). Alysion also has its own original cards, so the real meta may differ.",
+   "ko": "5탄 'BD-05 BATTLE OF OMNI'가 12/23(수)에 나왔습니다(Game8). 카드 효과는 알리시온 일본어 카드로 확인했습니다. 덱 예상은 같은 카드가 쓰였던 2021년 종이판 환경(유유테이 환경 정리)을 바탕으로 했습니다. 알리시온 오리지널 카드도 있어 실제 환경은 다를 수 있습니다."
+  },
+  "now": {
+   "badge": {
+    "ja": "実装済み",
+    "en": "Out now",
+    "ko": "출시"
+   },
+   "label": {
+    "ja": "BD-05「BATTLE OF OMNI」12/23（水）実装",
+    "en": "BD-05 \"BATTLE OF OMNI\" released 12/23 (Wed)",
+    "ko": "BD-05 'BATTLE OF OMNI' 12/23(수) 출시"
+   },
+   "items": [
+    {
+     "ja": "収録カードは全122種。アリシオン番号のカード10枚（BD5-001～010）と、紙の第5弾のカード112枚（BT5-001～112）です（Game8のカード一覧）。",
+     "en": "122 cards in all: 10 with Alysion numbers (BD5-001 to 010) and 112 from the paper 5th set (BT5-001 to 112), per Game8's card list.",
+     "ko": "수록 카드는 모두 122종입니다. 알리시온 번호 카드 10장(BD5-001~010)과 종이판 5탄 카드 112장(BT5-001~112)입니다(Game8 카드 목록)."
+    },
+    {
+     "ja": "同じ日にプロモーションカード13枚（P-028～P-040）と、スタートデッキST-07デュークモン・ST-08アルフォースブイドラモンも登場しました。",
+     "en": "13 promo cards (P-028 to P-040) and start decks ST-07 Gallantmon and ST-08 UlforceVeedramon came out the same day.",
+     "ko": "같은 날 프로모션 카드 13장(P-028~P-040)과 스타트 덱 ST-07 듀크몬·ST-08 알포스브이드라몬도 나왔습니다."
+    },
+    {
+     "ja": "プレミアムパラレルカードは、コテモン・タクティモン・オメガモンX抗体の3種。",
+     "en": "Premium Parallel cards: Kotemon, Tactimon and Omnimon (X Antibody).",
+     "ko": "프리미엄 패럴렐 카드는 코테몬·택티몬·오메가몬 X항체 3종입니다."
+    },
+    {
+     "ja": "「究極合体デジモンへの融合！」（BT5-109）は、シーズン4以降に禁止または制限カードになる予定です（ゲーム内のお知らせ）。",
+     "en": "\"Mega Digimon Fusion!\" (BT5-109) is due to be banned or restricted from Season 4 or later (in-game notice).",
+     "ko": "'궁극합체 디지몬으로 융합!'(BT5-109)은 시즌 4 이후 금지 또는 제한 카드가 될 예정입니다(게임 내 공지)."
+    },
+    {
+     "ja": "ティア表は、まだBD-05が出る前の環境が基準です。実戦の結果が集まり次第、更新します。",
+     "en": "The tier list still reflects the meta before BD-05. We'll update it as real match results come in.",
+     "ko": "티어표는 아직 BD-05가 나오기 전 환경 기준입니다. 실전 결과가 모이는 대로 갱신하겠습니다."
+    }
+   ],
+   "hot_label": {
+    "ja": "注目カード（アリシオンの日本語カードで効果を確認）",
+    "en": "Cards to watch (effects checked against the Japanese Alysion cards)",
+    "ko": "주목 카드 (알리시온 일본어 카드로 효과 확인)"
+   },
+   "hot": [
+    {
+     "colors": [
+      "purple"
+     ],
+     "keys": [
+      "BD5-008",
+      "BD5-009"
+     ],
+     "tag": {
+      "ja": "オリジナル",
+      "en": "Alysion original",
+      "ko": "오리지널"
+     },
+     "name": {
+      "ja": "タクティモン（Lv6）",
+      "en": "Tactimon (Lv6)",
+      "ko": "택티몬 (Lv6)"
+     },
+     "why": {
+      "ja": "進化時にアクティブになります。アタック時、ターンに1回、Lv4以下の相手デジモン1体を消滅。そのあと自分の他のデジモンがいなければ、トラッシュから紫のLv3を1枚、コストなしで登場できます（登場時効果は発揮しません）。テイマーの春日部ムクロは、自分のデジモンが1体だけの間、「魔人型」をDP+2000。デジモンを並べず、1体で戦う紫デッキの軸です。",
+      "en": "Unsuspends when digivolving. Once per turn when attacking, it deletes 1 of your opponent's Lv4 or lower Digimon. Then, if you have no other Digimon, you can play 1 purple Lv3 from your trash for free (its [On Play] effects don't activate). The Tamer Mukuro Kasukabe gives your [Wizard] Digimon +2000 DP while you have only 1 Digimon. It's the core of a purple deck that fights with a single Digimon.",
+      "ko": "진화할 때 액티브가 됩니다. 어택할 때 턴에 1번, Lv4 이하 상대 디지몬 1마리를 소멸시킵니다. 그 뒤 내 다른 디지몬이 없으면 트래시에서 보라 Lv3 1장을 코스트 없이 등장시킬 수 있습니다(등장 시 효과는 발휘하지 않음). 테이머 카스카베 무쿠로는 내 디지몬이 1마리뿐인 동안 '마인형' 디지몬의 DP를 +2000 합니다. 디지몬을 늘어놓지 않고 1마리로 싸우는 보라 덱의 중심입니다."
+     }
+    },
+    {
+     "colors": [
+      "white"
+     ],
+     "keys": [
+      "BT5-086"
+     ],
+     "tag": {
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
+     },
+     "name": {
+      "ja": "オメガモン（Lv7）",
+      "en": "Omnimon (Lv7)",
+      "ko": "오메가몬 (Lv7)"
+     },
+     "why": {
+      "ja": "赤か青のLv6から進化コスト4で進化します。進化時に《進撃》（相手のメモリーが1以上でもアタックできる）を得て、アクティブになります。相手の効果で消滅するときや、手札・デッキに戻るときは、進化元のLv6を1枚破棄して場に残れます。今のオメガモンや究極体コントロールの、新しい決め手候補です。",
+      "en": "Digivolves from a red or blue Lv6 for 4. When digivolving it gains <Blitz> (can attack even when your opponent has 1 or more memory) and unsuspends, and if an opponent's effect would delete it or return it to hand or deck, you can trash a Lv6 card from its digivolution cards to keep it in play. A new finisher candidate for today's Omnimon and Multicolor Mega Control decks.",
+      "ko": "빨강·파랑 Lv6에서 진화 코스트 4로 진화합니다. 진화할 때 <진격>(상대 메모리가 1 이상이어도 어택 가능)을 얻고 액티브가 됩니다. 상대 효과로 소멸하거나 패·덱으로 돌아갈 때는, 진화원의 Lv6 카드 1장을 버리고 필드에 남을 수 있습니다. 지금의 오메가몬·궁극체 컨트롤 덱의 새 마무리 후보입니다."
+     }
+    },
+    {
+     "colors": [
+      "white"
+     ],
+     "keys": [
+      "BT5-111"
+     ],
+     "tag": {
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
+     },
+     "name": {
+      "ja": "オメガモンX抗体（SEC）",
+      "en": "Omnimon (X Antibody) (SEC)",
+      "ko": "오메가몬 X항체 (SEC)"
+     },
+     "why": {
+      "ja": "名前に「オメガモン」を含む自分のデジモンから、手札のこのカードへメモリー3で進化できます（進化条件無視）。アタック時、このデジモンのDP以下の相手デジモン1体を消滅。相手のターンに相手のデジモンがアタックしたとき、進化元2枚を破棄してアタックを終了できます。",
+      "en": "Your Digimon with \"Omnimon\" in its name can digivolve into this card from your hand for 3 memory, ignoring requirements. When attacking, it deletes 1 opponent's Digimon with DP less than or equal to its own. On your opponent's turn, when their Digimon attacks, you can trash 2 of its digivolution cards to end that attack.",
+      "ko": "이름에 '오메가몬'이 들어간 내 디지몬에서 손패의 이 카드로 메모리 3에 진화할 수 있습니다(진화 조건 무시). 어택 시 이 디지몬의 DP 이하인 상대 디지몬 1마리를 소멸시킵니다. 상대 턴에 상대 디지몬이 어택할 때 진화원 2장을 버려 그 어택을 끝낼 수 있습니다."
+     }
+    },
+    {
+     "colors": [
+      "white"
+     ],
+     "keys": [
+      "BT5-112"
+     ],
+     "tag": {
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
+     },
+     "name": {
+      "ja": "オメガモンズワルトDEFEAT（SEC）",
+      "en": "Omnimon Zwart Defeat (SEC)",
+      "ko": "오메가몬 즈왈트 DEFEAT (SEC)"
+     },
+     "why": {
+      "ja": "セキュリティからめくれるとバトルせずコストなしで登場。進化時に相手テイマー1枚を消滅、消滅時に相手デジモン1体を消滅。紙ではセキュリティコントロールの軸で、今の黄赤セキュコンに入る候補です。",
+      "en": "When revealed from security it's played for free without battling. When digivolving it deletes 1 opponent's Tamer, and on deletion it deletes 1 opponent's Digimon. In paper it anchored Security Control, so it's a candidate for today's Yellow-Red SecCon.",
+      "ko": "시큐리티에서 공개되면 배틀하지 않고 코스트 없이 등장합니다. 진화할 때 상대 테이머 1장을, 소멸할 때 상대 디지몬 1마리를 소멸시킵니다. 종이판에서 시큐리티 컨트롤의 중심이었고, 지금의 노랑·빨강 시큐컨에 들어갈 후보입니다."
+     }
+    },
+    {
+     "colors": [
+      "yellow"
+     ],
+     "keys": [
+      "BT5-045"
+     ],
+     "tag": {
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
+     },
+     "name": {
+      "ja": "ロードナイトモン（Lv6）",
+      "en": "LordKnightmon (Lv6)",
+      "ko": "로드나이트몬 (Lv6)"
+     },
+     "why": {
+      "ja": "アタック時、手札の黄のLv3か、特徴に「戦士型」を持つ黄のデジモン1枚を、コストなしで登場できます。自分の他のデジモン1体につきDP+1000。紙の5弾環境で最強の順当進化と言われたカードです。",
+      "en": "When attacking, you can play 1 yellow Lv3 or 1 yellow Digimon with the [Warrior] trait from your hand for free, and it gets +1000 DP for each of your other Digimon. In paper BT5 it was called the strongest straight-evolution card.",
+      "ko": "어택할 때 손패의 노랑 Lv3, 또는 특징에 '전사형'이 있는 노랑 디지몬 1장을 코스트 없이 등장시킬 수 있습니다. 내 다른 디지몬 1마리당 DP +1000. 종이판 5탄 환경에서 가장 강한 정석 진화라고 불린 카드입니다."
+     }
+    },
+    {
+     "colors": [
+      "blue"
+     ],
+     "keys": [
+      "BT5-032"
+     ],
+     "tag": {
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
+     },
+     "name": {
+      "ja": "ヘクセブラウモン（Lv6）",
+      "en": "Hexeblaumon (Lv6)",
+      "ko": "헥세블라우몬 (Lv6)"
+     },
+     "why": {
+      "ja": "アタック時、相手デジモン1体の進化元を下から2枚まで破棄。進化元のない相手デジモンがいればそのターン《ジャミング》。さらに進化元のない相手デジモンはアタックもブロックもできません。今の青ユキナモン・インペリアルドラモンの進化元破棄と相性が良いです。",
+      "en": "When attacking, it trashes up to 2 digivolution cards from the bottom of 1 opponent's Digimon, and gains <Jamming> for the turn if your opponent has a Digimon with no digivolution cards. Opponent's Digimon with no digivolution cards can't attack or block. It fits the digivolution-card trashing of today's Blue Yukinamon and Imperialdramon.",
+      "ko": "어택할 때 상대 디지몬 1마리의 진화원을 아래에서 최대 2장 버립니다. 진화원이 없는 상대 디지몬이 있으면 그 턴 동안 <재밍>을 얻습니다. 또 진화원이 없는 상대 디지몬은 어택도 블록도 못 합니다. 지금의 파랑 설녀몬·황제드라몬의 진화원 폐기와 잘 맞습니다."
+     }
+    },
+    {
+     "colors": [
+      "black"
+     ],
+     "keys": [
+      "BT5-105"
+     ],
+     "tag": {
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
+     },
+     "name": {
+      "ja": "アルティメットフレア（オプション）",
+      "en": "Ultimate Flare (Option)",
+      "ko": "얼티메이트 플레어 (옵션)"
+     },
+     "why": {
+      "ja": "使用コスト8。相手デジモン1体に《退化3》、その後登場コスト3以下の相手デジモンをすべて消滅。セキュリティ効果でも同じ効果が出ます。Lv3を並べる青緑アグロには大きな脅威です。",
+      "en": "Costs 8. Triggers <De-Digivolve 3> on 1 opponent's Digimon, then deletes all of your opponent's Digimon with a play cost of 3 or less. Its security effect does the same. A big threat to Blue-Green Aggro, which floods Lv3s.",
+      "ko": "사용 코스트 8. 상대 디지몬 1마리에 <퇴화 3>을 준 뒤, 등장 코스트 3 이하인 상대 디지몬을 전부 소멸시킵니다. 시큐리티 효과도 같습니다. Lv3를 깔아 두는 청록 어그로에는 큰 위협입니다."
+     }
+    },
+    {
+     "colors": [
+      "white"
+     ],
+     "keys": [
+      "BT5-109"
+     ],
+     "tag": {
+      "ja": "規制予定",
+      "en": "Restriction due",
+      "ko": "제한 예정"
+     },
+     "name": {
+      "ja": "究極合体デジモンへの融合！（オプション）",
+      "en": "Mega Digimon Fusion! (Option)",
+      "ko": "궁극합체 디지몬으로 융합! (옵션)"
+     },
+     "why": {
+      "ja": "使用コスト0。そのターン、次にLv6からLv7へ進化するときのコストを6減らします。その効果で進化したデジモンは、ターン終了時にデッキの下へ戻り、進化元は破棄されます。Lv7で一気に決めるターンのためのカードです。シーズン4以降に規制される予定です。",
+      "en": "Costs 0. Cuts 6 from the cost of your next Lv6-to-Lv7 digivolution that turn. At the end of the turn, that Digimon goes to the bottom of your deck and its digivolution cards are trashed. It's for turns when you go all in with a Lv7. A ban or restriction is planned for Season 4 or later.",
+      "ko": "사용 코스트 0. 그 턴에 다음 번 Lv6→Lv7 진화 코스트를 6 줄입니다. 그렇게 진화한 디지몬은 턴이 끝날 때 덱 아래로 돌아가고 진화원은 버려집니다. Lv7로 한 번에 끝내는 턴을 위한 카드입니다. 시즌 4 이후 금지·제한될 예정입니다."
+     }
+    }
+   ],
+   "note": {
+    "ja": "効果は、Game8のカード一覧とカード画像の日本語テキストで確認しました（12/23）。韓国語と英語の説明は、その内容をもとにした要約です。",
+    "en": "Effects were checked on 12/23 against the Japanese text in Game8's card list and card images. The English and Korean descriptions are summaries of that text.",
+    "ko": "효과는 Game8 카드 목록과 카드 그림의 일본어 문구로 확인했습니다(12/23). 한국어·영어 설명은 그 내용을 요약한 것입니다."
+   }
   },
   "sets": [
    {
     "label": {
-     "ja": "5弾 BD-05 デッキ予想（紙BT5の環境から）",
-     "en": "BD-05 deck forecast (from the paper BT5 meta)",
-     "ko": "5탄 BD-05 덱 예상 (종이판 BT5 환경 기준)"
+     "ja": "BD-05で増えそうなデッキ（紙BT5の環境から）",
+     "en": "Decks BD-05 may bring (from the paper BT5 meta)",
+     "ko": "BD-05로 늘어날 덱 (종이판 BT5 환경 기준)"
     },
     "tiers": [
      {
@@ -800,140 +1589,6 @@
       ]
      }
     ]
-   },
-   {
-    "label": {
-     "ja": "6弾予想（紙BT6 ダブルダイヤモンド）",
-     "en": "Pack 6 forecast (paper BT6 Double Diamond)",
-     "ko": "6탄 예상 (종이판 BT6 더블 다이아몬드)"
-    },
-    "tiers": [
-     {
-      "tier": "S",
-      "decks": [
-       {
-        "colors": [
-         "purple"
-        ],
-        "name": {
-         "ja": "ベルスターモン（コントロール／アグロ）",
-         "en": "BeelStarmon (control / aggro)",
-         "ko": "베르스타몬 (컨트롤·어그로)"
-        },
-        "keys": [
-         "BT6-112"
-        ],
-        "why": {
-         "ja": "紙で最初の大型公式大会（DC1グランプリ）の決勝がベルスターモン同士。試合が長引くほど安く強くなります。",
-         "en": "The final of paper's first big official event (DC-1 Grand Prix) was a BeelStarmon mirror. The longer the game, the cheaper and stronger it gets.",
-         "ko": "종이판 첫 대형 공식 대회(DC-1 그랑프리) 결승이 베르스타몬끼리였습니다. 게임이 길어질수록 싸지고 강해집니다."
-        }
-       },
-       {
-        "colors": [
-         "red"
-        ],
-        "name": {
-         "ja": "赤ジエスモン",
-         "en": "Red Jesmon",
-         "ko": "빨강 제스몬"
-        },
-        "keys": [
-         "BT6-016"
-        ],
-        "why": {
-         "ja": "6弾のカードパワーの象徴とされたデッキ。決まったときの爆発力はとても高いです。",
-         "en": "Considered the symbol of BT6's card power, with a huge ceiling when it gets going.",
-         "ko": "6탄 카드 파워의 상징으로 불린 덱입니다. 제대로 굴러가면 폭발력이 매우 큽니다."
-        }
-       }
-      ]
-     },
-     {
-      "tier": "A",
-      "decks": [
-       {
-        "colors": [
-         "red"
-        ],
-        "name": {
-         "ja": "赤絆（アグモン -勇気の絆-）",
-         "en": "Red Bond (Agumon - Bond of Bravery)",
-         "ko": "빨강 유대 (아구몬 -용기의 유대-)"
-        },
-        "keys": [
-         "BT6-018"
-        ],
-        "why": {
-         "ja": "グレイモン系ビートの土台に、絆がフィニッシャーとして加わります。今の赤ウォーグレイモンが近い形です。",
-         "en": "The Greymon beatdown core gains Bond as its finisher; today's Red WarGreymon is the closest match.",
-         "ko": "그레이몬 계열 비트다운에 유대 카드가 마무리 역할로 더해집니다. 지금의 빨강 워그레이몬이 가까운 형태입니다."
-        }
-       },
-       {
-        "colors": [
-         "purple",
-         "white"
-        ],
-        "name": {
-         "ja": "リリスモン＋ズワルト",
-         "en": "Lilithmon + Zwart",
-         "ko": "리리스몬 + 즈왈트"
-        },
-        "keys": [
-         "BT3-091",
-         "BT5-087"
-        ],
-        "why": {
-         "ja": "遅いデッキにはとても強いと評価されたコントロール。",
-         "en": "A control deck said to be brutal against slow decks.",
-         "ko": "느린 덱 상대로 매우 강하다고 평가된 컨트롤입니다."
-        }
-       }
-      ]
-     },
-     {
-      "tier": "B",
-      "decks": [
-       {
-        "colors": [
-         "blue"
-        ],
-        "name": {
-         "ja": "青絆（ガブモン -友情の絆-）",
-         "en": "Blue Bond (Gabumon - Bond of Friendship)",
-         "ko": "파랑 유대 (파피몬 -우정의 유대-)"
-        },
-        "keys": [
-         "BT6-030"
-        ],
-        "why": {
-         "ja": "紙では強化パック（クラシックコレクション）の後に最上位になりました。そのパックがアリシオンに来ないなら、一段下と見ます。",
-         "en": "In paper it only reached the top after the Classic Collection set. If that set doesn't come to Alysion, expect it a step lower.",
-         "ko": "종이판에서는 강화 팩(클래식 컬렉션) 이후에야 최상위가 됐습니다. 그 팩이 알리시온에 오지 않으면 한 단계 아래로 봅니다."
-        }
-       },
-       {
-        "colors": [
-         "green"
-        ],
-        "name": {
-         "ja": "緑エンシェントトロイアモン",
-         "en": "Green AncientTroymon",
-         "ko": "초록 에이션트트로이몬"
-        },
-        "keys": [
-         "BT6-054"
-        ],
-        "why": {
-         "ja": "ジエスモンや青絆に圧をかけられる緑。突出はしていない評価です。",
-         "en": "A green deck that pressures Jesmon and Blue Bond, though not overpowered.",
-         "ko": "제스몬·파랑 유대를 압박할 수 있는 초록입니다. 압도적이진 않다는 평가입니다."
-        }
-       }
-      ]
-     }
-    ]
    }
   ],
   "src": [
@@ -966,355 +1621,7 @@
     "遊々亭 5弾環境まとめ 後編",
     "https://yuyu-tei.jp/show/digi/content/16664",
     "2021/05/27"
-   ],
-   [
-    "遊々亭 6弾のデッキを色々組んでみた話",
-    "https://yuyu-tei.jp/show/digi/content/16770",
-    "2021/06/18"
-   ],
-   [
-    "遊々亭 6弾、クラシック環境まとめ",
-    "https://yuyu-tei.jp/show/digi/content/17140",
-    "2021/08/26"
    ]
-  ],
-  "names": {
-   "BT5-045": [
-    "ロードナイトモン",
-    "LordKnightmon",
-    "로드나이트몬"
-   ],
-   "BT5-099": [
-    "スパイラルマスカレード",
-    "Spiral Masquerade",
-    "스파이럴 마스커레이드"
-   ],
-   "BT5-105": [
-    "アルティメットフレア",
-    "Ultimate Flare",
-    "얼티메이트 플레어"
-   ],
-   "BT5-056": [
-    "ラフレシモン",
-    "Rafflesimon",
-    "라플레시몬"
-   ],
-   "BT5-112": [
-    "オメガモンズワルトDEFEAT",
-    "Omnimon Zwart Defeat",
-    "오메가몬 즈왈트 DEFEAT"
-   ],
-   "BT5-081": [
-    "カオスデュークモン",
-    "ChaosGallantmon",
-    "카오스듀크몬"
-   ],
-   "BT5-032": [
-    "ヘクセブラウモン",
-    "Hexeblaumon",
-    "헥세블라우몬"
-   ],
-   "BT3-075": [
-    "クレニアムモン",
-    "Craniamon",
-    "크레니엄몬"
-   ],
-   "BT6-112": [
-    "ベルスターモン",
-    "BeelStarmon",
-    "베르스타몬"
-   ],
-   "BT6-016": [
-    "ジエスモン",
-    "Jesmon",
-    "제스몬"
-   ],
-   "BT6-018": [
-    "アグモン -勇気の絆-",
-    "Agumon - Bond of Bravery",
-    "아구몬 -용기의 유대-"
-   ],
-   "BT3-091": [
-    "リリスモン",
-    "Lilithmon",
-    "리리스몬"
-   ],
-   "BT5-087": [
-    "オメガモンズワルト",
-    "Omnimon Zwart",
-    "오메가몬 즈왈트"
-   ],
-   "BT6-030": [
-    "ガブモン -友情の絆-",
-    "Gabumon - Bond of Friendship",
-    "파피몬 -우정의 유대-"
-   ],
-   "BT6-054": [
-    "エンシェントトロイアモン",
-    "AncientTroymon",
-    "에이션트트로이몬"
-   ],
-   "BT5-086": [
-    "オメガモン",
-    "Omnimon",
-    "오메가몬"
-   ],
-   "BT5-111": [
-    "オメガモンX抗体",
-    "Omnimon (X Antibody)",
-    "오메가몬 X항체"
-   ],
-   "BD5-008": [
-    "タクティモン",
-    "Tactimon",
-    "택티몬"
-   ],
-   "BD5-009": [
-    "春日部ムクロ",
-    "Mukuro Kasukabe",
-    "카스카베 무쿠로"
-   ],
-   "BT5-109": [
-    "究極合体デジモンへの融合！",
-    "Mega Digimon Fusion!",
-    "궁극합체 디지몬으로 융합!"
-   ]
-  },
-  "now": {
-   "badge": {
-    "ja": "実装済み",
-    "en": "Out now",
-    "ko": "출시"
-   },
-   "label": {
-    "ja": "BD-05「BATTLE OF OMNI」12/23（水）実装",
-    "en": "BD-05 \"BATTLE OF OMNI\" released 12/23 (Wed)",
-    "ko": "BD-05 「BATTLE OF OMNI」 12/23(수) 출시"
-   },
-   "items": [
-    {
-     "ja": "収録カードは全122種。アリシオン番号のカード10枚（BD5-001～010）と、紙の第5弾のカード112枚（BT5-001～112）です（Game8のカード一覧）。",
-     "en": "122 cards in all: 10 with Alysion numbers (BD5-001 to 010) and 112 from the paper 5th set (BT5-001 to 112), per Game8's card list.",
-     "ko": "수록 카드는 모두 122종입니다. 알리시온 번호 카드 10장(BD5-001~010)과 종이판 5탄 카드 112장(BT5-001~112)입니다(Game8 카드 목록)."
-    },
-    {
-     "ja": "同じ日にプロモーションカード13枚（P-028～P-040）と、スタートデッキST-07デュークモン・ST-08アルフォースブイドラモンも登場しました。",
-     "en": "13 promo cards (P-028 to P-040) and start decks ST-07 Gallantmon and ST-08 UlforceVeedramon came out the same day.",
-     "ko": "같은 날 프로모션 카드 13장(P-028~P-040)과 스타트 덱 ST-07 듀크몬·ST-08 알포스브이드라몬도 나왔습니다."
-    },
-    {
-     "ja": "プレミアムパラレルカードは、コテモン・タクティモン・オメガモンX抗体の3種。",
-     "en": "Premium Parallel cards: Kotemon, Tactimon and Omnimon (X Antibody).",
-     "ko": "프리미엄 패럴렐 카드는 코테몬·택티몬·오메가몬 X항체 3종입니다."
-    },
-    {
-     "ja": "「究極合体デジモンへの融合！」（BT5-109）は、シーズン4以降に禁止または制限カードになる予定です（ゲーム内のお知らせ）。",
-     "en": "\"Mega Digimon Fusion!\" (BT5-109) is due to be banned or restricted from Season 4 or later (in-game notice).",
-     "ko": "「궁극합체 디지몬으로 융합!」(BT5-109)은 시즌 4 이후 금지 또는 제한 카드가 될 예정입니다(게임 내 공지)."
-    },
-    {
-     "ja": "ティア表は、まだBD-05が出る前の環境が基準です。実戦の結果が集まり次第、更新します。",
-     "en": "The tier list still reflects the meta before BD-05. We'll update it as real match results come in.",
-     "ko": "티어표는 아직 BD-05가 나오기 전 환경 기준입니다. 실전 결과가 모이는 대로 갱신하겠습니다."
-    }
-   ],
-   "hot_label": {
-    "ja": "注目カード（アリシオンの日本語カードで効果を確認）",
-    "en": "Cards to watch (effects checked against the Japanese Alysion cards)",
-    "ko": "주목 카드 (알리시온 일본어 카드로 효과 확인)"
-   },
-   "hot": [
-    {
-     "colors": [
-      "purple"
-     ],
-     "keys": [
-      "BD5-008",
-      "BD5-009"
-     ],
-     "tag": {
-      "ja": "オリジナル",
-      "en": "Alysion original",
-      "ko": "오리지널"
-     },
-     "name": {
-      "ja": "タクティモン（Lv6）",
-      "en": "Tactimon (Lv6)",
-      "ko": "택티몬 (Lv6)"
-     },
-     "why": {
-      "ja": "進化時にアクティブになります。アタック時、ターンに1回、Lv4以下の相手デジモン1体を消滅。そのあと自分の他のデジモンがいなければ、トラッシュから紫のLv3を1枚、コストなしで登場できます（登場時効果は発揮しません）。テイマーの春日部ムクロは、自分のデジモンが1体だけの間、「魔人型」をDP+2000。デジモンを並べず、1体で戦う紫デッキの軸です。",
-      "en": "Unsuspends when digivolving. Once per turn when attacking, it deletes 1 of your opponent's Lv4 or lower Digimon. Then, if you have no other Digimon, you can play 1 purple Lv3 from your trash for free (its [On Play] effects don't activate). The Tamer Mukuro Kasukabe gives your [Wizard] Digimon +2000 DP while you have only 1 Digimon. It's the core of a purple deck that fights with a single Digimon.",
-      "ko": "진화할 때 액티브가 됩니다. 어택할 때 턴에 1번, Lv4 이하 상대 디지몬 1마리를 소멸시킵니다. 그 뒤 내 다른 디지몬이 없으면 트래시에서 보라 Lv3 1장을 코스트 없이 등장시킬 수 있습니다(등장 시 효과는 발휘하지 않음). 테이머 카스카베 무쿠로는 내 디지몬이 1마리뿐인 동안 「마인형」 디지몬의 DP를 +2000 합니다. 디지몬을 늘어놓지 않고 1마리로 싸우는 보라 덱의 중심입니다."
-     }
-    },
-    {
-     "colors": [
-      "white"
-     ],
-     "keys": [
-      "BT5-086"
-     ],
-     "tag": {
-      "ja": "紙と同じカード",
-      "en": "From paper BT5",
-      "ko": "종이판 5탄 카드"
-     },
-     "name": {
-      "ja": "オメガモン（Lv7）",
-      "en": "Omnimon (Lv7)",
-      "ko": "오메가몬 (Lv7)"
-     },
-     "why": {
-      "ja": "赤か青のLv6から進化コスト4で進化します。進化時に《進撃》（相手のメモリーが1以上でもアタックできる）を得て、アクティブになります。相手の効果で消滅するときや、手札・デッキに戻るときは、進化元のLv6を1枚破棄して場に残れます。今のオメガモンや究極体コントロールの、新しい決め手候補です。",
-      "en": "Digivolves from a red or blue Lv6 for 4. When digivolving it gains <Blitz> (can attack even when your opponent has 1 or more memory) and unsuspends, and if an opponent's effect would delete it or return it to hand or deck, you can trash a Lv6 card from its digivolution cards to keep it in play. A new finisher candidate for today's Omnimon and Multicolor Mega Control decks.",
-      "ko": "빨강·파랑 Lv6에서 진화 코스트 4로 진화합니다. 진화할 때 <진격>(상대 메모리가 1 이상이어도 어택 가능)을 얻고 액티브가 됩니다. 상대 효과로 소멸하거나 패·덱으로 돌아갈 때는, 진화원의 Lv6 카드 1장을 버리고 필드에 남을 수 있습니다. 지금의 오메가몬·궁극체 컨트롤 덱의 새 마무리 후보입니다."
-     }
-    },
-    {
-     "colors": [
-      "white"
-     ],
-     "keys": [
-      "BT5-111"
-     ],
-     "tag": {
-      "ja": "紙と同じカード",
-      "en": "From paper BT5",
-      "ko": "종이판 5탄 카드"
-     },
-     "name": {
-      "ja": "オメガモンX抗体（SEC）",
-      "en": "Omnimon (X Antibody) (SEC)",
-      "ko": "오메가몬 X항체 (SEC)"
-     },
-     "why": {
-      "ja": "名前に「オメガモン」を含む自分のデジモンから、手札のこのカードへメモリー3で進化できます（進化条件無視）。アタック時、このデジモンのDP以下の相手デジモン1体を消滅。相手のターンに相手のデジモンがアタックしたとき、進化元2枚を破棄してアタックを終了できます。",
-      "en": "Your Digimon with \"Omnimon\" in its name can digivolve into this card from your hand for 3 memory, ignoring requirements. When attacking, it deletes 1 opponent's Digimon with DP less than or equal to its own. On your opponent's turn, when their Digimon attacks, you can trash 2 of its digivolution cards to end that attack.",
-      "ko": "이름에 「오메가몬」이 들어간 내 디지몬에서 손패의 이 카드로 메모리 3에 진화할 수 있습니다(진화 조건 무시). 어택 시 이 디지몬의 DP 이하인 상대 디지몬 1마리를 소멸시킵니다. 상대 턴에 상대 디지몬이 어택할 때 진화원 2장을 버려 그 어택을 끝낼 수 있습니다."
-     }
-    },
-    {
-     "colors": [
-      "white"
-     ],
-     "keys": [
-      "BT5-112"
-     ],
-     "tag": {
-      "ja": "紙と同じカード",
-      "en": "From paper BT5",
-      "ko": "종이판 5탄 카드"
-     },
-     "name": {
-      "ja": "オメガモンズワルトDEFEAT（SEC）",
-      "en": "Omnimon Zwart Defeat (SEC)",
-      "ko": "오메가몬 즈왈트 DEFEAT (SEC)"
-     },
-     "why": {
-      "ja": "セキュリティからめくれるとバトルせずコストなしで登場。進化時に相手テイマー1枚を消滅、消滅時に相手デジモン1体を消滅。紙ではセキュリティコントロールの軸で、今の黄赤セキュコンに入る候補です。",
-      "en": "When revealed from security it's played for free without battling. When digivolving it deletes 1 opponent's Tamer, and on deletion it deletes 1 opponent's Digimon. In paper it anchored Security Control, so it's a candidate for today's Yellow-Red SecCon.",
-      "ko": "시큐리티에서 공개되면 배틀하지 않고 코스트 없이 등장합니다. 진화할 때 상대 테이머 1장을, 소멸할 때 상대 디지몬 1마리를 소멸시킵니다. 종이판에서 시큐리티 컨트롤의 중심이었고, 지금의 노랑·빨강 시큐컨에 들어갈 후보입니다."
-     }
-    },
-    {
-     "colors": [
-      "yellow"
-     ],
-     "keys": [
-      "BT5-045"
-     ],
-     "tag": {
-      "ja": "紙と同じカード",
-      "en": "From paper BT5",
-      "ko": "종이판 5탄 카드"
-     },
-     "name": {
-      "ja": "ロードナイトモン（Lv6）",
-      "en": "LordKnightmon (Lv6)",
-      "ko": "로드나이트몬 (Lv6)"
-     },
-     "why": {
-      "ja": "アタック時、手札の黄のLv3か、特徴に「戦士型」を持つ黄のデジモン1枚を、コストなしで登場できます。自分の他のデジモン1体につきDP+1000。紙の5弾環境で最強の順当進化と言われたカードです。",
-      "en": "When attacking, you can play 1 yellow Lv3 or 1 yellow Digimon with the [Warrior] trait from your hand for free, and it gets +1000 DP for each of your other Digimon. In paper BT5 it was called the strongest straight-evolution card.",
-      "ko": "어택할 때 손패의 노랑 Lv3, 또는 특징에 「전사형」이 있는 노랑 디지몬 1장을 코스트 없이 등장시킬 수 있습니다. 내 다른 디지몬 1마리당 DP +1000. 종이판 5탄 환경에서 가장 강한 정석 진화라고 불린 카드입니다."
-     }
-    },
-    {
-     "colors": [
-      "blue"
-     ],
-     "keys": [
-      "BT5-032"
-     ],
-     "tag": {
-      "ja": "紙と同じカード",
-      "en": "From paper BT5",
-      "ko": "종이판 5탄 카드"
-     },
-     "name": {
-      "ja": "ヘクセブラウモン（Lv6）",
-      "en": "Hexeblaumon (Lv6)",
-      "ko": "헥세블라우몬 (Lv6)"
-     },
-     "why": {
-      "ja": "アタック時、相手デジモン1体の進化元を下から2枚まで破棄。進化元のない相手デジモンがいればそのターン《ジャミング》。さらに進化元のない相手デジモンはアタックもブロックもできません。今の青ユキナモン・インペリアルドラモンの進化元破棄と相性が良いです。",
-      "en": "When attacking, it trashes up to 2 digivolution cards from the bottom of 1 opponent's Digimon, and gains <Jamming> for the turn if your opponent has a Digimon with no digivolution cards. Opponent's Digimon with no digivolution cards can't attack or block. It fits the digivolution-card trashing of today's Blue Yukinamon and Imperialdramon.",
-      "ko": "어택할 때 상대 디지몬 1마리의 진화원을 아래에서 최대 2장 버립니다. 진화원이 없는 상대 디지몬이 있으면 그 턴 동안 <재밍>을 얻습니다. 또 진화원이 없는 상대 디지몬은 어택도 블록도 못 합니다. 지금의 파랑 설녀몬·황제드라몬의 진화원 폐기와 잘 맞습니다."
-     }
-    },
-    {
-     "colors": [
-      "black"
-     ],
-     "keys": [
-      "BT5-105"
-     ],
-     "tag": {
-      "ja": "紙と同じカード",
-      "en": "From paper BT5",
-      "ko": "종이판 5탄 카드"
-     },
-     "name": {
-      "ja": "アルティメットフレア（オプション）",
-      "en": "Ultimate Flare (Option)",
-      "ko": "얼티메이트 플레어 (옵션)"
-     },
-     "why": {
-      "ja": "使用コスト8。相手デジモン1体に《退化3》、その後登場コスト3以下の相手デジモンをすべて消滅。セキュリティ効果でも同じ効果が出ます。Lv3を並べる青緑アグロには大きな脅威です。",
-      "en": "Costs 8. Triggers <De-Digivolve 3> on 1 opponent's Digimon, then deletes all of your opponent's Digimon with a play cost of 3 or less. Its security effect does the same. A big threat to Blue-Green Aggro, which floods Lv3s.",
-      "ko": "사용 코스트 8. 상대 디지몬 1마리에 <퇴화 3>을 준 뒤, 등장 코스트 3 이하인 상대 디지몬을 전부 소멸시킵니다. 시큐리티 효과도 같습니다. Lv3를 깔아 두는 청록 어그로에는 큰 위협입니다."
-     }
-    },
-    {
-     "colors": [
-      "white"
-     ],
-     "keys": [
-      "BT5-109"
-     ],
-     "tag": {
-      "ja": "規制予定",
-      "en": "Restriction due",
-      "ko": "제한 예정"
-     },
-     "name": {
-      "ja": "究極合体デジモンへの融合！（オプション）",
-      "en": "Mega Digimon Fusion! (Option)",
-      "ko": "궁극합체 디지몬으로 융합! (옵션)"
-     },
-     "why": {
-      "ja": "使用コスト0。そのターン、次にLv6からLv7へ進化するときのコストを6減らします。その効果で進化したデジモンは、ターン終了時にデッキの下へ戻り、進化元は破棄されます。Lv7で一気に決めるターンのためのカードです。シーズン4以降に規制される予定です。",
-      "en": "Costs 0. Cuts 6 from the cost of your next Lv6-to-Lv7 digivolution that turn. At the end of the turn, that Digimon goes to the bottom of your deck and its digivolution cards are trashed. It's for turns when you go all in with a Lv7. A ban or restriction is planned for Season 4 or later.",
-      "ko": "사용 코스트 0. 그 턴에 다음 번 Lv6→Lv7 진화 코스트를 6 줄입니다. 그렇게 진화한 디지몬은 턴이 끝날 때 덱 아래로 돌아가고 진화원은 버려집니다. Lv7로 한 번에 끝내는 턴을 위한 카드입니다. 시즌 4 이후 금지·제한될 예정입니다."
-     }
-    }
-   ],
-   "note": {
-    "ja": "効果は、Game8のカード一覧とカード画像の日本語テキストで確認しました（12/23）。韓国語と英語の説明は、その内容をもとにした要約です。",
-    "en": "Effects were checked on 12/23 against the Japanese text in Game8's card list and card images. The English and Korean descriptions are summaries of that text.",
-    "ko": "효과는 Game8 카드 목록과 카드 그림의 일본어 문구로 확인했습니다(12/23). 한국어·영어 설명은 그 내용을 요약한 것입니다."
-   }
-  }
+  ]
  }
 }

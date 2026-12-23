@@ -1135,8 +1135,8 @@
   "AI side →",
   "AI側 →"
  ],
- "카드 효과: 공략집 17덱의 메인 레시피에 들어간 211장 전부를 Game8 카드 페이지 원문(11/30, 12/02 추가분) 기준으로 넣었습니다. 카오스몬 계열·페닉스몬은 Game8 표기 오류라 평가문 기준으로 진화 조건을 고쳤고, 카오스몬(BT4-090)의 진화 색은 추정입니다.": [
-  "Card effects: all 211 cards in the main recipes of the guide's 17 decks are implemented from the card text on Game8's card pages (as of 11/30, plus additions on 12/02). The Chaosmon line and Phoenixmon have errors on Game8, so their digivolution requirements were corrected from the review text; Chaosmon (BT4-090)'s digivolution color is a guess.",
-  "カード効果: 攻略ガイドの17デッキのメインレシピに入っている211枚すべてを、Game8のカードページの原文（11/30時点、12/02追加分）をもとに実装しました。カオスモン系・ホウオウモンはGame8の表記ミスのため評価文をもとに進化条件を直しており、カオスモン(BT4-090)の進化色は推定です。"
+ "카드 효과: 덱 레시피에 쓰이는 카드 213장을 Game8 카드 페이지 원문 기준으로 넣었습니다. 아직 넣지 않은 카드가 있는 덱은 고를 수 없습니다. 카오스몬 계열·페닉스몬은 Game8 표기 오류라 평가문 기준으로 진화 조건을 고쳤고, 카오스몬(BT4-090)의 진화 색은 추정입니다.": [
+  "Card effects: 213 cards used in the deck recipes are implemented from the card text on Game8's card pages. Decks with cards we haven't added yet can't be picked. The Chaosmon line and Phoenixmon have errors on Game8, so their digivolution requirements were corrected from the review text; Chaosmon (BT4-090)'s digivolution color is a guess.",
+  "カード効果: デッキレシピで使うカード213枚を、Game8のカードページの原文をもとに実装しました。まだ入っていないカードがあるデッキは選べません。カオスモン系・ホウオウモンはGame8の表記ミスのため評価文をもとに進化条件を直しており、カオスモン(BT4-090)の進化色は推定です。"
  ]
 }

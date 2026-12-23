@@ -51,7 +51,7 @@
 .sim details.scope summary{cursor:pointer;font-weight:600;color:var(--fg)}
 .sim details.scope li{margin:3px 0}
 .sim .go{position:fixed;left:0;right:0;bottom:0;padding:10px 16px max(12px,env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%);display:flex;justify-content:center}
-.sim .go button{width:100%;max-width:528px;border:0;border-radius:14px;background:var(--accent);color:#fff;font-weight:700;font-size:16px;padding:14px}
+.sim .go button{width:100%;max-width:528px;border:0;border-radius:14px;background:var(--accent-f,var(--accent));color:#fff;font-weight:700;font-size:16px;padding:14px}
 .sim .go button[disabled]{opacity:.45}
 /* 게임 화면 */
 .sim .board{flex:1;display:flex;flex-direction:column;min-height:0;max-width:560px;width:100%;margin:0 auto}
@@ -81,7 +81,7 @@
 .sim .dp{position:absolute;bottom:0;left:50%;transform:translateX(-50%);background:rgba(10,12,18,.82);color:#fff;font-size:10.5px;font-weight:700;border-radius:5px;padding:0 5px;white-space:nowrap;font-family:var(--f-disp)}
 .sim .dp.up{color:#8ef0a7}.sim .dp.down{color:#ff9b9b}
 .sim .lv{position:absolute;top:0;left:0;background:rgba(10,12,18,.72);color:#fff;font-size:9.5px;border-radius:0 0 5px 0;padding:0 4px;font-weight:700}
-.sim .src{position:absolute;top:0;right:0;background:var(--accent);color:#fff;font-size:9.5px;border-radius:0 0 0 5px;padding:0 4px;font-weight:700}
+.sim .src{position:absolute;top:0;right:0;background:var(--accent-f,var(--accent));color:#fff;font-size:9.5px;border-radius:0 0 0 5px;padding:0 4px;font-weight:700}
 .sim .cst{position:absolute;top:2px;right:2px;min-width:17px;height:17px;border-radius:50%;background:var(--gold);color:#201600;font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center;font-family:var(--f-disp);box-shadow:0 1px 2px rgba(0,0,0,.4)}
 .sim .kwb{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);display:flex;gap:2px}
 .sim .kwb i{font-style:normal;font-size:8.5px;background:#1f7a3f;color:#fff;border-radius:3px;padding:0 3px;white-space:nowrap}
@@ -116,7 +116,7 @@
 .sim .act .hintx{flex:1;font-size:12.5px;color:var(--muted);line-height:1.35}
 .sim .act .hintx b{color:var(--fg)}
 .sim .btn{border:1px solid var(--line);background:var(--surface-2);border-radius:11px;padding:10px 13px;font-weight:700;font-size:14px;white-space:nowrap}
-.sim .btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+.sim .btn.pri{background:var(--accent-f,var(--accent));border-color:var(--accent-f,var(--accent));color:#fff}
 .sim .btn.warn{background:var(--claude);border-color:var(--claude);color:#fff}
 .sim .btn[disabled]{opacity:.45}
 .sim .think{display:flex;gap:8px;align-items:flex-start;padding:8px 12px max(10px,env(safe-area-inset-bottom));border-top:1px solid var(--line);background:color-mix(in srgb,var(--claude) 9%,var(--surface));flex:none;font-size:13px}
@@ -179,7 +179,7 @@
 .sim .msg.user{justify-content:flex-end}
 .sim .msg .av{width:24px;height:24px;border-radius:50%;background:var(--claude);color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
 .sim .bub{max-width:84%;font-size:14.5px;line-height:1.6;padding:8px 11px;border-radius:14px;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;background:var(--surface-2)}
-.sim .msg.user .bub{background:var(--accent);color:#fff;border-bottom-right-radius:4px}
+.sim .msg.user .bub{background:var(--accent-f,var(--accent));color:#fff;border-bottom-right-radius:4px}
 .sim .msg.assistant .bub{border-top-left-radius:4px}
 .sim .msg.err .bub{color:var(--muted)}
 .sim .sugg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
@@ -190,7 +190,7 @@
 .sim .rvh{display:block;margin-top:6px;font-weight:800}
 .sim .acts{display:flex;flex-direction:column;gap:7px;margin-top:10px}
 .sim .acts button{border:1px solid var(--line);background:var(--surface-2);border-radius:11px;padding:11px 12px;text-align:left;font-size:14px;font-weight:600;display:flex;gap:8px;align-items:center}
-.sim .acts button.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
+.sim .acts button.pri{background:var(--accent-f,var(--accent));color:#fff;border-color:var(--accent)}
 .sim .acts button.ghost{background:none;justify-content:center;color:var(--muted)}
 .sim .acts button img{width:30px;height:41px;border-radius:4px;object-fit:cover;flex:none}
 .sim .acts button.sel{outline:2px solid var(--accent)}
@@ -220,7 +220,7 @@
 @media (prefers-reduced-motion:reduce){.sim *{animation:none!important;transition:none!important}}
 .sim-open{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:12px 14px;font-weight:700;font-size:15px;cursor:pointer;color:var(--fg)}
 .sim-open small{display:block;font-weight:500;font-size:12.5px;color:var(--muted)}
-.sim-open .ic{width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.sim-open .ic{width:34px;height:34px;border-radius:10px;background:var(--accent-f,var(--accent));color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
 .sim-open .ic svg{width:20px;height:20px}
 `;
   const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
@@ -281,7 +281,15 @@
     const n = d.main.reduce((a, c) => a + c[1], 0);
     return `<button type="button" class="dk${on ? " on" : ""}" data-pick="${which}" data-id="${esc(d.id)}" ${miss.length ? "disabled" : ""} style="--sel:var(${which === "my" ? "--mine" : "--claude"})">${img(d.key) ? `<img src="${img(d.key)}" alt="">` : ""}<span><b>${esc(d.name)}</b><small>${esc(d.tier)} 티어${n !== 50 ? ` · 메인 ${n}장` : ""}${miss.length ? " · 카드 데이터 없음" : ""}</small></span></button>`;
   }
+  // 카드 데이터가 없는 덱이 골라져 있으면(매일 갱신으로 새 카드가 들어온 경우) 바로 시작할 수 있는 덱으로 바꾼다
+  function fixPick() {
+    const ok = id => { const d = deckById(id); return !!d && !missingCards(d).length; };
+    const ready = DECKS.filter(d => ok(d.id));
+    if (!ok(S.my) && ready.length) S.my = ready[0].id;
+    if (!ok(S.cl) && ready.length) S.cl = (ready.find(d => d.id !== S.my) || ready[0]).id;
+  }
   function renderSetup() {
+    fixPick();
     const conn = sampleFn === undefined ? `<div class="stat">Claude 연결 확인 중…</div>` : claudeOn() ? `<div class="stat ok">Claude 연결됨. 상대 턴마다 Claude가 직접 수를 고릅니다(첫 사용 때 허용 창이 뜹니다). 게임이 끝나면 Claude가 복기해 줍니다.</div>` : `<div class="stat warn">이 화면에서는 Claude를 부를 수 없어요(Claude 앱·claude.ai에서 열어야 합니다). 지금은 규칙 기반 AI가 대신 두고, 복기도 할 수 없습니다.</div>`;
     root.innerHTML = `<div class="topb"><button type="button" class="tb" data-x="leave">${IC.back}공략집</button><div class="t">대전 연습<small>디지몬 알리시온 · 실제 규칙</small></div><span style="width:72px"></span></div>
 <div class="scroll"><div class="wrapx">
@@ -293,7 +301,7 @@
 ${conn}
 <details class="scope"><summary>구현 범위와 한계</summary><ul>
 <li>규칙: Game8 「対戦のルールと流れ」(알리시온)과 디지몬 카드게임 종합 규칙 기준. 메인 50장·디지타마, 멀리건 1회, 시큐리티 5장, 선공 첫 턴 드로우·공격 없음, 메모리 게이지(상대 쪽으로 넘어가면 턴 종료, 패스 시 상대 3), 육성 에어리어(부화·이동), 진화 보너스 드로우, 블로커·재밍·관통·속공·재기동·길동무, 시큐리티 체크·시큐리티 효과, 덱 아웃 패배.</li>
-<li>카드 효과: 공략집 17덱의 메인 레시피에 들어간 211장 전부를 Game8 카드 페이지 원문(11/30, 12/02 추가분) 기준으로 넣었습니다. 카오스몬 계열·페닉스몬은 Game8 표기 오류라 평가문 기준으로 진화 조건을 고쳤고, 카오스몬(BT4-090)의 진화 색은 추정입니다.</li>
+<li>카드 효과: 덱 레시피에 쓰이는 카드 213장을 Game8 카드 페이지 원문 기준으로 넣었습니다. 아직 넣지 않은 카드가 있는 덱은 고를 수 없습니다. 카오스몬 계열·페닉스몬은 Game8 표기 오류라 평가문 기준으로 진화 조건을 고쳤고, 카오스몬(BT4-090)의 진화 색은 추정입니다.</li>
 <li>단순화: 덱 위 공개 후 나머지 순서는 자동, 같은 타이밍 효과 순서는 자동, 카운터 타이밍(블라스트 진화)은 없습니다. 실제 게임과 결과가 다를 수 있어요.</li>
 <li>Claude는 상대 턴마다 행동을 고르고, 블록·효과 대상은 빠른 진행을 위해 규칙 AI가 정합니다. Claude 사용량이 쓰입니다.</li></ul></details>
 </div></div>

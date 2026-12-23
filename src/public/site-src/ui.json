@@ -75,8 +75,8 @@
   "ko": "상성표"
  },
  "nav_start": {
-  "ja": "初心者向け",
-  "en": "New players",
+  "ja": "初心者",
+  "en": "Start",
   "ko": "입문 추천"
  },
  "nav_com": {
@@ -90,9 +90,9 @@
   "ko": "티어 변동"
  },
  "nav_fut": {
-  "ja": "5弾まとめ",
-  "en": "Pack 5 guide",
-  "ko": "5탄 정리"
+  "ja": "未来視",
+  "en": "Next up",
+  "ko": "미래시"
  },
  "nav_cards": {
   "ja": "カード検索",
@@ -175,9 +175,9 @@
   "ko": "티어 변동 기록"
  },
  "sec_fut": {
-  "ja": "5弾 BD-05 まとめと6弾予想",
-  "en": "BD-05 guide & Pack 6 forecast",
-  "ko": "5탄 BD-05 정리·6탄 예상"
+  "ja": "未来視：これから来るデッキ",
+  "en": "Next up: decks to expect",
+  "ko": "미래시: 앞으로 나올 덱"
  },
  "sec_cards": {
   "ja": "カード検索",
@@ -515,9 +515,9 @@
   "ko": "추정"
  },
  "cards_n": {
-  "ja": "掲載デッキで使われる{n}枚",
-  "en": "{n} cards from the decks on this site",
-  "ko": "이 사이트 덱에 쓰이는 {n}장"
+  "ja": "全{n}枚",
+  "en": "All {n} cards",
+  "ko": "전체 {n}장"
  },
  "q_ph": {
   "ja": "カード名・番号・効果で検索",
@@ -897,7 +897,7 @@
  "foot_p2": {
   "ja": "「デジモン」「DIGIMON ALYSION」および関連するキャラクター名・カード名・カード効果・設定の権利は、©本郷あきよし・東映アニメーション、©BANDAI NAMCO Entertainment Inc.など各権利者に帰属します。カード画像はGame8（game8.jp）に掲載された画像を非商用で使用しており、公式ロゴ・公式イラストは使用していません。",
   "en": "“Digimon”, “DIGIMON ALYSION” and all related character names, card names, card effects and settings belong to ©Akiyoshi Hongo, Toei Animation, ©BANDAI NAMCO Entertainment Inc. and the other rights holders. Card images are those published on Game8 (game8.jp), used non-commercially. No official logos or key art are used.",
-  "ko": "「디지몬」, 「DIGIMON ALYSION」 및 관련 캐릭터명·카드명·카드 효과·설정의 권리는 ©本郷あきよし・東映アニメーション, ©BANDAI NAMCO Entertainment Inc. 등 각 권리사에 있습니다. 카드 이미지는 Game8(game8.jp)에 게재된 이미지를 비상업 목적으로 쓰며, 공식 로고·공식 일러스트는 쓰지 않습니다."
+  "ko": "'디지몬', 'DIGIMON ALYSION' 및 관련 캐릭터명·카드명·카드 효과·설정의 권리는 ©本郷あきよし・東映アニメーション, ©BANDAI NAMCO Entertainment Inc. 등 각 권리사에 있습니다. 카드 이미지는 Game8(game8.jp)에 게재된 이미지를 비상업 목적으로 쓰며, 공식 로고·공식 일러스트는 쓰지 않습니다."
  },
  "foot_p3": {
   "ja": "ティア・レシピ・回し方は、公開されている攻略サイト（Game8、Gamerch、MetaAlysionなど）を照らし合わせて独自に要約したもので、各デッキと各セクションに出典リンクを付けています。原文の転載はしていません。対戦練習はルールを簡略化した非公式シミュレーターなので、実際のゲームとは結果が異なる場合があります。",
@@ -1450,8 +1450,8 @@
   "ko": "{n}장을 불러왔습니다."
  },
  "nav_decks": {
-  "ja": "デッキ・カード",
-  "en": "Decks & cards",
+  "ja": "デッキ",
+  "en": "Decks",
   "ko": "덱·카드"
  },
  "nav_news": {
@@ -1803,5 +1803,40 @@
   "ja": "【デジモンアリシオン】{n}（{t}ティア）のデッキレシピ・デッキコード・回し方",
   "en": "Digimon Alysion: {n} ({t} tier) deck recipe, deck code & how to play",
   "ko": "디지몬 알리시온 {n} ({t}티어) 덱 레시피·덱 코드·운영법"
+ },
+ "nav_pack": {
+  "ja": "5弾まとめ",
+  "en": "Pack 5 guide",
+  "ko": "5탄 정리"
+ },
+ "fut_sure": {
+  "ja": "確定",
+  "en": "Confirmed",
+  "ko": "확정"
+ },
+ "tv_label": {
+  "ja": "表示の切り替え",
+  "en": "Change view",
+  "ko": "보기 바꾸기"
+ },
+ "tv_grid": {
+  "ja": "カード絵",
+  "en": "Card art",
+  "ko": "그림"
+ },
+ "tv_list": {
+  "ja": "説明つき",
+  "en": "With notes",
+  "ko": "설명"
+ },
+ "season_span": {
+  "ja": "12/23（水）20:00〜1/27（水）10:59",
+  "en": "Dec 23, 20:00 – Jan 27, 10:59 (UTC+9)",
+  "ko": "12/23(수) 20:00 ~ 1/27(수) 10:59"
+ },
+ "cf_new": {
+  "ja": "BD-05の新カード",
+  "en": "New in BD-05",
+  "ko": "BD-05 새 카드"
  }
 }

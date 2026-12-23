@@ -40,9 +40,9 @@ const SIMF = { ja: 'sim.js', en: 'sim-en.js', ko: 'sim-ko.js' };
 const LABEL = { ja: '日本語', en: 'English', ko: '한국어' };
 const LI = { en: 0, ja: 1 };  // i18n/*.json 번역 배열 순서 [영어, 일본어]
 const FONTS = {
-  ja: ['Noto+Sans+JP:wght@400;500;700', '"Noto Sans JP","Hiragino Sans","Yu Gothic UI",system-ui,sans-serif'],
-  en: ['Inter:wght@400;500;600;700', 'Inter,system-ui,-apple-system,"Segoe UI",sans-serif'],
-  ko: ['Noto+Sans+KR:wght@400;500;700', '"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif'],
+  ja: ['IBM+Plex+Sans+JP:wght@400;500;600;700', '"IBM Plex Sans JP","Noto Sans JP","Hiragino Sans","Yu Gothic UI",system-ui,sans-serif'],
+  en: ['IBM+Plex+Sans:wght@400;500;600;700', '"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif'],
+  ko: ['IBM+Plex+Sans+KR:wght@400;500;600;700', '"IBM Plex Sans KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif'],
 };
 
 const r = f => fs.readFileSync(p.join(BOARD, f), 'utf8');
@@ -240,6 +240,7 @@ if (HANGUL.test(T0)) throw new Error('site-src/template.html 에 한국어가 �
 const NO_EFFECT = '효과 없음';
 const KIND = { '예정': 'soon', '진행 중': 'live', '주의': 'warn', '점검 중': 'warn' };
 
+const POOLJ = JS('pool.json');  // 카드풀 전체(카드 검색 장수 표시)
 function siteData(lang, D, segMiss) {
   const UI = {}; for (const [k, v] of Object.entries(UIJ)) if (k !== '_note') UI[k] = v[lang];
   const tr = s => lang === 'ko' ? s : JSON.parse(trCode(JSON.stringify(s), UI_F('cards'), lang, 'card-effect', segMiss));
@@ -263,13 +264,12 @@ function siteData(lang, D, segMiss) {
   const sim = {}; for (const a of MUJ.decks) for (const b of MUJ.decks) if (a !== b && SIMM.M[a] && SIMM.M[a][b] != null) sim[a + '|' + b] = SIMM.M[a][b];
   const matchups = { decks: MUJ.decks, short: pick(MUJ.short, lang), checked: MUJ.checked, pairs, sim, simN: SIMM.n };
   const history = HISTJ.entries.map(e => ({ date: e.date, tiers: e.tiers, names: Object.fromEntries(Object.entries(e.names || {}).map(([id, n]) => [id, n[lang]])), note: e.note ? e.note[lang] : undefined }));
-  const heroCards = D.decks.filter(d => d.tier === 'S').map(d => d.key).concat(D.decks.filter(d => d.tier === 'A').map(d => d.key));
   const patchKind = {}; (META.patch ? META.patch.now : []).forEach((x, i) => { patchKind[D.meta.patch.now[i][0]] = KIND[x[0]] || 'base'; });
   const footer = `<h2>${UI.foot_h}</h2><p>${UI.foot_p1}</p><p>${UI.foot_p2}</p><p>${UI.foot_p3}</p>` +
     `<div class="fbs"><a class="fb" href="${FEEDBACK_URL}" target="_blank" rel="noopener">${UI.foot_fb}</a><a class="fb" href="${X_URL}" target="_blank" rel="noopener">X @digitamer96 ↗</a></div>` +
     `<p>${UI.foot_x} <span lang="ja">#デジモンアリシオン</span></p><p>${UI.foot_stats}</p><small>${UI.foot_small}</small>`;
   const popup = POPUPJ && POPUPJ.on ? pick(POPUPJ, lang) : null;
-  return { ui: UI, lang, ud: UD, extra: X, matchups, history, cards, heroCards, footer, patchKind, noEffect: tr(NO_EFFECT), popup };
+  return { ui: UI, lang, ud: UD, extra: X, matchups, history, cards, poolN: POOLJ.length, newSets: EXTRA.pack.codes, footer, patchKind, noEffect: tr(NO_EFFECT), popup };
 }
 
 /* ---------- 덱별 정적 페이지(2026-12-15 일본 검색 유입): deck/<id>.html(일), deck/<id>-en.html, deck/<id>-ko.html ---------- */
@@ -300,7 +300,7 @@ function buildDeckPages(lang, D, SD) {
   const U = SD.ui, X = SD.extra, IMGSET = new Set(IMGS), out = [];
   const T = (k, v) => { const s = U[k]; if (s == null) throw new Error('ui.json 키 없음: ' + k); return v ? fillT(s, v) : s; };
   const nav = id => LANGS.map(l => `<a href="${p.basename(deckFile(id, l))}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LABEL[l]}</a>`).join('');
-  const fonts = `https://fonts.googleapis.com/css2?family=${FONTS[lang][0]}&family=Space+Grotesk:wght@500;700&display=swap`;
+  const fonts = `https://fonts.googleapis.com/css2?family=${FONTS[lang][0]}&family=Chakra+Petch:wght@600;700&display=swap`;
   const cimg = (no, name, n) => IMGSET.has(no)
     ? `<li><img src="../cards/${no}.webp" alt="${escH(name)}" width="250" height="350" loading="lazy" decoding="async"><span class="n">×${n}</span><span class="nm">${escH(name)}</span><span class="no">${no}</span></li>`
     : `<li class="noimg"><span class="n">×${n}</span><span class="nm">${escH(name)}</span><span class="no">${no}</span></li>`;
@@ -349,7 +349,7 @@ function buildDeckPages(lang, D, SD) {
     body += `<section id="src"><h2>${escH(T('src_h'))}</h2><ul>${d.src.map(([n, u, dt]) => `<li><a href="${escH(u)}" rel="noopener">${escH(n)}</a> (${escH(dt)})</li>`).join('')}</ul><p class="hint">${escH(T('upd_at', { d: D.meta.updated }))}</p></section>`;
     body += `<section id="others"><h2>${escH(T('dp_others'))}</h2><ul class="others">${deckLinks(lang, D, '', id)}</ul></section>`;
     const crumb = `<li><a href="../${homeOf(lang)}">${escH(U.title)}</a></li><li><a href="../${homeOf(lang)}#tier">${escH(T('dp_crumb'))}</a></li><li aria-current="page">${escH(name)}</li>`;
-    const chips = `<span class="chip t" style="--tc:var(--${d.tier.toLowerCase()})">${escH(T('tier_badge', { t: d.tier }))}</span>` + d.colors.map(c => `<span class="dot" style="background:var(--${c})" title="${escH(T('c_' + c))}"></span>`).join('') + `<span class="chip">${escH(d.type)}</span>`;
+    const chips = `<span class="chip t" style="--tf:var(--${d.tier.toLowerCase()}-f)">${escH(T('tier_badge', { t: d.tier }))}</span>` + d.colors.map(c => `<span class="dot" style="background:var(--${c})" title="${escH(T('c_' + c))}"></span>`).join('') + `<span class="chip">${escH(d.type)}</span>`;
     const al = (X.aliases[id] || []);
     const alt = LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${deckUrl(id, l)}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${deckUrl(id, 'ja')}">\n<link rel="canonical" href="${url}">`;
     const home = SITE_URL + (PAGE[lang] === 'index.html' ? '' : PAGE[lang]);
@@ -396,7 +396,7 @@ for (const lang of LANGS) {
   const href = l => PAGE[l] === 'index.html' ? './' : PAGE[l];
   const nav = LANGS.map(l => `<a href="${href(l)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="page"' : ''}>${LABEL[l]}</a>`).join('');
   const alt = LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${SITE_URL}${PAGE[l] === 'index.html' ? '' : PAGE[l]}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${SITE_URL}">\n<link rel="canonical" href="${SITE_URL}${PAGE[lang] === 'index.html' ? '' : PAGE[lang]}">`;
-  const fonts = `https://fonts.googleapis.com/css2?family=${FONTS[lang][0]}&family=Space+Grotesk:wght@500;700&display=swap`;
+  const fonts = `https://fonts.googleapis.com/css2?family=${FONTS[lang][0]}&family=Chakra+Petch:wght@600;700&display=swap`;
   const SEO = seoText(lang, U);
   const rep = {
     __LANG__: lang, __TITLE__: escH(SEO.title), __DESC__: escH(SEO.desc), __URL__: SITE_URL + (PAGE[lang] === 'index.html' ? '' : PAGE[lang]), __SITE__: SITE_URL,

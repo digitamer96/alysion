@@ -1226,5 +1226,13 @@
  "[메인] 내 디지몬 1체의 진화원에서 디지몬 카드 1장을 골라 코스트 없이 별도 디지몬으로 등장. [시큐리티] 이 카드의 [메인] 효과를 발휘.": [
   "[Main] Choose 1 Digimon card from the digivolution cards of 1 of your Digimon and play it as a separate Digimon without paying the cost. [Security] Activate this card’s [Main] effect.",
   "【メイン】自分のデジモン1体の進化元からデジモンカード1枚を選び、コストを支払わずに別のデジモンとして登場させる。【セキュリティ】このカードの【メイン】効果を発揮する。"
+ ],
+ "[내 턴][턴 1회] 상대 디지몬이 DP 0이 되어 소멸했을 때 메모리 +1.": [
+  "[Your Turn] [Once Per Turn] When an opponent's Digimon is deleted by having its DP reduced to 0, gain 1 memory.",
+  "[自分のターン] [ターンに1回] 相手のデジモンがDP0になって消滅したとき、メモリーを+1する。"
+ ],
+ "≪속공≫": [
+  "≪Rush≫",
+  "≪速攻≫"
  ]
 }
