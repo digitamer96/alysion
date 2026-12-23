@@ -2522,5 +2522,641 @@
  "ST6-14": {
   "jp": "石田ヤマト",
   "url": "https://img.game8.jp/13210913/d90d8dd4bde9335b7b13a2168ffbb33e.webp"
+ },
+ "BD5-001": {
+  "jp": "カプリモン",
+  "url": "https://img.game8.jp/13387280/59e5d964f932f502078229d8b27b3987.webp"
+ },
+ "BD5-002": {
+  "jp": "シャウトモンキングVer.",
+  "url": "https://img.game8.jp/13387282/7cdb3f7d2687c4455394767197dff1f9.webp"
+ },
+ "BD5-003": {
+  "jp": "ロトスモン",
+  "url": "https://img.game8.jp/13387290/7b135bbc39b3647b79714be1d2a250fb.webp"
+ },
+ "BD5-004": {
+  "jp": "ガブモン",
+  "url": "https://img.game8.jp/13387279/85f0101e07b5180a60f5fc324cb0190e.webp"
+ },
+ "BD5-005": {
+  "jp": "コテモン",
+  "url": "https://img.game8.jp/13387283/61d4b19a15e7f96febcee3ff5a5a04e2.webp"
+ },
+ "BD5-006": {
+  "jp": "ムシャモン",
+  "url": "https://img.game8.jp/13387295/a40ffa25d93b03d6d8a8624aee056c10.webp"
+ },
+ "BD5-007": {
+  "jp": "カラテンモン",
+  "url": "https://img.game8.jp/13387287/a15bff702b9466e0106d2990cdd27ba0.webp"
+ },
+ "BD5-008": {
+  "jp": "タクティモン",
+  "url": "https://img.game8.jp/13387289/4ff7ba2182777d2b802ac0e6bd4652eb.webp"
+ },
+ "BD5-009": {
+  "jp": "春日部ムクロ",
+  "url": "https://img.game8.jp/13387281/cbcc4c4639d506758584eeba94a7b567.webp"
+ },
+ "BD5-010": {
+  "jp": "武人の剣閃",
+  "url": "https://img.game8.jp/13387277/cebed23112a3752ac6d3c01c8b82fc14.webp"
+ },
+ "BT5-001": {
+  "jp": "コロモン",
+  "url": "https://img.game8.jp/13389191/255f3d93cd27b9dc6fa4bfd971965d68.webp"
+ },
+ "BT5-002": {
+  "jp": "ツノモン",
+  "url": "https://img.game8.jp/13389189/7dfec37610b0af55a5b4c09313aae721.webp"
+ },
+ "BT5-003": {
+  "jp": "ピックモン",
+  "url": "https://img.game8.jp/13389192/5ea03015d788f64787deb956757e23cd.webp"
+ },
+ "BT5-004": {
+  "jp": "ピョコモン",
+  "url": "https://img.game8.jp/13389194/6a98e9fa443790da636432d54352a5fe.webp"
+ },
+ "BT5-005": {
+  "jp": "ツメモン",
+  "url": "https://img.game8.jp/13389190/ee57bd3bdc34e226b6db74b8c7dfbfd4.webp"
+ },
+ "BT5-006": {
+  "jp": "ギギモン",
+  "url": "https://img.game8.jp/13389193/90d60c04722f246fc48031585d0dfbc2.webp"
+ },
+ "BT5-007": {
+  "jp": "アグモン",
+  "url": "https://img.game8.jp/13389204/c5577913568d5e8a2537a2f0e2ce5410.webp"
+ },
+ "BT5-008": {
+  "jp": "ガオスモン",
+  "url": "https://img.game8.jp/13389196/7fc58a95cb525b508f9956b9abf8b63a.webp"
+ },
+ "BT5-009": {
+  "jp": "シャウトモン",
+  "url": "https://img.game8.jp/13389199/9845f4d154f708d02886be9833417f6c.webp"
+ },
+ "BT5-010": {
+  "jp": "グレイモン",
+  "url": "https://img.game8.jp/13389216/baf8fd03162450583655db1b7617b941.webp"
+ },
+ "BT5-011": {
+  "jp": "メラモン",
+  "url": "https://img.game8.jp/13389210/16abb70e85292ed2b7714606debc6845.webp"
+ },
+ "BT5-012": {
+  "jp": "モノクロモン",
+  "url": "https://img.game8.jp/13389195/45a0b5039176ba91e2eb53dc2db4e3d4.webp"
+ },
+ "BT5-013": {
+  "jp": "トリケラモン",
+  "url": "https://img.game8.jp/13389207/6ca9f2521690635b6803810607f449ec.webp"
+ },
+ "BT5-014": {
+  "jp": "オメガシャウトモン",
+  "url": "https://img.game8.jp/13389203/d84923509c8b8f99cdc4c78761bd7b3c.webp"
+ },
+ "BT5-015": {
+  "jp": "メタルグレイモン：アルタラウスモード",
+  "url": "https://img.game8.jp/13389214/e0a5c47b1ff25db37a9da29d4c783e6e.webp"
+ },
+ "BT5-016": {
+  "jp": "ウォーグレイモン",
+  "url": "https://img.game8.jp/13389215/1718da5ccedfe54988d12ac36af53ddf.webp"
+ },
+ "BT5-017": {
+  "jp": "ジークグレイモン",
+  "url": "https://img.game8.jp/13389212/60dcce4ba78162deaf79546b1e5b9bf5.webp"
+ },
+ "BT5-018": {
+  "jp": "ドルビックモン",
+  "url": "https://img.game8.jp/13389221/a9502a0ad33777b6767bc96e391e17ad.webp"
+ },
+ "BT5-019": {
+  "jp": "シャウトモンDX",
+  "url": "https://img.game8.jp/13389220/d951c681bbb5e73f750a9709e7ec1e8b.webp"
+ },
+ "BT5-020": {
+  "jp": "ガブモン",
+  "url": "https://img.game8.jp/13389201/fd333ee0284945812c574d39cae95b6a.webp"
+ },
+ "BT5-021": {
+  "jp": "シャコモン",
+  "url": "https://img.game8.jp/13389197/e4954d96e6e8a7a9d2711ae63e789752.webp"
+ },
+ "BT5-022": {
+  "jp": "ブルコモン",
+  "url": "https://img.game8.jp/13389202/2b8f21c9c997b4fe3a5b9427f7a9f7a4.webp"
+ },
+ "BT5-023": {
+  "jp": "ゲソモン",
+  "url": "https://img.game8.jp/13389208/baea83bb4e8b84614980b5b1b31fa2a5.webp"
+ },
+ "BT5-024": {
+  "jp": "ガルルモン",
+  "url": "https://img.game8.jp/13389206/265746898fdfe8ad7b53dcf0bc5b8a81.webp"
+ },
+ "BT5-025": {
+  "jp": "ペイルドラモン",
+  "url": "https://img.game8.jp/13389198/ed803ed95806db59a679a94e72324ff3.webp"
+ },
+ "BT5-026": {
+  "jp": "シーラモン",
+  "url": "https://img.game8.jp/13389200/920fb5c117492ebcd1185fc0bc05e4f9.webp"
+ },
+ "BT5-027": {
+  "jp": "マリンデビモン",
+  "url": "https://img.game8.jp/13389213/378f0170ce992c80f58ce38d2a759648.webp"
+ },
+ "BT5-028": {
+  "jp": "クリスペイルドラモン",
+  "url": "https://img.game8.jp/13389205/5d88036577a45daec154d59ca57b2f6f.webp"
+ },
+ "BT5-029": {
+  "jp": "ワーガルルモン：サジタリウスモード",
+  "url": "https://img.game8.jp/13389211/7d1671ef11d7ad3c23453d40f2b8b41e.webp"
+ },
+ "BT5-030": {
+  "jp": "ネプトゥーンモン",
+  "url": "https://img.game8.jp/13389218/0904dbc9cae5a3ef06f3843b5b813644.webp"
+ },
+ "BT5-031": {
+  "jp": "メタルガルルモン",
+  "url": "https://img.game8.jp/13389209/c023101a193d3655a922e81169968fb8.webp"
+ },
+ "BT5-032": {
+  "jp": "ヘクセブラウモン",
+  "url": "https://img.game8.jp/13389217/a7bab5f34f40af58fc114fa293905236.webp"
+ },
+ "BT5-033": {
+  "jp": "キュートモン",
+  "url": "https://img.game8.jp/13389235/9851c4f9dd6c6bbf4d3611cce5cf9e68.webp"
+ },
+ "BT5-034": {
+  "jp": "コテモン",
+  "url": "https://img.game8.jp/13389231/0e2aacecfdcc14aab80808ade9796a68.webp"
+ },
+ "BT5-035": {
+  "jp": "スターモンズ",
+  "url": "https://img.game8.jp/13389268/4dd561249e4180bab994e5cfbe5cb078.webp"
+ },
+ "BT5-036": {
+  "jp": "レナモン",
+  "url": "https://img.game8.jp/13389276/61a8a117023687c2402981d1c1d9f3c2.webp"
+ },
+ "BT5-037": {
+  "jp": "グラディモン",
+  "url": "https://img.game8.jp/13389262/42d097b47640f91f6ce32e758233a157.webp"
+ },
+ "BT5-038": {
+  "jp": "キュウビモン",
+  "url": "https://img.game8.jp/13389274/4795b387cdc52848431804bb04e919f7.webp"
+ },
+ "BT5-039": {
+  "jp": "シューティングスターモン",
+  "url": "https://img.game8.jp/13389260/c982ef52c9282deeb0e49247ccf40b82.webp"
+ },
+ "BT5-040": {
+  "jp": "スーパースターモン",
+  "url": "https://img.game8.jp/13389281/35dae779f9f6bbc9c05dfacf0fe176eb.webp"
+ },
+ "BT5-041": {
+  "jp": "タオモン",
+  "url": "https://img.game8.jp/13389241/e28dc7d71234648c10258faf58d891f2.webp"
+ },
+ "BT5-042": {
+  "jp": "ナイトモン",
+  "url": "https://img.game8.jp/13389279/9e6ee857cc9251d33e906f0b51a2bb7e.webp"
+ },
+ "BT5-043": {
+  "jp": "ジジモン",
+  "url": "https://img.game8.jp/13389293/3171d324de6e09857023083f9abaa3e0.webp"
+ },
+ "BT5-044": {
+  "jp": "サクヤモン",
+  "url": "https://img.game8.jp/13389240/0aa267f4946768c554e7a1718db94fb9.webp"
+ },
+ "BT5-045": {
+  "jp": "ロードナイトモン",
+  "url": "https://img.game8.jp/13389244/074c2f28c7fa9e6ccc365d1654540b87.webp"
+ },
+ "BT5-046": {
+  "jp": "テリアモン助手",
+  "url": "https://img.game8.jp/13389271/399531691842175af0c06895a8462da7.webp"
+ },
+ "BT5-047": {
+  "jp": "パルモン",
+  "url": "https://img.game8.jp/13389256/805452236f6368afe63b9fc3b7f4ab07.webp"
+ },
+ "BT5-048": {
+  "jp": "フローラモン",
+  "url": "https://img.game8.jp/13389234/46cbd8186dfd612af0254bc558f10420.webp"
+ },
+ "BT5-049": {
+  "jp": "キウイモン",
+  "url": "https://img.game8.jp/13389248/8226102587fe80ded1b26729e50134f6.webp"
+ },
+ "BT5-050": {
+  "jp": "ザッソーモン",
+  "url": "https://img.game8.jp/13389264/822d856376cfddce3d83636c349f9237.webp"
+ },
+ "BT5-051": {
+  "jp": "モリシェルモン",
+  "url": "https://img.game8.jp/13389257/d6f3d2c7c91c605e4a49023898939e55.webp"
+ },
+ "BT5-052": {
+  "jp": "ガーベモン",
+  "url": "https://img.game8.jp/13389250/31e778c3a661e731c3571c1064bc67b3.webp"
+ },
+ "BT5-053": {
+  "jp": "デラモン",
+  "url": "https://img.game8.jp/13389272/fb546aea1ea5872cba2379f1e7a370e2.webp"
+ },
+ "BT5-054": {
+  "jp": "ピッコロモン",
+  "url": "https://img.game8.jp/13389280/d1b98f62cd817eccbba4c8b66d675a2d.webp"
+ },
+ "BT5-055": {
+  "jp": "バンチョーリリモン",
+  "url": "https://img.game8.jp/13389236/e358ae219250d6677fd748b6cfa676ba.webp"
+ },
+ "BT5-056": {
+  "jp": "ラフレシモン",
+  "url": "https://img.game8.jp/13389291/dec8f352afababc5fd215f2c83d194b4.webp"
+ },
+ "BT5-057": {
+  "jp": "ロゼモン",
+  "url": "https://img.game8.jp/13389296/75409b03a28b8eaae8152e2285d67f63.webp"
+ },
+ "BT5-058": {
+  "jp": "アルゴモン",
+  "url": "https://img.game8.jp/13389243/3e166bd6f67fe46714db585eb95e26d0.webp"
+ },
+ "BT5-059": {
+  "jp": "ケラモン",
+  "url": "https://img.game8.jp/13389230/cc2708c645c748477fbf270d9b8855f6.webp"
+ },
+ "BT5-060": {
+  "jp": "モニタモン",
+  "url": "https://img.game8.jp/13389245/f71617cce4c1c395d0935c3348c3408c.webp"
+ },
+ "BT5-061": {
+  "jp": "コマンドラモン",
+  "url": "https://img.game8.jp/13389273/7520bebe5ddd86e760cabc184696c9c6.webp"
+ },
+ "BT5-062": {
+  "jp": "メカノリモン",
+  "url": "https://img.game8.jp/13389267/96bd2ec6327d83813465f46bc8392520.webp"
+ },
+ "BT5-063": {
+  "jp": "クリサリモン",
+  "url": "https://img.game8.jp/13389283/b3f2daf29fb8379e41b0d1c0592161de.webp"
+ },
+ "BT5-064": {
+  "jp": "ブラックガオガモン",
+  "url": "https://img.game8.jp/13389285/df5e5ce79667209fea9b2beb0ce60265.webp"
+ },
+ "BT5-065": {
+  "jp": "シェイドモン",
+  "url": "https://img.game8.jp/13389266/55e42a581b92d1ee5d0fad26ddd43acf.webp"
+ },
+ "BT5-066": {
+  "jp": "ワルもんざえモン",
+  "url": "https://img.game8.jp/13389255/2386f12c0e629c1095eb60b2c2837892.webp"
+ },
+ "BT5-067": {
+  "jp": "インフェルモン",
+  "url": "https://img.game8.jp/13389269/f2461bc58ce87a4866c60e4bb5f53a55.webp"
+ },
+ "BT5-068": {
+  "jp": "ブラックマッハガオガモン",
+  "url": "https://img.game8.jp/13389292/609b470bb02163c8603ee734e9ed54bf.webp"
+ },
+ "BT5-069": {
+  "jp": "ブラックウォーグレイモン",
+  "url": "https://img.game8.jp/13389294/00da818e0cfb6031345d1580c8224c1c.webp"
+ },
+ "BT5-070": {
+  "jp": "メタルガルルモン",
+  "url": "https://img.game8.jp/13389295/1140e6fc390117cd41530b2296cadf57.webp"
+ },
+ "BT5-071": {
+  "jp": "ギルモン",
+  "url": "https://img.game8.jp/13389252/a88e2d12dc86f8fa7dd297d1ee2b9353.webp"
+ },
+ "BT5-072": {
+  "jp": "ニセアグモン博士",
+  "url": "https://img.game8.jp/13389263/70424032fc9e5f03630bdf10e2bbe3b8.webp"
+ },
+ "BT5-073": {
+  "jp": "ピロモン",
+  "url": "https://img.game8.jp/13389229/70905d9f45d8eabb3a1dfefe47176fa7.webp"
+ },
+ "BT5-074": {
+  "jp": "トループモン",
+  "url": "https://img.game8.jp/13389226/7e8e8a648028f9106dfb8b60c6ad1763.webp"
+ },
+ "BT5-075": {
+  "jp": "ムシャモン",
+  "url": "https://img.game8.jp/13389233/e242599ce12e1568a873ec91f7d79f71.webp"
+ },
+ "BT5-076": {
+  "jp": "ブラックグラウモン",
+  "url": "https://img.game8.jp/13389284/f39af1984321d495ba37b63fa5f82bee.webp"
+ },
+ "BT5-077": {
+  "jp": "ヴァジラモン",
+  "url": "https://img.game8.jp/13389277/3bd9b84c0df9d6d7a19843d8ac66700f.webp"
+ },
+ "BT5-078": {
+  "jp": "ジョーカーモン",
+  "url": "https://img.game8.jp/13389275/4f5eb0d69187e71ff799bde178357155.webp"
+ },
+ "BT5-079": {
+  "jp": "ブラックメガログラウモン",
+  "url": "https://img.game8.jp/13389282/62c0a1ca2c2f128b82b40e850c5f44cd.webp"
+ },
+ "BT5-080": {
+  "jp": "ザンバモン",
+  "url": "https://img.game8.jp/13389289/2ff728a19921e877b581dbcade5b7b11.webp"
+ },
+ "BT5-081": {
+  "jp": "カオスデュークモン",
+  "url": "https://img.game8.jp/13389300/4ac6937e31c4f207447fd55def1ed93f.webp"
+ },
+ "BT5-082": {
+  "jp": "タクティモン",
+  "url": "https://img.game8.jp/13389299/59f12c68e03da294758b49ec026cb7f5.webp"
+ },
+ "BT5-083": {
+  "jp": "メギドラモン",
+  "url": "https://img.game8.jp/13389288/bec41bae6fce7a6e9e77e54186acd662.webp"
+ },
+ "BT5-084": {
+  "jp": "ディアボロモン",
+  "url": "https://img.game8.jp/13389286/a51ca54edaf420d99c15e9d7215cac32.webp"
+ },
+ "BT5-085": {
+  "jp": "アーマゲモン",
+  "url": "https://img.game8.jp/13389298/3d2780e2d16cc646af3b8ccf0d6c37c9.webp"
+ },
+ "BT5-086": {
+  "jp": "オメガモン",
+  "url": "https://img.game8.jp/13389287/3c98001415d5f35045f8a67859eda4c5.webp"
+ },
+ "BT5-087": {
+  "jp": "オメガモン ズワルト",
+  "url": "https://img.game8.jp/13389246/5b809b068d68e4696e9532c2d2114507.webp"
+ },
+ "BT5-088": {
+  "jp": "武之内空＆城戸丈",
+  "url": "https://img.game8.jp/13389261/7f09f1b1fe1a19ead2c184784336aba9.webp"
+ },
+ "BT5-089": {
+  "jp": "泉光子郎＆太刀川ミミ",
+  "url": "https://img.game8.jp/13389238/5d059de7a0ebbe1dae271abc57d94b9e.webp"
+ },
+ "BT5-090": {
+  "jp": "真田アラタ",
+  "url": "https://img.game8.jp/13389265/21f0b58553acfce5d727d939e4508775.webp"
+ },
+ "BT5-091": {
+  "jp": "相羽タクミ",
+  "url": "https://img.game8.jp/13389225/f6ba13a25e954e7e30554e1ce6efc58c.webp"
+ },
+ "BT5-092": {
+  "jp": "白峰ノキア",
+  "url": "https://img.game8.jp/13389232/b64afd9673c2e1f64cae54f2de4ec3b0.webp"
+ },
+ "BT5-093": {
+  "jp": "八神太一＆石田ヤマト",
+  "url": "https://img.game8.jp/13389222/129f191f2ec205794fa9d115ae50e7d5.webp"
+ },
+ "BT5-094": {
+  "jp": "ラウディロッカー",
+  "url": "https://img.game8.jp/13389259/55d44dde785ff6e15d71642c52bec36e.webp"
+ },
+ "BT5-095": {
+  "jp": "グレイソード",
+  "url": "https://img.game8.jp/13389237/4cea5e3f940f139ec76f0ead35f22c09.webp"
+ },
+ "BT5-096": {
+  "jp": "ガルルキャノン",
+  "url": "https://img.game8.jp/13389242/04e39b3bc990dffdb1c9475b7a1c01c4.webp"
+ },
+ "BT5-097": {
+  "jp": "アブソリュートブラスト",
+  "url": "https://img.game8.jp/13389247/ddf46a3486189767183b8a1da24b8316.webp"
+ },
+ "BT5-098": {
+  "jp": "メテオスコール",
+  "url": "https://img.game8.jp/13389224/4a143cf4c2ff6b13c9e96ee09d1930a6.webp"
+ },
+ "BT5-099": {
+  "jp": "スパイラルマスカレード",
+  "url": "https://img.game8.jp/13389227/af87bbcf5174fc90be285de50155a6bc.webp"
+ },
+ "BT5-100": {
+  "jp": "ロイヤルナッツ",
+  "url": "https://img.game8.jp/13389249/05a646b5c38f9eee76ffbcc8f2587ab2.webp"
+ },
+ "BT5-101": {
+  "jp": "実はキミ……飛べないの？",
+  "url": "https://img.game8.jp/13389219/f0caffe6dece3a28a5916f52ef0296ac.webp"
+ },
+ "BT5-102": {
+  "jp": "ウィスレン",
+  "url": "https://img.game8.jp/13389270/45cc9a87dd98605a7b4248bd031e9d61.webp"
+ },
+ "BT5-103": {
+  "jp": "熱く激しきメタルの嵐！！",
+  "url": "https://img.game8.jp/13389239/37a09a682c6a2555ec40a5a9e9be5c69.webp"
+ },
+ "BT5-104": {
+  "jp": "カタストロフィーカノン",
+  "url": "https://img.game8.jp/13389258/e3e02b16e830146019ec022e61bd8564.webp"
+ },
+ "BT5-105": {
+  "jp": "アルティメットフレア",
+  "url": "https://img.game8.jp/13389223/a1e0d67aea1c3f76c7b075c2fa83daaf.webp"
+ },
+ "BT5-106": {
+  "jp": "デモンズディザスター",
+  "url": "https://img.game8.jp/13389253/6630dbd296bf1fc92024ff28638d3a51.webp"
+ },
+ "BT5-107": {
+  "jp": "ヤミよりの復活！！",
+  "url": "https://img.game8.jp/13389251/ab5659682960f005e4edfc18638addc1.webp"
+ },
+ "BT5-108": {
+  "jp": "壱の太刀",
+  "url": "https://img.game8.jp/13389278/a51be5a9d7bf78c554da4cfac149b9cf.webp"
+ },
+ "BT5-109": {
+  "jp": "究極合体デジモンへの融合！",
+  "url": "https://img.game8.jp/13389228/8992d9b293d80a76551a0f023498592d.webp"
+ },
+ "BT5-110": {
+  "jp": "オールデリート",
+  "url": "https://img.game8.jp/13389254/0dda3b9b9e36e6bb76f8374a2c9cf303.webp"
+ },
+ "BT5-111": {
+  "jp": "オメガモンX抗体",
+  "url": "https://img.game8.jp/13389297/c1d374362a77a9b5ca477dcbdfc2955e.webp"
+ },
+ "BT5-112": {
+  "jp": "オメガモン ズワルトDEFEAT",
+  "url": "https://img.game8.jp/13389290/b6489bbe82164585be75748622b884df.webp"
+ },
+ "P-028": {
+  "jp": "パルスモン",
+  "url": "https://img.game8.jp/13404950/5001664cb31a5f5097023fa901bebad5.webp"
+ },
+ "P-029": {
+  "jp": "アグニモン",
+  "url": "https://img.game8.jp/13404949/9633a6d0a41ce551a273617be2f017cb.webp"
+ },
+ "P-030": {
+  "jp": "ヴォルフモン",
+  "url": "https://img.game8.jp/13404953/028caeb37beab0da2c61e3e5a62cb19f.webp"
+ },
+ "P-031": {
+  "jp": "テイルモン",
+  "url": "https://img.game8.jp/13404942/49230acf49a4ad763ea80a4dd134ef80.webp"
+ },
+ "P-032": {
+  "jp": "パルモン",
+  "url": "https://img.game8.jp/13404943/febcb5799d570eb305e56b8902a8c4b1.webp"
+ },
+ "P-033": {
+  "jp": "スナリザモン",
+  "url": "https://img.game8.jp/13404947/dda1a410344eab9263fe01528019b579.webp"
+ },
+ "P-034": {
+  "jp": "ピコデビモン",
+  "url": "https://img.game8.jp/13404954/bf49b9a8ba4444c35e0ebffeedd05a0e.webp"
+ },
+ "P-035": {
+  "jp": "レッド・メモリーブースト！！",
+  "url": "https://img.game8.jp/13404944/b172b1565cdf39a57aab3170aaad08bf.webp"
+ },
+ "P-036": {
+  "jp": "ブルー・メモリーブースト！！",
+  "url": "https://img.game8.jp/13404946/8538e5254f969dc15b4d84145dd50e91.webp"
+ },
+ "P-037": {
+  "jp": "イエロー・メモリーブースト！！",
+  "url": "https://img.game8.jp/13404948/b67926d3c6bdc8d934c9429cd32d64de.webp"
+ },
+ "P-038": {
+  "jp": "グリーン・メモリーブースト！！",
+  "url": "https://img.game8.jp/13404952/638a11c29ad92659eb3dd76c06fbf948.webp"
+ },
+ "P-039": {
+  "jp": "ブラック・メモリーブースト！！",
+  "url": "https://img.game8.jp/13404945/97b173d42f47171d1f0381c3cdca71a9.webp"
+ },
+ "P-040": {
+  "jp": "ヴァイオレット・メモリーブースト！！",
+  "url": "https://img.game8.jp/13404951/e3e59584372b808a7551879a51dddcfa.webp"
+ },
+ "ST7-01": {
+  "jp": "ギギモン",
+  "url": "https://img.game8.jp/13400367/4c27702e12a79a2adbbeb6174942743f.webp"
+ },
+ "ST7-02": {
+  "jp": "アグモン",
+  "url": "https://img.game8.jp/13400366/8a8e199fc147f6789e4b4f3df31da595.webp"
+ },
+ "ST7-03": {
+  "jp": "ギルモン",
+  "url": "https://img.game8.jp/13400370/a0e829bae21e24af827ca852f9617e8b.webp"
+ },
+ "ST7-04": {
+  "jp": "ピヨモン",
+  "url": "https://img.game8.jp/13400368/b97957f63ba6a10dacc330d2a82cf2b4.webp"
+ },
+ "ST7-05": {
+  "jp": "グラウモン",
+  "url": "https://img.game8.jp/13400373/0c89bf1cc03109c20367cc161313dd0c.webp"
+ },
+ "ST7-06": {
+  "jp": "ジオグレイモン",
+  "url": "https://img.game8.jp/13400375/16efbd5599709ca8ef5564a9535db2c9.webp"
+ },
+ "ST7-07": {
+  "jp": "ライズグレイモン",
+  "url": "https://img.game8.jp/13400371/9e06f3cc537ceb6398b611a7b69e87d5.webp"
+ },
+ "ST7-08": {
+  "jp": "メガログラウモン",
+  "url": "https://img.game8.jp/13400372/f69a39f84150e1ca90fe265c181d0b64.webp"
+ },
+ "ST7-09": {
+  "jp": "デュークモン",
+  "url": "https://img.game8.jp/13400374/c721c225672a06efb474c2665b73480b.webp"
+ },
+ "ST7-10": {
+  "jp": "シャイングレイモン",
+  "url": "https://img.game8.jp/13400376/2527422785478a679483a500abb367a1.webp"
+ },
+ "ST7-11": {
+  "jp": "ロイヤルセーバー",
+  "url": "https://img.game8.jp/13400369/9e999c91add244f4d2e579554581ef9e.webp"
+ },
+ "ST7-12": {
+  "jp": "アトミックブラスター",
+  "url": "https://img.game8.jp/13400365/5b6bc77df42dbcb3ab0beaee4c8ce4c1.webp"
+ },
+ "ST8-01": {
+  "jp": "チビモン",
+  "url": "https://img.game8.jp/13404876/743503a57bd777e353a5849f3e18aafa.webp"
+ },
+ "ST8-02": {
+  "jp": "ガブモン",
+  "url": "https://img.game8.jp/13404879/7c4ab5e6fef5a489290581ee467930fd.webp"
+ },
+ "ST8-03": {
+  "jp": "ドラコモン",
+  "url": "https://img.game8.jp/13404877/6598cca12f8289fc32eea335ec5388f4.webp"
+ },
+ "ST8-04": {
+  "jp": "ブイモン",
+  "url": "https://img.game8.jp/13404882/7867bf87f500484a13f52c57e0888566.webp"
+ },
+ "ST8-05": {
+  "jp": "ブイドラモン",
+  "url": "https://img.game8.jp/13404884/53f715c0e61709b94b3c6f81cf2d6ab2.webp"
+ },
+ "ST8-06": {
+  "jp": "コアドラモン",
+  "url": "https://img.game8.jp/13404883/1a5c0d4b198a6997a191f098e0045a98.webp"
+ },
+ "ST8-07": {
+  "jp": "ウイングドラモン",
+  "url": "https://img.game8.jp/13404881/d548828248f925297fe71c8dbe8019d8.webp"
+ },
+ "ST8-08": {
+  "jp": "エアロブイドラモン",
+  "url": "https://img.game8.jp/13404886/38e8ac857df5b742a8a4979edd1c27a0.webp"
+ },
+ "ST8-09": {
+  "jp": "スレイヤードラモン",
+  "url": "https://img.game8.jp/13404885/4527d84d191e1d1d5956b6ca671791e3.webp"
+ },
+ "ST8-10": {
+  "jp": "アルフォースブイドラモン",
+  "url": "https://img.game8.jp/13404887/62440d0fcfc5624035c77ac069af303c.webp"
+ },
+ "ST8-11": {
+  "jp": "アルフォースセイバー",
+  "url": "https://img.game8.jp/13404878/f37d5e51bada16dd83b2c6b3ee6912d1.webp"
+ },
+ "ST8-12": {
+  "jp": "Vウイングブレード",
+  "url": "https://img.game8.jp/13404880/1b8e660a97140b4940337997a553e93c.webp"
  }
 }

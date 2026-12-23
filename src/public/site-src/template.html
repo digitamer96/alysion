@@ -1304,14 +1304,14 @@ function renderHistory(){
 }
 
 /* ---------- ranked guide (2026-12-17) ---------- */
-const RANK_END="2026-12-23T13:59:00+09:00";
+const RANK_END="2027-01-27T10:59:00+09:00";
 function renderRank(){
   const box=$("#rank");if(!box)return;
   const end=new Date(RANK_END).getTime(),now=Date.now();
   let st;
   if(now>end)st=`<p class="rk-st over">${esc(T("rank_over"))}</p>`;
   else{const dEnd=new Date(RANK_END);const kst=x=>new Date(x+9*3600e3).toISOString().slice(0,10);const days=Math.round((new Date(kst(end)).getTime()-new Date(kst(now)).getTime())/864e5);st=`<p class="rk-st"><b>${esc(T("rank_season"))}</b><span class="rk-left">${esc(days<=0?T("rank_left0"):T("rank_left",{n:days}))}</span></p>`;}
-  box.innerHTML=`<div class="sh"><h2>${esc(T("rank_h"))}</h2><small>${esc(T("checked",{d:"12/17"}))}</small></div>`+
+  box.innerHTML=`<div class="sh"><h2>${esc(T("rank_h"))}</h2><small>${esc(T("checked",{d:"12/23"}))}</small></div>`+
     `<div class="panel rk">${st}<p class="hint">${esc(T("rank_tz"))}</p>`+
     `<h3>${esc(T("rank_rule_h"))}</h3><ul class="ul"><li>${esc(T("rank_rule1"))}</li><li>${esc(T("rank_rule2"))}</li><li>${esc(T("rank_rule3"))}</li></ul>`+
     `<h3>${esc(T("rank_down_h"))}</h3><dl class="rk-dl"><div><dt>${esc(T("rank_safe"))}</dt><dd>${esc(T("rank_safe_v"))}</dd></div><div class="risk"><dt>${esc(T("rank_risk"))}</dt><dd>${esc(T("rank_risk_v"))}</dd></div></dl><p class="hint">${esc(T("rank_down_note"))}</p>`+

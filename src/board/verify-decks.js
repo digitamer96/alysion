@@ -9,7 +9,7 @@ const decks=J(p.join(dir,'decks.json'));
 const pool=Object.fromEntries(J(p.join(dir,'../public/pool.json')).map(c=>[c.no,c]));
 const kr=J(p.join(dir,'kr-official-names.json'));
 const RESTRICTED=['BT2-047','BT3-103']; // 2026-12-17: 게임 덱 편집 화면에 아르고몬(BT2-047)·숨겨진 힘의 발현!!(BT3-103) 1장 제한(① 표시) 확인(디시 528637 캡처, 공식 공지문은 못 찾음). 2장 이상은 오류.
-const UPCOMING=['BD5-008','BD5-009']; // 2026-12-16: 발표만 되고 아직 카드풀에 없는 새 팩(BD-05, 12/23) 카드. 패치노트에서 언급 허용. 출시 후 pool.json에 들어오면 지울 것.
+const UPCOMING=[]; // 발표만 되고 아직 카드풀에 없는 새 팩 카드 번호(패치노트에서 언급 허용). 출시 후 pool.json에 들어오면 지울 것. BD-05는 2026-12-23 반영 완료.
 const PAPER_LIMIT=[]; // 종이판 제한 카드 중 알리시온 제한이 확인 안 된 것: 경고만 (BT3-103·BT2-047은 RESTRICTED로 옮김)
 const err=[],warn=[];
 const norm=s=>s.normalize('NFKC').replace(/\s/g,'');

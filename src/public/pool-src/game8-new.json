@@ -214,5 +214,45 @@
 "SD2-06": {
 "t": "tamer",
 "en": "Valner Dragnogh"
+},
+"BD5-001": {
+"t": "egg",
+"en": "Kapurimon"
+},
+"BD5-002": {
+"t": "digimon",
+"en": "Shoutmon (King Version)"
+},
+"BD5-003": {
+"t": "digimon",
+"en": "Lotosmon"
+},
+"BD5-004": {
+"t": "digimon",
+"en": "Gabumon"
+},
+"BD5-005": {
+"t": "digimon",
+"en": "Kotemon"
+},
+"BD5-006": {
+"t": "digimon",
+"en": "Musyamon"
+},
+"BD5-007": {
+"t": "digimon",
+"en": "Karatenmon"
+},
+"BD5-008": {
+"t": "digimon",
+"en": "Tactimon"
+},
+"BD5-009": {
+"t": "tamer",
+"en": "Mukuro Kasukabe"
+},
+"BD5-010": {
+"t": "option",
+"en": "Warrior's Sword Flash"
 }
 }
