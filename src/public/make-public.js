@@ -248,7 +248,7 @@ const NO_EFFECT = '효과 없음';
 const KIND = { '예정': 'soon', '진행 중': 'live', '주의': 'warn', '점검 중': 'warn' };
 
 const POOLJ = JS('pool.json');  // 카드풀 전체(카드 검색 장수 표시)
-// 새 팩 카드 효과 요약(site-src/card-effects.json)을 공개용 pool.json 에 붙인다. x = {ja,en,ko:[효과, 진화원 효과]}
+// 카드 효과 요약(대전 연습 자료에 없는 카드)(site-src/card-effects.json)을 공개용 pool.json 에 붙인다. x = {ja,en,ko:[효과, 진화원 효과]}
 function poolOut() {
   const FX = JS('card-effects.json'), left = new Set(Object.keys(FX).filter(k => k !== '_note'));
   const a = POOLJ.map(c => { const f = FX[c.no]; if (!f) return c; left.delete(c.no); return { ...c, cost: f.cost, dp: f.dp, x: { ja: f.ja, en: f.en, ko: f.ko } }; });
