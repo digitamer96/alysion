@@ -241,6 +241,7 @@ const NO_EFFECT = '효과 없음';
 const KIND = { '예정': 'soon', '진행 중': 'live', '주의': 'warn', '점검 중': 'warn' };
 
 const POOLJ = JS('pool.json');  // 카드풀 전체(카드 검색 장수 표시)
+const POOLNM = Object.fromEntries(POOLJ.map(c => [c.no, c]));
 function siteData(lang, D, segMiss) {
   const UI = {}; for (const [k, v] of Object.entries(UIJ)) if (k !== '_note') UI[k] = v[lang];
   const tr = s => lang === 'ko' ? s : JSON.parse(trCode(JSON.stringify(s), UI_F('cards'), lang, 'card-effect', segMiss));
@@ -255,6 +256,11 @@ function siteData(lang, D, segMiss) {
   // 추가 데이터: 3개 국어 → 이 언어, 커뮤니티 레시피·키 카드 이름 채우기
   const X = pick(EXTRA, lang);
   X.future.names = Object.fromEntries(Object.entries(EXTRA.future.names).map(([no, a]) => [no, a[{ ja: 0, en: 1, ko: 2 }[lang]]]));
+  // 5탄 정리의 예상 덱: 카드 번호만 적힌 리스트에 이 언어 카드 이름을 채운다
+  for (const s of X.pack.sets || []) for (const t of s.tiers) for (const d of t.decks) {
+    for (const no of d.keys) if (!DB[no]) X.future.names[no] = POOLNM[no][lang];
+    for (const l of d.lists || []) for (const k of ['eggs', 'main']) l[k] = l[k].map(([no, n]) => [no, n, POOLNM[no][lang]]);
+  }
   for (const c of X.community) {
     for (const no of c.keys || []) if (!DB[no]) X.future.names[no] = nameOf(lang, no);
     if (c.recipe) { const R = c.recipe; R.eggs = R.eggs.map(([no, n]) => [no, n, nameOf(lang, no)]); R.main = R.main.map(([no, n]) => [no, n, nameOf(lang, no)]); }
