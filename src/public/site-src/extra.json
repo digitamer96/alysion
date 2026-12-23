@@ -643,7 +643,7 @@
   ]
  },
  "future": {
-  "checked": "12/23",
+  "checked": "12/24",
   "basis": {
    "ja": "まだアリシオンに来ていないパックのデッキを、先に紹介します。アリシオンのパックは、これまで紙のデジモンカードと同じ順番で出ています。そこで、2021年の紙の環境（遊々亭の環境まとめ）をもとに予想しました。公式の発表ではないので、カードの内容や順番は変わる可能性があります。",
    "en": "Here are decks from packs that haven't reached Alysion yet. So far, Alysion packs have followed the order of the paper Digimon Card Game, so this forecast is based on the 2021 paper meta (Yuyu-tei's environment reviews). None of it is official, and cards or order may change.",
@@ -1445,9 +1445,9 @@
      "ko": "5탄(BD-05) 예상 티어와 덱 리스트"
     },
     "lead": {
-     "ja": "12/23時点の予想です。実戦データの集計ではありません。Sは紙の大会とGame8の両方で上位、Aは片方で上位、BはGame8のTier2～3、Cは紙で実績があり、Game8には載っていないデッキです。実戦データが集まり次第、本体のティア表を第5弾環境に更新し、この予想は外します。根拠は次の2つです。 ①2021年、紙の第5弾環境の大会結果。 ②Game8が第5弾の実装直後に出したTier表。",
-     "en": "This is a forecast as of 12/23, not a count of real matches. S = near the top both in paper events and on Game8. A = near the top in one of them. B = Tier 2-3 on Game8. C = did well in paper but isn't on Game8. Once enough real data is in, we'll move the main tier list to the pack 5 meta and take this forecast down. It is based on two things: ① Tournament results from the 2021 paper BT5 meta. ② The tier list Game8 posted right after pack 5 launched.",
-     "ko": "12/23 기준이며, 실전 집계가 아니라 예상입니다. S는 종이판 대회와 Game8에서 모두 상위, A는 한쪽에서 상위, B는 Game8 Tier2~3, C는 종이판 성적은 있지만 Game8에 없는 덱입니다. 실전 자료가 모이면 메인 티어표를 5탄 환경으로 바꾸고 이 예상은 내립니다. 근거는 두 가지입니다. ① 2021년 종이판 5탄 환경의 대회 결과. ② Game8이 5탄 출시 직후 올린 티어표."
+     "ja": "12/24時点の予想です。実戦データの集計ではありません。Sは紙の大会とGame8の両方で上位、Aは片方で上位、BはGame8のTier2～3、Cは紙で実績があり、Game8には載っていないデッキです。実戦データが集まり次第、本体のティア表を第5弾環境に更新し、この予想は外します。根拠は次の2つです。 ①2021年、紙の第5弾環境の大会結果。 ②Game8が第5弾の実装直後に出したTier表（12/23 23:28版）。",
+     "en": "This is a forecast as of 12/24, not a count of real matches. S = near the top both in paper events and on Game8. A = near the top in one of them. B = Tier 2-3 on Game8. C = did well in paper but isn't on Game8. Once enough real data is in, we'll move the main tier list to the pack 5 meta and take this forecast down. It is based on two things: ① Tournament results from the 2021 paper BT5 meta. ② The tier list Game8 posted right after pack 5 launched (12/23, 23:28).",
+     "ko": "12/24 기준이며, 실전 집계가 아니라 예상입니다. S는 종이판 대회와 Game8에서 모두 상위, A는 한쪽에서 상위, B는 Game8 Tier2~3, C는 종이판 성적은 있지만 Game8에 없는 덱입니다. 실전 자료가 모이면 메인 티어표를 5탄 환경으로 바꾸고 이 예상은 내립니다. 근거는 두 가지입니다. ① 2021년 종이판 5탄 환경의 대회 결과. ② Game8이 5탄 출시 직후 올린 티어표(12/23 23:28판)."
     },
     "note": {
      "ja": "どのリストもメイン50枚・同名番号4枚まで・制限カード1枚を確認済み。紙版のカードも、番号はすべてアリシオンに収録されています。デッキコードはGame8の記事のもので、ゲーム内での読み込みは試していません。",
@@ -1473,9 +1473,9 @@
          "BT4-091"
         ],
         "ev": {
-         "ja": "紙2021年：海外大会の上位48枠中18枠｜Game8：Tier1",
-         "en": "Paper 2021: 18 of 48 top spots overseas | Game8: Tier 1",
-         "ko": "종이판 2021: 해외 대회 상위 48자리 중 18자리 | Game8: Tier1"
+         "ja": "紙2021年：海外大会の上位48枠中18枠｜Game8：Tier1｜実戦：シーズン2初日のマスター到達報告4件中2件（DCinside）",
+         "en": "Paper 2021: 18 of 48 top spots overseas | Game8: Tier 1 | Real matches: 2 of 4 Master posts on day 1 of Season 2 (DCinside)",
+         "ko": "종이판 2021: 해외 대회 상위 48자리 중 18자리 | Game8: Tier1 | 실전: 시즌 2 첫날 마스터 달성 글 4건 중 2건 (디시)"
         },
         "why": {
          "ja": "ロードナイトモンはアタック時、手札のナイトモンなどをコストなしで登場させます。出したナイトモンをスラッシュエンジェモン、カオスモン：ヴァロドゥルアームへ進化させ、相手のDPを一気に下げて倒します。弱点は手札切れと、除去オプションです。",
@@ -1569,6 +1569,95 @@
            [
             "P-037",
             2
+           ]
+          ]
+         },
+         {
+          "k": "aly",
+          "note": {
+           "ja": "ダイヤからマスターに到達（12/23）",
+           "en": "Climbed from Diamond to Master (12/23)",
+           "ko": "다이아에서 마스터까지 오른 덱 (12/23)"
+          },
+          "src": [
+           "DCinside",
+           "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=531702",
+           "2026/12/23"
+          ],
+          "eggs": [
+           [
+            "BT5-003",
+            4
+           ],
+           [
+            "BT4-003",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "P-028",
+            2
+           ],
+           [
+            "BT5-034",
+            4
+           ],
+           [
+            "BT5-035",
+            4
+           ],
+           [
+            "BT4-038",
+            2
+           ],
+           [
+            "BT4-042",
+            2
+           ],
+           [
+            "ST3-07",
+            4
+           ],
+           [
+            "BT3-037",
+            4
+           ],
+           [
+            "BT4-046",
+            3
+           ],
+           [
+            "BT5-040",
+            2
+           ],
+           [
+            "BT5-042",
+            4
+           ],
+           [
+            "BT1-062",
+            3
+           ],
+           [
+            "BT5-045",
+            4
+           ],
+           [
+            "BT4-091",
+            3
+           ],
+           [
+            "BT1-087",
+            3
+           ],
+           [
+            "BT5-099",
+            2
+           ],
+           [
+            "P-037",
+            4
            ]
           ]
          },
@@ -2308,9 +2397,9 @@
          "BT2-049"
         ],
         "ev": {
-         "ja": "紙2021年：海外大会の上位48枠中8枠｜Game8：Tier2",
-         "en": "Paper 2021: 8 of 48 top spots overseas | Game8: Tier 2",
-         "ko": "종이판 2021: 해외 대회 상위 48자리 중 8자리 | Game8: Tier2"
+         "ja": "紙2021年：海外大会の上位48枠中8枠｜Game8：Tier2｜実戦：シーズン2初日のマスター到達報告4件中1件（DCinside）",
+         "en": "Paper 2021: 8 of 48 top spots overseas | Game8: Tier 2 | Real matches: 1 of 4 Master posts on day 1 of Season 2 (DCinside)",
+         "ko": "종이판 2021: 해외 대회 상위 48자리 중 8자리 | Game8: Tier2 | 실전: 시즌 2 첫날 마스터 달성 글 4건 중 1건 (디시)"
         },
         "why": {
          "ja": "登場コストの軽いLv3を並べて、数で押し切ります。スパイラルマスカレードは、自分のデジモンが多いほど相手のDPを大きく下げます。弱点は、登場コスト3以下をまとめて消すアルティメットフレアのような全体除去です。",
@@ -2903,9 +2992,9 @@
          "BT4-090"
         ],
         "ev": {
-         "ja": "紙2021年：海外サイトの評価はTier1.5｜Game8：Tier2",
-         "en": "Paper 2021: rated Tier 1.5 by an overseas site | Game8: Tier 2",
-         "ko": "종이판 2021: 해외 사이트 평가 Tier1.5 | Game8: Tier2"
+         "ja": "紙2021年：海外サイトの評価はTier1.5｜Game8：Tier3",
+         "en": "Paper 2021: rated Tier 1.5 by an overseas site | Game8: Tier 3",
+         "ko": "종이판 2021: 해외 사이트 평가 Tier1.5 | Game8: Tier3"
         },
         "why": {
          "ja": "コストを軽くしながらLv6まで一気に進化します。グランクワガーモンは進化元を2枚破棄するたびに≪セキュリティアタック+1≫を与え、カオスモンは進化時にアクティブになります。弱点は、進化元の破棄と≪退化≫です。",
@@ -3015,9 +3104,9 @@
          "BT5-014"
         ],
         "ev": {
-         "ja": "紙2021年：海外の地区大会でトップ8｜Game8：Tier3",
-         "en": "Paper 2021: top 8 at an overseas regional | Game8: Tier 3",
-         "ko": "종이판 2021: 해외 지역 대회 8강 | Game8: Tier3"
+         "ja": "紙2021年：海外の地区大会でトップ8｜Game8：Tier2",
+         "en": "Paper 2021: top 8 at an overseas regional | Game8: Tier 2",
+         "ko": "종이판 2021: 해외 지역 대회 8강 | Game8: Tier2"
         },
         "why": {
          "ja": "≪進撃≫と≪セキュリティアタック+1≫を1体に重ねて、一気に勝負を決めるデッキです。シャウトモンDXは進化時、進化元のオメガシャウトモンかジークグレイモン1枚ごとに、DP5000以下の相手1体を消滅させます。弱点は、育てた1体を止められると立て直しにくいことです。",
@@ -3232,9 +3321,9 @@
          "ST7-12"
         ],
         "ev": {
-         "ja": "紙2021年：日本の店舗大会で優勝｜Game8：Tier3",
-         "en": "Paper 2021: won store events in Japan | Game8: Tier 3",
-         "ko": "종이판 2021: 일본 매장 대회 우승 | Game8: Tier3"
+         "ja": "紙2021年：日本の店舗大会で優勝｜Game8：Tier2",
+         "en": "Paper 2021: won store events in Japan | Game8: Tier 2",
+         "ko": "종이판 2021: 일본 매장 대회 우승 | Game8: Tier2"
         },
         "why": {
          "ja": "アグモンとグレイモンで序盤から攻め続けます。グレイモン（P-010）は、進化元に「アグモン」があると≪セキュリティアタック+1≫。除去オプションはセキュリティからも働きます。弱点は、DPの高い大型デジモンです。",
