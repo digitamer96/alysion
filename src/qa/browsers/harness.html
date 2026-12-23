@@ -1,13 +1,14 @@
 <!doctype html><meta charset="utf-8"><body style="margin:0"><iframe id="f" style="border:0;width:1280px;height:900px"></iframe><script>
 const f=document.getElementById('f'),Z=ms=>new Promise(r=>setTimeout(r,ms));let F=[],N=0;
-const open_=async u=>{f.src='about:blank';await Z(30);await new Promise(r=>{f.onload=()=>{if(f.contentWindow.location.href!=='about:blank')r()};f.src=u});await Z(250)};
+const open_=async u=>{f.src='about:blank';for(let i=0;i<200&&f.contentWindow.location.href!=='about:blank';i++)await Z(20);await Z(60);f.src=u;const p=u.split('#')[0];for(let i=0;i<600;i++){await Z(25);try{if(f.contentWindow.location.href.includes(p)&&f.contentDocument.readyState==='complete')break}catch(e){}if(i===300)f.src=u}await Z(250)};
 const D=()=>f.contentDocument,W=()=>f.contentWindow,$=s=>D().querySelector(s),$$=s=>[...D().querySelectorAll(s)];
 const vis=e=>{if(!e)return false;const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&W().getComputedStyle(e).visibility!=='hidden'};
 const jsErr=()=>W().__e.filter(x=>!/8102|fonts\.g/.test(x));
 const over=()=>{const w=D().documentElement.clientWidth,o=[];if(D().documentElement.scrollWidth>w+1)o.push('문서 '+D().documentElement.scrollWidth+'>'+w);
  $$('main *,header *,#sheet *,.sim *').forEach(e=>{const r=e.getBoundingClientRect();if(!r.width||!r.height||(r.right<=w+1&&r.left>=-1))return;let q=e.parentElement;while(q&&q!==D().body){if(/auto|scroll|hidden|clip/.test(W().getComputedStyle(q).overflowX))return;q=q.parentElement}
   if(!e.closest('.vh'))o.push(e.tagName+'.'+(e.className.baseVal??e.className)+' '+Math.round(r.left)+'~'+Math.round(r.right))});return o.slice(0,3)};
-async function T(n,fn){N++;try{const r=await fn();if(r===false)throw Error('거짓');if(Array.isArray(r)&&r.length)throw Error(r.join('; '))}catch(e){F.push(n+' | '+String(e.message).slice(0,240))}}
+window.LOG=[];async function T(n,fn){N++;const s0=performance.now(),k=LOG.push(n+" ...")-1;try{const r=await fn();if(r===false)throw Error('거짓');if(Array.isArray(r)&&r.length)throw Error(r.join('; '))}catch(e){F.push(n+' | '+String(e.message).slice(0,240))}}
+window.go=(a,b,c)=>{window.DONE=0;run(a,b,c).then(r=>{window.DONE=JSON.stringify(r)},e=>{window.DONE="ERR "+e})};
 const inp=(e,v)=>{e.value=v;e.dispatchEvent(new (W().Event)('input',{bubbles:true}));e.dispatchEvent(new (W().Event)('change',{bubbles:true}))};
 async function run(langs,widths,func){F=[];N=0;
 for(const l of langs)for(const w of widths){f.style.width=w+'px';f.style.height=(w<500?800:w<1100?1000:900)+'px';const t=l+'/'+w+' ';
@@ -25,4 +26,5 @@ for(const l of langs)for(const w of widths){f.style.width=w+'px';f.style.height=
  await T(t+'기능 JS오류',jsErr);
  const suf=l.startsWith('index')?'':l.startsWith('en')?'-en':'-ko';for(const d of A.slice(0,func>1?99:4)){await open_('deck/'+d.id+suf+'.html');await T(t+'덱페이지 '+d.id,()=>over().concat(jsErr()))}}
 }return {n:N,f:F}}
+if(location.hash){const [a,b,c]=decodeURIComponent(location.hash.slice(1)).split('|');setInterval(()=>{document.title=(window.DONE||'')+'##'+LOG.length+' '+(LOG[LOG.length-1]||'')},500);go(a.split(','),b.split(',').map(Number),+c)}
 </script>

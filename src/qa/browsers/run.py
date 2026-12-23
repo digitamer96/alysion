@@ -1,6 +1,8 @@
 """파이어폭스·WebKitGTK 시험. 사용: run.py ff|wk 언어파일,.. 너비,.. 0|1|2"""
 import os
 import sys
+import json
+import time
 
 from selenium import webdriver
 
@@ -19,20 +21,19 @@ else:
     o.binary_location = '/usr/lib/x86_64-linux-gnu/webkit2gtk-4.1/MiniBrowser'
     o.add_argument('--automation')
     d = webdriver.WebKitGTK(options=o, service=Service('/usr/bin/WebKitWebDriver'))
-d.set_script_timeout(900)
-try:
-    d.command_executor.client_config.timeout = 900
-except Exception:
-    d.command_executor._client_config.timeout = 900
 d.set_window_size(2000, 1300)
-d.get('http://localhost:8101/__h')
-for l in langs:
+for l in langs:  # 시험 장치(harness.html)가 진행 상황과 결과를 창 제목에 적는다
+    d.get('about:blank')
+    d.get('http://localhost:8101/__h#%s|%s|%d' % (l, ','.join(map(str, widths)), func))
+    start = time.time()
+    title = '##'
+    while title.startswith('##') and time.time() - start < 1500:
+        time.sleep(2)
+        title = d.title or '##'
     try:
-        r = d.execute_async_script(
-            "const cb=arguments[arguments.length-1];"
-            "run([arguments[0]],arguments[1],arguments[2]).then(cb,e=>cb({n:-1,f:[String(e)]}))", l, widths, func)
+        r = json.loads(title.split('##')[0])
         print(br, l, '시험', r['n'], '실패', len(r['f']))
         print('\n'.join('  ' + x for x in r['f'][:25]), flush=True)
-    except Exception as e:
-        print(br, l, '중단', str(e)[:200], flush=True)
+    except ValueError:
+        print(br, l, '중단', title[:300], flush=True)
 d.quit()
