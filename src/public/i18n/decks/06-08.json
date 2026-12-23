@@ -28,7 +28,6 @@
 "decks/6/vs/2/0": ["When your opponent is slow early on","相手が序盤に遅いとき"],
 "decks/6/vs/2/1": ["Cut as much security as you can before they're set up. This deck gets stronger late.","準備が整う前にセキュリティをできるだけ削ります。このデッキは後半に強くなります。"],
 "decks/6/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/6/votes/1/2": ["6 of 332 Master-rank decks (tied #13). The 12/19 version regrouped decks and dropped the “Purple Plutomon” entry, so this counts the closest one, “Purple Control (Lilithmon/MetalGarurumon/Myotismon)”","マスター到達デッキ332件中6件（同率13位）。12/19版で区分が変わり「紫プルートモン」の項目がなくなったため、最も近い「紫コントロール（リリスモン／メタルガルルモン／ヴァンデモン）」の項目で集計"],
 "decks/6/votes/2/2": ["Not on the list","表に未掲載"],
 "decks/6/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/6/votes/3/2": ["Not on the list","表に未掲載"],
@@ -73,7 +72,6 @@
 "decks/7/variants/2/name": ["CardNexus Master-rank sample (12/08)","CardNexus マスター到達見本（12/08）"],
 "decks/7/variants/2/src/0": ["CardNexus Master-rank deck (DifferentFight)","CardNexus マスター到達デッキ（DifferentFight）"],
 "decks/7/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/7/votes/1/2": ["8 of 332 Master-rank decks (#12)","マスター到達デッキ332件中8件（12位）"],
 "decks/7/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/7/votes/7/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/7/votes/7/2": ["Reached Master","マスター到達"],
@@ -113,7 +111,6 @@
 "decks/8/variants/2/name": ["DCinside Master-rank sample","DCinside マスター到達見本"],
 "decks/8/variants/2/src/0": ["DCinside Digimon TCG gallery","DCinside デジモンTCGギャラリー"],
 "decks/8/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/8/votes/1/2": ["16 of 332 Master-rank decks (#8)","マスター到達デッキ332件中16件（8位）"],
 "decks/8/votes/2/2": ["Tier2 (Blue Imperialdramon DM)","Tier2（青インペリアルドラモンDM）"],
 "decks/8/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/8/votes/7/0": ["DCinside gallery","DCinside ギャラリー"],
@@ -121,5 +118,8 @@
 "decks/8/votes/8/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/8/votes/8/2": ["Reached Master (Imperialdramon). 525140: used only Imperialdramon from Platinum up, deck code 101091046. 525110: took two alt accounts to Master with Imperialdramon, saying it was harder because it isn't Tier 1","マスター到達（インペリアルドラモン）。525140：プラチナからインペリアルドラモンだけを使用、デッキコード101091046。525110：サブアカウント2つともインペリアルドラモンでマスター、Tier1ではないぶん大変だったという評価"],
 "decks/8/votes/9/0": ["Tamers Cup Round 1 (CardNexus)","テイマーズカップ第1ラウンド（CardNexus）"],
-"decks/8/votes/9/2": ["2 of 25 Group A decks. Tally of decks posted on X by players who reached Group A with 4+ wins; not used in the score","Aグループ25デッキ中2デッキ。4勝以上でAグループに進んだプレイヤーがXに投稿したデッキの集計で、点数には反映していません"]
+"decks/8/votes/9/2": ["2 of 25 Group A decks. Tally of decks posted on X by players who reached Group A with 4+ wins; not used in the score","Aグループ25デッキ中2デッキ。4勝以上でAグループに進んだプレイヤーがXに投稿したデッキの集計で、点数には反映していません"],
+"decks/6/votes/1/2": ["7 of 334 Master-rank decks (#13), counted under the closest entry, “Purple Control (Lilithmon/MetalGarurumon/Myotismon)” (includes 3 Plutomon builds)","マスター到達デッキ334件中7件（13位）。最も近い「紫コントロール（リリスモン／メタルガルルモン／ヴァンデモン）」の項目で集計（プルートモン型3件を含む）"],
+"decks/7/votes/1/2": ["8 of 334 Master-rank decks (#12)","マスター到達デッキ334件中8件（12位）"],
+"decks/8/votes/1/2": ["16 of 334 Master-rank decks (#8)","マスター到達デッキ334件中16件（8位）"]
 }
