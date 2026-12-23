@@ -22,3 +22,5 @@
    - 다음 팩 예상 출처: 유유테이 환경 정리(6탄 content/16770·17140, 7탄 content/17587). 8탄 후보: https://note.com/gatto_dejika/n/n2f418d10f4e8
 5. 카드 이름은 지어내지 않습니다. 영어 = digimoncard.io API, 한국어 = `kr-official-names.json`, 일본어 = 원문. 확인되지 않은 유출 글은 쓰지 않습니다.
 6. 고친 뒤 JSON이 열리는지, `keys` 의 번호가 모두 `names` 나 카드풀에 있는지 확인합니다. 빌드·배포는 08:27 작업이 합니다.
+
+올리기 전에 `qa-checklist.md` 의 A 검수를 하고, 미래시 화면을 폰·PC 폭 캡처로 직접 본다.

@@ -1,0 +1,6 @@
+<script>
+window.__e=[];
+addEventListener('error',function(e){__e.push((e.target&&e.target.src)||e.message||'err')},true);
+addEventListener('unhandledrejection',function(e){__e.push('rej '+(e.reason&&e.reason.message))});
+(function(){var f=window.fetch;window.fetch=function(u,o){if(o&&o.method==='POST')return Promise.resolve(new Response('true',{status:200}));return f.apply(this,arguments)}})();
+</script>

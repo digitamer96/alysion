@@ -38,6 +38,7 @@ src/  (원본. 고칠 곳은 여기)
     pool-build.js, pool-src/  카드풀 만들기(digimoncard.io API·Game8)
   userdecks/        Supabase 게시판 SQL (관리 토큰 값은 저장소에 없음)
   stats/gc-fetch.py GoatCounter 방문 통계 읽기
+  qa/               검수 도구(기능 시험·화면 깨짐·나쁜 조건·다른 브라우저). 쓰는 법: docs/ai-handoff/qa-checklist.md
   research-notes.md 조사 원자료·날짜별 티어 점수표·검수 불일치 기록
   build-site.sh     저장소 안에서 사이트 빌드
   publish.sh, export-src.sh  (Claude 쪽 공유 폴더용 스크립트. 참고만)
@@ -78,8 +79,10 @@ sh src/build-site.sh
 **시즌 2 디자인 (2026-12-23, 운영자 요청 '디자인 다 개편')**
 - 색은 BD-05 오메가몬에서 딴 검정(`--ink`) + 주황(`--flame`)·파랑(`--ice`). 흰 글씨가 올라가는 바탕은 `-f` 로 끝나는 색(`--s-f`, `--accent-f` 등)만 쓴다(명암비 때문).
 - `template.html` 의 CSS는 한 벌이다. 끝에 덮어쓰기 블록을 붙이지 말고 해당 규칙을 고친다. `deck.html` 은 같은 색 변수를 복사해 쓴다.
-- 티어표는 카드 그림 표(기본)와 '설명' 보기 두 가지. 하단 메뉴는 6개: 티어표·상성표·입문 추천·덱·카드·미래시·소식.
-- **미래시**(`#future`) = 아직 안 나온 팩의 예상 덱. **5탄 정리**(`#pack`, 덱·카드 안) = 이미 나온 최신 팩. 내용은 `extra.json` 의 `future`·`pack`. 관리 방법: `docs/ai-handoff/daily-5-future.md`.
+- 티어표는 카드 그림 표(기본)와 '설명' 보기 두 가지. 메뉴는 7개: 티어표·상성표·입문 추천·자작덱·카드·미래시·소식. **메뉴 하나에 화면 하나이고 하위 탭은 만들지 않는다**(운영자: "예하 탭이 많아서 찾기가 힘들다"). 긴 화면은 위쪽의 바로 가기 링크로 나눈다.
+- **미래시**(`#future`) 한 화면에 두 구역이 있다. 위 = 이미 나온 최신 팩(`#pack`, 지금은 5탄: 예상 티어 덱 → 새 카드 정리), 아래 = 아직 안 나온 팩(`#next`, 6·7탄). 내용은 `extra.json` 의 `pack`·`future`. 옛 주소 `#pack`·`#community` 도 계속 열려야 한다. 관리 방법: `docs/ai-handoff/daily-5-future.md`.
+- **로고** 파일은 `site-src/` 의 `logo.svg`(머리글)·`icon.svg`·`icon-96.png`·`icon-180.png`·`og.jpg`. 공식 그림을 쓰지 않고 직접 그린 것만 쓴다.
+- 머리·메뉴·필터의 첫 글자는 `make-public.js` 의 `firstPaint()` 가 HTML 에 미리 넣는다(열 때 화면이 밀리지 않게). 문구나 순서를 바꾸면 같이 고친다.
 - **대전 도구**(2026-12-23): `#opp` 상대 덱 찾기(본 카드 → 덱 레시피·견본과 비교, 데이터는 decks.json 에서 자동), `#record` 내 전적(브라우저 localStorage `wl`, 내 덱은 `me`), 티어표의 덱·카드 이름 검색(`#tq`). 들어가는 곳은 머리의 단추 3개(대전 연습·상대 덱 찾기·내 전적)와 상성표의 링크. 하위 탭으로 늘리지 않는다.
 - 시즌이 바뀌면 `template.html` 의 `RANK_NO`·`RANK_START`·`RANK_END` 를 고친다(머리의 시즌 막대, 랭크 안내가 함께 바뀜).
 
@@ -113,6 +116,6 @@ sh src/build-site.sh
 1. `git pull` → 이 파일과 관련 docs 읽기.
 2. `src/` 에서 수정 (한국어 원본 → 번역 사전 → 템플릿 순으로 생각).
 3. `sh src/build-site.sh` → 오류·번역 누락 0건.
-4. 브라우저로 `index.html`·`en.html`·`ko.html`·바뀐 `deck/` 페이지를 데스크톱·폰 폭(390px)에서 확인: 콘솔 오류, 깨진 이미지, 가로 스크롤, 한국어가 일·영 페이지에 남았는지.
+4. **`docs/ai-handoff/qa-checklist.md` 의 검수 목록을 따른다**(내용만 바뀐 날은 A, 화면·기능을 고친 날은 B). 검수 도구는 `src/qa/`. 적어도 브라우저로 `index.html`·`en.html`·`ko.html`·바뀐 `deck/` 페이지를 데스크톱·폰 폭(390px)에서 확인: 콘솔 오류, 깨진 이미지, 가로 스크롤, 한국어가 일·영 페이지에 남았는지.
 5. 검수(규칙 5~7) 두 번 → 커밋(작성자 `digitamer96 <363517865+digitamer96@users.noreply.github.com>`) → PR 또는 운영자가 허락하면 `main` 푸시.
 6. 1~2분 뒤 Actions의 "pages build and deployment" 성공 확인 → 운영자에게 바뀐 페이지 링크 + 검수 결과 보고.

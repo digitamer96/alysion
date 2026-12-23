@@ -5,5 +5,6 @@ set -e
 A="$(cd "$(dirname "$0")" && pwd)"
 cd "$A/public" && node make-public.js
 S=../site; mkdir -p $S
-cp index.html en.html ko.html sim.js sim-en.js sim-ko.js og.jpg pool.json sitemap.xml README.md $S/ && cp site-src/404.html $S/ && cp -r cards $S/ && rm -rf $S/deck && cp -r deck $S/ && touch $S/.nojekyll
+cp index.html en.html ko.html sim.js sim-en.js sim-ko.js og.jpg pool.json sitemap.xml README.md $S/ && cp site-src/404.html site-src/logo.svg site-src/icon.svg site-src/icon-96.png site-src/icon-180.png $S/ && cp -r cards $S/ && rm -rf $S/deck && cp -r deck $S/ && touch $S/.nojekyll
 sh "$A/export-src.sh"
+echo "올리기 전 검수(운영자 규칙): site/ 에서 python3 -m http.server 8100 을 켜고 node src/qa/conditions.js, L=ko|ja|en W=390 SHOT=1 node src/qa/lint.js 를 돌린다. 실패가 있으면 고친 뒤 푸시. 자세히: docs/ai-handoff/qa-checklist.md"
