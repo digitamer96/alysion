@@ -643,9 +643,9 @@
  },
  "future": {
   "basis": {
-   "ja": "5弾は「BD-05 BATTLE OF OMNI」として12/23（水）に実装されることが公式生放送で発表されました（Game8）。上は確定情報と、紙のBT5のカードが入る前提での注目カード、下は紙で同じカードが使われた2021年当時の環境（遊々亭の環境まとめ）から読んだデッキ予想です。アリシオン独自の新カードや文面の調整で大きく変わる可能性があります。6弾はまだ発表がありません。",
-   "en": "Pack 5 was announced on an official broadcast as \"BD-05 BATTLE OF OMNI,\" arriving on 12/23 (Wed) (per Game8). Above are the confirmed facts and cards to watch, assuming the paper BT5 cards are included; below is a deck forecast read from the 2021 paper meta where the same cards were played (Yuyu-tei's environment reviews). Alysion-original cards and wording changes could change a lot. Pack 6 hasn't been announced yet.",
-   "ko": "5탄은 「BD-05 BATTLE OF OMNI」로 12/23(수)에 나온다고 공식 방송에서 발표됐습니다(Game8). 위에는 확정 정보와, 종이판 BT5 카드가 들어간다는 전제로 고른 주목 카드를 실었습니다. 아래는 같은 카드가 쓰였던 2021년 종이판 환경(유유테이 환경 정리)을 바탕으로 한 덱 예상입니다. 알리시온 오리지널 카드나 문구 조정으로 크게 달라질 수 있습니다. 6탄은 아직 발표가 없습니다."
+   "ja": "5弾「BD-05 BATTLE OF OMNI」は12/23（水）に登場しました（Game8）。上は確定した内容と注目カードで、効果はアリシオンの日本語カードで確認しています。下のデッキ予想は、紙で同じカードが使われた2021年当時の環境（遊々亭の環境まとめ）から読んだものです。アリシオン独自のカードもあるので、実際の環境は変わる可能性があります。6弾はまだ発表がありません。",
+   "en": "Pack 5, \"BD-05 BATTLE OF OMNI,\" came out on 12/23 (Wed) (per Game8). Above are the confirmed facts and cards to watch, with effects checked against the Japanese Alysion cards. The deck forecast below is read from the 2021 paper meta, where the same cards were played (Yuyu-tei's environment reviews). Alysion also has its own original cards, so the real meta may differ. Pack 6 hasn't been announced yet.",
+   "ko": "5탄 「BD-05 BATTLE OF OMNI」가 12/23(수)에 나왔습니다(Game8). 위에는 확정된 내용과 주목 카드를 실었고, 효과는 알리시온 일본어 카드로 확인했습니다. 아래 덱 예상은 같은 카드가 쓰였던 2021년 종이판 환경(유유테이 환경 정리)을 바탕으로 했습니다. 알리시온 오리지널 카드도 있어 실제 환경은 다를 수 있습니다. 6탄은 아직 발표가 없습니다."
   },
   "sets": [
    {
@@ -938,19 +938,24 @@
   ],
   "src": [
    [
+    "Game8 カード一覧",
+    "https://game8.jp/digimonalysion/727885",
+    "2026/12/23"
+   ],
+   [
     "Game8 新弾（新パック）はいつ？",
     "https://game8.jp/digimonalysion/857749",
-    "2026/12/16"
+    "2026/12/18"
    ],
    [
-    "Game8 English (BD-05 news)",
-    "https://game8.co/games/Digimon-Alysion",
-    "2026/12/16"
+    "Game8 デジアリ攻略トップ",
+    "https://game8.jp/digimonalysion",
+    "2026/12/23"
    ],
    [
-    "DIGIMON CARD GAME BT05 CARDLIST (official)",
-    "https://world.digimoncard.com/cards/?search=true&category=522004",
-    "2026/12/16"
+    "DCinside（ゲーム内のお知らせ）",
+    "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=531449",
+    "2026/12/23"
    ],
    [
     "遊々亭 5弾環境まとめ 前編",
@@ -995,7 +1000,7 @@
     "라플레시몬"
    ],
    "BT5-112": [
-    "オメガモンズワルトD",
+    "オメガモンズワルトDEFEAT",
     "Omnimon Zwart Defeat",
     "오메가몬 즈왈트 DEFEAT"
    ],
@@ -1058,52 +1063,91 @@
     "オメガモンX抗体",
     "Omnimon (X Antibody)",
     "오메가몬 X항체"
+   ],
+   "BD5-008": [
+    "タクティモン",
+    "Tactimon",
+    "택티몬"
+   ],
+   "BD5-009": [
+    "春日部ムクロ",
+    "Mukuro Kasukabe",
+    "카스카베 무쿠로"
+   ],
+   "BT5-109": [
+    "究極合体デジモンへの融合！",
+    "Mega Digimon Fusion!",
+    "궁극합체 디지몬으로 융합!"
    ]
   },
   "now": {
    "badge": {
-    "ja": "確定",
-    "en": "Confirmed",
-    "ko": "확정"
+    "ja": "実装済み",
+    "en": "Out now",
+    "ko": "출시"
    },
    "label": {
     "ja": "BD-05「BATTLE OF OMNI」12/23（水）実装",
-    "en": "BD-05 \"BATTLE OF OMNI\" arrives 12/23 (Wed)",
+    "en": "BD-05 \"BATTLE OF OMNI\" released 12/23 (Wed)",
     "ko": "BD-05 「BATTLE OF OMNI」 12/23(수) 출시"
    },
    "items": [
     {
-     "ja": "実装日は12/23（水）。アップデートの時刻は12/22時点で確認できていません。",
-     "en": "Release date: 12/23 (Wed). As of 12/22, we haven't been able to confirm the update time.",
-     "ko": "출시일은 12/23(수)입니다. 업데이트 시각은 12/22 기준으로 아직 확인하지 못했습니다."
+     "ja": "収録カードは全122種。アリシオン番号のカード10枚（BD5-001～010）と、紙の第5弾のカード112枚（BT5-001～112）です（Game8のカード一覧）。",
+     "en": "122 cards in all: 10 with Alysion numbers (BD5-001 to 010) and 112 from the paper 5th set (BT5-001 to 112), per Game8's card list.",
+     "ko": "수록 카드는 모두 122종입니다. 알리시온 번호 카드 10장(BD5-001~010)과 종이판 5탄 카드 112장(BT5-001~112)입니다(Game8 카드 목록)."
     },
     {
-     "ja": "アリシオンオリジナルカード：タクティモン（BD5-008）、紫のテイマー春日部ムクロ（BD5-009）。効果は実装後に確認して載せます。",
-     "en": "Alysion-original cards: Tactimon (BD5-008) and the purple Tamer Mukuro Kasukabe (BD5-009). We'll add their effects after checking them at release.",
-     "ko": "알리시온 오리지널 카드: 택티몬(BD5-008), 보라 테이머 카스카베 무쿠로(BD5-009, 한국 이름 미확인). 효과는 출시 후 확인해 싣겠습니다."
+     "ja": "同じ日にプロモーションカード13枚（P-028～P-040）と、スタートデッキST-07デュークモン・ST-08アルフォースブイドラモンも登場しました。",
+     "en": "13 promo cards (P-028 to P-040) and start decks ST-07 Gallantmon and ST-08 UlforceVeedramon came out the same day.",
+     "ko": "같은 날 프로모션 카드 13장(P-028~P-040)과 스타트 덱 ST-07 듀크몬·ST-08 알포스브이드라몬도 나왔습니다."
     },
     {
-     "ja": "プレミアムパラレルカード：コテモン・タクティモン・オメガモンX抗体の3種。",
+     "ja": "プレミアムパラレルカードは、コテモン・タクティモン・オメガモンX抗体の3種。",
      "en": "Premium Parallel cards: Kotemon, Tactimon and Omnimon (X Antibody).",
-     "ko": "프리미엄 패럴렐 카드: 코테몬·택티몬·오메가몬 X항체 3종."
+     "ko": "프리미엄 패럴렐 카드는 코테몬·택티몬·오메가몬 X항체 3종입니다."
     },
     {
-     "ja": "収録カードは全122種。アリシオン番号のカード10枚（BD5-001～010）と、紙のBT5「バトル・オブ・オメガ」のカード112枚（BT5-001～112）です（Game8のカードリスト、12/18）。",
-     "en": "122 cards in all: 10 with Alysion numbers (BD5-001 to 010) and 112 from paper BT5 \"Battle of Omni\" (BT5-001 to 112), per Game8's card list (12/18).",
-     "ko": "수록 카드는 모두 122종입니다. 알리시온 번호 카드 10장(BD5-001~010)과 종이판 BT5 「배틀 오브 오메가」 카드 112장(BT5-001~112)입니다(Game8 카드 목록, 12/18)."
+     "ja": "「究極合体デジモンへの融合！」（BT5-109）は、シーズン4以降に禁止または制限カードになる予定です（ゲーム内のお知らせ）。",
+     "en": "\"Mega Digimon Fusion!\" (BT5-109) is due to be banned or restricted from Season 4 or later (in-game notice).",
+     "ko": "「궁극합체 디지몬으로 융합!」(BT5-109)은 시즌 4 이후 금지 또는 제한 카드가 될 예정입니다(게임 내 공지)."
     },
     {
-     "ja": "同じ日にランクシーズン1（13:59まで）とテイマーズカップが終わります。チケット・ジェムはカードリストを見てから使うのが安全です。",
-     "en": "Ranked Season 1 (until 13:59) and the Tamer Cup end the same day. It's safest to hold your tickets and gems until you've seen the card list.",
-     "ko": "같은 날 랭크 시즌 1(13:59까지)과 테이머즈 컵이 끝납니다. 티켓·젬은 카드 목록을 본 뒤 쓰는 게 안전합니다."
+     "ja": "ティア表は、まだBD-05が出る前の環境が基準です。実戦の結果が集まり次第、更新します。",
+     "en": "The tier list still reflects the meta before BD-05. We'll update it as real match results come in.",
+     "ko": "티어표는 아직 BD-05가 나오기 전 환경 기준입니다. 실전 결과가 모이는 대로 갱신하겠습니다."
     }
    ],
    "hot_label": {
-    "ja": "注目カード（紙のカード効果をもとに。アリシオンの文面は実装後に確認）",
-    "en": "Cards to watch (based on the paper card text; Alysion wording to be checked at release)",
-    "ko": "주목 카드 (종이판 카드 효과 기준, 알리시온 문구는 출시 후 확인)"
+    "ja": "注目カード（アリシオンの日本語カードで効果を確認）",
+    "en": "Cards to watch (effects checked against the Japanese Alysion cards)",
+    "ko": "주목 카드 (알리시온 일본어 카드로 효과 확인)"
    },
    "hot": [
+    {
+     "colors": [
+      "purple"
+     ],
+     "keys": [
+      "BD5-008",
+      "BD5-009"
+     ],
+     "tag": {
+      "ja": "オリジナル",
+      "en": "Alysion original",
+      "ko": "오리지널"
+     },
+     "name": {
+      "ja": "タクティモン（Lv6）",
+      "en": "Tactimon (Lv6)",
+      "ko": "택티몬 (Lv6)"
+     },
+     "why": {
+      "ja": "進化時にアクティブになります。アタック時、ターンに1回、Lv4以下の相手デジモン1体を消滅。そのあと自分の他のデジモンがいなければ、トラッシュから紫のLv3を1枚、コストなしで登場できます（登場時効果は発揮しません）。テイマーの春日部ムクロは、自分のデジモンが1体だけの間、「魔人型」をDP+2000。デジモンを並べず、1体で戦う紫デッキの軸です。",
+      "en": "Unsuspends when digivolving. Once per turn when attacking, it deletes 1 of your opponent's Lv4 or lower Digimon. Then, if you have no other Digimon, you can play 1 purple Lv3 from your trash for free (its [On Play] effects don't activate). The Tamer Mukuro Kasukabe gives your [Wizard] Digimon +2000 DP while you have only 1 Digimon. It's the core of a purple deck that fights with a single Digimon.",
+      "ko": "진화할 때 액티브가 됩니다. 어택할 때 턴에 1번, Lv4 이하 상대 디지몬 1마리를 소멸시킵니다. 그 뒤 내 다른 디지몬이 없으면 트래시에서 보라 Lv3 1장을 코스트 없이 등장시킬 수 있습니다(등장 시 효과는 발휘하지 않음). 테이머 카스카베 무쿠로는 내 디지몬이 1마리뿐인 동안 「마인형」 디지몬의 DP를 +2000 합니다. 디지몬을 늘어놓지 않고 1마리로 싸우는 보라 덱의 중심입니다."
+     }
+    },
     {
      "colors": [
       "white"
@@ -1112,9 +1156,9 @@
       "BT5-086"
      ],
      "tag": {
-      "ja": "収録確定",
-      "en": "Confirmed",
-      "ko": "수록 확정"
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
      },
      "name": {
       "ja": "オメガモン（Lv7）",
@@ -1135,9 +1179,9 @@
       "BT5-111"
      ],
      "tag": {
-      "ja": "収録確定",
-      "en": "Confirmed",
-      "ko": "수록 확정"
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
      },
      "name": {
       "ja": "オメガモンX抗体（SEC）",
@@ -1158,12 +1202,12 @@
       "BT5-112"
      ],
      "tag": {
-      "ja": "収録確定",
-      "en": "Confirmed",
-      "ko": "수록 확정"
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
      },
      "name": {
-      "ja": "オメガモンズワルトD（SEC）",
+      "ja": "オメガモンズワルトDEFEAT（SEC）",
       "en": "Omnimon Zwart Defeat (SEC)",
       "ko": "오메가몬 즈왈트 DEFEAT (SEC)"
      },
@@ -1181,9 +1225,9 @@
       "BT5-045"
      ],
      "tag": {
-      "ja": "収録確定",
-      "en": "Confirmed",
-      "ko": "수록 확정"
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
      },
      "name": {
       "ja": "ロードナイトモン（Lv6）",
@@ -1191,9 +1235,9 @@
       "ko": "로드나이트몬 (Lv6)"
      },
      "why": {
-      "ja": "アタック時、手札の黄のLv3か、特徴に［戦士］を含む黄のデジモンをコストなしで登場。自分の他のデジモン1体につきDP+1000。紙の5弾環境で最強の順当進化と言われたカードです。",
-      "en": "When attacking, you can play a yellow Lv3 or a yellow Digimon with [Warrior] in its type from your hand for free, and it gets +1000 DP for each of your other Digimon. In paper BT5 it was called the strongest straight-evolution card.",
-      "ko": "어택할 때 손패의 노랑 Lv3, 또는 특징에 [전사]가 들어간 노랑 디지몬을 코스트 없이 등장시킵니다. 내 다른 디지몬 1마리당 DP +1000. 종이판 5탄 환경에서 가장 강한 정석 진화라고 불린 카드입니다."
+      "ja": "アタック時、手札の黄のLv3か、特徴に「戦士型」を持つ黄のデジモン1枚を、コストなしで登場できます。自分の他のデジモン1体につきDP+1000。紙の5弾環境で最強の順当進化と言われたカードです。",
+      "en": "When attacking, you can play 1 yellow Lv3 or 1 yellow Digimon with the [Warrior] trait from your hand for free, and it gets +1000 DP for each of your other Digimon. In paper BT5 it was called the strongest straight-evolution card.",
+      "ko": "어택할 때 손패의 노랑 Lv3, 또는 특징에 「전사형」이 있는 노랑 디지몬 1장을 코스트 없이 등장시킬 수 있습니다. 내 다른 디지몬 1마리당 DP +1000. 종이판 5탄 환경에서 가장 강한 정석 진화라고 불린 카드입니다."
      }
     },
     {
@@ -1204,9 +1248,9 @@
       "BT5-032"
      ],
      "tag": {
-      "ja": "収録確定",
-      "en": "Confirmed",
-      "ko": "수록 확정"
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
      },
      "name": {
       "ja": "ヘクセブラウモン（Lv6）",
@@ -1227,9 +1271,9 @@
       "BT5-105"
      ],
      "tag": {
-      "ja": "収録確定",
-      "en": "Confirmed",
-      "ko": "수록 확정"
+      "ja": "紙と同じカード",
+      "en": "From paper BT5",
+      "ko": "종이판 5탄 카드"
      },
      "name": {
       "ja": "アルティメットフレア（オプション）",
@@ -1241,12 +1285,35 @@
       "en": "Costs 8. Triggers <De-Digivolve 3> on 1 opponent's Digimon, then deletes all of your opponent's Digimon with a play cost of 3 or less. Its security effect does the same. A big threat to Blue-Green Aggro, which floods Lv3s.",
       "ko": "사용 코스트 8. 상대 디지몬 1마리에 <퇴화 3>을 준 뒤, 등장 코스트 3 이하인 상대 디지몬을 전부 소멸시킵니다. 시큐리티 효과도 같습니다. Lv3를 깔아 두는 청록 어그로에는 큰 위협입니다."
      }
+    },
+    {
+     "colors": [
+      "white"
+     ],
+     "keys": [
+      "BT5-109"
+     ],
+     "tag": {
+      "ja": "規制予定",
+      "en": "Restriction due",
+      "ko": "제한 예정"
+     },
+     "name": {
+      "ja": "究極合体デジモンへの融合！（オプション）",
+      "en": "Mega Digimon Fusion! (Option)",
+      "ko": "궁극합체 디지몬으로 융합! (옵션)"
+     },
+     "why": {
+      "ja": "使用コスト0。そのターン、次にLv6からLv7へ進化するときのコストを6減らします。その効果で進化したデジモンは、ターン終了時にデッキの下へ戻り、進化元は破棄されます。Lv7で一気に決めるターンのためのカードです。シーズン4以降に規制される予定です。",
+      "en": "Costs 0. Cuts 6 from the cost of your next Lv6-to-Lv7 digivolution that turn. At the end of the turn, that Digimon goes to the bottom of your deck and its digivolution cards are trashed. It's for turns when you go all in with a Lv7. A ban or restriction is planned for Season 4 or later.",
+      "ko": "사용 코스트 0. 그 턴에 다음 번 Lv6→Lv7 진화 코스트를 6 줄입니다. 그렇게 진화한 디지몬은 턴이 끝날 때 덱 아래로 돌아가고 진화원은 버려집니다. Lv7로 한 번에 끝내는 턴을 위한 카드입니다. 시즌 4 이후 금지·제한될 예정입니다."
+     }
     }
    ],
    "note": {
-    "ja": "効果は公式カードリスト（紙・英語版）で確認した内容です。アリシオンは紙のカード文面を原則としつつ一部表現を変えています（公式12/11）。「収録確定」はGame8のカードリストで確認したカードです。",
-    "en": "Effects were checked against the official (paper, English) card list. Alysion follows the paper text in principle but changes some wording (official notice, 12/11). \"Confirmed\" cards were verified on Game8's card list.",
-    "ko": "효과는 공식 카드 목록(종이판·영문)으로 확인한 내용입니다. 알리시온은 종이판 문구를 원칙으로 하되 일부 표현을 바꿉니다(공식 12/11 안내). '수록 확정'은 Game8 카드 목록에서 확인한 카드입니다."
+    "ja": "効果は、Game8のカード一覧とカード画像の日本語テキストで確認しました（12/23）。韓国語と英語の説明は、その内容をもとにした要約です。",
+    "en": "Effects were checked on 12/23 against the Japanese text in Game8's card list and card images. The English and Korean descriptions are summaries of that text.",
+    "ko": "효과는 Game8 카드 목록과 카드 그림의 일본어 문구로 확인했습니다(12/23). 한국어·영어 설명은 그 내용을 요약한 것입니다."
    }
   }
  }

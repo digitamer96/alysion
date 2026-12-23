@@ -90,9 +90,9 @@
   "ko": "티어 변동"
  },
  "nav_fut": {
-  "ja": "5弾対策",
-  "en": "Pack 5 prep",
-  "ko": "5탄 대비"
+  "ja": "5弾まとめ",
+  "en": "Pack 5 guide",
+  "ko": "5탄 정리"
  },
  "nav_cards": {
   "ja": "カード検索",
@@ -175,9 +175,9 @@
   "ko": "티어 변동 기록"
  },
  "sec_fut": {
-  "ja": "5弾 BD-05 対策と6弾予想",
-  "en": "BD-05 prep & Pack 6 forecast",
-  "ko": "5탄 BD-05 대비·6탄 예상"
+  "ja": "5弾 BD-05 まとめと6弾予想",
+  "en": "BD-05 guide & Pack 6 forecast",
+  "ko": "5탄 BD-05 정리·6탄 예상"
  },
  "sec_cards": {
   "ja": "カード検索",
@@ -1590,9 +1590,9 @@
   "ko": "랭크 매치"
  },
  "rank_season": {
-  "ja": "シーズン1：11/26（水）14:00〜12/23（水）13:59",
-  "en": "Season 1: Nov 26 (Wed) 14:00 – Dec 23 (Wed) 13:59",
-  "ko": "시즌 1: 11/26(수) 14:00 ~ 12/23(수) 13:59"
+  "ja": "シーズン2：12/23（水）20:00〜2027/1/27（水）10:59",
+  "en": "Season 2: Dec 23 (Wed) 20:00 – Jan 27, 2027 (Wed) 10:59",
+  "ko": "시즌 2: 12/23(수) 20:00 ~ 2027/1/27(수) 10:59"
  },
  "rank_left": {
   "ja": "終了まであと{n}日",
@@ -1605,9 +1605,9 @@
   "ko": "오늘 종료"
  },
  "rank_over": {
-  "ja": "シーズン1は終了しました。シーズン2の詳しい情報は、確認でき次第反映します。",
-  "en": "Season 1 has ended. We'll add Season 2 details as soon as we confirm them.",
-  "ko": "시즌 1이 끝났습니다. 시즌 2의 자세한 정보는 확인되는 대로 반영합니다."
+  "ja": "シーズン2は終了しました。シーズン3の詳しい情報は、確認でき次第反映します。",
+  "en": "Season 2 has ended. We'll add Season 3 details as soon as we confirm them.",
+  "ko": "시즌 2가 끝났습니다. 시즌 3의 자세한 정보는 확인되는 대로 반영합니다."
  },
  "rank_tz": {
   "ja": "時刻は日本・韓国時間（UTC+9）",
@@ -1665,9 +1665,9 @@
   "ko": "공식 발표가 아니라 비공식 사이트 dtcg.app(12/02)의 정보입니다. 게임 화면과 다를 수 있습니다."
  },
  "rank_next": {
-  "ja": "シーズン2は12/23に始まります。どのランクから始まるかは、まだ確認できていません。",
-  "en": "Season 2 starts on 12/23. We haven't confirmed which rank you start from yet.",
-  "ko": "시즌 2는 12/23에 시작합니다. 어느 랭크에서 다시 시작하는지는 아직 확인하지 못했습니다."
+  "ja": "シーズン2の開始ランクは、シーズン1の最終ランクで決まります（Game8）。マスターで終えたプレイヤーがダイヤ1から始まったという投稿があります（DCinside、12/23）。ほかのランクの基準は、まだ確認できていません。",
+  "en": "Your Season 2 starting rank depends on where you finished Season 1 (Game8). One player who finished in Master reports starting at Diamond 1 (DCinside, 12/23). We haven't confirmed the rule for other ranks yet.",
+  "ko": "시즌 2 시작 랭크는 시즌 1을 마친 랭크에 따라 정해집니다(Game8). 마스터로 끝낸 유저가 다이아 1에서 시작했다는 글이 있습니다(디시 갤러리, 12/23). 다른 랭크의 기준은 아직 확인하지 못했습니다."
  },
  "rank_tip": {
   "ja": "最高ランクで報酬が決まるので、上がったあとに負けが続いても報酬は下がりません。目標ランクに届いたら、無理に続けなくても大丈夫です。",

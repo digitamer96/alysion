@@ -14,7 +14,7 @@
 
 ```
 / (저장소 맨 위 = 공개 사이트. 전부 빌드 결과물이라 직접 고치지 말 것)
-  index.html en.html ko.html  deck/  sim.js sim-en.js sim-ko.js  cards/(카드 이미지 631장)
+  index.html en.html ko.html  deck/  sim.js sim-en.js sim-ko.js  cards/(카드 이미지 790장)
   pool.json sitemap.xml 404.html og.jpg .nojekyll README.md
 src/  (원본. 고칠 곳은 여기)
   board/            한국어 원본 데이터 (매일 갱신 대상)
@@ -34,7 +34,7 @@ src/  (원본. 고칠 곳은 여기)
       _base/            마지막 성공 빌드의 원본 사본(재정렬 기준, 빌드가 자동 갱신)
     site-src/         template.html(화면), deck.html(덱 페이지), ui.json(화면 문구 {키:{ja,en,ko}}),
                       extra.json(별칭·공식 덱 코드·커뮤니티 덱 등), matchups.json(상성표), popup.json,
-                      sim-matrix.json, tier-history.json, pool.json(카드풀 631장), 404.html, og.jpg
+                      sim-matrix.json, tier-history.json, pool.json(카드풀 790장), 404.html, og.jpg
     pool-build.js, pool-src/  카드풀 만들기(digimoncard.io API·Game8)
   userdecks/        Supabase 게시판 SQL (관리 토큰 값은 저장소에 없음)
   stats/gc-fetch.py GoatCounter 방문 통계 읽기
@@ -65,7 +65,7 @@ sh src/build-site.sh
 4. 다른 사이트 문장은 옮기지 말고 **요약 + 출처 링크**.
 
 **정확성**
-5. 올리기 전 철저히 검수: 카드 효과는 원문(일본어)과 하나하나 대조. 원문 출처는 Game8 카드 목록 https://game8.jp/digimonalysion/727885 (631장 효과가 한 페이지에 있음). 과거 실수 예: 「ターンに1回」인데 '何度も攻撃'이라 씀. 숫자·덱 코드·링크·글자 수·이미지 안 글자까지 확인하고 **검수 결과도 함께 보고**.
+5. 올리기 전 철저히 검수: 카드 효과는 원문(일본어)과 하나하나 대조. 원문 출처는 Game8 카드 목록 https://game8.jp/digimonalysion/727885 (790장 효과가 한 페이지에 있음). 과거 실수 예: 「ターンに1回」인데 '何度も攻撃'이라 씀. 숫자·덱 코드·링크·글자 수·이미지 안 글자까지 확인하고 **검수 결과도 함께 보고**.
 6. 자주 틀린 사실: 워그레이몬 BT4-048은 턴에 1번(최대 2회 공격), 홀리드라몬 BT2-039 리커버리는 등장 시만, 아르고몬 BT2-047 레스트 효과 없음, 제한 카드 BT2-047·BT3-103(1장).
 7. 덱 규칙: 메인 정확히 50장, 디지타마 0~5장, 같은 번호 4장까지. 출처에 없는 카드·수치·덱 코드는 만들지 않는다.
 

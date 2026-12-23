@@ -1,54 +1,54 @@
 {
  "_note": "메인 팝업(공지). on=false 면 안 뜸. id 를 바꾸면 '다시 보지 않기'를 누른 사람에게도 다시 뜸. until(KST 날짜)이 지나면 자동으로 안 뜸. 문구는 {ja,en,ko}. more+go 를 넣으면 해당 섹션(예: patch)으로 가는 링크가 붙음.",
  "on": true,
- "id": "season2-1222",
- "until": "2026-12-26",
+ "id": "season2-live-1223",
+ "until": "2026-12-30",
  "badge": {
   "ja": "アップデート",
   "en": "Update",
   "ko": "업데이트"
  },
  "title": {
-  "ja": "12/23（水）シーズン2・BD-05開始",
-  "en": "12/23 (Wed): Season 2 and new pack BD-05",
-  "ko": "12/23(수) 시즌 2·BD-05 시작"
+  "ja": "シーズン2・BD-05スタート（12/23）",
+  "en": "Season 2 and BD-05 are live (12/23)",
+  "ko": "시즌 2·BD-05 시작 (12/23)"
  },
  "lead": {
-  "ja": "公式の韓国語Xが、12/23アップデートの内容を発表しました。シーズン1の終了は12/23 13:59です。ランクを上げたい方は、それまでに仕上げておきましょう。",
-  "en": "The official Korean X account has announced what's in the 12/23 update. Season 1 ends at 13:59 on 12/23, so finish your rank climb before then.",
-  "ko": "공식 한국어 X가 12/23 업데이트 내용을 알렸습니다. 시즌 1은 12/23 13:59에 끝나니, 랭크를 올릴 분은 그 전에 마무리하세요."
+  "ja": "12/23 20:00にメンテナンスが終わり、シーズン2と新パックBD-05が始まりました。",
+  "en": "The maintenance ended at 20:00 on 12/23, and Season 2 and new pack BD-05 are now live.",
+  "ko": "12/23 20:00에 점검이 끝나고 시즌 2와 새 팩 BD-05가 시작됐습니다."
  },
  "items": [
   {
-   "ja": "新パックBD-05「BATTLE OF OMNI」：オリジナルカードを含む全122種",
-   "en": "New pack BD-05 \"BATTLE OF OMNI\": 122 cards, including Alysion originals",
-   "ko": "새 팩 BD-05 「BATTLE OF OMNI」: 오리지널 카드 포함 122종"
+   "ja": "ランクシーズン2は2027/1/27（水）10:59まで",
+   "en": "Ranked Season 2 runs until 10:59 on Wed, Jan 27, 2027",
+   "ko": "랭크 시즌 2는 2027/1/27(수) 10:59까지"
   },
   {
-   "ja": "新機能：ストーリー第6章、ルームの観戦、おすすめデッキ",
-   "en": "New features: Story Chapter 6, spectating in rooms, recommended decks",
-   "ko": "새 기능: 스토리 챕터 6, 룸 관전, 추천 덱"
+   "ja": "BD-05は全122種。注目カードは「5弾まとめ」タブへ",
+   "en": "BD-05 has 122 cards. See the \"Pack 5 guide\" tab for the ones to watch",
+   "ko": "BD-05는 모두 122종. 주목 카드는 '5탄 정리' 탭에"
   },
   {
-   "ja": "ショップ：プロモカード13枚（P-028～P-040）、スタートデッキST-07デュークモン・ST-08アルフォースブイドラモン",
-   "en": "Shop: 13 promo cards (P-028 to P-040), plus start decks ST-07 Gallantmon and ST-08 AlforceVeedramon",
-   "ko": "상점: 프로모션 카드 13장(P-028~P-040), 스타트 덱 ST-07 듀크몬·ST-08 알포스브이드라몬"
+   "ja": "メモリーブースト！！は1枚500コイン。ST-07・ST-08にも6種が1枚ずつ",
+   "en": "Memory Boost! costs 500 Coins a copy; ST-07 and ST-08 also include 1 of each",
+   "ko": "메모리 부스트!!는 1장 500코인. ST-07·ST-08에도 6종이 1장씩"
   },
   {
-   "ja": "12/23で終了：テイマーズカップ決勝（13:59）、バトルカーニバル（14:00）",
-   "en": "Ending 12/23: Tamer Cup finals (13:59) and Battle Carnival (14:00)",
-   "ko": "12/23 종료: 테이머즈 컵 결승(13:59), 배틀 카니발(14:00)"
+   "ja": "延長の補償コイン500は、メールで1/22 19:55まで受け取り可",
+   "en": "Claim 500 Coins for the extension from your mail by 1/22 19:55",
+   "ko": "연장 보상 코인 500은 메일에서 1/22 19:55까지"
   },
   {
-   "ja": "ボーナスミッションは12/30 13:59まで",
-   "en": "Bonus missions run until 12/30 13:59",
-   "ko": "보너스 미션 「보석수의 시련」은 12/30 13:59까지"
+   "ja": "BT5-109はシーズン4以降に規制予定",
+   "en": "BT5-109 is due for a ban or restriction from Season 4 or later",
+   "ko": "BT5-109는 시즌 4 이후 금지·제한 예정"
   }
  ],
  "note": {
-  "ja": "時刻は日本時間（韓国と同じ）。メンテナンスの時刻、プロモカードとスタートデッキの価格は、12/22時点で確認できていません。",
-  "en": "Times are Japan/Korea time (UTC+9). As of 12/22, we haven't been able to confirm the maintenance hours or the prices of the promo cards and start decks.",
-  "ko": "시각은 한국 시각(일본과 같음). 점검 시각, 프로모션 카드와 스타트 덱 가격은 12/22 기준으로 아직 확인하지 못했습니다."
+  "ja": "時刻は日本時間（韓国と同じ）。ティア表は、まだBD-05前の環境が基準です。",
+  "en": "Times are Japan/Korea time (UTC+9). The tier list still reflects the meta before BD-05.",
+  "ko": "시각은 한국 시각(일본과 같음). 티어표는 아직 BD-05 이전 환경 기준입니다."
  },
  "more": {
   "ja": "パッチノートを見る",
@@ -59,19 +59,19 @@
  "src": [
   [
    {
-    "ja": "Game8（BD-05カードリスト）",
-    "en": "Game8 (BD-05 card list, Japanese)",
-    "ko": "Game8(BD-05 카드 목록)"
+    "ja": "Game8（最新情報）",
+    "en": "Game8 (latest news, Japanese)",
+    "ko": "Game8(최신 정보)"
    },
-   "https://game8.jp/digimonalysion/857749"
+   "https://game8.jp/digimonalysion"
   ],
   [
    {
-    "ja": "DCインサイド（公式Xのお知らせ画像・韓国語）",
-    "en": "DCInside (official X notice, Korean)",
-    "ko": "디시 갤러리(공식 X 공지 캡처)"
+    "ja": "DCinside（ゲーム内のお知らせ）",
+    "en": "DCinside (in-game notice, Korean)",
+    "ko": "디시 갤러리(게임 내 공지 캡처)"
    },
-   "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=530447"
+   "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=531449"
   ]
  ]
 }
