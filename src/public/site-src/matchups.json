@@ -94,9 +94,9 @@
   "lordknightmon|nidhogg": {
    "r": -1,
    "ev": "SC",
-   "ja": "アタックしてレストしたロードナイトモンは、DPに関係なくニーズヘッグモンでデッキの下へ戻されます。一緒に出したデジモンもまとめて失います。",
-   "en": "A LordKnightmon left suspended after attacking goes to the bottom of the deck with Nidhoggmon, whatever its DP. The Digimon it brought along can go with it.",
-   "ko": "공격하고 누운 로드나이트몬은 니즈헤그몬에 DP와 상관없이 덱 아래로 갑니다. 함께 나온 디지몬까지 한꺼번에 잃습니다."
+   "ja": "アタックしてレストしたロードナイトモンは、DPに関係なくニーズヘッグモンでデッキの下へ戻されます。一緒に出したDP5000以下のデジモンもまとめて失います。",
+   "en": "A LordKnightmon left suspended after attacking goes to the bottom of the deck with Nidhoggmon, whatever its DP. Any 5000 DP or lower Digimon it brought along go with it.",
+   "ko": "공격하고 누운 로드나이트몬은 니즈헤그몬에 DP와 상관없이 덱 아래로 갑니다. 함께 나온 DP 5000 이하 디지몬도 한꺼번에 잃습니다."
   },
   "lordknightmon|shoutmon": {
    "r": 0,
@@ -122,9 +122,9 @@
   "lordknightmon|chaosgallantmon": {
    "r": 1,
    "ev": "C",
-   "ja": "カオスデュークモンが倒せるのはLv5以下だけです。Lv6のロードナイトモンは、オメガモン ズワルトが出るまで安全です。",
-   "en": "ChaosGallantmon only deletes Level 5 and lower. LordKnightmon is a Level 6, so it's safe until Omnimon Zwart arrives.",
-   "ko": "카오스듀크몬의 제거는 Lv5 이하만 지웁니다. Lv6인 로드나이트몬은 오메가몬 즈왈트가 나오기 전까지 안전합니다."
+   "ja": "カオスデュークモンが倒せるのはLv5以下だけです。ロードナイトモンはLv6で登場コストも13なので、コスト12以下しか倒せないオメガモン ズワルトの効果も受けません。",
+   "en": "ChaosGallantmon only deletes Level 5 and lower. LordKnightmon is a Level 6 with a play cost of 13, so it also dodges Omnimon Zwart, which only deletes cost 12 or lower.",
+   "ko": "카오스듀크몬의 제거는 Lv5 이하만 지웁니다. 로드나이트몬은 Lv6이고 등장 코스트도 13이라, 코스트 12 이하만 지우는 오메가몬 즈왈트의 효과도 피합니다."
   },
   "lordknightmon|diaboromon": {
    "r": 1,
@@ -220,9 +220,9 @@
   "seccon|alphorce": {
    "r": 1,
    "ev": "C",
-   "ja": "相手はアルフォースブイドラモン1体で4枚めくります。ジャミングがあっても、除去オプションには倒されます。",
-   "en": "They open 4 security with a single UlforceVeedramon. Even with Jamming, removal Options still delete it.",
-   "ko": "상대는 알포스브이드라몬 1마리로 4장을 엽니다. 재밍이 있어도 제거 옵션에는 지워집니다."
+   "ja": "相手はアルフォースブイドラモン1体で4枚めくります。途中で除去オプションが1枚出るだけで、攻撃が止まります。",
+   "en": "They open 4 security with a single UlforceVeedramon. One removal Option along the way is enough to stop the attack.",
+   "ko": "상대는 알포스브이드라몬 1마리로 4장을 엽니다. 그 사이에 제거 옵션이 1장만 나와도 공격이 끊깁니다."
   },
   "yg-aggro|nidhogg": {
    "r": -1,
@@ -495,7 +495,7 @@
    "ev": "C",
    "ja": "相手はデジモンが少なく、倒す的がありません。ただし進化時に戻せるのはLv4以下の1体だけなので、ブロッカーを2体以上立てれば耐えられます。",
    "en": "They keep few Digimon in play, so there's little to delete. But their digivolve effect only returns one Level 4 or lower, so two or more Blockers can hold.",
-   "ko": "상대 디지몬이 적어 지울 대상이 없습니다. 대신 상대가 진화할 때 되돌리는 것은 Lv4 이하뿐이라, 블로커를 2마리 이상 세우면 버틸 수 있습니다."
+   "ko": "상대 디지몬이 적어 지울 대상이 없습니다. 대신 상대가 진화할 때 되돌리는 것은 Lv4 이하 1마리뿐이라, 블로커를 2마리 이상 세우면 버틸 수 있습니다."
   },
   "diaboromon|imperialdramon": {
    "r": 0,
