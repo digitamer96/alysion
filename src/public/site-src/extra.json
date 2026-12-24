@@ -1264,9 +1264,9 @@
       "ko": "택티몬 (Lv6)"
      },
      "why": {
-      "ja": "進化時にアクティブになります。アタック時、ターンに1回、Lv4以下の相手デジモン1体を消滅。そのあと自分の他のデジモンがいなければ、トラッシュから紫のLv3を1枚、コストなしで登場できます（登場時効果は発揮しません）。テイマーの春日部ムクロは、自分のデジモンが1体だけの間、「魔人型」をDP+2000。デジモンを並べず、1体で戦う紫デッキの軸です。",
-      "en": "Unsuspends when digivolving. Once per turn when attacking, it deletes 1 of your opponent's Lv4 or lower Digimon. Then, if you have no other Digimon, you can play 1 purple Lv3 from your trash for free (its [On Play] effects don't activate). The Tamer Mukuro Kasukabe gives your [Wizard] Digimon +2000 DP while you have only 1 Digimon. It's the core of a purple deck that fights with a single Digimon.",
-      "ko": "진화할 때 액티브가 됩니다. 어택할 때 턴에 1번, Lv4 이하 상대 디지몬 1마리를 소멸시킵니다. 그 뒤 내 다른 디지몬이 없으면 트래시에서 보라 Lv3 1장을 코스트 없이 등장시킬 수 있습니다(등장 시 효과는 발휘하지 않음). 테이머 카스카베 무쿠로는 내 디지몬이 1마리뿐인 동안 '마인형' 디지몬의 DP를 +2000 합니다. 디지몬을 늘어놓지 않고 1마리로 싸우는 보라 덱의 중심입니다."
+      "ja": "進化時にアクティブになります。アタック時、ターンに1回、Lv4以下の相手デジモン1体を消滅。そのあと自分の他のデジモンがいなければ、トラッシュから紫のLv3を1枚、無料で登場できます（登場時効果は発揮しません）。テイマーの春日部ムクロは、自分のデジモンが1体だけの間、「魔人型」をDP+2000。デジモンを並べず、1体で戦う紫デッキの軸です。",
+      "en": "Unsuspends when digivolving. Once per turn when attacking, it deletes 1 of your opponent's Level 4 or lower Digimon. Then, if you have no other Digimon, you can play 1 purple Level 3 from your trash for free (its [On Play] effects don't activate). The Tamer Mukuro Kasukabe gives your [Wizard] Digimon +2000 DP while you have only 1 Digimon. It's the core of a purple deck that fights with a single Digimon.",
+      "ko": "진화할 때 액티브가 됩니다. 공격할 때 턴에 1번, Lv4 이하 상대 디지몬 1마리를 소멸시킵니다. 그 뒤 내 다른 디지몬이 없으면 트래시에서 보라 Lv3 1장을 공짜로 등장시킬 수 있습니다(등장 시 효과는 발휘하지 않음). 테이머 카스카베 무쿠로는 내 디지몬이 1마리뿐인 동안 '마인형' 디지몬의 DP를 +2000 합니다. 디지몬을 늘어놓지 않고 1마리로 싸우는 보라 덱의 중심입니다."
      }
     },
     {
@@ -1288,8 +1288,8 @@
      },
      "why": {
       "ja": "赤か青のLv6から進化コスト4で進化します。進化時に《進撃》（相手のメモリーが1以上でもアタックできる）を得て、アクティブになります。相手の効果で消滅するときや、手札・デッキに戻るときは、進化元のLv6を1枚破棄して場に残れます。今のオメガモンや究極体コントロールの、新しい決め手候補です。",
-      "en": "Digivolves from a red or blue Lv6 for 4. When digivolving it gains <Blitz> (can attack even when your opponent has 1 or more memory) and unsuspends, and if an opponent's effect would delete it or return it to hand or deck, you can trash a Lv6 card from its digivolution cards to keep it in play. A new finisher candidate for today's Omnimon and Multicolor Mega Control decks.",
-      "ko": "빨강·파랑 Lv6에서 진화 코스트 4로 진화합니다. 진화할 때 <진격>(상대 메모리가 1 이상이어도 어택 가능)을 얻고 액티브가 됩니다. 상대 효과로 소멸하거나 패·덱으로 돌아갈 때는, 진화원의 Lv6 카드 1장을 버리고 필드에 남을 수 있습니다. 지금의 오메가몬·궁극체 컨트롤 덱의 새 마무리 후보입니다."
+      "en": "Digivolves from a red or blue Level 6 for 4. When digivolving it gains <Blitz> (can attack even when your opponent has 1 or more memory) and unsuspends, and if an opponent's effect would delete it or return it to hand or deck, you can trash a Level 6 card from its digivolution cards to keep it in play. A new finisher candidate for today's Omnimon and Multicolor Mega Control decks.",
+      "ko": "빨강·파랑 Lv6에서 진화 코스트 4로 진화합니다. 진화할 때 <진격>(상대 메모리가 1 이상이어도 공격 가능)을 얻고 액티브가 됩니다. 상대 효과로 소멸하거나 패·덱으로 돌아갈 때는, 진화원의 Lv6 카드 1장을 버리고 필드에 남을 수 있습니다. 지금의 오메가몬·궁극체 컨트롤 덱의 새 마무리 후보입니다."
      }
     },
     {
@@ -1312,7 +1312,7 @@
      "why": {
       "ja": "名前に「オメガモン」を含む自分のデジモンから、手札のこのカードへメモリー3で進化できます（進化条件無視）。アタック時、このデジモンのDP以下の相手デジモン1体を消滅。相手のターンに相手のデジモンがアタックしたとき、進化元2枚を破棄してアタックを終了できます。",
       "en": "Your Digimon with \"Omnimon\" in its name can digivolve into this card from your hand for 3 memory, ignoring requirements. When attacking, it deletes 1 opponent's Digimon with DP less than or equal to its own. On your opponent's turn, when their Digimon attacks, you can trash 2 of its digivolution cards to end that attack.",
-      "ko": "이름에 '오메가몬'이 들어간 내 디지몬에서 손패의 이 카드로 메모리 3에 진화할 수 있습니다(진화 조건 무시). 어택 시 이 디지몬의 DP 이하인 상대 디지몬 1마리를 소멸시킵니다. 상대 턴에 상대 디지몬이 어택할 때 진화원 2장을 버려 그 어택을 끝낼 수 있습니다."
+      "ko": "이름에 '오메가몬'이 들어간 내 디지몬에서 패의 이 카드로 메모리 3에 진화할 수 있습니다(진화 조건 무시). 공격할 때 이 디지몬의 DP 이하인 상대 디지몬 1마리를 소멸시킵니다. 상대 턴에 상대 디지몬이 공격할 때 진화원 2장을 버려 그 공격을 끝낼 수 있습니다."
      }
     },
     {
@@ -1333,9 +1333,9 @@
       "ko": "오메가몬 즈왈트 DEFEAT (SEC)"
      },
      "why": {
-      "ja": "セキュリティからめくれるとバトルせずコストなしで登場。進化時に相手テイマー1枚を消滅、消滅時に相手デジモン1体を消滅。紙ではセキュリティコントロールの軸で、今の黄赤セキュコンに入る候補です。",
+      "ja": "セキュリティからめくれるとバトルせず無料で登場。進化時に相手テイマー1枚を消滅、消滅時に相手デジモン1体を消滅。紙ではセキュリティコントロールの軸で、今の黄赤セキュコンに入る候補です。",
       "en": "When revealed from security it's played for free without battling. When digivolving it deletes 1 opponent's Tamer, and on deletion it deletes 1 opponent's Digimon. In paper it anchored Security Control, so it's a candidate for today's Yellow-Red SecCon.",
-      "ko": "시큐리티에서 공개되면 배틀하지 않고 코스트 없이 등장합니다. 진화할 때 상대 테이머 1장을, 소멸할 때 상대 디지몬 1마리를 소멸시킵니다. 종이판에서 시큐리티 컨트롤의 중심이었고, 지금의 노랑·빨강 시큐컨에 들어갈 후보입니다."
+      "ko": "시큐리티에서 공개되면 배틀하지 않고 공짜로 등장합니다. 진화할 때 상대 테이머 1장을, 소멸할 때 상대 디지몬 1마리를 소멸시킵니다. 종이판에서 시큐리티 컨트롤의 중심이었고, 지금의 노랑·빨강 시큐컨에 들어갈 후보입니다."
      }
     },
     {
@@ -1356,9 +1356,9 @@
       "ko": "로드나이트몬 (Lv6)"
      },
      "why": {
-      "ja": "アタック時、手札の黄のLv3か、特徴に「戦士型」を持つ黄のデジモン1枚を、コストなしで登場できます。自分の他のデジモン1体につきDP+1000。紙の5弾環境で最強の順当進化と言われたカードです。",
-      "en": "When attacking, you can play 1 yellow Lv3 or 1 yellow Digimon with the [Warrior] trait from your hand for free, and it gets +1000 DP for each of your other Digimon. In paper BT5 it was called the strongest straight-evolution card.",
-      "ko": "어택할 때 손패의 노랑 Lv3, 또는 특징에 '전사형'이 있는 노랑 디지몬 1장을 코스트 없이 등장시킬 수 있습니다. 내 다른 디지몬 1마리당 DP +1000. 종이판 5탄 환경에서 가장 강한 정석 진화라고 불린 카드입니다."
+      "ja": "アタック時、手札の黄のLv3か、特徴に「戦士型」を持つ黄のデジモン1枚を、無料で登場できます。自分の他のデジモン1体につきDP+1000。紙の5弾環境で最強の順当進化と言われたカードです。",
+      "en": "When attacking, you can play 1 yellow Level 3 or 1 yellow Digimon with the [Warrior] trait from your hand for free, and it gets +1000 DP for each of your other Digimon. In paper BT5 it was called the strongest straight-evolution card.",
+      "ko": "공격할 때 패의 노랑 Lv3, 또는 특징에 '전사형'이 있는 노랑 디지몬 1장을 공짜로 등장시킬 수 있습니다. 내 다른 디지몬 1마리당 DP +1000. 종이판 5탄 환경에서 가장 강한 정석 진화라고 불린 카드입니다."
      }
     },
     {
@@ -1381,7 +1381,7 @@
      "why": {
       "ja": "アタック時、相手デジモン1体の進化元を下から2枚まで破棄。進化元のない相手デジモンがいればそのターン《ジャミング》。さらに進化元のない相手デジモンはアタックもブロックもできません。今の青ユキナモン・インペリアルドラモンの進化元破棄と相性が良いです。",
       "en": "When attacking, it trashes up to 2 digivolution cards from the bottom of 1 opponent's Digimon, and gains <Jamming> for the turn if your opponent has a Digimon with no digivolution cards. Opponent's Digimon with no digivolution cards can't attack or block. It fits the digivolution-card trashing of today's Blue Yukinamon and Imperialdramon.",
-      "ko": "어택할 때 상대 디지몬 1마리의 진화원을 아래에서 최대 2장 버립니다. 진화원이 없는 상대 디지몬이 있으면 그 턴 동안 <재밍>을 얻습니다. 또 진화원이 없는 상대 디지몬은 어택도 블록도 못 합니다. 지금의 파랑 설녀몬·황제드라몬의 진화원 폐기와 잘 맞습니다."
+      "ko": "공격할 때 상대 디지몬 1마리의 진화원을 아래에서 최대 2장 버립니다. 진화원이 없는 상대 디지몬이 있으면 그 턴 동안 <재밍>을 얻습니다. 또 진화원이 없는 상대 디지몬은 공격도 블록도 못 합니다. 지금의 파랑 설녀몬·황제드라몬의 진화원 폐기와 잘 맞습니다."
      }
     },
     {
@@ -1403,8 +1403,8 @@
      },
      "why": {
       "ja": "使用コスト8。相手デジモン1体に《退化3》、その後登場コスト3以下の相手デジモンをすべて消滅。セキュリティ効果でも同じ効果が出ます。Lv3を並べる青緑アグロには大きな脅威です。",
-      "en": "Costs 8. Triggers <De-Digivolve 3> on 1 opponent's Digimon, then deletes all of your opponent's Digimon with a play cost of 3 or less. Its security effect does the same. A big threat to Blue-Green Aggro, which floods Lv3s.",
-      "ko": "사용 코스트 8. 상대 디지몬 1마리에 <퇴화 3>을 준 뒤, 등장 코스트 3 이하인 상대 디지몬을 전부 소멸시킵니다. 시큐리티 효과도 같습니다. Lv3를 깔아 두는 청록 어그로에는 큰 위협입니다."
+      "en": "Costs 8. Triggers <De-Digivolve 3> on 1 opponent's Digimon, then deletes all of your opponent's Digimon with a play cost of 3 or less. Its security effect does the same. A big threat to Blue-Green Aggro, which floods Level 3s.",
+      "ko": "사용 코스트 8. 상대 디지몬 1마리에 <퇴화 3>을 준 뒤, 등장 코스트 3 이하인 상대 디지몬을 전부 소멸시킵니다. 시큐리티 효과도 같습니다. Lv3을 깔아 두는 청록 어그로에는 큰 위협입니다."
      }
     },
     {
@@ -1426,7 +1426,7 @@
      },
      "why": {
       "ja": "使用コスト0。そのターン、次にLv6からLv7へ進化するときのコストを6減らします。その効果で進化したデジモンは、ターン終了時にデッキの下へ戻り、進化元は破棄されます。Lv7で一気に決めるターンのためのカードです。シーズン4以降に規制される予定です。",
-      "en": "Costs 0. Cuts 6 from the cost of your next Lv6-to-Lv7 digivolution that turn. At the end of the turn, that Digimon goes to the bottom of your deck and its digivolution cards are trashed. It's for turns when you go all in with a Lv7. A ban or restriction is planned for Season 4 or later.",
+      "en": "Costs 0. Cuts 6 from the cost of your next Level 6-to-Level 7 digivolution that turn. At the end of the turn, that Digimon goes to the bottom of your deck and its digivolution cards are trashed. It's for turns when you go all in with a Level 7. A ban or restriction is planned for Season 4 or later.",
       "ko": "사용 코스트 0. 그 턴에 다음 번 Lv6→Lv7 진화 코스트를 6 줄입니다. 그렇게 진화한 디지몬은 턴이 끝날 때 덱 아래로 돌아가고 진화원은 버려집니다. Lv7로 한 번에 끝내는 턴을 위한 카드입니다. 시즌 4 이후 금지·제한될 예정입니다."
      }
     }
@@ -1445,14 +1445,14 @@
      "ko": "5탄(BD-05) 예상 티어와 덱 리스트"
     },
     "lead": {
-     "ja": "12/24時点の予想です。実戦データの集計ではありません。Sは紙の大会とGame8の両方で上位、Aは片方で上位、BはGame8のTier2～3、Cは紙で実績があり、Game8には載っていないデッキです。実戦データが集まり次第、本体のティア表を第5弾環境に更新し、この予想は外します。根拠は次の2つです。 ①2021年、紙の第5弾環境の大会結果。 ②Game8が第5弾の実装直後に出したTier表（12/23 23:28版）。",
-     "en": "This is a forecast as of 12/24, not a count of real matches. S = near the top both in paper events and on Game8. A = near the top in one of them. B = Tier 2-3 on Game8. C = did well in paper but isn't on Game8. Once enough real data is in, we'll move the main tier list to the pack 5 meta and take this forecast down. It is based on two things: ① Tournament results from the 2021 paper BT5 meta. ② The tier list Game8 posted right after pack 5 launched (12/23, 23:28).",
-     "ko": "12/24 기준이며, 실전 집계가 아니라 예상입니다. S는 종이판 대회와 Game8에서 모두 상위, A는 한쪽에서 상위, B는 Game8 Tier2~3, C는 종이판 성적은 있지만 Game8에 없는 덱입니다. 실전 자료가 모이면 메인 티어표를 5탄 환경으로 바꾸고 이 예상은 내립니다. 근거는 두 가지입니다. ① 2021년 종이판 5탄 환경의 대회 결과. ② Game8이 5탄 출시 직후 올린 티어표(12/23 23:28판)."
+     "ja": "12/24夕方時点の予想です。シーズン2でマスターに到達したデッキ335個（CardNexus）を、デッキごとに数えて反映しました。デッキの数は使用者の多さで、勝率ではありません。シーズンが始まったばかりなので、順位は大きく変わる可能性があります。本体のティア表は、12/30以降に第5弾環境へ切り替える予定です。根拠は次の2つで、同じ重みで合わせています。 ①CardNexusに載ったシーズン2のマスターデッキの数。 ②Game8が第5弾の環境で付けたTier表（12/24 11:51版）。",
+     "en": "This is a forecast as of the evening of 12/24 (KST). It now counts 335 decks that reached Master in Season 2 (CardNexus). The deck counts show popularity, not win rate. The season has only just started, so the ranking may change a lot. We plan to move the main tier list to the pack 5 meta on or after 12/30. It is based on two sources with equal weight: ① How many Season 2 Master decks on CardNexus use each deck. ② The tier list Game8 made for the pack 5 meta (12/24, 11:51 version).",
+     "ko": "12/24 저녁 기준 예상입니다. 시즌 2에서 마스터에 오른 덱 335개(CardNexus)를 덱별로 세어 반영했습니다. 덱 수는 많이 쓰인다는 뜻이지 승률이 아닙니다. 시즌이 막 시작돼 순위는 크게 바뀔 수 있습니다. 메인 티어표는 12/30 이후 5탄 환경으로 바꿀 예정입니다. 근거는 두 가지이고, 같은 비중으로 합쳤습니다. ① CardNexus에 올라온 시즌 2 마스터 덱의 수. ② Game8이 5탄 환경으로 매긴 티어표(12/24 11:51판)."
     },
     "note": {
-     "ja": "どのリストもメイン50枚・同名番号4枚まで・制限カード1枚を確認済み。紙版のカードも、番号はすべてアリシオンに収録されています。デッキコードはGame8の記事のもので、ゲーム内での読み込みは試していません。",
-     "en": "Every list was checked for 50 main-deck cards, at most 4 per card number and 1 copy of restricted cards. All card numbers in the paper lists exist in Alysion too. Deck codes come from the Game8 articles; we have not tested them in the game.",
-     "ko": "모든 리스트는 메인 50장, 같은 번호 4장 이하, 제한 카드 1장을 확인했습니다. 종이판 리스트의 카드도 번호 기준으로 모두 알리시온에 있습니다. 덱 코드는 Game8 기사에 실린 것이고, 게임에서 불러오기는 시험하지 못했습니다."
+     "ja": "どのリストもメイン50枚・同名番号4枚まで・制限カード1枚を確認済み。CardNexusのリストは、マスター到達を確認したデッキとして同サイトが掲載しているものです。紙版のカードも、番号はすべてアリシオンに収録されています。デッキコードはGame8の記事のもので、ゲーム内での読み込みは試していません。",
+     "en": "Every list was checked for 50 main-deck cards, at most 4 per card number and 1 copy of restricted cards. CardNexus lists are ones that site marks as verified Master decks. All card numbers in the paper lists exist in Alysion too. Deck codes come from the Game8 articles; we have not tested them in the game.",
+     "ko": "모든 리스트는 메인 50장, 같은 번호 4장 이하, 제한 카드 1장을 확인했습니다. CardNexus 리스트는 그 사이트가 마스터 달성을 확인했다고 표시한 덱입니다. 종이판 리스트의 카드도 번호 기준으로 모두 알리시온에 있습니다. 덱 코드는 Game8 기사에 실린 것이고, 게임에서 불러오기는 시험하지 못했습니다."
     },
     "tiers": [
      {
@@ -1473,14 +1473,14 @@
          "BT4-091"
         ],
         "ev": {
-         "ja": "紙2021年：海外大会の上位48枠中18枠｜Game8：Tier1｜実戦：シーズン2初日のマスター到達報告4件中2件（DCinside）",
-         "en": "Paper 2021: 18 of 48 top spots overseas | Game8: Tier 1 | Real matches: 2 of 4 Master posts on day 1 of Season 2 (DCinside)",
-         "ko": "종이판 2021: 해외 대회 상위 48자리 중 18자리 | Game8: Tier1 | 실전: 시즌 2 첫날 마스터 달성 글 4건 중 2건 (디시)"
+         "ja": "実戦：シーズン2のマスターデッキ335個中145個（CardNexus）｜Game8：Tier1｜紙2021年：海外大会の上位48枠中18枠",
+         "en": "Real matches: 145 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 1 | Paper 2021: 18 of 48 top spots overseas",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 145개 (CardNexus) | Game8: Tier1 | 종이판 2021: 해외 대회 상위 48자리 중 18자리"
         },
         "why": {
-         "ja": "ロードナイトモンはアタック時、手札のナイトモンなどをコストなしで登場させます。出したナイトモンをスラッシュエンジェモン、カオスモン：ヴァロドゥルアームへ進化させ、相手のDPを一気に下げて倒します。弱点は手札切れと、除去オプションです。",
+         "ja": "ロードナイトモンはアタック時、手札のナイトモンなどを無料で登場させます。出したナイトモンをスラッシュエンジェモン、カオスモン：ヴァロドゥルアームへ進化させ、相手のDPを一気に下げて倒します。弱点は手札切れと、除去オプションです。",
          "en": "When LordKnightmon attacks, it plays Knightmon or a similar card from hand for free. That Knightmon then digivolves into SlashAngemon and Chaosmon: Valdur Arm, shrinking and deleting Digimon as it goes. Its weak points are running out of cards and removal Options.",
-         "ko": "로드나이트몬은 어택할 때 손패의 나이트몬 등을 코스트 없이 등장시킵니다. 나온 나이트몬을 슬래쉬엔젤몬, 카오스몬: 발두르 암으로 진화시키며 상대 DP를 크게 깎아 쓰러뜨립니다. 약점은 손패 부족과 제거 옵션입니다."
+         "ko": "로드나이트몬은 공격할 때 패의 나이트몬 등을 공짜로 등장시킵니다. 나온 나이트몬을 슬래쉬엔젤몬, 카오스몬: 발두르 암으로 진화시키며 상대 DP를 크게 깎아 쓰러뜨립니다. 패가 떨어질 때와 제거 옵션에 약합니다."
         },
         "lists": [
          {
@@ -1553,6 +1553,99 @@
            [
             "BT1-062",
             3
+           ],
+           [
+            "BT4-091",
+            2
+           ],
+           [
+            "BT1-087",
+            3
+           ],
+           [
+            "BT4-104",
+            2
+           ],
+           [
+            "P-037",
+            2
+           ]
+          ]
+         },
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-yellow-lordknightmon-s2-091",
+           "2026/12/24"
+          ],
+          "eggs": [
+           [
+            "BT3-003",
+            1
+           ],
+           [
+            "BT5-003",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT4-038",
+            2
+           ],
+           [
+            "BT4-115",
+            2
+           ],
+           [
+            "BT5-035",
+            4
+           ],
+           [
+            "P-028",
+            3
+           ],
+           [
+            "ST3-04",
+            3
+           ],
+           [
+            "BT3-037",
+            4
+           ],
+           [
+            "BT4-042",
+            4
+           ],
+           [
+            "ST3-07",
+            3
+           ],
+           [
+            "BT1-057",
+            1
+           ],
+           [
+            "BT4-046",
+            4
+           ],
+           [
+            "BT5-042",
+            4
+           ],
+           [
+            "BT1-062",
+            3
+           ],
+           [
+            "BT5-045",
+            4
            ],
            [
             "BT4-091",
@@ -1768,12 +1861,12 @@
          "BT2-039"
         ],
         "ev": {
-         "ja": "紙2021年：海外大会の上位48枠中6枠｜Game8：Tier1",
-         "en": "Paper 2021: 6 of 48 top spots overseas | Game8: Tier 1",
-         "ko": "종이판 2021: 해외 대회 상위 48자리 중 6자리 | Game8: Tier1"
+         "ja": "実戦：シーズン2のマスターデッキ335個中40個（CardNexus）｜Game8：Tier1｜紙2021年：海外大会の上位48枠中6枠",
+         "en": "Real matches: 40 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 1 | Paper 2021: 6 of 48 top spots overseas",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 40개 (CardNexus) | Game8: Tier1 | 종이판 2021: 해외 대회 상위 48자리 중 6자리"
         },
         "why": {
-         "ja": "ホーリードラモンなどでセキュリティを回復し、アトミックブラスターやガイアフォースで攻めを受け止めます。オメガモン ズワルトDEFEATは、セキュリティからめくれるとコストなしで登場。弱点は、デジモンを並べた一斉攻撃です。",
+         "ja": "ホーリードラモンなどでセキュリティを回復し、アトミックブラスターやガイアフォースで攻めを受け止めます。オメガモン ズワルトDEFEATは、セキュリティからめくれると無料で登場。弱点は、デジモンを並べた一斉攻撃です。",
          "en": "It rebuilds security with cards like Magnadramon and stops attacks with Atomic Blaster and Gaia Force. Omnimon Zwart Defeat is played for free when it is revealed from security. Its weak point is a wide board attacking all at once.",
          "ko": "홀리드라몬 등으로 시큐리티를 회복하고, 아토믹 블래스터와 가이아 포스로 공격을 받아냅니다. 오메가몬 즈왈트 DEFEAT는 시큐리티에서 공개되면 공짜로 등장합니다. 디지몬을 여러 마리 깔아 한꺼번에 공격하는 덱에 약합니다."
         },
@@ -1851,6 +1944,95 @@
            ],
            [
             "BT5-095",
+            4
+           ],
+           [
+            "ST7-12",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-security-control-s2-089",
+           "2026/12/24"
+          ],
+          "eggs": [
+           [
+            "BT2-001",
+            4
+           ],
+           [
+            "ST7-01",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "BT1-011",
+            2
+           ],
+           [
+            "ST7-03",
+            3
+           ],
+           [
+            "ST8-06",
+            4
+           ],
+           [
+            "BT1-060",
+            4
+           ],
+           [
+            "BT2-020",
+            3
+           ],
+           [
+            "BT2-039",
+            3
+           ],
+           [
+            "BT2-066",
+            2
+           ],
+           [
+            "BT5-112",
+            4
+           ],
+           [
+            "BT4-096",
+            3
+           ],
+           [
+            "BT5-093",
+            3
+           ],
+           [
+            "BT3-098",
+            2
+           ],
+           [
+            "BT4-100",
+            3
+           ],
+           [
+            "BT5-095",
+            4
+           ],
+           [
+            "BT5-105",
+            2
+           ],
+           [
+            "ST1-16",
             4
            ],
            [
@@ -1940,6 +2122,583 @@
        },
        {
         "colors": [
+         "yellow",
+         "green"
+        ],
+        "name": {
+         "ja": "黄緑アグロ",
+         "en": "Yellow-Green Aggro",
+         "ko": "노랑·초록 어그로"
+        },
+        "keys": [
+         "BT5-099",
+         "BT5-035",
+         "BT2-049"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中17個（CardNexus）｜Game8：Tier2｜紙2021年：海外大会の上位48枠中8枠",
+         "en": "Real matches: 17 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 2 | Paper 2021: 8 of 48 top spots overseas",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 17개 (CardNexus) | Game8: Tier2 | 종이판 2021: 해외 대회 상위 48자리 중 8자리"
+        },
+        "why": {
+         "ja": "登場コストの軽いLv3を並べて、数で押し切ります。スパイラルマスカレードは、自分のデジモンが多いほど相手のDPを大きく下げます。弱点は、登場コスト3以下をまとめて消すアルティメットフレアのような全体除去です。",
+         "en": "It floods the board with cheap Level 3 Digimon and wins on numbers. The more Digimon you have, the more DP Spiral Masquerade takes away. Its weak point is mass removal such as Ultimate Flare, which deletes everything with a play cost of 3 or less.",
+         "ko": "등장 코스트가 싼 Lv3을 깔아 수로 밀어붙입니다. 스파이럴 마스커레이드는 내 디지몬이 많을수록 상대 DP를 더 크게 깎습니다. 등장 코스트 3 이하를 모두 소멸시키는 얼티메이트 플레어 같은 전체 제거에 약합니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/862913",
+           "2026/12/23"
+          ],
+          "code": "101960061",
+          "eggs": [
+           [
+            "BT5-003",
+            4
+           ],
+           [
+            "BT3-003",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "BT4-038",
+            3
+           ],
+           [
+            "P-028",
+            4
+           ],
+           [
+            "BT5-033",
+            3
+           ],
+           [
+            "BT5-035",
+            4
+           ],
+           [
+            "ST3-02",
+            2
+           ],
+           [
+            "BT4-007",
+            4
+           ],
+           [
+            "BT4-036",
+            4
+           ],
+           [
+            "BT1-046",
+            2
+           ],
+           [
+            "BT4-050",
+            4
+           ],
+           [
+            "BT3-034",
+            4
+           ],
+           [
+            "BT3-044",
+            4
+           ],
+           [
+            "BT3-037",
+            2
+           ],
+           [
+            "BT2-049",
+            4
+           ],
+           [
+            "BT4-104",
+            2
+           ],
+           [
+            "BT5-099",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-yellow-turuiemon-s2-180",
+           "2026/12/23"
+          ],
+          "eggs": [
+           [
+            "BT3-003",
+            4
+           ],
+           [
+            "BT5-003",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "BT1-045",
+            4
+           ],
+           [
+            "BT1-046",
+            4
+           ],
+           [
+            "BT2-034",
+            2
+           ],
+           [
+            "BT3-034",
+            4
+           ],
+           [
+            "BT3-044",
+            4
+           ],
+           [
+            "BT3-046",
+            2
+           ],
+           [
+            "BT4-036",
+            4
+           ],
+           [
+            "BT4-050",
+            4
+           ],
+           [
+            "BT5-035",
+            4
+           ],
+           [
+            "P-028",
+            4
+           ],
+           [
+            "BT3-037",
+            3
+           ],
+           [
+            "BT2-049",
+            2
+           ],
+           [
+            "BT1-087",
+            2
+           ],
+           [
+            "BT4-104",
+            3
+           ],
+           [
+            "BT5-099",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "シンガポールの店舗大会 1位",
+           "en": "1st, store event (Singapore)",
+           "ko": "싱가포르 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/04/11"
+          ],
+          "eggs": [
+           [
+            "BT1-006",
+            1
+           ],
+           [
+            "BT3-003",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-045",
+            4
+           ],
+           [
+            "BT1-046",
+            3
+           ],
+           [
+            "BT3-034",
+            3
+           ],
+           [
+            "BT4-036",
+            4
+           ],
+           [
+            "BT5-035",
+            4
+           ],
+           [
+            "P-028",
+            4
+           ],
+           [
+            "ST3-02",
+            4
+           ],
+           [
+            "BT3-037",
+            4
+           ],
+           [
+            "BT4-104",
+            4
+           ],
+           [
+            "BT5-099",
+            4
+           ],
+           [
+            "BT2-049",
+            4
+           ],
+           [
+            "BT3-044",
+            4
+           ],
+           [
+            "BT4-050",
+            4
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "red"
+        ],
+        "name": {
+         "ja": "赤シャウトモンDX",
+         "en": "Red Shoutmon DX",
+         "ko": "빨강 샤우트몬 DX"
+        },
+        "keys": [
+         "BT5-019",
+         "BT5-017",
+         "BT5-014"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中15個（CardNexus）｜Game8：Tier2｜紙2021年：海外の地区大会でトップ8",
+         "en": "Real matches: 15 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 2 | Paper 2021: top 8 at an overseas regional",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 15개 (CardNexus) | Game8: Tier2 | 종이판 2021: 해외 지역 대회 8강"
+        },
+        "why": {
+         "ja": "≪進撃≫と≪セキュリティアタック+1≫を1体に重ねて、一気に勝負を決めるデッキです。シャウトモンDXは進化時、進化元のオメガシャウトモンかジークグレイモン1枚ごとに、DP5000以下の相手1体を消滅させます。弱点は、育てた1体を止められると立て直しにくいことです。",
+         "en": "It stacks <Blitz> and <Security Attack +1> on one Digimon to finish in a single push. When Shoutmon DX digivolves, it also deletes 1 opposing Digimon with 5000 DP or less for each OmniShoutmon or ZeigGreymon under it. Its weak point is recovering once that one attacker is stopped.",
+         "ko": "<진격>과 <시큐리티 어택 +1>을 1마리에 겹쳐 한 번에 승부를 내는 덱입니다. 샤우트몬 DX는 진화할 때, 진화원의 오메가샤우트몬이나 지크그레이몬 1장마다 DP 5000 이하 상대 1마리를 소멸시킵니다. 키운 1마리가 막히면 다시 일어서기 어려운 것이 약점입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/860968",
+           "2026/12/23"
+          ],
+          "code": "101959406",
+          "eggs": [
+           [
+            "BT2-001",
+            1
+           ],
+           [
+            "ST1-01",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-010",
+            2
+           ],
+           [
+            "BT5-007",
+            3
+           ],
+           [
+            "BT5-009",
+            4
+           ],
+           [
+            "ST1-03",
+            4
+           ],
+           [
+            "BT4-011",
+            2
+           ],
+           [
+            "ST1-07",
+            4
+           ],
+           [
+            "ST1-06",
+            2
+           ],
+           [
+            "BD5-002",
+            3
+           ],
+           [
+            "BT4-015",
+            3
+           ],
+           [
+            "BT4-017",
+            1
+           ],
+           [
+            "BT5-014",
+            4
+           ],
+           [
+            "BT5-019",
+            4
+           ],
+           [
+            "BT5-017",
+            4
+           ],
+           [
+            "BT5-086",
+            3
+           ],
+           [
+            "BT3-112",
+            1
+           ],
+           [
+            "BT1-085",
+            3
+           ],
+           [
+            "ST1-16",
+            1
+           ],
+           [
+            "P-035",
+            2
+           ]
+          ]
+         },
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-red-zeiggreymon-s2-324",
+           "2026/12/23"
+          ],
+          "eggs": [
+           [
+            "BT2-001",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-009",
+            4
+           ],
+           [
+            "BT5-009",
+            4
+           ],
+           [
+            "ST1-02",
+            2
+           ],
+           [
+            "ST7-02",
+            4
+           ],
+           [
+            "BD5-002",
+            4
+           ],
+           [
+            "BT5-012",
+            3
+           ],
+           [
+            "ST1-07",
+            4
+           ],
+           [
+            "BD1-005",
+            2
+           ],
+           [
+            "BT4-015",
+            3
+           ],
+           [
+            "BT5-014",
+            4
+           ],
+           [
+            "BT5-017",
+            3
+           ],
+           [
+            "BT5-019",
+            4
+           ],
+           [
+            "BT5-086",
+            1
+           ],
+           [
+            "BT1-085",
+            1
+           ],
+           [
+            "P-035",
+            3
+           ],
+           [
+            "ST1-16",
+            2
+           ],
+           [
+            "ST7-12",
+            2
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "シンガポールの店舗大会 1位",
+           "en": "1st, store event (Singapore)",
+           "ko": "싱가포르 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/05/02"
+          ],
+          "eggs": [
+           [
+            "BT5-001",
+            1
+           ],
+           [
+            "ST1-01",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-009",
+            1
+           ],
+           [
+            "BT5-009",
+            4
+           ],
+           [
+            "ST1-03",
+            4
+           ],
+           [
+            "ST7-02",
+            4
+           ],
+           [
+            "BT1-019",
+            4
+           ],
+           [
+            "BT5-012",
+            2
+           ],
+           [
+            "ST1-07",
+            4
+           ],
+           [
+            "BT1-114",
+            1
+           ],
+           [
+            "BT4-017",
+            2
+           ],
+           [
+            "BT5-014",
+            4
+           ],
+           [
+            "ST7-08",
+            1
+           ],
+           [
+            "BT5-017",
+            4
+           ],
+           [
+            "BT5-019",
+            4
+           ],
+           [
+            "BT5-086",
+            3
+           ],
+           [
+            "BT5-111",
+            2
+           ],
+           [
+            "BT1-085",
+            2
+           ],
+           [
+            "P-035",
+            1
+           ],
+           [
+            "ST7-11",
+            3
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
          "green"
         ],
         "name": {
@@ -1953,9 +2712,9 @@
          "BT5-050"
         ],
         "ev": {
-         "ja": "紙2021年：海外大会の上位48枠中8枠（緑全体）｜Game8：Tier1",
-         "en": "Paper 2021: 8 of 48 top spots overseas (all green) | Game8: Tier 1",
-         "ko": "종이판 2021: 해외 대회 상위 48자리 중 8자리 (초록 전체) | Game8: Tier1"
+         "ja": "実戦：シーズン2のマスターデッキ335個中14個（CardNexus）｜Game8：Tier1｜紙2021年：海外大会の上位48枠中8枠（緑全体）",
+         "en": "Real matches: 14 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 1 | Paper 2021: 8 of 48 top spots overseas (all green)",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 14개 (CardNexus) | Game8: Tier1 | 종이판 2021: 해외 대회 상위 48자리 중 8자리 (초록 전체)"
         },
         "why": {
          "ja": "ニーズヘッグモンが進化したときの≪デジバースト4≫で、レスト状態の相手デジモンをまとめてデッキの下へ戻します。新カードのラフレシモンは、デジバーストするたび（ターンに1回）相手1体のアタックとブロックを封じます。弱点は、進化元がそろうまで遅いことです。",
@@ -2057,6 +2816,111 @@
           ]
          },
          {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-green-rafflesimon-s2-112",
+           "2026/12/23"
+          ],
+          "eggs": [
+           [
+            "BT2-004",
+            1
+           ],
+           [
+            "BT5-004",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-042",
+            2
+           ],
+           [
+            "BT3-046",
+            2
+           ],
+           [
+            "BT5-047",
+            2
+           ],
+           [
+            "P-032",
+            4
+           ],
+           [
+            "ST4-03",
+            3
+           ],
+           [
+            "BT1-071",
+            3
+           ],
+           [
+            "BT5-050",
+            4
+           ],
+           [
+            "ST4-08",
+            4
+           ],
+           [
+            "BT2-047",
+            1
+           ],
+           [
+            "BT2-048",
+            1
+           ],
+           [
+            "BT3-054",
+            4
+           ],
+           [
+            "BT4-059",
+            2
+           ],
+           [
+            "BD4-006",
+            2
+           ],
+           [
+            "BT4-062",
+            3
+           ],
+           [
+            "BT5-056",
+            2
+           ],
+           [
+            "BT4-090",
+            1
+           ],
+           [
+            "BT1-089",
+            3
+           ],
+           [
+            "BT1-110",
+            2
+           ],
+           [
+            "BT3-103",
+            1
+           ],
+           [
+            "P-038",
+            4
+           ]
+          ]
+         },
+         {
           "k": "paper",
           "note": {
            "ja": "日本の店舗大会 1位",
@@ -2154,6 +3018,501 @@
       "decks": [
        {
         "colors": [
+         "red",
+         "black",
+         "yellow",
+         "green",
+         "blue"
+        ],
+        "name": {
+         "ja": "多色究極体コントロール",
+         "en": "Multicolor Mega Control",
+         "ko": "다색 궁극체 컨트롤"
+        },
+        "keys": [
+         "BT3-019",
+         "BT5-086",
+         "BT5-112"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中14個（CardNexus）｜Game8：Tier2",
+         "en": "Real matches: 14 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 2",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 14개 (CardNexus) | Game8: Tier2"
+        },
+        "why": {
+         "ja": "Lv4・5を使わず、登場コスト10〜11のLv6を手札から直接出します。生き残れば、オメガモンやラグナロードモンなどのLv7へ進化して押し切ります。BD-05では、オメガモン ズワルトDEFEATなどが加わりました。弱点は、最初の数ターンに1体ずつしか出せず、速攻に押されやすいことです。",
+         "en": "It skips Level 4s and 5s and plays Level 6s (play cost 10–11) straight from the hand. If they survive, they digivolve into Level 7s like Omnimon and RagnaLoardmon to finish. BD-05 adds cards such as Omnimon Zwart Defeat. Its weak point is fast aggro, because it can only play one Digimon a turn early on.",
+         "ko": "Lv4·5 없이, 등장 코스트 10~11인 Lv6을 패에서 바로 냅니다. 살아남으면 오메가몬이나 라그나로드몬 같은 Lv7로 진화해 밀어붙입니다. BD-05에서는 오메가몬 즈왈트 DEFEAT 등이 더해졌습니다. 초반에는 한 턴에 1마리씩만 낼 수 있어 빠른 어그로에 약합니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/849829",
+           "2026/12/23"
+          ],
+          "eggs": [
+           [
+            "BT2-001",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "ST7-03",
+            4
+           ],
+           [
+            "BT2-066",
+            2
+           ],
+           [
+            "ST7-09",
+            3
+           ],
+           [
+            "ST1-10",
+            1
+           ],
+           [
+            "BT3-016",
+            4
+           ],
+           [
+            "BT3-072",
+            4
+           ],
+           [
+            "BT2-018",
+            2
+           ],
+           [
+            "BT2-039",
+            4
+           ],
+           [
+            "BT3-112",
+            3
+           ],
+           [
+            "BT5-112",
+            4
+           ],
+           [
+            "BT5-111",
+            2
+           ],
+           [
+            "BT1-084",
+            2
+           ],
+           [
+            "BT5-093",
+            4
+           ],
+           [
+            "BT5-088",
+            3
+           ],
+           [
+            "BT4-100",
+            2
+           ],
+           [
+            "ST1-16",
+            4
+           ],
+           [
+            "ST7-12",
+            2
+           ]
+          ],
+          "code": "101962656"
+         },
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-ragnaloardmon-s2-218",
+           "2026/12/23"
+          ],
+          "eggs": [
+           [
+            "BT3-002",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT3-021",
+            4
+           ],
+           [
+            "BT2-018",
+            4
+           ],
+           [
+            "BT2-064",
+            4
+           ],
+           [
+            "BT2-066",
+            2
+           ],
+           [
+            "BT3-016",
+            4
+           ],
+           [
+            "BT3-072",
+            4
+           ],
+           [
+            "BT4-018",
+            4
+           ],
+           [
+            "BT4-073",
+            2
+           ],
+           [
+            "ST1-10",
+            2
+           ],
+           [
+            "BT1-084",
+            2
+           ],
+           [
+            "BT2-083",
+            2
+           ],
+           [
+            "BT3-019",
+            3
+           ],
+           [
+            "BT3-112",
+            2
+           ],
+           [
+            "BT5-086",
+            1
+           ],
+           [
+            "BT5-112",
+            1
+           ],
+           [
+            "SD2-07",
+            4
+           ],
+           [
+            "ST2-15",
+            2
+           ],
+           [
+            "ST2-16",
+            3
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "purple"
+        ],
+        "name": {
+         "ja": "紫リリスモン（リリスズワルト）",
+         "en": "Purple Lilithmon (Lilith Zwart)",
+         "ko": "보라 리리스몬 (리리즈왈트)"
+        },
+        "keys": [
+         "BT3-091",
+         "BT5-087",
+         "BT4-111"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中8個（CardNexus）｜Game8：Tier2｜紙2021年：日本の店舗大会で優勝、海外サイトの評価はTier1.5",
+         "en": "Real matches: 8 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 2 | Paper 2021: won store events in Japan, rated Tier 1.5 by an overseas site",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 8개 (CardNexus) | Game8: Tier2 | 종이판 2021: 일본 매장 대회 우승, 해외 사이트 평가 Tier1.5"
+        },
+        "why": {
+         "ja": "リリスモンは、オプションを使うとメモリー+2（ターンに1回）。トラッシュが10枚以上なら、進化時に紫のオプションを2枚まで回収できます。増やしたメモリーでオメガモン ズワルトへつなぎます。弱点は序盤の速攻と、自分のデッキ切れです。",
+         "en": "Lilithmon gains 2 memory when you use an Option (once per turn), and with 10+ cards in the trash it returns up to 2 purple Options to hand when digivolving. That memory carries you into Omnimon Zwart. Its weak points are early rushes and decking yourself out.",
+         "ko": "리리스몬이 있으면 옵션을 쓸 때 메모리가 2 늘어납니다(턴에 1번). 트래시가 10장 이상이면 진화할 때 보라 옵션을 2장까지 패로 가져옵니다. 이렇게 모은 메모리로 오메가몬 즈왈트까지 잇습니다. 초반 속공에 약하고, 내 덱이 먼저 바닥날 수도 있습니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/851415",
+           "2026/12/23"
+          ],
+          "code": "101960509",
+          "eggs": [
+           [
+            "BT3-006",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-069",
+            4
+           ],
+           [
+            "BT2-068",
+            4
+           ],
+           [
+            "BT3-077",
+            2
+           ],
+           [
+            "BT4-079",
+            4
+           ],
+           [
+            "BT2-072",
+            2
+           ],
+           [
+            "BT3-083",
+            4
+           ],
+           [
+            "ST6-08",
+            4
+           ],
+           [
+            "BT3-088",
+            4
+           ],
+           [
+            "BT5-079",
+            4
+           ],
+           [
+            "BT3-091",
+            4
+           ],
+           [
+            "BT5-087",
+            4
+           ],
+           [
+            "BT5-091",
+            3
+           ],
+           [
+            "BT4-111",
+            3
+           ],
+           [
+            "BT5-109",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-purple-white-omnimon-zwart-s2-064",
+           "2026/12/24"
+          ],
+          "eggs": [
+           [
+            "BT3-006",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT5-071",
+            4
+           ],
+           [
+            "BT3-077",
+            4
+           ],
+           [
+            "BT2-070",
+            4
+           ],
+           [
+            "BT3-083",
+            3
+           ],
+           [
+            "BT2-072",
+            2
+           ],
+           [
+            "ST6-08",
+            4
+           ],
+           [
+            "BT2-077",
+            1
+           ],
+           [
+            "BT5-079",
+            4
+           ],
+           [
+            "BT3-088",
+            3
+           ],
+           [
+            "BT5-082",
+            3
+           ],
+           [
+            "BT3-091",
+            3
+           ],
+           [
+            "BT5-087",
+            4
+           ],
+           [
+            "BT5-091",
+            2
+           ],
+           [
+            "BT5-093",
+            1
+           ],
+           [
+            "BT4-111",
+            3
+           ],
+           [
+            "P-040",
+            3
+           ],
+           [
+            "BT5-109",
+            2
+           ]
+          ]
+         },
+         {
+          "k": "paper",
+          "note": {
+           "ja": "日本の店舗大会 1位",
+           "en": "1st, store event (Japan)",
+           "ko": "일본 매장 대회 1위"
+          },
+          "src": [
+           "Digimon Card Meta",
+           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
+           "2021/04/25"
+          ],
+          "eggs": [
+           [
+            "BT2-008",
+            1
+           ],
+           [
+            "BT3-006",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-070",
+            3
+           ],
+           [
+            "BT3-077",
+            3
+           ],
+           [
+            "BT4-079",
+            3
+           ],
+           [
+            "BT5-071",
+            2
+           ],
+           [
+            "BT2-072",
+            4
+           ],
+           [
+            "BT3-083",
+            3
+           ],
+           [
+            "ST6-08",
+            4
+           ],
+           [
+            "BT2-077",
+            2
+           ],
+           [
+            "BT3-088",
+            2
+           ],
+           [
+            "BT5-079",
+            4
+           ],
+           [
+            "BT3-091",
+            4
+           ],
+           [
+            "BT5-082",
+            2
+           ],
+           [
+            "BT5-087",
+            4
+           ],
+           [
+            "BT2-090",
+            1
+           ],
+           [
+            "BT5-093",
+            3
+           ],
+           [
+            "BT4-111",
+            3
+           ],
+           [
+            "P-040",
+            1
+           ],
+           [
+            "BT5-109",
+            2
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
          "purple"
         ],
         "name": {
@@ -2167,9 +3526,9 @@
          "BT5-109"
         ],
         "ev": {
-         "ja": "紙2021年：海外大会の上位48枠中4枠（紫全体）｜Game8：Tier1",
-         "en": "Paper 2021: 4 of 48 top spots overseas (all purple) | Game8: Tier 1",
-         "ko": "종이판 2021: 해외 대회 상위 48자리 중 4자리 (보라 전체) | Game8: Tier1"
+         "ja": "実戦：シーズン2のマスターデッキ335個中3個（CardNexus）｜Game8：Tier1｜紙2021年：海外大会の上位48枠中4枠（紫全体）",
+         "en": "Real matches: 3 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 1 | Paper 2021: 4 of 48 top spots overseas (all purple)",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 3개 (CardNexus) | Game8: Tier1 | 종이판 2021: 해외 대회 상위 48자리 중 4자리 (보라 전체)"
         },
         "why": {
          "ja": "カオスデュークモンは進化時、自分の他のデジモン1体と引き換えに、Lv5以下の相手1体を消滅させます。倒れた分は、トラッシュから紫のLv3を出して補います（ターンに1回）。弱点は準備の遅さ。「究極合体デジモンへの融合！」は、シーズン4以降に禁止か制限の予定です。",
@@ -2246,6 +3605,91 @@
            ],
            [
             "BT5-087",
+            3
+           ],
+           [
+            "BT5-093",
+            3
+           ],
+           [
+            "BT5-109",
+            2
+           ],
+           [
+            "P-040",
+            3
+           ]
+          ]
+         },
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-purple-omnimon-zwart-defeat-s2-234",
+           "2026/12/23"
+          ],
+          "eggs": [
+           [
+            "BT3-006",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-069",
+            4
+           ],
+           [
+            "BT2-070",
+            2
+           ],
+           [
+            "BT3-077",
+            4
+           ],
+           [
+            "BT5-071",
+            3
+           ],
+           [
+            "BT2-072",
+            4
+           ],
+           [
+            "BT2-074",
+            4
+           ],
+           [
+            "ST6-08",
+            4
+           ],
+           [
+            "BD5-007",
+            2
+           ],
+           [
+            "BT2-077",
+            1
+           ],
+           [
+            "BT5-079",
+            4
+           ],
+           [
+            "BT5-081",
+            4
+           ],
+           [
+            "BT5-087",
+            3
+           ],
+           [
+            "BT5-112",
             3
            ],
            [
@@ -2383,184 +3827,207 @@
        },
        {
         "colors": [
-         "yellow",
+         "blue",
          "green"
         ],
         "name": {
-         "ja": "黄緑アグロ",
-         "en": "Yellow-Green Aggro",
-         "ko": "노랑·초록 어그로"
+         "ja": "青緑インペリアルドラモン",
+         "en": "Blue-Green Imperialdramon",
+         "ko": "청록 황제드라몬"
         },
         "keys": [
-         "BT5-099",
-         "BT5-035",
-         "BT2-049"
+         "BT3-031",
+         "BT3-055",
+         "BT5-086"
         ],
         "ev": {
-         "ja": "紙2021年：海外大会の上位48枠中8枠｜Game8：Tier2｜実戦：シーズン2初日のマスター到達報告4件中1件（DCinside）",
-         "en": "Paper 2021: 8 of 48 top spots overseas | Game8: Tier 2 | Real matches: 1 of 4 Master posts on day 1 of Season 2 (DCinside)",
-         "ko": "종이판 2021: 해외 대회 상위 48자리 중 8자리 | Game8: Tier2 | 실전: 시즌 2 첫날 마스터 달성 글 4건 중 1건 (디시)"
+         "ja": "実戦：シーズン2のマスターデッキ335個中13個（CardNexus）｜Game8：Tier3",
+         "en": "Real matches: 13 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 3",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 13개 (CardNexus) | Game8: Tier3"
         },
         "why": {
-         "ja": "登場コストの軽いLv3を並べて、数で押し切ります。スパイラルマスカレードは、自分のデジモンが多いほど相手のDPを大きく下げます。弱点は、登場コスト3以下をまとめて消すアルティメットフレアのような全体除去です。",
-         "en": "It floods the board with cheap Level 3 Digimon and wins on numbers. The more Digimon you have, the more DP Spiral Masquerade takes away. Its weak point is mass removal such as Ultimate Flare, which deletes everything with a play cost of 3 or less.",
-         "ko": "등장 코스트가 싼 Lv3을 깔아 수로 밀어붙입니다. 스파이럴 마스커레이드는 내 디지몬이 많을수록 상대 DP를 더 크게 깎습니다. 등장 코스트 3 이하를 모두 소멸시키는 얼티메이트 플레어 같은 전체 제거에 약합니다."
+         "ja": "≪ジャミング≫を持つデジモンと、アクティブにする効果で、1ターンに何度も攻撃します。新しいオメガモン（BT5-086）を最後の一押しに入れたリストが、マスターに到達しています。弱点は、ブロッカーを並べるデッキです。",
+         "en": "It attacks several times in one turn with <Jamming> Digimon and unsuspend effects. Lists that finish with the new Omnimon (BT5-086) have reached Master. Its weak point is a deck that lines up Blockers.",
+         "ko": "<재밍> 디지몬과 다시 일으키는 효과로 한 턴에 여러 번 공격합니다. 새 오메가몬(BT5-086)을 마무리로 넣은 리스트가 마스터에 올랐습니다. 블로커를 여러 마리 세우는 덱에 약합니다."
         },
         "lists": [
          {
           "k": "aly",
           "src": [
            "Game8",
-           "https://game8.jp/digimonalysion/862913",
+           "https://game8.jp/digimonalysion/843882",
            "2026/12/23"
           ],
-          "code": "101960061",
           "eggs": [
            [
-            "BT5-003",
+            "BT3-002",
             4
-           ],
-           [
-            "BT3-003",
-            1
            ]
           ],
           "main": [
            [
-            "BT4-038",
+            "BT1-030",
             3
            ],
            [
-            "P-028",
+            "BT1-028",
+            2
+           ],
+           [
+            "BT3-021",
             4
            ],
            [
-            "BT5-033",
+            "BT4-023",
             3
            ],
            [
-            "BT5-035",
+            "BT1-037",
             4
            ],
            [
-            "ST3-02",
+            "BT3-025",
+            3
+           ],
+           [
+            "BT4-025",
             2
            ],
            [
-            "BT4-007",
-            4
+            "BT4-030",
+            1
            ],
            [
-            "BT4-036",
-            4
-           ],
-           [
-            "BT1-046",
+            "ST8-08",
             2
            ],
            [
-            "BT4-050",
+            "BT3-055",
             4
            ],
            [
-            "BT3-034",
+            "BT3-027",
+            3
+           ],
+           [
+            "BT3-111",
+            1
+           ],
+           [
+            "BT3-031",
             4
            ],
            [
-            "BT3-044",
+            "BT1-084",
+            3
+           ],
+           [
+            "BT5-086",
+            1
+           ],
+           [
+            "BT3-093",
             4
            ],
            [
-            "BT3-037",
-            2
+            "ST2-13",
+            3
            ],
            [
-            "BT2-049",
-            4
-           ],
-           [
-            "BT4-104",
-            2
-           ],
-           [
-            "BT5-099",
-            4
+            "P-036",
+            3
            ]
           ]
          },
          {
-          "k": "paper",
+          "k": "aly",
           "note": {
-           "ja": "シンガポールの店舗大会 1位",
-           "en": "1st, store event (Singapore)",
-           "ko": "싱가포르 매장 대회 1위"
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
           },
           "src": [
-           "Digimon Card Meta",
-           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
-           "2021/04/11"
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-blue-imperialdramon-dragon-mode-s2-109",
+           "2026/12/23"
           ],
           "eggs": [
            [
-            "BT1-006",
+            "BT1-003",
             1
            ],
            [
-            "BT3-003",
+            "BT3-002",
             4
            ]
           ],
           "main": [
            [
-            "BT1-045",
+            "BT1-028",
             4
            ],
            [
-            "BT1-046",
-            3
+            "BT1-029",
+            1
            ],
            [
-            "BT3-034",
-            3
-           ],
-           [
-            "BT4-036",
+            "BT2-021",
             4
            ],
            [
-            "BT5-035",
+            "BT3-021",
             4
            ],
            [
-            "P-028",
+            "BT1-037",
+            2
+           ],
+           [
+            "BT4-024",
+            2
+           ],
+           [
+            "BT4-025",
+            2
+           ],
+           [
+            "BT5-026",
             4
            ],
            [
-            "ST3-02",
+            "ST2-07",
+            2
+           ],
+           [
+            "BT3-027",
             4
            ],
            [
-            "BT3-037",
+            "BT3-055",
             4
            ],
            [
-            "BT4-104",
+            "BT3-031",
             4
            ],
            [
-            "BT5-099",
+            "BT4-062",
+            1
+           ],
+           [
+            "BT5-086",
+            2
+           ],
+           [
+            "BT3-093",
             4
            ],
            [
-            "BT2-049",
-            4
+            "P-036",
+            2
            ],
            [
-            "BT3-044",
-            4
-           ],
-           [
-            "BT4-050",
+            "ST2-16",
             4
            ]
           ]
@@ -2569,98 +4036,183 @@
        },
        {
         "colors": [
-         "purple"
+         "red"
         ],
         "name": {
-         "ja": "紫リリスモン（リリスズワルト）",
-         "en": "Purple Lilithmon (Lilith Zwart)",
-         "ko": "보라 리리스몬 (리리즈왈트)"
+         "ja": "赤グレイモンアグロ",
+         "en": "Red Greymon Aggro",
+         "ko": "빨강 그레이몬 어그로"
         },
         "keys": [
-         "BT3-091",
-         "BT5-087",
-         "BT4-111"
+         "P-010",
+         "ST7-06",
+         "ST7-12"
         ],
         "ev": {
-         "ja": "紙2021年：日本の店舗大会で優勝、海外サイトの評価はTier1.5｜Game8：Tier2",
-         "en": "Paper 2021: won store events in Japan, rated Tier 1.5 by an overseas site | Game8: Tier 2",
-         "ko": "종이판 2021: 일본 매장 대회 우승, 해외 사이트 평가 Tier1.5 | Game8: Tier2"
+         "ja": "実戦：シーズン2のマスターデッキ335個中3個（CardNexus）｜Game8：Tier2｜紙2021年：日本の店舗大会で優勝",
+         "en": "Real matches: 3 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 2 | Paper 2021: won store events in Japan",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 3개 (CardNexus) | Game8: Tier2 | 종이판 2021: 일본 매장 대회 우승"
         },
         "why": {
-         "ja": "リリスモンは、オプションを使うとメモリー+2（ターンに1回）。トラッシュが10枚以上なら、進化時に紫のオプションを2枚まで回収できます。増やしたメモリーでオメガモン ズワルトへつなぎます。弱点は序盤の速攻と、自分のデッキ切れです。",
-         "en": "Lilithmon gains 2 memory when you use an Option (once per turn), and with 10+ cards in the trash it returns up to 2 purple Options to hand when digivolving. That memory carries you into Omnimon Zwart. Its weak points are early rushes and decking yourself out.",
-         "ko": "리리스몬이 있으면 옵션을 쓸 때 메모리가 2 늘어납니다(턴에 1번). 트래시가 10장 이상이면 진화할 때 보라 옵션을 2장까지 패로 가져옵니다. 이렇게 모은 메모리로 오메가몬 즈왈트까지 잇습니다. 초반 속공에 약하고, 내 덱이 먼저 바닥날 수도 있습니다."
+         "ja": "アグモンとグレイモンで序盤から攻め続けます。グレイモン（P-010）は、進化元に「アグモン」があると≪セキュリティアタック+1≫。除去オプションはセキュリティからも働きます。弱点は、DPの高い大型デジモンです。",
+         "en": "It attacks from the first turns with Agumon and Greymon. Greymon (P-010) has <Security Attack +1> while \"Agumon\" is in its digivolution cards, and the removal Options also work from security. Its weak point is big Digimon with high DP.",
+         "ko": "아구몬과 그레이몬으로 초반부터 계속 공격합니다. 그레이몬(P-010)은 진화원에 '아구몬'이 있으면 <시큐리티 어택 +1>을 얻습니다. 제거 옵션은 시큐리티에서도 발동합니다. DP가 높은 대형 디지몬에 약합니다."
         },
         "lists": [
          {
           "k": "aly",
           "src": [
            "Game8",
-           "https://game8.jp/digimonalysion/851415",
+           "https://game8.jp/digimonalysion/863455",
            "2026/12/23"
           ],
-          "code": "101960509",
+          "code": "101959676",
           "eggs": [
            [
-            "BT3-006",
+            "ST1-01",
+            1
+           ],
+           [
+            "BT5-001",
             4
            ]
           ],
           "main": [
            [
-            "BT2-069",
-            4
-           ],
-           [
-            "BT2-068",
-            4
-           ],
-           [
-            "BT3-077",
+            "BT1-011",
             2
            ],
            [
-            "BT4-079",
+            "BT1-010",
             4
            ],
            [
-            "BT2-072",
+            "P-009",
+            4
+           ],
+           [
+            "BT5-007",
+            4
+           ],
+           [
+            "ST7-02",
+            4
+           ],
+           [
+            "P-010",
+            4
+           ],
+           [
+            "BD5-002",
+            3
+           ],
+           [
+            "BT5-010",
+            4
+           ],
+           [
+            "ST7-06",
+            4
+           ],
+           [
+            "BT2-039",
             2
            ],
            [
-            "BT3-083",
+            "BT4-092",
             4
            ],
            [
-            "ST6-08",
+            "ST1-16",
             4
            ],
            [
-            "BT3-088",
-            4
-           ],
-           [
-            "BT5-079",
-            4
-           ],
-           [
-            "BT3-091",
-            4
-           ],
-           [
-            "BT5-087",
-            4
-           ],
-           [
-            "BT5-091",
+            "BT5-095",
             3
            ],
            [
-            "BT4-111",
+            "ST7-12",
+            4
+           ]
+          ]
+         },
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-red-magnadramon-s2-167",
+           "2026/12/24"
+          ],
+          "eggs": [
+           [
+            "BT5-001",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT1-011",
+            4
+           ],
+           [
+            "P-009",
+            4
+           ],
+           [
+            "ST1-03",
             3
            ],
            [
-            "BT5-109",
+            "ST7-02",
+            4
+           ],
+           [
+            "BT1-019",
+            2
+           ],
+           [
+            "BT4-011",
+            2
+           ],
+           [
+            "BT5-010",
+            2
+           ],
+           [
+            "P-010",
+            4
+           ],
+           [
+            "ST7-06",
+            4
+           ],
+           [
+            "ST8-06",
+            1
+           ],
+           [
+            "BT2-039",
+            4
+           ],
+           [
+            "BT4-092",
+            4
+           ],
+           [
+            "BT5-095",
+            4
+           ],
+           [
+            "ST1-16",
+            4
+           ],
+           [
+            "ST7-12",
             4
            ]
           ]
@@ -2675,100 +4227,87 @@
           "src": [
            "Digimon Card Meta",
            "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
-           "2021/04/25"
+           "2021/05/16"
           ],
           "eggs": [
            [
-            "BT2-008",
+            "BT2-001",
             1
            ],
            [
-            "BT3-006",
+            "BT5-001",
             4
            ]
           ],
           "main": [
            [
-            "BT2-070",
-            3
-           ],
-           [
-            "BT3-077",
-            3
-           ],
-           [
-            "BT4-079",
-            3
-           ],
-           [
-            "BT5-071",
-            2
-           ],
-           [
-            "BT2-072",
-            4
-           ],
-           [
-            "BT3-083",
-            3
-           ],
-           [
-            "ST6-08",
-            4
-           ],
-           [
-            "BT2-077",
-            2
-           ],
-           [
-            "BT3-088",
-            2
-           ],
-           [
-            "BT5-079",
-            4
-           ],
-           [
-            "BT3-091",
-            4
-           ],
-           [
-            "BT5-082",
-            2
-           ],
-           [
-            "BT5-087",
-            4
-           ],
-           [
-            "BT2-090",
+            "BT1-009",
             1
            ],
            [
-            "BT5-093",
-            3
+            "BT4-007",
+            4
            ],
            [
-            "BT4-111",
-            3
+            "P-009",
+            4
            ],
            [
-            "P-040",
+            "ST1-02",
             1
            ],
            [
-            "BT5-109",
+            "ST1-03",
+            4
+           ],
+           [
+            "ST7-02",
+            4
+           ],
+           [
+            "BT1-019",
+            4
+           ],
+           [
+            "BT4-011",
             2
+           ],
+           [
+            "P-010",
+            4
+           ],
+           [
+            "ST7-06",
+            4
+           ],
+           [
+            "BT4-092",
+            3
+           ],
+           [
+            "BT5-092",
+            1
+           ],
+           [
+            "BT5-095",
+            3
+           ],
+           [
+            "ST1-16",
+            4
+           ],
+           [
+            "ST7-12",
+            4
+           ],
+           [
+            "BT2-039",
+            3
            ]
           ]
          }
         ]
-       }
-      ]
-     },
-     {
-      "tier": "B",
-      "decks": [
+       },
        {
         "colors": [
          "blue"
@@ -2784,9 +4323,9 @@
          "P-012"
         ],
         "ev": {
-         "ja": "紙2021年：日本の店舗大会で優勝｜Game8：Tier2",
-         "en": "Paper 2021: won store events in Japan | Game8: Tier 2",
-         "ko": "종이판 2021: 일본 매장 대회 우승 | Game8: Tier2"
+         "ja": "実戦：シーズン2のマスターデッキ335個中1個（CardNexus）｜Game8：Tier2｜紙2021年：日本の店舗大会で優勝",
+         "en": "Real matches: 1 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 2 | Paper 2021: won store events in Japan",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 1개 (CardNexus) | Game8: Tier2 | 종이판 2021: 일본 매장 대회 우승"
         },
         "why": {
          "ja": "アルフォースブイドラモン（BT2-032）は、自分のターンに青のテイマーがレストするとアクティブになり、連続でアタックします。Game8版はBD-05のカードなし。紙版は、ST-08のカードを多く使った形です。弱点は、テイマーがそろうまで動けないことです。",
@@ -2888,6 +4427,123 @@
           ]
          },
          {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-blue-ulforceveedramon-s2-178",
+           "2026/12/23"
+          ],
+          "eggs": [
+           [
+            "BT2-002",
+            1
+           ],
+           [
+            "ST8-01",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BT2-021",
+            3
+           ],
+           [
+            "ST8-02",
+            4
+           ],
+           [
+            "ST8-03",
+            1
+           ],
+           [
+            "ST8-04",
+            2
+           ],
+           [
+            "BT4-024",
+            1
+           ],
+           [
+            "BT4-025",
+            1
+           ],
+           [
+            "BT5-026",
+            3
+           ],
+           [
+            "ST8-05",
+            4
+           ],
+           [
+            "BT2-028",
+            2
+           ],
+           [
+            "BT4-032",
+            2
+           ],
+           [
+            "ST8-08",
+            3
+           ],
+           [
+            "BT2-032",
+            2
+           ],
+           [
+            "ST8-10",
+            2
+           ],
+           [
+            "BT5-086",
+            1
+           ],
+           [
+            "BT2-084",
+            1
+           ],
+           [
+            "BT2-086",
+            3
+           ],
+           [
+            "BT3-093",
+            1
+           ],
+           [
+            "BT5-088",
+            1
+           ],
+           [
+            "P-012",
+            3
+           ],
+           [
+            "BT3-097",
+            1
+           ],
+           [
+            "P-036",
+            3
+           ],
+           [
+            "ST2-13",
+            4
+           ],
+           [
+            "ST8-12",
+            2
+           ]
+          ]
+         },
+         {
           "k": "paper",
           "note": {
            "ja": "日本の店舗大会 1位",
@@ -2977,112 +4633,118 @@
           ]
          }
         ]
-       },
+       }
+      ]
+     },
+     {
+      "tier": "B",
+      "decks": [
        {
         "colors": [
-         "green"
+         "black"
         ],
         "name": {
-         "ja": "緑グランクワガーモン",
-         "en": "Green GranKuwagamon",
-         "ko": "초록 그랜쿠가몬"
+         "ja": "黒ディアボロモン",
+         "en": "Black Diaboromon",
+         "ko": "검정 디아블로몬"
         },
         "keys": [
-         "P-025",
-         "BT4-090"
+         "BT5-085",
+         "BT5-084",
+         "BT5-090"
         ],
         "ev": {
-         "ja": "紙2021年：海外サイトの評価はTier1.5｜Game8：Tier3",
-         "en": "Paper 2021: rated Tier 1.5 by an overseas site | Game8: Tier 3",
-         "ko": "종이판 2021: 해외 사이트 평가 Tier1.5 | Game8: Tier3"
+         "ja": "実戦：シーズン2のマスターデッキ335個中14個（CardNexus）｜Game8：掲載なし",
+         "en": "Real matches: 14 of 335 Season 2 Master decks (CardNexus) | Game8: not listed",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 14개 (CardNexus) | Game8: 미수록"
         },
         "why": {
-         "ja": "コストを軽くしながらLv6まで一気に進化します。グランクワガーモンは進化元を2枚破棄するたびに≪セキュリティアタック+1≫を与え、カオスモンは進化時にアクティブになります。弱点は、進化元の破棄と≪退化≫です。",
-         "en": "It races up to Level 6 with reduced digivolution costs. GranKuwagamon gives <Security Attack +1> each time it trashes 2 of its digivolution cards, and Chaosmon unsuspends when digivolving. Its weak points are digivolution-card trashing and <De-Digivolve>.",
-         "ko": "진화 코스트를 줄이며 Lv6까지 빠르게 올라갑니다. 그랜쿠가몬은 진화원을 2장 버릴 때마다 <시큐리티 어택 +1>을 주고, 카오스몬은 진화할 때 일어납니다. 진화원을 버리게 하는 효과와 <퇴화>에 약합니다."
+         "ja": "ディアボロモン（BT5-084）は、進化するとトークンを1体出します。アーマゲモンは、自分のディアボロモン1体を消滅させると登場コストが12下がり、≪速攻≫ですぐに攻撃できます。Game8には載っていませんが、マスターでの数は多めです。弱点は、並べたトークンをまとめて消す効果です。",
+         "en": "Diaboromon (BT5-084) plays a Token when it digivolves. Armageddemon's play cost drops by 12 if you delete 1 of your Diaboromon, and with <Rush> it can attack right away. Game8 doesn't list this deck, but plenty of Master players use it. Its weak point is any effect that clears all the Tokens at once.",
+         "ko": "디아블로몬(BT5-084)은 진화하면 토큰을 1마리 내놓습니다. 아마게몬은 내 디아블로몬 1마리를 소멸시키면 등장 코스트가 12 줄고, <속공>으로 바로 공격합니다. Game8에는 없지만 마스터에서는 꽤 많이 쓰입니다. 늘어놓은 토큰을 한꺼번에 지우는 효과에 약합니다."
         },
         "lists": [
          {
           "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
           "src": [
-           "Game8",
-           "https://game8.jp/digimonalysion/862915",
-           "2026/12/23"
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-black-diaboromon-s2-141",
+           "2026/12/24"
           ],
-          "code": "101959539",
           "eggs": [
            [
-            "BT5-004",
-            4
+            "BT2-006",
+            2
            ],
            [
-            "BT4-004",
-            1
+            "BT5-005",
+            3
            ]
           ],
           "main": [
            [
-            "P-032",
+            "BT2-053",
             4
            ],
            [
-            "BT1-064",
+            "BT5-059",
             4
            ],
            [
-            "BT2-042",
+            "P-013",
             4
            ],
            [
-            "BT1-074",
-            2
-           ],
-           [
-            "BT5-050",
+            "BT2-059",
             4
            ],
            [
-            "ST4-08",
+            "BT5-063",
             4
            ],
            [
-            "BT1-072",
-            2
-           ],
-           [
-            "BT3-054",
-            4
-           ],
-           [
-            "BT4-059",
-            3
-           ],
-           [
-            "BT2-047",
+            "BT5-065",
             1
            ],
            [
-            "BT3-058",
-            3
-           ],
-           [
-            "P-025",
+            "BT2-062",
             4
            ],
            [
-            "BT4-090",
+            "BT5-067",
             4
            ],
            [
-            "BT1-089",
-            3
+            "BT5-084",
+            2
            ],
            [
-            "BT3-103",
-            1
+            "P-016",
+            4
            ],
            [
-            "P-038",
+            "BT5-085",
+            4
+           ],
+           [
+            "BT5-090",
+            4
+           ],
+           [
+            "BD2-010",
+            2
+           ],
+           [
+            "BT5-104",
+            2
+           ],
+           [
+            "BT5-105",
             3
            ]
           ]
@@ -3091,216 +4753,398 @@
        },
        {
         "colors": [
-         "red"
+         "blue"
         ],
         "name": {
-         "ja": "赤シャウトモンDX",
-         "en": "Red Shoutmon DX",
-         "ko": "빨강 샤우트몬 DX"
+         "ja": "青ユキナモン",
+         "en": "Blue Yukinamon",
+         "ko": "파랑 설녀몬"
         },
         "keys": [
-         "BT5-019",
-         "BT5-017",
-         "BT5-014"
+         "BD2-005",
+         "BT5-032",
+         "BT5-028"
         ],
         "ev": {
-         "ja": "紙2021年：海外の地区大会でトップ8｜Game8：Tier2",
-         "en": "Paper 2021: top 8 at an overseas regional | Game8: Tier 2",
-         "ko": "종이판 2021: 해외 지역 대회 8강 | Game8: Tier2"
+         "ja": "実戦：シーズン2のマスターデッキ335個中7個（CardNexus）｜Game8：掲載なし",
+         "en": "Real matches: 7 of 335 Season 2 Master decks (CardNexus) | Game8: not listed",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 7개 (CardNexus) | Game8: 미수록"
         },
         "why": {
-         "ja": "≪進撃≫と≪セキュリティアタック+1≫を1体に重ねて、一気に勝負を決めるデッキです。シャウトモンDXは進化時、進化元のオメガシャウトモンかジークグレイモン1枚ごとに、DP5000以下の相手1体を消滅させます。弱点は、育てた1体を止められると立て直しにくいことです。",
-         "en": "It stacks <Blitz> and <Security Attack +1> on one Digimon to finish in a single push. When Shoutmon DX digivolves, it also deletes 1 opposing Digimon with 5000 DP or less for each OmniShoutmon or ZeigGreymon under it. Its weak point is recovering once that one attacker is stopped.",
-         "ko": "<진격>과 <시큐리티 어택 +1>을 1마리에 겹쳐 한 번에 승부를 내는 덱입니다. 샤우트몬 DX는 진화할 때, 진화원의 오메가샤우트몬이나 지크그레이몬 1장마다 DP 5000 이하 상대 1마리를 소멸시킵니다. 키운 1마리가 막히면 다시 일어서기 어려운 것이 약점입니다."
+         "ja": "相手の進化元をはがし、バトルをDPではなく進化元の枚数で比べて、大型デジモンも倒します。新カードのヘクセブラウモンを混ぜたリストが、マスターに到達しています。弱点は、バトルをせずに除去する効果です。",
+         "en": "It strips digivolution cards and settles battles by digivolution card count instead of DP, so it can beat big Digimon. Lists that mix in the new Hexeblaumon have reached Master. Its weak point is removal that doesn't use battles.",
+         "ko": "상대의 진화원을 벗기고, 배틀을 DP가 아니라 진화원 개수로 비교해 큰 디지몬도 잡습니다. 새 카드 헥세블라우몬을 섞은 리스트가 마스터에 올랐습니다. 배틀 없이 제거하는 효과에 약합니다."
         },
         "lists": [
          {
           "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
           "src": [
-           "Game8",
-           "https://game8.jp/digimonalysion/860968",
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-blue-yukinamon-s2-128",
            "2026/12/23"
           ],
-          "code": "101959406",
           "eggs": [
            [
-            "BT2-001",
-            1
+            "BD2-001",
+            4
            ],
            [
-            "ST1-01",
-            4
+            "SD2-01",
+            1
            ]
           ],
           "main": [
            [
-            "BT1-010",
-            2
-           ],
-           [
-            "BT5-007",
-            3
-           ],
-           [
-            "BT5-009",
+            "BD2-002",
             4
            ],
            [
-            "ST1-03",
-            4
-           ],
-           [
-            "BT4-011",
+            "BT3-021",
             2
            ],
            [
-            "ST1-07",
-            4
-           ],
-           [
-            "ST1-06",
+            "P-004",
             2
            ],
            [
-            "BD5-002",
-            3
+            "SD2-02",
+            4
            ],
            [
-            "BT4-015",
-            3
+            "BD2-003",
+            4
            ],
            [
-            "BT4-017",
+            "BT4-025",
+            2
+           ],
+           [
+            "BT5-025",
             1
            ],
            [
-            "BT5-014",
+            "BT5-026",
+            2
+           ],
+           [
+            "SD2-03",
+            2
+           ],
+           [
+            "BD2-004",
             4
            ],
            [
-            "BT5-019",
-            4
+            "BT3-040",
+            1
            ],
            [
-            "BT5-017",
-            4
+            "BT5-028",
+            1
+           ],
+           [
+            "SD2-04",
+            2
+           ],
+           [
+            "BD2-005",
+            1
+           ],
+           [
+            "BT5-032",
+            2
+           ],
+           [
+            "SD2-05",
+            3
            ],
            [
             "BT5-086",
+            1
+           ],
+           [
+            "BD2-008",
+            2
+           ],
+           [
+            "BT3-093",
+            1
+           ],
+           [
+            "BT5-088",
+            1
+           ],
+           [
+            "SD2-06",
+            1
+           ],
+           [
+            "BT5-097",
+            1
+           ],
+           [
+            "P-036",
+            2
+           ],
+           [
+            "ST2-13",
             3
+           ],
+           [
+            "ST2-16",
+            1
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "purple"
+        ],
+        "name": {
+         "ja": "紫タクティモン",
+         "en": "Purple Tactimon",
+         "ko": "보라 택티몬"
+        },
+        "keys": [
+         "BD5-008",
+         "BD5-009",
+         "BD5-010"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中4個（CardNexus）｜Game8：Tier3",
+         "en": "Real matches: 4 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 3",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 4개 (CardNexus) | Game8: Tier3"
+        },
+        "why": {
+         "ja": "デジモンを並べず、1体で戦うデッキです。タクティモン（BD5-008）は進化するとアクティブになり、アタック時にLv4以下の相手1体を消滅させます（ターンに1回）。自分のデジモンが1体だけの間は、春日部ムクロが「魔人型」のDPを2000上げます。弱点は、その1体を除去されることです。",
+         "en": "It fights with one Digimon instead of a wide board. Tactimon (BD5-008) unsuspends when it digivolves, and when attacking it deletes 1 opposing Level 4 or lower Digimon (once per turn). While you have only 1 Digimon, Mukuro Kasukabe gives your [Wizard] Digimon +2000 DP. Its weak point is losing that one Digimon to removal.",
+         "ko": "디지몬을 늘어놓지 않고 1마리로 싸우는 덱입니다. 택티몬(BD5-008)은 진화하면 일어나고, 공격할 때 Lv4 이하 상대 1마리를 소멸시킵니다(턴에 1번). 내 디지몬이 1마리뿐이면 카스카베 무쿠로가 '마인형'의 DP를 2000 올립니다. 그 1마리가 제거되면 약합니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-purple-tactimon-s2-105",
+           "2026/12/24"
+          ],
+          "eggs": [
+           [
+            "BT3-006",
+            2
+           ],
+           [
+            "BD5-001",
+            3
+           ]
+          ],
+          "main": [
+           [
+            "BT2-069",
+            4
+           ],
+           [
+            "BT2-070",
+            2
+           ],
+           [
+            "BD5-005",
+            4
+           ],
+           [
+            "BT5-075",
+            4
+           ],
+           [
+            "BD5-006",
+            4
+           ],
+           [
+            "BT5-078",
+            4
+           ],
+           [
+            "BD5-007",
+            2
+           ],
+           [
+            "BT5-080",
+            1
+           ],
+           [
+            "BT5-082",
+            2
+           ],
+           [
+            "BD5-008",
+            1
+           ],
+           [
+            "BT5-112",
+            1
+           ],
+           [
+            "BT2-083",
+            1
+           ],
+           [
+            "BT4-097",
+            1
+           ],
+           [
+            "BD5-009",
+            4
+           ],
+           [
+            "BT2-090",
+            3
+           ],
+           [
+            "P-040",
+            4
+           ],
+           [
+            "BT5-107",
+            2
+           ],
+           [
+            "BT2-110",
+            2
+           ],
+           [
+            "BD5-010",
+            4
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "black"
+        ],
+        "name": {
+         "ja": "黒ゼファーガモン",
+         "en": "Black Zephagamon",
+         "ko": "검정 제퍼가몬"
+        },
+        "keys": [
+         "BD3-007",
+         "BT3-075"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中3個（CardNexus）｜Game8：Tier3",
+         "en": "Real matches: 3 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 3",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 3개 (CardNexus) | Game8: Tier3"
+        },
+        "why": {
+         "ja": "≪ブロッカー≫を無料で次々に出して壁を作り、クレニアムモンで効果による消滅から守ります。BD-05のカードを使わない形でも、マスターに到達しています。弱点は、DPを下げる効果と、デッキの下へ戻す効果です。",
+         "en": "It keeps playing <Blocker> Digimon for free to build a wall, and Craniamon protects them from being deleted by effects. A list with no BD-05 cards has reached Master. Its weak points are DP reduction and effects that return Digimon to the deck.",
+         "ko": "<블로커>를 공짜로 계속 꺼내 벽을 세우고, 크레니엄몬으로 효과에 의한 소멸을 막습니다. BD-05 카드 없이도 마스터에 올랐습니다. DP를 깎는 효과와 덱 아래로 되돌리는 효과에 약합니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-black-zephagamon-s2-181",
+           "2026/12/23"
+          ],
+          "eggs": [
+           [
+            "BD3-001",
+            4
+           ],
+           [
+            "ST5-01",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "BD3-003",
+            4
+           ],
+           [
+            "BT2-054",
+            4
+           ],
+           [
+            "ST5-04",
+            4
+           ],
+           [
+            "BD3-004",
+            4
+           ],
+           [
+            "BT2-058",
+            2
+           ],
+           [
+            "ST5-08",
+            4
+           ],
+           [
+            "BD2-006",
+            4
+           ],
+           [
+            "BD3-005",
+            4
+           ],
+           [
+            "BD3-007",
+            4
+           ],
+           [
+            "BT3-075",
+            3
+           ],
+           [
+            "BT2-083",
+            1
            ],
            [
             "BT3-112",
             1
            ],
            [
-            "BT1-085",
+            "BD3-008",
             3
            ],
            [
-            "ST1-16",
-            1
-           ],
-           [
-            "P-035",
-            2
-           ]
-          ]
-         },
-         {
-          "k": "paper",
-          "note": {
-           "ja": "シンガポールの店舗大会 1位",
-           "en": "1st, store event (Singapore)",
-           "ko": "싱가포르 매장 대회 1위"
-          },
-          "src": [
-           "Digimon Card Meta",
-           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
-           "2021/05/02"
-          ],
-          "eggs": [
-           [
-            "BT5-001",
-            1
-           ],
-           [
-            "ST1-01",
-            4
-           ]
-          ],
-          "main": [
-           [
-            "BT1-009",
-            1
-           ],
-           [
-            "BT5-009",
-            4
-           ],
-           [
-            "ST1-03",
-            4
-           ],
-           [
-            "ST7-02",
-            4
-           ],
-           [
-            "BT1-019",
-            4
-           ],
-           [
-            "BT5-012",
-            2
-           ],
-           [
-            "ST1-07",
-            4
-           ],
-           [
-            "BT1-114",
-            1
-           ],
-           [
-            "BT4-017",
-            2
-           ],
-           [
-            "BT5-014",
-            4
-           ],
-           [
-            "ST7-08",
-            1
-           ],
-           [
-            "BT5-017",
-            4
-           ],
-           [
-            "BT5-019",
-            4
-           ],
-           [
-            "BT5-086",
+            "BT2-089",
             3
            ],
            [
-            "BT5-111",
-            2
-           ],
-           [
-            "BT1-085",
-            2
-           ],
-           [
-            "P-035",
+            "BT2-106",
             1
            ],
            [
-            "ST7-11",
-            3
+            "BT3-105",
+            2
+           ],
+           [
+            "BT4-109",
+            2
            ]
           ]
          }
@@ -3308,192 +5152,110 @@
        },
        {
         "colors": [
-         "red"
+         "blue"
         ],
         "name": {
-         "ja": "赤グレイモンアグロ",
-         "en": "Red Greymon Aggro",
-         "ko": "빨강 그레이몬 어그로"
+         "ja": "青エンシェントガルルモン",
+         "en": "Blue AncientGarurumon",
+         "ko": "파랑 에이션트가루몬"
         },
         "keys": [
-         "P-010",
-         "ST7-06",
-         "ST7-12"
+         "BT4-114",
+         "P-030"
         ],
         "ev": {
-         "ja": "紙2021年：日本の店舗大会で優勝｜Game8：Tier2",
-         "en": "Paper 2021: won store events in Japan | Game8: Tier 2",
-         "ko": "종이판 2021: 일본 매장 대회 우승 | Game8: Tier2"
+         "ja": "実戦：シーズン2のマスターデッキ335個中1個（CardNexus）｜Game8：Tier3",
+         "en": "Real matches: 1 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 3",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 1개 (CardNexus) | Game8: Tier3"
         },
         "why": {
-         "ja": "アグモンとグレイモンで序盤から攻め続けます。グレイモン（P-010）は、進化元に「アグモン」があると≪セキュリティアタック+1≫。除去オプションはセキュリティからも働きます。弱点は、DPの高い大型デジモンです。",
-         "en": "It attacks from the first turns with Agumon and Greymon. Greymon (P-010) has <Security Attack +1> while \"Agumon\" is in its digivolution cards, and the removal Options also work from security. Its weak point is big Digimon with high DP.",
-         "ko": "아구몬과 그레이몬으로 초반부터 계속 공격합니다. 그레이몬(P-010)은 진화원에 '아구몬'이 있으면 <시큐리티 어택 +1>을 얻습니다. 제거 옵션은 시큐리티에서도 발동합니다. DP가 높은 대형 디지몬에 약합니다."
+         "ja": "エンシェントガルルモンがガルルモン系を起こし直し、1ターンに何度も攻撃します。新しいヴォルフモン（P-030）は、進化するとコスト1でエンシェントガルルモンへ進化できます。ただし、そのデジモンはターン終了時に消滅します。弱点は、ブロッカーが多い相手です。",
+         "en": "AncientGarurumon stands the Garurumon family back up for several attacks in one turn. When the new Lobomon (P-030) digivolves, it can go on to AncientGarurumon for a cost of 1, but that Digimon is deleted at the end of the turn. Its weak point is a board full of Blockers.",
+         "ko": "에이션트가루몬이 가루몬 계열을 다시 일으켜 한 턴에 여러 번 공격합니다. 새 볼프몬(P-030)은 진화하면 코스트 1로 에이션트가루몬까지 진화할 수 있습니다. 대신 그 디지몬은 턴이 끝날 때 소멸합니다. 블로커가 많은 상대에게 약합니다."
         },
         "lists": [
          {
           "k": "aly",
-          "src": [
-           "Game8",
-           "https://game8.jp/digimonalysion/863455",
-           "2026/12/23"
-          ],
-          "code": "101959676",
-          "eggs": [
-           [
-            "ST1-01",
-            1
-           ],
-           [
-            "BT5-001",
-            4
-           ]
-          ],
-          "main": [
-           [
-            "BT1-011",
-            2
-           ],
-           [
-            "BT1-010",
-            4
-           ],
-           [
-            "P-009",
-            4
-           ],
-           [
-            "BT5-007",
-            4
-           ],
-           [
-            "ST7-02",
-            4
-           ],
-           [
-            "P-010",
-            4
-           ],
-           [
-            "BD5-002",
-            3
-           ],
-           [
-            "BT5-010",
-            4
-           ],
-           [
-            "ST7-06",
-            4
-           ],
-           [
-            "BT2-039",
-            2
-           ],
-           [
-            "BT4-092",
-            4
-           ],
-           [
-            "ST1-16",
-            4
-           ],
-           [
-            "BT5-095",
-            3
-           ],
-           [
-            "ST7-12",
-            4
-           ]
-          ]
-         },
-         {
-          "k": "paper",
           "note": {
-           "ja": "日本の店舗大会 1位",
-           "en": "1st, store event (Japan)",
-           "ko": "일본 매장 대회 1위"
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
           },
           "src": [
-           "Digimon Card Meta",
-           "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
-           "2021/05/16"
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-blue-ancientgarurumon-s2-185",
+           "2026/12/23"
           ],
           "eggs": [
            [
-            "BT2-001",
-            1
-           ],
-           [
-            "BT5-001",
+            "BT1-003",
             4
            ]
           ],
           "main": [
            [
-            "BT1-009",
-            1
-           ],
-           [
-            "BT4-007",
+            "BT1-030",
             4
            ],
            [
-            "P-009",
-            4
-           ],
-           [
-            "ST1-02",
-            1
-           ],
-           [
-            "ST1-03",
-            4
-           ],
-           [
-            "ST7-02",
-            4
-           ],
-           [
-            "BT1-019",
-            4
-           ],
-           [
-            "BT4-011",
+            "BT3-021",
             2
            ],
            [
-            "P-010",
+            "BT4-023",
             4
            ],
            [
-            "ST7-06",
+            "ST8-02",
+            2
+           ],
+           [
+            "ST8-04",
+            2
+           ],
+           [
+            "BT4-025",
             4
            ],
            [
-            "BT4-092",
+            "BT4-027",
             3
            ],
            [
-            "BT5-092",
-            1
-           ],
-           [
-            "BT5-095",
-            3
-           ],
-           [
-            "ST1-16",
+            "P-030",
             4
            ],
            [
-            "ST7-12",
+            "BT4-030",
+            2
+           ],
+           [
+            "BT4-032",
+            2
+           ],
+           [
+            "BT4-114",
             4
            ],
            [
-            "BT2-039",
+            "BT3-093",
+            4
+           ],
+           [
+            "BT5-088",
+            4
+           ],
+           [
+            "P-036",
+            4
+           ],
+           [
+            "ST2-13",
             3
+           ],
+           [
+            "ST8-12",
+            2
            ]
           ]
          }
@@ -3504,6 +5266,340 @@
      {
       "tier": "C",
       "decks": [
+       {
+        "colors": [
+         "blue"
+        ],
+        "name": {
+         "ja": "青ヘクセブラウモン",
+         "en": "Blue Hexeblaumon",
+         "ko": "파랑 헥세블라우몬"
+        },
+        "keys": [
+         "BT5-032",
+         "BT5-028"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中6個（CardNexus）｜Game8：掲載なし｜紙2021年：海外の地区大会で優勝1回",
+         "en": "Real matches: 6 of 335 Season 2 Master decks (CardNexus) | Game8: not listed | Paper 2021: won 1 overseas regional",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 6개 (CardNexus) | Game8: 미수록 | 종이판 2021: 해외 지역 대회 우승 1회"
+        },
+        "why": {
+         "ja": "相手の進化元を破棄し、進化元のないデジモンのアタックとブロックを封じます。青ユキナモンのカードと組み合わせたリストが、マスターに到達しています。進化元の少ない相手ほど、早く動きを止められます。",
+         "en": "It trashes digivolution cards, and opposing Digimon left with none can't attack or block. Lists that mix it with Blue Yukinamon cards have reached Master. The fewer digivolution cards the opponent has, the sooner it locks them down.",
+         "ko": "상대의 진화원을 버리게 하고, 진화원이 없는 디지몬이 공격하거나 막지 못하게 합니다. 파랑 설녀몬 카드와 섞은 리스트가 마스터에 올랐습니다. 상대의 진화원이 적을수록 빨리 묶을 수 있습니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-blue-hexeblaumon-s2-155",
+           "2026/12/24"
+          ],
+          "eggs": [
+           [
+            "BT1-003",
+            4
+           ],
+           [
+            "BD2-001",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "BT1-029",
+            4
+           ],
+           [
+            "SD2-02",
+            4
+           ],
+           [
+            "P-004",
+            4
+           ],
+           [
+            "BT3-023",
+            2
+           ],
+           [
+            "BT4-025",
+            1
+           ],
+           [
+            "BD2-003",
+            3
+           ],
+           [
+            "BT5-026",
+            4
+           ],
+           [
+            "BD2-004",
+            4
+           ],
+           [
+            "BT5-028",
+            4
+           ],
+           [
+            "BT5-032",
+            4
+           ],
+           [
+            "SD2-05",
+            2
+           ],
+           [
+            "BT5-088",
+            2
+           ],
+           [
+            "SD2-06",
+            2
+           ],
+           [
+            "ST2-13",
+            4
+           ],
+           [
+            "P-036",
+            4
+           ],
+           [
+            "ST2-16",
+            2
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "blue",
+         "green"
+        ],
+        "name": {
+         "ja": "青緑アグロ（ルーキーラッシュ）",
+         "en": "Blue-Green Aggro (Rookie Rush)",
+         "ko": "청록 어그로 (루키 러시)"
+        },
+        "keys": [
+         "BT3-025",
+         "BT2-049"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中5個（CardNexus）｜Game8：掲載なし",
+         "en": "Real matches: 5 of 335 Season 2 Master decks (CardNexus) | Game8: not listed",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 5개 (CardNexus) | Game8: 미수록"
+        },
+        "why": {
+         "ja": "安いLv3を並べて、素早くセキュリティを攻撃します。BD-05のカードなしでもマスターに到達していますが、シーズン1より割合が下がりました。弱点は、登場コスト3以下をまとめて消すアルティメットフレアです。",
+         "en": "It puts down cheap Level 3s and hits security fast. It still reaches Master without BD-05 cards, but its share is lower than in Season 1. Its weak point is Ultimate Flare, which deletes everything with a play cost of 3 or less.",
+         "ko": "싼 Lv3을 깔고 빠르게 시큐리티를 칩니다. BD-05 카드 없이도 마스터에 올랐지만, 시즌 1보다 비율이 줄었습니다. 등장 코스트 3 이하를 모두 소멸시키는 얼티메이트 플레어에 약합니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-blue-puppetmon-s2-085",
+           "2026/12/24"
+          ],
+          "eggs": [
+           [
+            "BT3-002",
+            4
+           ],
+           [
+            "BT1-003",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "BT1-028",
+            4
+           ],
+           [
+            "ST2-02",
+            4
+           ],
+           [
+            "BT4-023",
+            4
+           ],
+           [
+            "BT3-021",
+            4
+           ],
+           [
+            "BT1-029",
+            4
+           ],
+           [
+            "BT4-050",
+            4
+           ],
+           [
+            "BT3-044",
+            4
+           ],
+           [
+            "BT4-025",
+            4
+           ],
+           [
+            "BT3-025",
+            4
+           ],
+           [
+            "BT2-049",
+            4
+           ],
+           [
+            "BT3-093",
+            4
+           ],
+           [
+            "ST2-13",
+            4
+           ],
+           [
+            "ST4-15",
+            2
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "colors": [
+         "red"
+        ],
+        "name": {
+         "ja": "赤ルビウスドラモン",
+         "en": "Red Rubeusdramon",
+         "ko": "빨강 루베우스드라몬"
+        },
+        "keys": [
+         "BD1-006",
+         "BT5-086"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中4個（CardNexus）｜Game8：掲載なし",
+         "en": "Real matches: 4 of 335 Season 2 Master decks (CardNexus) | Game8: not listed",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 4개 (CardNexus) | Game8: 미수록"
+        },
+        "why": {
+         "ja": "攻撃しながら相手のデジモンを消し、セキュリティを複数枚ずつチェックします。マスターに到達したリストは、BD-05から新しいオメガモン（BT5-086）を1枚だけ採用しています。弱点は、進化元を失うと攻撃力が落ちることです。",
+         "en": "It deletes Digimon as it attacks and checks several security cards at a time. The Master list below takes just one card from BD-05, the new Omnimon (BT5-086). Its weak point is losing power when its digivolution cards are trashed.",
+         "ko": "공격하면서 상대 디지몬을 지우고 시큐리티를 여러 장씩 확인합니다. 마스터에 오른 리스트는 BD-05에서 새 오메가몬(BT5-086) 1장만 넣었습니다. 진화원을 잃으면 공격력이 떨어지는 것이 약점입니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "note": {
+           "ja": "シーズン2のマスター到達デッキ",
+           "en": "Season 2 Master deck",
+           "ko": "시즌 2 마스터 달성 덱"
+          },
+          "src": [
+           "CardNexus",
+           "https://cardnexus.app/digimon/decks/m-game-red-rubeusdramon-s2-166",
+           "2026/12/24"
+          ],
+          "eggs": [
+           [
+            "BD1-001",
+            4
+           ]
+          ],
+          "main": [
+           [
+            "BD1-002",
+            4
+           ],
+           [
+            "BT1-009",
+            3
+           ],
+           [
+            "SD1-02",
+            4
+           ],
+           [
+            "BT3-011",
+            4
+           ],
+           [
+            "BT4-011",
+            3
+           ],
+           [
+            "SD1-03",
+            2
+           ],
+           [
+            "BD1-005",
+            2
+           ],
+           [
+            "BT4-017",
+            2
+           ],
+           [
+            "SD1-04",
+            4
+           ],
+           [
+            "BD1-006",
+            3
+           ],
+           [
+            "SD1-05",
+            3
+           ],
+           [
+            "BT1-084",
+            1
+           ],
+           [
+            "BT5-086",
+            1
+           ],
+           [
+            "BD1-010",
+            4
+           ],
+           [
+            "SD1-06",
+            3
+           ],
+           [
+            "ST1-16",
+            4
+           ],
+           [
+            "ST7-12",
+            3
+           ]
+          ]
+         }
+        ]
+       },
        {
         "colors": [
          "black"
@@ -3518,9 +5614,9 @@
          "BT5-105"
         ],
         "ev": {
-         "ja": "紙2021年：海外大会の上位48枠中2枠（黒全体）｜Game8：掲載なし",
-         "en": "Paper 2021: 2 of 48 top spots overseas (all black) | Game8: not listed",
-         "ko": "종이판 2021: 해외 대회 상위 48자리 중 2자리 (검정 전체) | Game8: 미수록"
+         "ja": "実戦：シーズン2のマスターデッキ335個中1個（CardNexus）｜Game8：掲載なし｜紙2021年：海外大会の上位48枠中2枠（黒全体）",
+         "en": "Real matches: 1 of 335 Season 2 Master decks (CardNexus) | Game8: not listed | Paper 2021: 2 of 48 top spots overseas (all black)",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 1개 (CardNexus) | Game8: 미수록 | 종이판 2021: 해외 대회 상위 48자리 중 2자리 (검정 전체)"
         },
         "why": {
          "ja": "クレニアムモンがいる間、自分の≪ブロッカー≫は相手の効果で消滅しません。壁を並べ、アルティメットフレアで小型をまとめて消します。弱点は、消滅させずにDPを下げてくる黄と、デッキの下へ戻す緑です。",
@@ -3621,77 +5717,152 @@
        },
        {
         "colors": [
-         "blue"
+         "yellow"
         ],
         "name": {
-         "ja": "青ヘクセブラウモン",
-         "en": "Blue Hexeblaumon",
-         "ko": "파랑 헥세블라우몬"
+         "ja": "黄ウォーグレイモン",
+         "en": "Yellow WarGreymon",
+         "ko": "노랑 워그레이몬"
         },
         "keys": [
-         "BT5-032",
-         "BT5-028"
+         "BT4-048"
         ],
         "ev": {
-         "ja": "紙2021年：海外の地区大会で優勝1回｜Game8：掲載なし",
-         "en": "Paper 2021: won 1 overseas regional | Game8: not listed",
-         "ko": "종이판 2021: 해외 지역 대회 우승 1회 | Game8: 미수록"
+         "ja": "実戦：シーズン2のマスターデッキ335個中0個（CardNexus）｜Game8：Tier3",
+         "en": "Real matches: 0 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 3",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 0개 (CardNexus) | Game8: Tier3"
         },
         "why": {
-         "ja": "相手の進化元を破棄し、進化元のないデジモンのアタックとブロックを封じます。今の青ユキナモンや青緑インペリアルドラモンに入る形も考えられます。検算できるリストが見つからなかったため、レシピは載せていません。",
-         "en": "It trashes digivolution cards, and opposing Digimon left with none can't attack or block. It could also slot into today's Blue Yukinamon or Blue-Green Imperialdramon. We couldn't find a list whose card counts we could verify, so there's no recipe here.",
-         "ko": "상대의 진화원을 버리게 하고, 진화원이 없는 디지몬이 공격하거나 막지 못하게 합니다. 지금의 파랑 설녀몬이나 청록 황제드라몬에 넣는 방법도 있습니다. 장수를 확인할 수 있는 리스트를 찾지 못해 레시피는 싣지 않았습니다."
+         "ja": "シーズン1ではマスターデッキの数が1位でしたが、シーズン2のマスターデッキにはまだ見当たりません。ロードナイトモンのデッキに混ぜた形は、ロードナイトモンとして数えています。レシピは、ティア表の黄ウォーグレイモンにあります。",
+         "en": "It had the most Master decks in Season 1, but none have shown up among the Season 2 Master decks yet. Lists that mix it into LordKnightmon are counted as LordKnightmon. The recipe is on the Yellow WarGreymon page in the main tier list.",
+         "ko": "시즌 1에서는 마스터 덱 수 1위였지만, 시즌 2 마스터 덱에서는 아직 보이지 않습니다. 로드나이트몬 덱에 섞은 형태는 로드나이트몬으로 셌습니다. 레시피는 티어표의 노랑 워그레이몬에 있습니다."
         },
         "lists": []
+       },
+       {
+        "colors": [
+         "green"
+        ],
+        "name": {
+         "ja": "緑グランクワガーモン",
+         "en": "Green GranKuwagamon",
+         "ko": "초록 그랜쿠가몬"
+        },
+        "keys": [
+         "P-025",
+         "BT4-090"
+        ],
+        "ev": {
+         "ja": "実戦：シーズン2のマスターデッキ335個中0個（CardNexus）｜Game8：Tier3｜紙2021年：海外サイトの評価はTier1.5",
+         "en": "Real matches: 0 of 335 Season 2 Master decks (CardNexus) | Game8: Tier 3 | Paper 2021: rated Tier 1.5 by an overseas site",
+         "ko": "실전: 시즌 2 마스터 덱 335개 중 0개 (CardNexus) | Game8: Tier3 | 종이판 2021: 해외 사이트 평가 Tier1.5"
+        },
+        "why": {
+         "ja": "コストを軽くしながらLv6まで一気に進化します。グランクワガーモンは進化元を2枚破棄するたびに≪セキュリティアタック+1≫を与え、カオスモンは進化時にアクティブになります。弱点は、進化元の破棄と≪退化≫です。",
+         "en": "It races up to Level 6 with reduced digivolution costs. GranKuwagamon gives <Security Attack +1> each time it trashes 2 of its digivolution cards, and Chaosmon unsuspends when digivolving. Its weak points are digivolution-card trashing and <De-Digivolve>.",
+         "ko": "진화 코스트를 줄이며 Lv6까지 빠르게 올라갑니다. 그랜쿠가몬은 진화원을 2장 버릴 때마다 <시큐리티 어택 +1>을 주고, 카오스몬은 진화할 때 일어납니다. 진화원을 버리게 하는 효과와 <퇴화>에 약합니다."
+        },
+        "lists": [
+         {
+          "k": "aly",
+          "src": [
+           "Game8",
+           "https://game8.jp/digimonalysion/862915",
+           "2026/12/23"
+          ],
+          "code": "101959539",
+          "eggs": [
+           [
+            "BT5-004",
+            4
+           ],
+           [
+            "BT4-004",
+            1
+           ]
+          ],
+          "main": [
+           [
+            "P-032",
+            4
+           ],
+           [
+            "BT1-064",
+            4
+           ],
+           [
+            "BT2-042",
+            4
+           ],
+           [
+            "BT1-074",
+            2
+           ],
+           [
+            "BT5-050",
+            4
+           ],
+           [
+            "ST4-08",
+            4
+           ],
+           [
+            "BT1-072",
+            2
+           ],
+           [
+            "BT3-054",
+            4
+           ],
+           [
+            "BT4-059",
+            3
+           ],
+           [
+            "BT2-047",
+            1
+           ],
+           [
+            "BT3-058",
+            3
+           ],
+           [
+            "P-025",
+            4
+           ],
+           [
+            "BT4-090",
+            4
+           ],
+           [
+            "BT1-089",
+            3
+           ],
+           [
+            "BT3-103",
+            1
+           ],
+           [
+            "P-038",
+            3
+           ]
+          ]
+         }
+        ]
        }
       ]
      }
     ],
     "src": [
      [
-      {
-       "ja": "Game8 Tier表",
-       "en": "Game8 tier list (JP)",
-       "ko": "Game8 티어표 (일본어)"
-      },
+      "CardNexus",
+      "https://cardnexus.app/digimon/blog/best-decks-master-rank",
+      "2026/12/24"
+     ],
+     [
+      "Game8",
       "https://game8.jp/digimonalysion/727884",
-      "2026/12/23"
-     ],
-     [
-      {
-       "ja": "Digimon Card Meta（紙BT5のデッキ集）",
-       "en": "Digimon Card Meta (paper BT5 lists)",
-       "ko": "Digimon Card Meta (종이판 BT5 덱 모음)"
-      },
-      "https://digimonmeta.com/deck-list/deck-list-bt4-5-meta/",
-      "2021/04–05"
-     ],
-     [
-      {
-       "ja": "Digimon Card Meta（紙BT5のTier評価）",
-       "en": "Digimon Card Meta (paper BT5 tiers)",
-       "ko": "Digimon Card Meta (종이판 BT5 티어 평가)"
-      },
-      "https://digimonmeta.com/2021/07/20/battle-of-omega-a-preparation-for-bt5-english-format/",
-      "2021/07/20"
-     ],
-     [
-      {
-       "ja": "DigimonCard.io（海外の地区大会の集計）",
-       "en": "DigimonCard.io (overseas regionals)",
-       "ko": "DigimonCard.io (해외 지역 대회 집계)"
-      },
-      "https://digimoncard.io/article/analyzing-the-results-from-bandai-s-august-regionals-22/",
-      "2021/08"
-     ],
-     [
-      {
-       "ja": "DCinside（弾ごとのティアデッキ）",
-       "en": "DCinside (tier decks by set)",
-       "ko": "디시인사이드 (탄별 티어 덱)"
-      },
-      "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=302083",
-      "2025/03/21"
+      "2026/12/24"
      ]
     ]
    }
