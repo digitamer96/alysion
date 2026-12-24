@@ -36,7 +36,6 @@
 "decks/6/variants/2/name": ["DCinside Master-rank sample (12/19)","DCinside マスター到達見本（12/19）"],
 "decks/6/variants/2/src/0": ["DCinside Digimon TCG gallery","DCinside デジモンTCGギャラリー"],
 "decks/6/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/6/votes/1/2": ["At least 8 of 598 Season 2 Master lists (counted from 12 of the 23 Omnimon Zwart lists we checked)","シーズン2のマスターデッキ598個中、少なくとも8個（「オメガモン ズワルト」23個のうち、確認した12個を分けて集計）"],
 "decks/7/name": ["Purple ChaosGallantmon","紫カオスデュークモン"],
 "decks/7/type": ["Delete-and-revive combo","消滅・蘇生コンボ"],
 "decks/7/cp": ["Not listed","記載なし"],
@@ -48,7 +47,6 @@
 "decks/7/variants/0/name": ["CardNexus Season 2 Master list (12/23)","CardNexus シーズン2マスターデッキ（12/23）"],
 "decks/7/variants/0/cp": ["Not listed","記載なし"],
 "decks/7/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/7/votes/1/2": ["At least 3 of 598 Season 2 Master lists (counted from 12 of the 23 Omnimon Zwart lists we checked)","シーズン2のマスターデッキ598個中、少なくとも3個（「オメガモン ズワルト」23個のうち、確認した12個を分けて集計）"],
 "decks/7/plain": ["This deck profits even when its own Digimon are deleted. ChaosGallantmon deletes one of your Level 3s to delete an opposing Digimon, and another Level 3 comes back from the trash for free. With Mega Digimon Fusion!, you digivolve into Omnimon Zwart for 0 and attack all at once.","自分のデジモンの消滅まで、得に変えるデッキです。カオスデュークモンは、自分のLv3を1体消滅させて、相手1体も消滅させます。すると、トラッシュから別のLv3が無料で出てきます。究極合体デジモンへの融合！を使えば、オメガモン ズワルトへ0コストで進化し、一気に攻められます。"],
 "decks/7/mulligan": ["<b>Must keep:</b> A purple Level 3, BlackWarGrowlmon. <b>Nice to have:</b> Tai Kamiya & Matt Ishida, Purple Memory Boost!. <b>Not urgent:</b> Omnimon Zwart, Mega Digimon Fusion!. <b>Mulligan if:</b> you have no Level 3, or only Level 6s and 7s.","<b>必ずキープ：</b>紫のLv3、ブラックメガログラウモン。<b>あると良い：</b>八神太一＆石田ヤマト、ヴァイオレット・メモリーブースト！！。<b>急がない：</b>オメガモン ズワルト、究極合体デジモンへの融合！。<b>引き直す手札：</b>Lv3が1枚もない手札、Lv6とLv7ばかりの手札。"],
 "decks/7/early": ["<b>Goal:</b> Collect your digivolution line and get purple Level 3s into the trash. <b>Do this:</b> Hatch DemiMeramon and digivolve into Gabumon for 0. Use Purple Memory Boost! (cost 3) to find a purple Digimon. Play Tai Kamiya & Matt Ishida (cost 4). They give you 2 memory at the start of your turn if the opponent has a Level 6 or higher. Block attacks with Devimon (ST6-08) or Vilemon. <b>Tip:</b> You want Guilmon and Tapirmon in the trash, so don't worry about small Digimon losing battles.","<b>目標：</b>進化先を集めながら、トラッシュに紫のLv3をためます。<b>やること：</b>プチメラモンを孵化させ、ガブモンへ0コストで進化します。ヴァイオレット・メモリーブースト！！（コスト3）で紫のデジモンを1枚探します。八神太一＆石田ヤマト（コスト4）を出します。相手にLv6以上がいれば、自分のターン開始時にメモリーが2増えます。相手のアタックは、ブロッカーのデビモン（ST6-08）かイビルモンで受けます。<b>コツ：</b>ギルモンとバクモンは、トラッシュにあるほど役立ちます。小型がバトルで負けても気にしなくて大丈夫です。"],
@@ -109,8 +107,10 @@
 "decks/8/variants/3/name": ["DCinside Master-rank sample","DCinside マスター到達見本"],
 "decks/8/variants/3/src/0": ["DCinside Digimon TCG gallery","DCinside デジモンTCGギャラリー"],
 "decks/8/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/8/votes/1/2": ["18 of 598 Season 2 Master lists (#7)","シーズン2のマスターデッキ598個中18個（7位）"],
 "decks/8/votes/2/2": ["Tier2 (rated before pack 5, not scored)","Tier2（第5弾より前の評価なので、点数に含めません）"],
 "decks/8/votes/3/0": ["Digimon Card Guide","デジモンカードガイド"],
-"decks/8/votes/3/2": ["Tier4 (rated before pack 5, not scored)","Tier4（第5弾より前の評価なので、点数に含めません）"]
+"decks/8/votes/3/2": ["Tier4 (rated before pack 5, not scored)","Tier4（第5弾より前の評価なので、点数に含めません）"],
+"decks/6/votes/1/2": ["13 of 693 Season 2 Master lists (tied #9)","シーズン2のマスターデッキ693個中13個（同率9位）"],
+"decks/7/votes/1/2": ["At least 7 of 693 Season 2 Master lists (counted from 7 of the 14 lists grouped under Omnimon)","シーズン2のマスターデッキ693個中、少なくとも7個（「オメガモン」にまとめられた14個のうち、確認した7個を分けて集計）"],
+"decks/8/votes/1/2": ["22 of 693 Season 2 Master lists (#7)","シーズン2のマスターデッキ693個中22個（7位）"]
 }
