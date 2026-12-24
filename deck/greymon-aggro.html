@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>赤グレイモンアグロデッキのレシピ・回し方・デッキコード【デジモンアリシオン】</title>
+<meta name="description" content="デジモンアリシオンの赤グレイモンアグロデッキ（Aティア）のレシピとデッキコード、回し方、弱点と対策。アグモンとグレイモンだけで、序盤からセキュリティを2枚ずつ削る速攻デッキ。除去オプションはセキュリティからも働き、守りにもなります。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<meta name="theme-color" content="#0b0f18">
+<meta property="og:type" content="article">
+<meta property="og:title" content="赤グレイモンアグロデッキのレシピ・回し方・デッキコード【デジモンアリシオン】">
+<meta property="og:description" content="デジモンアリシオンの赤グレイモンアグロデッキ（Aティア）のレシピとデッキコード、回し方、弱点と対策。アグモンとグレイモンだけで、序盤からセキュリティを2枚ずつ削る速攻デッキ。除去オプションはセキュリティからも働き、守りにもなります。">
+<meta property="og:url" content="https://digitamer96.github.io/alysion/deck/greymon-aggro.html">
+<meta property="og:image" content="https://digitamer96.github.io/alysion/og.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="デジモンアリシオン攻略ガイド">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/greymon-aggro.html">
+<link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/greymon-aggro-en.html">
+<link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/greymon-aggro-ko.html">
+<link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/greymon-aggro.html">
+<link rel="canonical" href="https://digitamer96.github.io/alysion/deck/greymon-aggro.html">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"赤グレイモンアグロデッキ レシピ・回し方","description":"デジモンアリシオンの赤グレイモンアグロデッキ（Aティア）のレシピとデッキコード、回し方、弱点と対策。アグモンとグレイモンだけで、序盤からセキュリティを2枚ずつ削る速攻デッキ。除去オプションはセキュリティからも働き、守りにもなります。","inLanguage":"ja","url":"https://digitamer96.github.io/alysion/deck/greymon-aggro.html","mainEntityOfPage":"https://digitamer96.github.io/alysion/deck/greymon-aggro.html","dateModified":"2026-12-24","image":"https://digitamer96.github.io/alysion/cards/P-010.webp","author":{"@type":"Person","name":"digitamer96","url":"https://x.com/digitamer96"},"about":{"@type":"VideoGame","name":"DIGIMON ALYSION"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"デジモンアリシオン攻略ガイド","item":"https://digitamer96.github.io/alysion/"},{"@type":"ListItem","position":2,"name":"ティア表","item":"https://digitamer96.github.io/alysion/#tier"},{"@type":"ListItem","position":3,"name":"赤グレイモンアグロ","item":"https://digitamer96.github.io/alysion/deck/greymon-aggro.html"}]}]</script>
+<script data-goatcounter="https://digitamer96.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600;700&amp;family=Chakra+Petch:wght@600;700&amp;display=swap">
+<style>
+/* Season 2 design (2026-12-23). Colour tokens are the same as template.html. */
+:root{
+  --bg:#eceff4; --surface:#fff; --surface-2:#f3f5f9; --fg:#0e131c; --muted:#4a5466; --faint:#5d6779; --line:#d3d9e3;
+  --ink:#0b0f18; --ink-2:#151b28; --ink-line:#2a3345; --ink-mute:#aab4c6;
+  --flame:#ff6a2b; --ice:#4f8dff;
+  --accent:#1b49c4; --accent-soft:#e4ebfd; --accent-f:#1f4fd0;
+  --s:#b8360a; --s-soft:#fdeae1; --s-f:#c93a08;
+  --a:#1b49c4; --a-soft:#e4ebfd; --a-f:#1f4fd0;
+  --b:#0f6a41; --b-soft:#dff2e8; --b-f:#137a4b;
+  --c:#4d5868; --c-soft:#e6eaf0; --c-f:#586375;
+  --good:#0f6a41; --warn:#8a4a00; --warn-soft:#fdf0da; --bad:#b42323; --bad-soft:#fce6e4; --star:#b87900;
+  --red:#e03131; --blue:#1c7ed6; --yellow:#eab000; --green:#2f9e44; --black:#2b2f36; --purple:#7048e8; --white:#c9ced6;
+  --shadow:0 18px 50px rgba(10,16,30,.22); --shadow-s:0 1px 2px rgba(10,16,30,.08);
+  --radius:10px; --r-s:7px;
+  --f-body:"IBM Plex Sans JP","Noto Sans JP","Hiragino Sans","Yu Gothic UI",system-ui,sans-serif;
+  --f-disp:"Chakra Petch","IBM Plex Sans JP","Noto Sans JP","Hiragino Sans","Yu Gothic UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0a0d14; --surface:#131924; --surface-2:#1b2331; --fg:#eaeef6; --muted:#b0bacb; --faint:#929db0; --line:#2a3445;
+  --accent:#8fadff; --accent-soft:#1a2747; --s:#ff9466; --s-soft:#38200f; --a:#8fadff; --a-soft:#1a2747; --b:#62cc92; --b-soft:#132e20; --c:#a6b0c0; --c-soft:#222b39;
+  --good:#62cc92; --warn:#ffbe6b; --warn-soft:#33260f; --bad:#ff8d85; --bad-soft:#3a1b1a; --star:#f2b93b;
+  --black:#8b95a5; --white:#e6e9ee; --shadow:0 18px 50px rgba(0,0,0,.6); --shadow-s:none; color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+:lang(ja){line-break:strict;overflow-wrap:anywhere}
+:lang(ja) :is(h1,h2,h3){font-feature-settings:"palt" 1}
+@supports (word-break:auto-phrase){:lang(ja) :is(h1,h2,h3){word-break:auto-phrase}}
+@supports (text-autospace:normal){:lang(ja){text-autospace:normal}}
+p,li,dd{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance;overflow-wrap:anywhere}
+:lang(en) :is(p,li,dd){line-height:1.62}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.top :focus-visible{outline-color:#fff}
+img{max-width:100%;height:auto}
+.wrap{max-width:900px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.top{background:var(--ink);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:max(10px,env(safe-area-inset-top,0px));padding-bottom:6px}
+.brand{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-family:var(--f-disp);font-weight:700;font-size:15px;letter-spacing:.06em;color:#fff;text-decoration:none;white-space:nowrap}
+.brand svg{width:32px;height:32px;flex:none}
+.brand .brt{display:flex;align-items:center;gap:10px;line-height:1.25}
+.ssn{font-size:13px;font-weight:700;letter-spacing:.04em;color:#fff;background:var(--s-f);border-radius:5px;padding:3px 9px}
+@media (max-width:640px){.brand .brt{flex-direction:column;align-items:flex-start;gap:1px}.ssn{background:none;padding:0;font-size:12px;color:var(--flame)}}
+.langs{display:flex;gap:2px}
+.langs a{position:relative;color:var(--ink-mute);text-decoration:none;font-size:13px;font-weight:600;padding:5px 10px;border-radius:var(--r-s);line-height:1.4;white-space:nowrap}
+.langs a::after{content:"";position:absolute;inset:-9px 0}
+.langs a:hover{color:#fff}
+.langs a[aria-current="page"]{background:#fff;color:var(--ink)}
+.crumb{font-size:13px;color:var(--ink-mute);margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px;line-height:1.6}
+.crumb li{margin:0}
+.crumb li+li::before{content:"\203A";margin-right:4px}
+.crumb a{color:#fff}
+.hero{display:grid;grid-template-columns:132px minmax(0,1fr);gap:22px;align-items:center;padding:16px 0 26px}
+.hero img{display:block;border-radius:8px;width:100%}
+.eyebrow{margin:0;font-size:13.5px;line-height:1.6;color:var(--ink-mute)}
+h1{font-size:clamp(21px,3.4vw,31px);line-height:1.3;margin:2px 0 12px;letter-spacing:-.01em}
+.chips{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.chip{font-size:13px;font-weight:700;line-height:1.5;padding:2px 9px;border-radius:5px;background:var(--ink-line);color:#fff}
+.chip.t{background:var(--tf)}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;box-shadow:0 0 0 1px rgba(255,255,255,.45)}
+.aka{font-size:13.5px;line-height:1.6;color:var(--ink-mute);margin:10px 0 0}
+main{padding-top:22px;padding-bottom:48px}
+.summary{font-size:17px;margin:0 0 20px;font-weight:500}
+section{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin:0 0 16px}
+section>:last-child{margin-bottom:0}
+h2{font-size:21px;margin:0 0 12px;line-height:1.4}
+h3{font-size:15.5px;margin:20px 0 8px;line-height:1.5}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:1.3em}
+li{margin:0 0 8px}
+.codebox{background:var(--surface-2);border-radius:var(--r-s);padding:15px 18px;margin:0 0 16px}
+.codebox .k{font-size:14px;font-weight:700;margin:0 0 4px}
+.code{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.code b{font-size:22px;letter-spacing:.05em;font-variant-numeric:tabular-nums;line-height:1.3}
+.btn{font:inherit;font-size:14.5px;font-weight:700;border:0;border-radius:var(--r-s);padding:8px 16px;min-height:44px;background:var(--accent-f);color:#fff;cursor:pointer}
+.btn:hover{background:color-mix(in srgb,var(--accent-f) 86%,#000)}
+.hint{font-size:13.5px;line-height:1.65;color:var(--faint);margin:6px 0 0}
+.total{font-size:14.5px;color:var(--muted)}
+.grp h3{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:5px}
+.cgrid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:12px 10px}
+.cgrid li{margin:0;position:relative;font-size:13.5px;line-height:1.4}
+.cgrid img{display:block;width:100%;aspect-ratio:392/540;object-fit:cover;border-radius:6px;background:var(--surface-2)}
+.cgrid .n{position:absolute;top:5px;right:5px;background:rgba(5,8,15,.88);color:#fff;font:700 15px/1 var(--f-disp);border-radius:4px;padding:5px 7px}
+.nob{white-space:nowrap}.nb{word-break:keep-all;overflow-wrap:anywhere}.nb .nob{display:inline-block;max-width:100%;white-space:normal}
+.cgrid .nm{display:block;margin-top:6px;font-weight:600}
+.cgrid .no{color:var(--faint);font-size:12px}
+.cgrid li.noimg{background:var(--surface-2);border-radius:6px;padding:8px}
+.cgrid li.noimg .n{position:static;display:inline-block;margin-bottom:4px}
+.open{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;text-decoration:none;background:var(--ink);color:#fff;font-weight:700;line-height:1.45;border-radius:var(--radius);padding:14px 18px;margin:0 0 16px;min-height:52px}
+.open:hover{background:var(--ink-2)}
+.stp{list-style:none;padding:0;display:flex;flex-direction:column;gap:10px}
+.stp>li{margin:0;border:1px solid var(--line);border-radius:var(--r-s);overflow:hidden}
+.stp-h{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--surface-2);border-bottom:1px solid var(--line)}
+.stp-h .no{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:6px;background:var(--accent-f);color:#fff;font:700 19px/1 var(--f-disp)}
+.stp-h b{display:block;font-size:16.5px;line-height:1.4}
+.stp-h small{display:block;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.stp-b{display:flex;flex-direction:column;gap:12px;padding:14px 16px 16px}
+.ck{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ck li{position:relative;padding-left:24px;margin:0}
+.ck li::before{content:"";position:absolute;left:3px;top:.52em;width:7px;height:11px;border:solid var(--accent);border-width:0 2.5px 2.5px 0;transform:rotate(42deg);transform-origin:50% 40%}
+.lb-l{margin:0;display:flex;flex-direction:column;gap:8px}
+.lb-l>div{display:grid;grid-template-columns:116px minmax(0,1fr);gap:4px 14px;padding:10px 14px;border-radius:var(--r-s);background:var(--surface-2)}
+.lb-l>.goal{background:none;border-left:4px solid var(--accent-f);border-radius:0;padding:4px 14px 4px 12px;font-weight:600}
+.lb-l>.do{background:var(--accent-soft)}
+.lb-l>.bad{background:var(--bad-soft)}.lb-l>.bad dt{color:var(--bad)}
+.lb-l ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.lb-l ul li{position:relative;margin:0;padding-left:20px}
+.lb-l ul li::before{content:"";position:absolute;left:3px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.lb-l dt{font-weight:700}
+.lb-l dd{margin:0;display:flex;flex-direction:column;gap:6px}
+.stp-b p{margin:0}
+.sn{font-size:13.5px;line-height:1.65;color:var(--faint)}
+@media (max-width:640px){.lb-l>div{grid-template-columns:minmax(0,1fr)}.stp-b{padding:13px 13px 15px}}
+.callout{background:var(--surface-2);border-radius:var(--r-s);padding:14px 18px;margin:12px 0}
+.callout>:last-child{margin-bottom:0}
+.callout.bad{background:var(--bad-soft)}
+.vs dt{font-weight:700}
+.vs dd{margin:0 0 14px}
+details{margin:12px 0}
+summary{cursor:pointer;font-weight:600;min-height:44px;padding:8px 0}
+.share{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.sbtn{font:inherit;font-size:14.5px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:var(--r-s);border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;cursor:pointer}
+.sbtn:hover{border-color:var(--faint)}
+.others{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.others li{margin:0}
+.others a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:var(--r-s);padding:6px 13px;font-size:14.5px;line-height:1.45;min-height:44px;color:var(--fg)}
+.others a:hover{border-color:var(--faint)}
+.others a b{color:var(--tc);font:700 16px/1 var(--f-disp)}
+.foot{font-size:13.5px;line-height:1.75;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;margin-top:28px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:11px 18px;border-radius:var(--r-s);font-size:14.5px;font-weight:600;opacity:0;visibility:hidden;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1;visibility:visible}
+@media (max-width:600px){.hero{grid-template-columns:96px minmax(0,1fr);gap:16px;padding:12px 0 20px}section{padding:17px 16px}.cgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px}}
+@media (max-width:410px){.brand{font-size:13px;letter-spacing:.02em;gap:7px}.langs a{padding:5px 7px;font-size:12px}}
+@media (max-width:350px){.brand{font-size:12px;letter-spacing:0;gap:5px}.brand svg{width:26px;height:26px}.bar{gap:4px}.langs{gap:0}.langs a{padding:5px 6px}}
+@media (max-width:300px){.bar{flex-wrap:wrap}}
+.code~.code{margin-top:12px}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href=".././"><svg aria-hidden="true" focusable="false" viewBox="-7.2 -22.6 283.5 283.5"><path fill="#3f7dff" d="M26.5 196.0L26.4 196.3L26.4 196.7L26.4 197.0L26.6 197.3L26.8 197.6L27.1 197.8L27.4 198.0L27.8 198.0L87.4 198.0L87.8 197.9L88.2 197.8L88.5 197.6L88.7 197.3L117.8 120.6L117.9 120.1L117.8 119.7L117.7 119.4L91.3 74.2L91.1 73.9L90.8 73.7L90.2 73.5L89.7 73.6L89.2 73.8L88.8 74.3ZM7.0 234.0L6.9 234.3L6.9 234.7L6.9 235.0L7.1 235.3L7.3 235.6L7.6 235.8L7.9 236.0L8.3 236.0L73.0 236.0L73.4 235.9L73.9 235.7L74.2 235.4L74.3 235.1L83.5 210.9L83.6 210.4L83.6 210.0L83.4 209.7L83.1 209.3L82.6 209.0L82.2 209.0L20.7 209.0L20.3 209.1L19.8 209.3L19.4 209.8Z"/><path fill="#ff6a2b" d="M167.2 74.2L167.0 73.9L166.7 73.7L166.3 73.6L166.0 73.5L165.6 73.5L165.2 73.7L165.0 73.9L164.7 74.2L138.3 119.4L138.2 119.9L138.2 120.3L138.3 120.6L175.9 213.7L176.1 214.0L176.5 214.2L260.0 257.9L260.6 258.1L261.0 258.1L261.3 258.0L261.8 257.6L262.0 257.1L262.1 256.6L261.9 256.0Z"/><path fill="#ffffff" d="M191.1 -19.6L149.1 15.4L149.0 15.7L149.0 16.2L159.9 45.1L160.1 45.4L160.3 45.6L160.6 45.6L160.9 45.6L161.2 45.4L161.4 45.2L192.4 -18.7L192.4 -19.2L192.3 -19.5L192.0 -19.7L191.7 -19.8L191.4 -19.8ZM156.6 57.9L156.9 57.5L156.9 57.0L128.7 -18.0L128.6 -18.3L128.3 -18.4L128.1 -18.5L127.7 -18.5L127.4 -18.3L127.3 -18.0L99.1 57.0L99.1 57.3L99.1 57.6L99.4 57.9L127.5 78.7L128.0 78.8L128.5 78.7ZM128.0 96.0L112.4 83.7L112.2 83.6L111.9 83.6L111.6 83.6L111.3 83.8L111.2 84.1L111.2 84.3L111.2 84.7L127.3 114.7L127.6 115.0L128.0 115.1L128.4 115.0L128.7 114.7L144.8 84.7L144.8 84.3L144.8 84.0L144.7 83.8L144.4 83.6L144.1 83.6L143.8 83.6L143.6 83.7ZM64.9 -19.6L64.6 -19.8L64.3 -19.8L63.8 -19.6L63.6 -19.2L63.6 -18.7L94.6 45.2L94.8 45.4L95.1 45.6L95.4 45.6L95.7 45.6L95.9 45.4L96.1 45.1L107.0 16.2L107.0 15.8L106.9 15.5L106.7 15.3Z"/></svg><span class="brt"><span>ALYSION GUIDE</span><span class="ssn">シーズン2</span></span></a>
+    <nav class="langs" aria-label="Language"><a href="greymon-aggro.html" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="greymon-aggro-en.html" hreflang="en" lang="en">English</a><a href="greymon-aggro-ko.html" hreflang="ko" lang="ko">한국어</a></nav>
+  </div>
+  <div class="wrap">
+    <ol class="crumb"><li><a href=".././">デジモンアリシオン攻略ガイド</a></li><li><a href=".././#tier">ティア表</a></li><li aria-current="page">赤グレイモンアグロ</li></ol>
+    <div class="hero">
+      <img src="../cards/P-010.webp" alt="" width="250" height="350">
+      <div>
+        <p class="eyebrow">デジモンアリシオン · デッキ攻略</p>
+        <h1>赤グレイモンアグロデッキ レシピ・回し方</h1>
+        <div class="chips"><span class="chip t" style="--tf:var(--a-f)">Aティア</span><span class="dot" style="background:var(--red)" title="赤"></span><span class="chip">速攻</span></div>
+        <p class="aka">別名：赤グレイモンビート</p>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main">
+<p class="summary">アグモンとグレイモンだけで、序盤からセキュリティを2枚ずつ削る速攻デッキ。除去オプションはセキュリティからも働き、守りにもなります。</p><section id="recipe"><h2>レシピ</h2><div class="codebox"><p class="k">デッキコード</p><div class="code"><b>102130250</b><button type="button" class="btn" data-code="102130250" data-ok="コピーしました">コードをコピー</button></div><p class="hint">このページのレシピと同じ構成</p><p class="hint">ゲームのデッキ編集画面のメニューにある「デッキコード」から読み込めます。</p></div><p class="total">メイン <b>50</b>枚 · デジタマ <b>5</b>枚 · 必要CP 4,160 · レシピ最終変更 12/24</p><div class="grp"><h3><span>デジタマデッキ</span><span>5</span></h3><ul class="cgrid"><li><img src="../cards/BT2-001.webp" alt="ギギモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×1</span><span class="nm"><span class="nb">ギギ<wbr>モン</span></span><span class="no">BT2-001</span></li><li><img src="../cards/BT5-001.webp" alt="コロモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">コロ<wbr>モン</span></span><span class="no">BT5-001</span></li></ul></div><div class="grp"><h3><span>デジモン</span><span>35</span></h3><ul class="cgrid"><li><img src="../cards/BT1-011.webp" alt="アグモン博士" width="250" height="350" loading="lazy" decoding="async"><span class="n">×2</span><span class="nm"><span class="nb">アグ<wbr>モン博士</span></span><span class="no">BT1-011</span></li><li><img src="../cards/BT1-010.webp" alt="アグモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">アグ<wbr>モン</span></span><span class="no">BT1-010</span></li><li><img src="../cards/P-009.webp" alt="アグモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">アグ<wbr>モン</span></span><span class="no">P-009</span></li><li><img src="../cards/BT5-007.webp" alt="アグモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">アグ<wbr>モン</span></span><span class="no">BT5-007</span></li><li><img src="../cards/ST7-02.webp" alt="アグモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">アグ<wbr>モン</span></span><span class="no">ST7-02</span></li><li><img src="../cards/BT4-011.webp" alt="アグニモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×3</span><span class="nm"><span class="nb">アグニ<wbr>モン</span></span><span class="no">BT4-011</span></li><li><img src="../cards/P-010.webp" alt="グレイモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">グレイ<wbr>モン</span></span><span class="no">P-010</span></li><li><img src="../cards/BT5-010.webp" alt="グレイモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">グレイ<wbr>モン</span></span><span class="no">BT5-010</span></li><li><img src="../cards/ST7-06.webp" alt="ジオグレイモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">ジオ<wbr>グレイモン</span></span><span class="no">ST7-06</span></li><li><img src="../cards/BT2-039.webp" alt="ホーリードラモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×2</span><span class="nm"><span class="nb">ホーリー<wbr>ドラモン</span></span><span class="no">BT2-039</span></li></ul></div><div class="grp"><h3><span>テイマー</span><span>4</span></h3><ul class="cgrid"><li><img src="../cards/BT4-092.webp" alt="大門大" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">大門大</span></span><span class="no">BT4-092</span></li></ul></div><div class="grp"><h3><span>オプション</span><span>11</span></h3><ul class="cgrid"><li><img src="../cards/ST1-16.webp" alt="ガイアフォース" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">ガイア<wbr>フォース</span></span><span class="no">ST1-16</span></li><li><img src="../cards/BT5-095.webp" alt="グレイソード" width="250" height="350" loading="lazy" decoding="async"><span class="n">×3</span><span class="nm"><span class="nb">グレイソード</span></span><span class="no">BT5-095</span></li><li><img src="../cards/ST7-12.webp" alt="アトミックブラスター" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">アトミックブラスター</span></span><span class="no">ST7-12</span></li></ul></div><h3>ほかの見本レシピ（1件）</h3><details><summary>CardNexus シーズン2マスターデッキ（12/24） <small>(12/24 · メイン50 + デジタマ4)</small></summary><div class="grp"><h3><span>デジタマデッキ</span><span>4</span></h3><ul class="cgrid"><li><img src="../cards/BT5-001.webp" alt="コロモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">コロ<wbr>モン</span></span><span class="no">BT5-001</span></li></ul></div><div class="grp"><h3><span>デジモン</span><span>34</span></h3><ul class="cgrid"><li><img src="../cards/BT1-011.webp" alt="アグモン博士" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">アグ<wbr>モン博士</span></span><span class="no">BT1-011</span></li><li><img src="../cards/P-009.webp" alt="アグモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">アグ<wbr>モン</span></span><span class="no">P-009</span></li><li><img src="../cards/ST1-03.webp" alt="アグモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×3</span><span class="nm"><span class="nb">アグ<wbr>モン</span></span><span class="no">ST1-03</span></li><li><img src="../cards/ST7-02.webp" alt="アグモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">アグ<wbr>モン</span></span><span class="no">ST7-02</span></li><li><img src="../cards/BT1-019.webp" alt="ダークティラノモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×2</span><span class="nm"><span class="nb">ダークティラノ<wbr>モン</span></span><span class="no">BT1-019</span></li><li><img src="../cards/BT4-011.webp" alt="アグニモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×2</span><span class="nm"><span class="nb">アグニ<wbr>モン</span></span><span class="no">BT4-011</span></li><li><img src="../cards/BT5-010.webp" alt="グレイモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×2</span><span class="nm"><span class="nb">グレイ<wbr>モン</span></span><span class="no">BT5-010</span></li><li><img src="../cards/P-010.webp" alt="グレイモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">グレイ<wbr>モン</span></span><span class="no">P-010</span></li><li><img src="../cards/ST7-06.webp" alt="ジオグレイモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">ジオ<wbr>グレイモン</span></span><span class="no">ST7-06</span></li><li><img src="../cards/ST8-06.webp" alt="コアドラモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×1</span><span class="nm"><span class="nb">コア<wbr>ドラモン</span></span><span class="no">ST8-06</span></li><li><img src="../cards/BT2-039.webp" alt="ホーリードラモン" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">ホーリー<wbr>ドラモン</span></span><span class="no">BT2-039</span></li></ul></div><div class="grp"><h3><span>テイマー</span><span>4</span></h3><ul class="cgrid"><li><img src="../cards/BT4-092.webp" alt="大門大" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">大門大</span></span><span class="no">BT4-092</span></li></ul></div><div class="grp"><h3><span>オプション</span><span>12</span></h3><ul class="cgrid"><li><img src="../cards/BT5-095.webp" alt="グレイソード" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">グレイソード</span></span><span class="no">BT5-095</span></li><li><img src="../cards/ST1-16.webp" alt="ガイアフォース" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">ガイア<wbr>フォース</span></span><span class="no">ST1-16</span></li><li><img src="../cards/ST7-12.webp" alt="アトミックブラスター" width="250" height="350" loading="lazy" decoding="async"><span class="n">×4</span><span class="nm"><span class="nb">アトミックブラスター</span></span><span class="no">ST7-12</span></li></ul></div><p class="hint">出典： <a href="https://cardnexus.app/digimon/decks/m-game-red-magnadramon-s2-167" rel="noopener">CardNexus</a></p></details></section><a class="open" href=".././#greymon-aggro">サイトで開く：AIと対戦練習・相性表</a><div class="share" role="group" aria-label="このページを共有"><a class="sbtn x" href="https://x.com/intent/post?text=%E3%80%90%E3%83%87%E3%82%B8%E3%83%A2%E3%83%B3%E3%82%A2%E3%83%AA%E3%82%B7%E3%82%AA%E3%83%B3%E3%80%91%E8%B5%A4%E3%82%B0%E3%83%AC%E3%82%A4%E3%83%A2%E3%83%B3%E3%82%A2%E3%82%B0%E3%83%AD%EF%BC%88A%E3%83%86%E3%82%A3%E3%82%A2%EF%BC%89%E3%81%AE%E3%83%87%E3%83%83%E3%82%AD%E3%83%AC%E3%82%B7%E3%83%94%E3%83%BB%E3%83%87%E3%83%83%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E5%9B%9E%E3%81%97%E6%96%B9%0A%23%E3%83%87%E3%82%B8%E3%83%A2%E3%83%B3%E3%82%A2%E3%83%AA%E3%82%B7%E3%82%AA%E3%83%B3&amp;url=https%3A%2F%2Fdigitamer96.github.io%2Falysion%2Fdeck%2Fgreymon-aggro.html&amp;via=digitamer96" target="_blank" rel="noopener">Xでポスト</a><a class="sbtn line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fdigitamer96.github.io%2Falysion%2Fdeck%2Fgreymon-aggro.html" target="_blank" rel="noopener">LINEで送る</a><button type="button" class="sbtn" data-code="https://digitamer96.github.io/alysion/deck/greymon-aggro.html" data-ok="リンクをコピーしました">リンクをコピー</button><button type="button" class="sbtn more" data-share="https://digitamer96.github.io/alysion/deck/greymon-aggro.html" data-title="赤グレイモンアグロデッキのレシピ・回し方・デッキコード【デジモンアリシオン】" hidden>その他のアプリ</button></div><section id="play"><h2>回し方</h2><h3>ひとことで</h3><p>大型を使わず、Lv4のグレイモンで攻め続けるデッキです。グレイモン（P-010）は、進化元に「アグモン」があるとセキュリティを1枚多く削ります。残りの枠には除去オプションを入れ、手札からはブロッカーをどかし、セキュリティからはアタックしてきた相手を倒します。</p><h3>順番どおりに</h3><ol class="stp"><li><div class="stp-h"><span class="no" aria-hidden="true">1</span><div><b>マリガン</b><small>最初の手札を見て、引き直すか決める</small></div></div><div class="stp-b"><dl class="lb-l"><div><dt>必ずキープ</dt><dd><p>「アグモン」1枚とグレイモン（P-010）、大門大。</p></dd></div><div><dt>あると良い</dt><dd><p>アグモン（BT5-007）、アトミックブラスター。</p></dd></div><div><dt>急がない</dt><dd><p>ホーリードラモン、ガイアフォース。</p></dd></div><div><dt>引き直す手札</dt><dd><p>Lv3が1枚もない手札、オプションばかりの手札。</p></dd></div></dl></div></li><li><div class="stp-h"><span class="no" aria-hidden="true">2</span><div><b>序盤</b><small>場を整えて、次の進化に備える</small></div></div><div class="stp-b"><dl class="lb-l"><div class="goal"><dt>目標</dt><dd><p>テイマーを出し、最初のグレイモンでアタックする準備をします。</p></dd></div><div class="do"><dt>やること</dt><dd><ul><li>コロモンを孵化させ、アグモンへ0コストで進化します。</li><li>大門大（コスト4）を出します。</li><li>自分のターン開始時、メモリーが2以下なら3にしてくれます。</li><li>メモリーが残ればアグモン（BT5-007）（コスト3）を出し、デッキの上3枚から名称に「グレイモン」を含むデジモンを1枚探します。</li></ul></dd></div><div><dt>コツ</dt><dd><p>アグモンは4種類います。</p><p>アグモン（P-009）はグレイモンになると自分のターンにDP+2000、アグモン（ST7-02）はプレイヤーへのアタック時にDP+2000を与えます。</p></dd></div><div class="bad"><dt>注意</dt><dd><p>アグモン博士は「アグモン」と同じ名称ではないので、グレイモン（P-010）の条件を満たしません。</p></dd></div></dl></div></li><li><div class="stp-h"><span class="no" aria-hidden="true">3</span><div><b>中盤</b><small>主力のデジモンを出して、流れをつかむ</small></div></div><div class="stp-b"><dl class="lb-l"><div class="goal"><dt>目標</dt><dd><p>グレイモンで、セキュリティを2枚ずつ削ります。</p></dd></div><div class="do"><dt>やること</dt><dd><ul><li>育成エリアのアグモンをグレイモン（P-010）（進化コスト2）へ進化させます。</li><li>バトルエリアへ移し、セキュリティにアタックします。</li><li>コロモンが進化元にあれば1枚引けます（ターンに1回）。</li><li>アタック時に大門大をレストさせ、メモリーを1増やします。</li><li>邪魔なデジモンはアトミックブラスター（コスト5）でどかします。</li><li>DPの合計が8000以下になるように、何体でも選べます。</li></ul></dd></div><div><dt>コツ</dt><dd><p>グレイソード（コスト7）は、場に「グレイモン」がいればDP15000以下の1体を消滅させます。</p><p>いなければDP11000以下までです。</p></dd></div></dl></div></li><li><div class="stp-h"><span class="no" aria-hidden="true">4</span><div><b>終盤</b><small>相手の場を崩して、とどめの準備をする</small></div></div><div class="stp-b"><dl class="lb-l"><div class="goal"><dt>目標</dt><dd><p>最後の数枚を押し切ります。</p></dd></div><div class="do"><dt>やること</dt><dd><ul><li>残っているグレイモン全員でアタックします。</li><li>そのあと、前のターンから場にいる大門大をアグニモン（進化コスト2）へ進化させます。</li><li>アグニモンでもう1回アタックします。</li></ul></dd></div><div><dt>状況別</dt><dd><p>自分のセキュリティが3枚以下で攻めが止まったら、ホーリードラモン（コスト11）を手札から出します。</p><p>登場時にセキュリティが2枚回復します。</p></dd></div><div class="bad"><dt>注意</dt><dd><p>大門大をレストさせてメモリーを得たターンは、進化してもアグニモンがレスト状態なのでアタックできません。</p></dd></div></dl></div></li><li><div class="stp-h"><span class="no" aria-hidden="true">5</span><div><b>勝ち方</b><small>このデッキが勝つ形</small></div></div><div class="stp-b"><ul class="ck"><li>グレイモン（P-010）でセキュリティを2枚ずつ削り、序盤から中盤にリードします。</li><li>最後の1回は、大門大から進化したアグニモンで決めます。</li></ul></div></li></ol><div class="callout"><h3>温存するカード</h3><p>ガイアフォースとグレイソードは、大型のブロッカーや相手のエース用に取っておきます。アグニモンの1枚は、とどめ用に手札へ残しましょう。</p></div><div class="callout bad"><h3>初心者がよくするミス</h3><ul><li>アグモン博士の上にグレイモン（P-010）を重ね、セキュリティアタック+1を得られない。</li><li>除去オプションを小型に使い切り、大きなブロッカーに止められる。</li><li>アグニモンで大門大のメモリーを得ようとする。名称に「グレイモン」を含まないので、増えません。</li></ul></div></section><section id="counter"><h2>弱点と対策</h2><h3>このデッキの弱点</h3><ul><li>ブロッカーがいないので、相手に先に攻められると守りにくいです。</li><li>DPが10000を超えるデジモンには、オプションなしでは勝ちにくいです。</li></ul><h3>こんな場面では、こうする</h3><dl class="vs"><dt>場面: グレイモン（P-010）がアタックしてきたとき</dt><dd>1回でセキュリティが2枚減ります。ブロッカーで受けるか、レストしているグレイモンをバトルで倒しましょう。</dd><dt>場面: 相手のセキュリティにアタックするとき</dt><dd>除去オプションが11枚入っています。倒されてもよいデジモンから攻めましょう。</dd><dt>場面: 相手のセキュリティが3枚以下のとき</dt><dd>ホーリードラモンで2枚回復されることがあります。アタックの回数に余裕を持たせましょう。</dd></dl><h3>対策のまとめ</h3><ul><li>緻密な戦術やウォーグレイモンで、オプションのセキュリティ効果を封じてアタックします。</li><li>DPの高いブロッカーを立てます。クレニアムモンは効果でも消滅しないので特に有効です。</li><li>ガルルキャノンで、小型をまとめて手札に戻します。</li></ul></section><section id="swap"><h2>入れ替え候補</h2><ul><li><b>緻密な戦術</b> <small>緻密な戦術 BT3-097</small><br>相手オプションのセキュリティ効果を封じる</li><li><b>八神太一</b> <small>八神太一 ST1-12</small><br>コスト2のテイマー。自分のターン、自分のデジモン全てDP+1000</li><li><b>モノクロモン</b> <small>モノクロモン BT5-012</small><br>赤のブロッカー</li><li><b>竜の力を継ぐもの</b> <small>竜の力を継ぐもの BT4-099</small><br>2枚引き、DP4000以下の1体を消滅</li></ul></section><section id="src"><h2>出典</h2><ul><li><a href="https://game8.jp/digimonalysion/863455" rel="noopener">Game8 デッキレシピ</a> (12/24)</li></ul><p class="hint">2026-12-24 18:20 KST 確認</p></section><section id="others"><h2>ほかのデッキ</h2><ul class="others"><li><a href="lordknightmon.html" style="--tc:var(--s)"><b>S</b>黄ロードナイトモン</a></li><li><a href="seccon.html" style="--tc:var(--s)"><b>S</b>黄赤セキュリティコントロール（セキュコン）</a></li><li><a href="yg-aggro.html" style="--tc:var(--s)"><b>S</b>黄緑アグロ（ルーキーラッシュ）</a></li><li><a href="nidhogg.html" style="--tc:var(--s)"><b>S</b>緑ニーズヘッグモン</a></li><li><a href="shoutmon.html" style="--tc:var(--a)"><b>A</b>赤シャウトモンDX</a></li><li><a href="ultimate.html" style="--tc:var(--a)"><b>A</b>多色究極体コントロール</a></li><li><a href="lilithmon.html" style="--tc:var(--a)"><b>A</b>紫リリスモン</a></li><li><a href="chaosgallantmon.html" style="--tc:var(--a)"><b>A</b>紫カオスデュークモン</a></li><li><a href="diaboromon.html" style="--tc:var(--a)"><b>A</b>黒ディアボロモン</a></li><li><a href="imperialdramon.html" style="--tc:var(--a)"><b>A</b>青緑インペリアルドラモン</a></li><li><a href="alphorce.html" style="--tc:var(--a)"><b>A</b>青アルフォースブイドラモン</a></li><li><a href="yukinamon.html" style="--tc:var(--b)"><b>B</b>青ユキナモン</a></li><li><a href="tactimon.html" style="--tc:var(--b)"><b>B</b>紫タクティモン</a></li><li><a href="zephagamon.html" style="--tc:var(--b)"><b>B</b>黒ゼファーガモン</a></li><li><a href="ancientgaruru.html" style="--tc:var(--b)"><b>B</b>青エンシェントガルルモン</a></li><li><a href="hexeblaumon.html" style="--tc:var(--c)"><b>C</b>青ヘクセブラウモン</a></li><li><a href="dbrigade.html" style="--tc:var(--c)"><b>C</b>黒Dブリガード</a></li><li><a href="rubius.html" style="--tc:var(--c)"><b>C</b>赤ルビウスドラモン</a></li><li><a href="metalgaruru-pluto.html" style="--tc:var(--c)"><b>C</b>紫メタルガルルモン＆プルートモン</a></li><li><a href="aggro.html" style="--tc:var(--c)"><b>C</b>青緑アグロ（ルーキーラッシュ）</a></li><li><a href="leomon.html" style="--tc:var(--c)"><b>C</b>緑レオモン（バンチョーレオモン）</a></li><li><a href="shinegreymon.html" style="--tc:var(--c)"><b>C</b>黄シャイングレイモン</a></li><li><a href="metalgaruru.html" style="--tc:var(--c)"><b>C</b>紫メタルガルルモン</a></li><li><a href="wargreymon.html" style="--tc:var(--c)"><b>C</b>黄ウォーグレイモン</a></li><li><a href="grankuwagamon.html" style="--tc:var(--c)"><b>C</b>緑グランクワガーモン</a></li><li><a href="hercules.html" style="--tc:var(--c)"><b>C</b>緑ヘラクルカブテリモン</a></li><li><a href="omegamon-red.html" style="--tc:var(--c)"><b>C</b>赤オメガモン</a></li><li><a href="omegamon-blue.html" style="--tc:var(--c)"><b>C</b>青オメガモン</a></li></ul></section>
+<footer class="foot"><p>このページは<b>非公式・非商用のファンツール</b>です。広告・寄付・有料機能はなく、個人のポートフォリオとして公開しています。権利者からご要望があれば、すぐに削除します。</p><p>カード画像：Game8（game8.jp）。カード画像・カード名・効果の権利は各権利者に帰属します。レシピと評価は、上の各サイトを参考に独自にまとめたものです。</p><p><a href="https://x.com/intent/post?text=%40digitamer96%20%E3%82%A2%E3%83%AA%E3%82%B7%E3%82%AA%E3%83%B3%E3%82%AC%E3%82%A4%E3%83%89%E3%81%B8%E3%81%AE%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E3%83%90%E3%83%83%E3%82%AF%EF%BC%9A%20" target="_blank" rel="noopener">Xでフィードバックを送る（@digitamer96）↗</a></p></footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+document.addEventListener("click",function(e){var b=e.target.closest("[data-code]");if(!b)return;var c=b.getAttribute("data-code"),t=document.getElementById("toast");
+function ok(){t.textContent=b.getAttribute("data-ok");t.classList.add("on");setTimeout(function(){t.classList.remove("on");},1600);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(c).then(ok,function(){fb();});}else fb();
+function fb(){var a=document.createElement("textarea");a.value=c;a.setAttribute("readonly","");a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");ok();}catch(_){}a.remove();}});
+(function(){var b=document.querySelector("[data-share]");if(!b||!navigator.share)return;b.hidden=false;
+b.addEventListener("click",function(){navigator.share({title:b.getAttribute("data-title"),url:b.getAttribute("data-share")}).catch(function(){});});})();
+</script>
+</body>
+</html>

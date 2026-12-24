@@ -1135,14 +1135,19 @@ const SIM_MAKE_AI=makeAI;
   const $ = (s, r = document) => r.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const J = id => { try { return JSON.parse(document.getElementById(id).textContent); } catch (_) { return null; } };
-  const DECKS = (J("data-decks") || []).filter(d => d && d.main);
+  const missingCards = d => [...d.eggs.map(e => e[1]), ...d.main.map(c => c[2])].filter(n => !C({ no: n }));
+
+  const DECKS = (J("data-decks") || []).filter(d => d && d.main).map(d => {
+    if (!missingCards(d).length) return d;
+    const v = (d.variants || []).find(v => !missingCards(v).length);
+    return v ? Object.assign({}, d, { eggs: v.eggs, main: v.main, sub: true }) : d;
+  }).sort((a, b) => !!missingCards(a).length - !!missingCards(b).length);
   const IMGS = new Set(J("data-imgs") || []);
   const img = no => IMGS.has(no) ? `cards/${no}.webp` : "";
   const HUMAN = 0, CL = 1;
   const store = { get(k) { try { return JSON.parse(localStorage.getItem("alysim:" + k)); } catch (_) { return null; } }, set(k, v) { try { localStorage.setItem("alysim:" + k, JSON.stringify(v)); } catch (_) { } } };
   const KW = { blocker: "Blocker", jamming: "Jamming", pierce: "Piercing", rush: "Rush", reboot: "Reboot", retaliation: "Retaliation", unblockable: "Unblockable", attackActive: "Can attack unsuspended Digimon", attackActiveFewer: "Can attack unsuspended Digimon" };
   const plain = s => String(s || "").replace(/\{\{|\}\}/g, "").replace(/<[^>]+>/g, "");
-  const missingCards = d => [...d.eggs.map(e => e[1]), ...d.main.map(c => c[2])].filter(n => !C({ no: n }));
 
   
   const css = `
@@ -1408,7 +1413,7 @@ const SIM_MAKE_AI=makeAI;
   function deckTile(d, which) {
     const miss = missingCards(d); const on = (which === "my" ? S.my : S.cl) === d.id;
     const n = d.main.reduce((a, c) => a + c[1], 0);
-    return `<button type="button" class="dk${on ? " on" : ""}" data-pick="${which}" data-id="${esc(d.id)}" ${miss.length ? "disabled" : ""} style="--sel:var(${which === "my" ? "--mine" : "--claude"})">${img(d.key) ? `<img src="${img(d.key)}" alt="">` : ""}<span><b>${esc(d.name)}</b><small>${esc(d.tier)} Tier${n !== 50 ? ` · Main ${n} cards` : ""}${miss.length ? " · card data missing" : ""}</small></span></button>`;
+    return `<button type="button" class="dk${on ? " on" : ""}" data-pick="${which}" data-id="${esc(d.id)}" ${miss.length ? "disabled" : ""} style="--sel:var(${which === "my" ? "--mine" : "--claude"})">${img(d.key) ? `<img src="${img(d.key)}" alt="">` : ""}<span><b>${esc(d.name)}</b><small>${esc(d.tier)} Tier${n !== 50 ? ` · Main ${n} cards` : ""}${miss.length ? " · card data missing" : d.sub ? " · earlier list" : ""}</small></span></button>`;
   }
 
   function fixPick() {

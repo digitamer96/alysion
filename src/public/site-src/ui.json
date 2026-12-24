@@ -125,9 +125,9 @@
   "ko": "상성표"
  },
  "cta_mu_s": {
-  "ja": "上位10デッキの有利・不利と、その理由",
-  "en": "Who beats whom among the top 10, and why",
-  "ko": "상위 10덱의 유불리와 그 이유"
+  "ja": "S・Aティア12デッキの有利・不利と、その理由",
+  "en": "Who beats whom among the 12 S and A decks, and why",
+  "ko": "S·A티어 12덱의 유불리와 그 이유"
  },
  "cta_cards": {
   "ja": "カード検索",
@@ -170,9 +170,9 @@
   "ko": "티어 변동 기록"
  },
  "sec_fut": {
-  "ja": "未来視：新しい弾とこれからの弾",
-  "en": "Next up: the new pack and what comes after",
-  "ko": "미래시: 새 팩과 다음 팩"
+  "ja": "未来視：6弾の予想",
+  "en": "Next up: Pack 6 forecast",
+  "ko": "미래시: 6탄 예상"
  },
  "sec_cards": {
   "ja": "カード検索",
@@ -315,9 +315,9 @@
   "ko": "오늘의 티어 X로 공유"
  },
  "mu_lede": {
-  "ja": "上位10デッキ同士の相性です。行のデッキから見た有利・不利を5段階で示し、マスを押すと理由が出ます。",
-  "en": "How the top 10 decks fare against each other, on a 5-step scale from the row deck's side. Tap a cell to see why.",
-  "ko": "상위 10덱끼리의 상성입니다. 가로줄 덱 입장에서 본 유불리를 5단계로 보여 줍니다. 칸을 누르면 이유가 나옵니다."
+  "ja": "S・Aティア12デッキ同士の相性です。まだ対戦の勝率データがないため、カードの効果と攻略サイトの記述から予想しました。自分のデッキを選び、相手の行を押すと理由が開きます。",
+  "en": "How the 12 S and A decks fare against each other. There's no win-rate data for this pack yet, so these are our expectations from card effects and strategy sites. Pick your deck, then tap a row to see why.",
+  "ko": "S·A티어 12덱끼리의 상성입니다. 아직 5탄 환경의 승률 자료가 없어, 카드 효과와 공략 사이트의 설명으로 예상했습니다. 내 덱을 고르고 상대 줄을 누르면 이유가 나옵니다."
  },
  "mu_corner": {
   "ja": "自分 ＼ 相手",
@@ -1540,9 +1540,9 @@
   "ko": "이전 변동 더 보기"
  },
  "mu_lede_m": {
-  "ja": "上位10デッキ同士の相性です。自分のデッキを選ぶと、相手ごとの有利・不利が5段階で並びます。行を押すと理由と根拠が開きます。",
-  "en": "How the top 10 decks fare against each other. Pick your deck to see a 5-step rating against each opponent. Tap a row to see why.",
-  "ko": "상위 10덱끼리의 상성입니다. 내 덱을 고르면 상대 덱별 유불리가 5단계로 나옵니다. 줄을 누르면 이유와 근거가 펼쳐집니다."
+  "ja": "S・Aティア12デッキ同士の相性です。まだ対戦の勝率データがないため、カードの効果と攻略サイトの記述から予想しました。自分のデッキを選び、相手の行を押すと理由が開きます。",
+  "en": "How the 12 S and A decks fare against each other. There's no win-rate data for this pack yet, so these are our expectations from card effects and strategy sites. Pick your deck, then tap a row to see why.",
+  "ko": "S·A티어 12덱끼리의 상성입니다. 아직 5탄 환경의 승률 자료가 없어, 카드 효과와 공략 사이트의 설명으로 예상했습니다. 내 덱을 고르고 상대 줄을 누르면 이유가 나옵니다."
  },
  "tz": {
   "ja": "JST",
@@ -1835,14 +1835,14 @@
   "ko": "BD-05 새 카드"
  },
  "fut_next_h": {
-  "ja": "まだ出ていない弾の予想",
-  "en": "Packs that aren't out yet",
-  "ko": "아직 나오지 않은 팩 예상"
+  "ja": "6弾・7弾の予想デッキ",
+  "en": "Pack 6 and 7 forecast",
+  "ko": "6탄·7탄 예상 덱"
  },
  "fut_lede": {
-  "ja": "出たばかりの弾と、これから出る弾の注目デッキです。弾を押すとその場所へ移動します。",
-  "en": "Decks to watch in the newest pack and the ones still to come. Tap a pack to jump to it.",
-  "ko": "막 나온 팩과 앞으로 나올 팩에서 눈여겨볼 덱입니다. 팩을 누르면 그 자리로 갑니다."
+  "ja": "次に来る6弾で活躍しそうなデッキの予想です。その先の7弾と、出たばかりの5弾のまとめも下にあります。弾を押すとその場所へ移動します。",
+  "en": "Our forecast for the next pack, Pack 6. Further down you'll find Pack 7 and a guide to the new Pack 5. Tap a pack to jump to it.",
+  "ko": "다음에 나올 6탄에서 활약할 덱을 예상했습니다. 그다음 7탄과 막 나온 5탄의 정리도 아래에 있습니다. 팩을 누르면 그 자리로 갑니다."
  },
  "jump_l": {
   "ja": "このページの項目",
@@ -2255,9 +2255,9 @@
   "ko": "레시피 있음"
  },
  "fc_hint": {
-  "ja": "デッキを押すと、予想の理由とレシピが開きます。",
-  "en": "Tap a deck to see why it is ranked there and open its deck lists.",
-  "ko": "덱을 누르면 예상 이유와 레시피가 열립니다."
+  "ja": "デッキを押すと、予想の理由が開きます。",
+  "en": "Tap a deck to see why it is ranked there.",
+  "ko": "덱을 누르면 예상 이유가 열립니다."
  },
  "st_mull_s": {
   "ja": "最初の手札を見て、引き直すか決める",
@@ -2283,5 +2283,10 @@
   "ja": "このデッキが勝つ形",
   "en": "What winning looks like with this deck",
   "ko": "이 덱이 이기는 모습"
+ },
+ "mu_est": {
+  "ja": "予想",
+  "en": "Expected",
+  "ko": "예상"
  }
 }

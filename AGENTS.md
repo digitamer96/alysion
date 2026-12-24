@@ -7,7 +7,7 @@
 
 - **DIGIMON ALYSION**(반다이 남코 모바일 디지몬 카드 게임) 랭크전 공략 사이트. 비공식·비상업 팬 도구.
 - 공개 주소: https://digitamer96.github.io/alysion/ (일본어 기본) · `en.html` · `ko.html`. GitHub Pages(`main` 브랜치 루트)로 배포.
-- 내용: 티어표(S·A·B·C), 덱 21개 레시피·운영법·약점·상성, 덱별 정적 페이지(`deck/`), 패치노트·이벤트, 과금 가이드, 랭크 가이드, 용어집, 대전 연습 시뮬레이터(`sim*.js`), 유저 자작덱 게시판(Supabase).
+- 내용: 티어표(S·A·B·C), 덱 29개 레시피·운영법·약점·상성, 덱별 정적 페이지(`deck/`), 패치노트·이벤트, 과금 가이드, 랭크 가이드, 용어집, 대전 연습 시뮬레이터(`sim*.js`), 유저 자작덱 게시판(Supabase).
 - 운영자: GitHub `digitamer96`, X `@digitamer96`. 운영자는 한국어로 소통합니다.
 
 ## 2. 저장소 구조
@@ -28,7 +28,7 @@ src/  (원본. 고칠 곳은 여기)
     make-public.js    빌드 본체: board(한국어) + i18n(번역) + site-src(템플릿) → 일·영·한 페이지
     i18n-remap.js     원본 배열이 밀렸을 때 번역 키 재정렬
     i18n/             번역 사전. 형식 { "한국어 원문 또는 경로": ["영어", "일본어"] }  ← 배열 순서 주의 [en, ja]
-      decks/*.json      덱 문구(00-02 … 12-20 = 덱 번호 구간)   meta.tr.json  메타·패치·과금
+      decks/*.json      덱 문구(00-02 … 12-28 = 덱 번호 구간)   meta.tr.json  메타·패치·과금
       glossary.tr.json  ui-template.tr.json  cardnames-en.json  swapnames.json  sim/*.json
       ko-fix.json       한국어 문장 다듬기 {경로: [원문, 새 문장]} (원문은 매일 바뀌므로 직접 안 고침)
       _base/            마지막 성공 빌드의 원본 사본(재정렬 기준, 빌드가 자동 갱신)
@@ -80,7 +80,7 @@ sh src/build-site.sh
 - 색은 BD-05 오메가몬에서 딴 검정(`--ink`) + 주황(`--flame`)·파랑(`--ice`). 흰 글씨가 올라가는 바탕은 `-f` 로 끝나는 색(`--s-f`, `--accent-f` 등)만 쓴다(명암비 때문).
 - `template.html` 의 CSS는 한 벌이다. 끝에 덮어쓰기 블록을 붙이지 말고 해당 규칙을 고친다. `deck.html` 은 같은 색 변수를 복사해 쓴다.
 - 티어표는 카드 그림 표(기본)와 '설명' 보기 두 가지. 메뉴는 7개: 티어표·상성표·입문 추천·자작덱·카드·미래시·소식. **메뉴 하나에 화면 하나이고 하위 탭은 만들지 않는다**(운영자: "예하 탭이 많아서 찾기가 힘들다"). 긴 화면은 위쪽의 바로 가기 링크로 나눈다.
-- **미래시**(`#future`) 한 화면에 두 구역이 있다. 위 = 이미 나온 최신 팩(`#pack`, 지금은 5탄: 예상 티어 덱 → 새 카드 정리), 아래 = 아직 안 나온 팩(`#next`, 6·7탄). 내용은 `extra.json` 의 `pack`·`future`. 옛 주소 `#pack`·`#community` 도 계속 열려야 한다. 관리 방법: `docs/ai-handoff/daily-5-future.md`.
+- **미래시**(`#future`) 한 화면에 두 구역이 있다. 위 = 아직 안 나온 팩(`#next`, 지금은 6탄·7탄 예상), 아래 = 이미 나온 최신 팩 정리(`#pack`, 지금은 5탄). 내용은 `extra.json` 의 `pack`·`future`. 옛 주소 `#pack`·`#community` 도 계속 열려야 한다. 관리 방법: `docs/ai-handoff/daily-5-future.md`.
 - **로고** 파일은 `site-src/` 의 `logo.svg`(머리글)·`icon.svg`·`icon-96.png`·`icon-180.png`·`og.jpg`. 공식 그림을 쓰지 않고 직접 그린 것만 쓴다.
 - 머리·메뉴·필터의 첫 글자는 `make-public.js` 의 `firstPaint()` 가 HTML 에 미리 넣는다(열 때 화면이 밀리지 않게). 문구나 순서를 바꾸면 같이 고친다.
 - **대전 도구**(2026-12-23): `#opp` 상대 덱 찾기(본 카드 → 덱 레시피·견본과 비교, 데이터는 decks.json 에서 자동), `#record` 내 전적(브라우저 localStorage `wl`, 내 덱은 `me`), 티어표의 덱·카드 이름 검색(`#tq`). 들어가는 곳은 머리의 단추 3개(대전 연습·상대 덱 찾기·내 전적)와 상성표의 링크. 하위 탭으로 늘리지 않는다.
@@ -106,7 +106,7 @@ sh src/build-site.sh
 
 | 시각(KST) | 작업 | 자세한 절차 |
 |---|---|---|
-| 07:43 | 원본 갱신: 4개 출처 티어 점수 계산, 레시피 교차 검수, 패치노트·과금, 덱 코드 | `docs/ai-handoff/daily-1-board-update.md` |
+| 07:43 | 원본 갱신: 티어 점수 계산(5탄 뒤 갱신된 출처만, `bd05-switch.md` 0절), 레시피 교차 검수, 패치노트·과금, 덱 코드 | `docs/ai-handoff/daily-1-board-update.md` |
 | 08:06 | 미래시 확인: 새 팩 소식, 예상 덱, 나온 팩을 '정리'로 옮기기 | `docs/ai-handoff/daily-5-future.md` |
 | 08:27 | 공개 사이트 반영: 번역 추가 → 빌드 → `main` 푸시 → Pages 배포 확인 | `docs/ai-handoff/daily-2-publish.md` |
 | 08:44 | 유저 자작덱 게시판 1차 관리(문제 글 숨기기만, 삭제는 운영자) | `docs/ai-handoff/daily-3-moderation.md` |

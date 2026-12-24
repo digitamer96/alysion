@@ -1,7 +1,7 @@
 {
  "_note": "메인 팝업(공지). on=false 면 안 뜸. id 를 바꾸면 '다시 보지 않기'를 누른 사람에게도 다시 뜸. until(KST 날짜)이 지나면 자동으로 안 뜸. 문구는 {ja,en,ko}. more+go 를 넣으면 해당 섹션(예: patch)으로 가는 링크가 붙음.",
  "on": true,
- "id": "season2-events-1224",
+ "id": "tier-bd05-1224",
  "until": "2026-12-30",
  "badge": {
   "ja": "アップデート",
@@ -9,14 +9,14 @@
   "ko": "업데이트"
  },
  "title": {
-  "ja": "シーズン2のイベントと締め切り",
-  "en": "Season 2 events and deadlines",
-  "ko": "시즌 2 이벤트와 마감일"
+  "ja": "ティア表をBD-05環境に更新しました",
+  "en": "The tier list now covers BD-05",
+  "ko": "티어표를 5탄 환경으로 바꿨습니다"
  },
  "lead": {
-  "ja": "シーズン2と新パックBD-05が始まりました。BD-05チケットがもらえるイベントを、締め切りの早い順にまとめました。",
-  "en": "Season 2 and new pack BD-05 are live. Here's where to get BD-05 tickets, earliest deadline first.",
-  "ko": "시즌 2와 새 팩 BD-05가 시작됐습니다. BD-05 티켓을 받는 이벤트를 마감이 빠른 순서로 모았습니다."
+  "ja": "ティア・レシピ・相性表をすべてBD-05の環境に合わせました。未来視は6弾の予想です。BD-05チケットがもらえるイベントも、締め切りの早い順にまとめました。",
+  "en": "Tiers, deck lists and matchups all reflect the BD-05 meta, and Next up now forecasts Pack 6. Below are the events that give BD-05 tickets, earliest deadline first.",
+  "ko": "티어·레시피·상성표를 모두 5탄(BD-05) 환경에 맞췄습니다. 미래시는 이제 6탄 예상입니다. BD-05 티켓을 받는 이벤트도 마감이 빠른 순서로 모았습니다."
  },
  "items": [
   {
@@ -46,9 +46,9 @@
   }
  ],
  "note": {
-  "ja": "時刻は日本時間（韓国と同じ）。ティア表は、まだBD-05前の環境が基準です。",
-  "en": "Times are Japan/Korea time (UTC+9). The tier list still reflects the meta before BD-05.",
-  "ko": "시각은 한국 시각(일본과 같음). 티어표는 아직 BD-05 이전 환경 기준입니다."
+  "ja": "時刻は日本時間（韓国と同じ）。シーズン序盤なので、ティアは変わることがあります。",
+  "en": "Times are Japan/Korea time (UTC+9). It's early in the season, so tiers may still change.",
+  "ko": "시각은 한국 시각(일본과 같음). 시즌 초반이라 티어는 바뀔 수 있습니다."
  },
  "more": {
   "ja": "パッチノートを見る",

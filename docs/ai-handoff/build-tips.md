@@ -1,7 +1,7 @@
 # 빌드·번역 요령 (지금까지 쌓인 노하우)
 
 - 번역 누락 위치: `_missing.txt` 의 `ja\tdata\t<경로>` 줄 3번째 칸이 정확한 경로 → `cut -f3,4 _missing.txt` 로 목록화. `page-left` 줄은 잘린 조각이라 경로를 모름 → decks.json·meta.json 에서 한글이 있고 번역 사전에 없는 경로를 직접 찾기(카드명 `eggs/*/3`·`main/*/4`·`swaps/*/1` 제외).
-- 덱 i 의 번역 파일: `i18n/decks/00-02 · 03-05 · 06-08 · 09-11 · 12-20`. meta 키는 `meta.tr.json`.
+- 덱 i 의 번역 파일: `i18n/decks/00-02 · 03-05 · 06-08 · 09-11 · 12-28`. meta 키는 `meta.tr.json`.
 - 숫자만 바뀐 문구(마스터 집계 303→323덱, 날짜)는 어제 공개본(`en.html`·`index.html`)에서 같은 문장을 찾아 숫자만 고치면 빠름. 형식: "N of 323 Master-rank decks (#R)" / "マスター到達デッキ323個中N個（R位）", 공동 = tied #R / 同率R位.
 - 원문 끝에 문장이 덧붙으면 기존 번역 키가 사라짐 → 어제 공개본에서 그 문장 번역을 가져와 뒤에 새 번역만 이어 붙이기.
 - 한국어 문구를 직접 고칠 땐 `board/decks.json` 과 `public/i18n/_base/decks.json` 을 같이 고치고, `i18n/decks/*.json` 의 같은 키 `[en, ja]` 도 바꿔야 번역 키가 안 날아감. 매일 바뀌는 원문 다듬기는 `i18n/ko-fix.json` 사용.
