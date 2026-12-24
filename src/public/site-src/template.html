@@ -180,6 +180,7 @@ section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;m
 .sh:where(:not(.sim *)){display:flex;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}
 .sh h2{margin:0;font-size:clamp(22px,2.6vw,27px);font-weight:700;letter-spacing:-.01em;line-height:1.3}
 .sh small{font-size:13px;color:var(--faint)}
+.sec>.sh>.est,.sec>.sh>.fbadge{margin-right:auto}
 .lede{margin:0;color:var(--muted);font-size:15px;line-height:1.75;max-width:46em}
 .hint{font-size:13.5px;line-height:1.65;color:var(--faint);margin:0}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;min-width:0}
@@ -478,7 +479,8 @@ table.cp{width:100%;border-collapse:collapse}
 .fline a{color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:2px}
 .fline li:hover b{text-decoration:underline;text-underline-offset:3px}
 .fline li{padding:14px 26px 14px 24px;background:var(--surface-2);background:color-mix(in srgb,var(--ice) 16%,var(--surface));clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%);display:flex;flex-direction:column;gap:2px;min-width:0;line-height:1.5}
-.fline li.out{background:var(--s-f);color:#fff}
+.fline li.out{background:var(--surface-2);color:var(--muted)}
+.fline li.out+li{background:var(--s-f);color:#fff}
 .fline b{font-size:16px}
 .fline span{font-size:13.5px}
 .fsch{list-style:none;margin:0;padding:0}
@@ -863,7 +865,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
   </section>
 
   <section class="sec" id="matchup" data-view="matchup">
-    <div class="sh"><h2 id="t-mu"></h2><small id="t-mu-chk"></small></div>
+    <div class="sh"><h2 id="t-mu"></h2><span class="est" id="mu-est"></span><small id="t-mu-chk"></small></div>
     <p class="lede" id="t-mu-lede"></p>
     <a class="golink" href="#opp" id="mu-golink"></a>
     <div class="mu-list" id="mu-list"></div>
@@ -919,20 +921,20 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
     <ol class="fline" id="fut-line"></ol>
   </section>
 
-  <section class="sec" id="pack" data-view="future">
-    <div class="sh"><h2 id="t-pack"></h2><span class="fbadge" id="pack-badge"></span></div>
-    <div id="fut-now" style="display:flex;flex-direction:column;gap:32px"></div>
-    <p class="lede" id="pack-basis"></p>
-    <div id="packb" style="display:flex;flex-direction:column;gap:32px"></div>
-    <p class="hint" id="pack-src"></p>
-  </section>
-
   <section class="sec" id="next" data-view="future">
     <div class="sh"><h2 id="t-next"></h2><span class="est" id="next-badge"></span></div>
     <p class="lede" id="fut-basis"></p>
     <div class="panel"><ul class="fsch" id="fut-sch"></ul></div>
     <div id="fut" style="display:flex;flex-direction:column;gap:32px"></div>
     <p class="hint" id="fut-src"></p>
+  </section>
+
+  <section class="sec" id="pack" data-view="future">
+    <div class="sh"><h2 id="t-pack"></h2><span class="fbadge" id="pack-badge"></span></div>
+    <p class="lede" id="pack-basis"></p>
+    <div id="fut-now" style="display:flex;flex-direction:column;gap:32px"></div>
+    <div id="packb" style="display:flex;flex-direction:column;gap:32px"></div>
+    <p class="hint" id="pack-src"></p>
   </section>
 
   <section class="sec" id="cards" data-view="cards">
@@ -1262,13 +1264,13 @@ function renderMUList(){
     if(!m)return `<li><div class="mrow na"><span class="rl na">?</span>${nm}</div></li>`;
     const r=String(m.r);
     return `<li><details class="mrow-d"><summary class="mrow"><span class="rl ${RL[r]}">${RSYM[r]} ${esc(T("r_"+r))}</span>${nm}</summary><div class="mbody">${muBody(muMe,b)}</div></details></li>`;}).join("");
-  box.innerHTML=`<div class="mu-wrap"><div class="mu-pick" role="group" aria-label="${esc(T("mu_me"))}"><p>${esc(T("mu_me"))}</p>${ids.map(id=>{const d=byId(id);return `<button type="button" data-mume="${esc(id)}" aria-pressed="${id===muMe}">${th(d)}${nb(d.name)}<span class="badge ${d.tier}">${d.tier}</span></button>`;}).join("")}</div><div><label class="mu-me"><span>${esc(T("mu_me"))}</span><select id="mu-me">${opts}</select></label><ul class="mu-rows">${rows}</ul><p class="hint">${esc(T("mu_sim_note",{n:MU.simN}))}</p></div></div>`;
+  box.innerHTML=`<div class="mu-wrap"><div class="mu-pick" role="group" aria-label="${esc(T("mu_me"))}"><p>${esc(T("mu_me"))}</p>${ids.map(id=>{const d=byId(id);return `<button type="button" data-mume="${esc(id)}" aria-pressed="${id===muMe}">${th(d)}${nb(d.name)}<span class="badge ${d.tier}">${d.tier}</span></button>`;}).join("")}</div><div><label class="mu-me"><span>${esc(T("mu_me"))}</span><select id="mu-me">${opts}</select></label><ul class="mu-rows">${rows}</ul>${Object.keys(MU.sim).length?`<p class="hint">${esc(T("mu_sim_note",{n:MU.simN}))}</p>`:""}</div></div>`;
 }
 /* ---------- start / budget ---------- */
 function deckLink(id){const d=byId(id);if(!d)return esc(id);return `<button type="button" class="lnk" data-open="${esc(id)}"><span class="dots">${d.colors.map(dot).join("")}</span>${nb(d.name)}</button>`;}
 function renderStart(){
   $("#rec-start").innerHTML=X.recs.start.filter(r=>byId(r.deck)).map((r,i)=>{const d=byId(r.deck);const cp=num(d.cp);
-    return `<div class="card"><div class="hd"><span class="rank">${i+1}</span>${img(d.key)?`<img src="${img(d.key)}" alt="${esc(d.name)}" loading="lazy">`:""}<div style="min-width:0"><h3><span class="dots">${d.colors.map(dot).join("")}</span>${nb(d.name)} <span class="badge ${d.tier}">${d.tier}</span></h3><span class="hint">${esc(T("cp_label"))} ${cp?fmt(cp):"—"}</span></div></div><p>${linkTerms(esc(r.why))}</p><div class="tbot" style="justify-content:flex-start"><button type="button" class="btn" data-open="${esc(d.id)}">${esc(T("open_guide"))}</button>${firstCode(d)?`<button type="button" class="btn" data-code="${esc(firstCode(d))}">${IC.copy}${esc(T("copy_code"))}</button>`:""}</div></div>`;}).join("");
+    return `<div class="card"><div class="hd"><span class="rank">${i+1}</span>${img(d.key)?`<img src="${img(d.key)}" alt="${esc(d.name)}" loading="lazy">`:""}<div style="min-width:0"><h3><span class="dots">${d.colors.map(dot).join("")}</span>${nb(d.name)} <span class="badge ${d.tier}">${d.tier}</span></h3>${cp?`<span class="hint">${esc(T("cp_label"))} ${fmt(cp)}</span>`:""}</div></div><p>${linkTerms(esc(r.why))}</p><div class="tbot" style="justify-content:flex-start"><button type="button" class="btn" data-open="${esc(d.id)}">${esc(T("open_guide"))}</button>${firstCode(d)?`<button type="button" class="btn" data-code="${esc(firstCode(d))}">${IC.copy}${esc(T("copy_code"))}</button>`:""}</div></div>`;}).join("");
   const rows=DECKS.map(d=>({d,cp:num(d.cp)})).filter(x=>x.cp).sort((a,b)=>a.cp-b.cp||TRANK[a.d.tier]-TRANK[b.d.tier]);
   const max=Math.max(...rows.map(x=>x.cp));
   $("#budget").innerHTML=`<thead><tr><th>${esc(T("col_deck"))}</th><th>${esc(T("col_tier"))}</th><th style="text-align:right">${esc(T("cp_label"))}</th><th class="hide-m"><span class="vh">${esc(T("col_bar"))}</span></th></tr></thead><tbody>`+
@@ -1379,7 +1381,7 @@ function renderFuture(){
   $("#t-next").textContent=T("fut_next_h");$("#next-badge").textContent=T("fut_est");$("#t-fut-lede").textContent=T("fut_lede");
   let up=0;$("#fut-line").innerHTML=F.line.map(l=>`<li${l.out?' class="out"':""}><a href="#${l.out?"pack":"fut-"+up++}" data-jumpto><b>${esc(l.name)}</b><span>${esc(l.when)}</span></a></li>`).join("");
   $("#fut-sch").innerHTML=F.items.map(i=>`<li><span class="k${i.sure?"":" g"}">${esc(T(i.sure?"fut_sure":"fut_est"))}</span><span>${esc(i.t)}</span></li>`).join("");
-  $("#fut").innerHTML=F.sets.map((s,i)=>`<div class="fset" id="fut-${i}"><h3>${esc(s.label)}<span class="est">${esc(T("fut_est"))}</span></h3>${s.lead?`<p class="lede">${esc(s.lead)}</p>`:""}${ftiers(s,"f"+i)}</div>`).join("");
+  $("#fut").innerHTML=`<p class="hint">${esc(T("fc_hint"))}</p>`+F.sets.map((s,i)=>`<div class="fset" id="fut-${i}"><h3>${esc(s.label)}<span class="est">${esc(T("fut_est"))}</span></h3>${s.lead?`<p class="lede">${esc(s.lead)}</p>`:""}${ftiers(s,"f"+i)}</div>`).join("");
   $("#fut-src").innerHTML=srcLine(F.src);
 }
 
@@ -1391,7 +1393,7 @@ const setKey=no=>{const m=/^([A-Z]+)(\d*)-(\d+)$/.exec(no)||[];const i=SETO.inde
 function fullCards(){
   if(fullIn)return Promise.resolve();
   return udLoadPool().then(()=>{if(fullIn)return;fullIn=true;const have=new Set(CARDS.map(c=>c.no));
-    POOL.forEach(c=>{if(!have.has(c.no))CARDS.push({no:c.no,n:c[LANG]||c.ja,jp:c.ja,en:c.en,ko:c.ko,c:c.c,t:c.t,lv:c.lv,...poolFx(c),d:[]});});CARDS.forEach(cardKey);
+    POOL.forEach(c=>{if(!have.has(c.no))CARDS.push({no:c.no,n:c[LANG]||c.ja,jp:c.ja,en:c.en,ko:c.ko,c:c.c,t:c.t,lv:c.lv,...poolFx(c),d:DECKS.filter(d=>d.eggs.some(e=>e[1]===c.no)||d.main.some(m=>m[2]===c.no)).map(d=>d.id)});});CARDS.forEach(cardKey);
     CARDS.sort((a,b)=>{const x=setKey(a.no),y=setKey(b.no);return x[0]-y[0]||x[1]-y[1]||x[2]-y[2];});
     $("#t-cards-n").textContent=T("cards_n",{n:CARDS.length});renderCF();renderCards();}).catch(()=>{});
 }
@@ -1425,7 +1427,7 @@ function renderCards(){
 /* ---------- static sections ---------- */
 function renderStatic(){
   const set=(id,k,v)=>{const e=$(id);if(e)e.textContent=T(k,v);};
-  set("#t-tier","sec_tier");set("#t-mu","sec_mu");set("#t-start","sec_start");set("#t-com","sec_com");set("#t-hist","sec_hist");set("#t-fut","sec_fut");set("#t-cards","sec_cards");set("#t-patch","sec_patch");set("#t-spend","sec_spend");set("#t-more","sec_more");
+  set("#t-tier","sec_tier");set("#t-mu","sec_mu");set("#mu-est","mu_est");set("#t-start","sec_start");set("#t-com","sec_com");set("#t-hist","sec_hist");set("#t-fut","sec_fut");set("#t-cards","sec_cards");set("#t-patch","sec_patch");set("#t-spend","sec_spend");set("#t-more","sec_more");
   set("#t-mu-lede","mu_lede_m");set("#t-start-lede","start_lede");set("#t-com-lede","com_lede");set("#t-hist-lede","hist_lede");
   $("#mu-golink").textContent=T("mu_golink")+" \u2192";set("#t-opp","opp_h");set("#t-opp-lede","opp_lede");set("#t-wl","nav_wl");set("#t-wl-lede","wl_lede");
   for(const [i,k] of [["#tq","tq_ph"],["#oq","opp_ph"]]){$(i).placeholder=T(k);$(i).setAttribute("aria-label",T(k));}$("#tq-x").setAttribute("aria-label",T("clear"));
@@ -1527,7 +1529,7 @@ function playHtml(d){
 function deckMU(d){
   if(!MU.decks.includes(d.id))return "";
   const rows=MU.decks.filter(b=>b!==d.id&&byId(b)).map(b=>({b,m:mu(d.id,b)})).filter(x=>x.m).sort((x,y)=>y.m.r-x.m.r);
-  return `<div><p class="sub-h">${esc(T("deck_mu"))}</p><div class="mlist">${rows.map(({b,m})=>`<div class="mrow"><span class="rl ${RL[String(m.r)]}">${RSYM[String(m.r)]} ${esc(T("r_"+m.r))}</span><b>vs ${esc(byId(b).name)}</b><p>${paras(linkTerms(esc(m.t)),"",100)}</p></div>`).join("")}</div></div>`;
+  return `<div><p class="sub-h">${esc(T("deck_mu"))} <span class="est">${esc(T("mu_est"))}</span></p><div class="mlist">${rows.map(({b,m})=>`<div class="mrow"><span class="rl ${RL[String(m.r)]}">${RSYM[String(m.r)]} ${esc(T("r_"+m.r))}</span><b>vs ${esc(byId(b).name)}</b><p>${paras(linkTerms(esc(m.t)),"",100)}</p></div>`).join("")}</div></div>`;
 }
 function counterHtml(d){
   return `<div><p class="sub-h">${esc(T("weak"))}</p><ul class="list">${d.weak.map(w=>`<li>${linkTerms(w)}</li>`).join("")}</ul></div>`+

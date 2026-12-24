@@ -5,7 +5,7 @@
 //   site-src/template.html   공개 페이지(한국어 없음. 화면 문구는 전부 ui.json)
 //   site-src/ui.json         화면 문구 {키: {ja, en, ko}}
 //   site-src/extra.json      별칭·공식 덱 코드·커뮤니티 덱·입문 추천·5·6탄 예상 (3개 국어)
-//   site-src/matchups.json   상성표(S·A 10덱, 5단계·근거·이유)
+//   site-src/matchups.json   상성표(S·A 덱 전부, 5단계·근거·이유)
 //   site-src/sim-matrix.json 상성표 시뮬 승률(규칙 AI끼리)
 //   site-src/tier-history.json 티어 변동 기록(빌드 때 바뀌었으면 자동으로 덧붙임)
 //   site-src/og.jpg          공유 미리보기 이미지
@@ -285,7 +285,7 @@ function siteData(lang, D, segMiss) {
   }
   // 상성표
   const pairs = {}; for (const [k, v] of Object.entries(MUJ.pairs)) pairs[k] = { r: v.r, ev: v.ev, t: v[lang] };
-  const sim = {}; for (const a of MUJ.decks) for (const b of MUJ.decks) if (a !== b && SIMM.M[a] && SIMM.M[a][b] != null) sim[a + '|' + b] = SIMM.M[a][b];
+  const sim = {}; for (const a of MUJ.decks) for (const b of MUJ.decks) if (a !== b && !(SIMM.stale || []).includes(a) && !(SIMM.stale || []).includes(b) && SIMM.M[a] && SIMM.M[a][b] != null) sim[a + '|' + b] = SIMM.M[a][b];
   const matchups = { decks: MUJ.decks, short: pick(MUJ.short, lang), checked: MUJ.checked, pairs, sim, simN: SIMM.n };
   const history = HISTJ.entries.map(e => ({ date: e.date, tiers: e.tiers, names: Object.fromEntries(Object.entries(e.names || {}).map(([id, n]) => [id, n[lang]])), note: e.note ? e.note[lang] : undefined }));
   const patchKind = {}; (META.patch ? META.patch.now : []).forEach((x, i) => { patchKind[D.meta.patch.now[i][0]] = KIND[x[0]] || 'base'; });

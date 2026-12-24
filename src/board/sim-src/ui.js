@@ -6,14 +6,19 @@
   const $ = (s, r = document) => r.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const J = id => { try { return JSON.parse(document.getElementById(id).textContent); } catch (_) { return null; } };
-  const DECKS = (J("data-decks") || []).filter(d => d && d.main);
+  const missingCards = d => [...d.eggs.map(e => e[1]), ...d.main.map(c => c[2])].filter(n => !C({ no: n }));
+  // 본 레시피에 아직 효과를 넣지 않은 새 카드가 있으면, 효과가 모두 있는 견본 레시피로 대신한다. 그것도 없는 덱은 뒤로 보낸다
+  const DECKS = (J("data-decks") || []).filter(d => d && d.main).map(d => {
+    if (!missingCards(d).length) return d;
+    const v = (d.variants || []).find(v => !missingCards(v).length);
+    return v ? Object.assign({}, d, { eggs: v.eggs, main: v.main, sub: true }) : d;
+  }).sort((a, b) => !!missingCards(a).length - !!missingCards(b).length);
   const IMGS = new Set(J("data-imgs") || []);
   const img = no => IMGS.has(no) ? `cards/${no}.webp` : "";
   const HUMAN = 0, CL = 1;
   const store = { get(k) { try { return JSON.parse(localStorage.getItem("alysim:" + k)); } catch (_) { return null; } }, set(k, v) { try { localStorage.setItem("alysim:" + k, JSON.stringify(v)); } catch (_) { } } };
   const KW = { blocker: "블로커", jamming: "재밍", pierce: "관통", rush: "속공", reboot: "재기동", retaliation: "길동무", unblockable: "블록 불가", attackActive: "액티브 공격", attackActiveFewer: "액티브 공격" };
   const plain = s => String(s || "").replace(/\{\{|\}\}/g, "").replace(/<[^>]+>/g, "");
-  const missingCards = d => [...d.eggs.map(e => e[1]), ...d.main.map(c => c[2])].filter(n => !C({ no: n }));
 
   /* ---------- 스타일 ---------- */
   const css = `
@@ -279,7 +284,7 @@
   function deckTile(d, which) {
     const miss = missingCards(d); const on = (which === "my" ? S.my : S.cl) === d.id;
     const n = d.main.reduce((a, c) => a + c[1], 0);
-    return `<button type="button" class="dk${on ? " on" : ""}" data-pick="${which}" data-id="${esc(d.id)}" ${miss.length ? "disabled" : ""} style="--sel:var(${which === "my" ? "--mine" : "--claude"})">${img(d.key) ? `<img src="${img(d.key)}" alt="">` : ""}<span><b>${esc(d.name)}</b><small>${esc(d.tier)} 티어${n !== 50 ? ` · 메인 ${n}장` : ""}${miss.length ? " · 카드 데이터 없음" : ""}</small></span></button>`;
+    return `<button type="button" class="dk${on ? " on" : ""}" data-pick="${which}" data-id="${esc(d.id)}" ${miss.length ? "disabled" : ""} style="--sel:var(${which === "my" ? "--mine" : "--claude"})">${img(d.key) ? `<img src="${img(d.key)}" alt="">` : ""}<span><b>${esc(d.name)}</b><small>${esc(d.tier)} 티어${n !== 50 ? ` · 메인 ${n}장` : ""}${miss.length ? " · 카드 데이터 없음" : d.sub ? " · 이전 레시피" : ""}</small></span></button>`;
   }
   // 카드 데이터가 없는 덱이 골라져 있으면(매일 갱신으로 새 카드가 들어온 경우) 바로 시작할 수 있는 덱으로 바꾼다
   function fixPick() {

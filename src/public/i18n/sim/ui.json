@@ -63,6 +63,10 @@
   "· card data missing",
   "· カードデータなし"
  ],
+ "· 이전 레시피": [
+  "· earlier list",
+  "· 以前のレシピ"
+ ],
  "상대 덱은 규칙 기반 AI가 둡니다. 대전이 끝나면 기록 버튼으로 전체 흐름을 다시 볼 수 있어요.": [
   "A rule-based AI plays the opponent's deck. After the match, use the Log button to review the whole game.",
   "相手のデッキはルールベースのAIが操作します。対戦が終わったら、記録ボタンで全体の流れを振り返れます。"
