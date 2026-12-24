@@ -125,9 +125,9 @@
   "ko": "상성표"
  },
  "cta_mu_s": {
-  "ja": "S・Aティア12デッキの有利・不利と、その理由",
-  "en": "Who beats whom among the 12 S and A decks, and why",
-  "ko": "S·A티어 12덱의 유불리와 그 이유"
+  "ja": "S・Aティアのデッキの有利・不利と、その理由",
+  "en": "Who beats whom among the S and A decks, and why",
+  "ko": "S·A티어 덱의 유불리와 그 이유"
  },
  "cta_cards": {
   "ja": "カード検索",
@@ -315,9 +315,9 @@
   "ko": "오늘의 티어 X로 공유"
  },
  "mu_lede": {
-  "ja": "S・Aティア12デッキ同士の相性です。まだ対戦の勝率データがないため、カードの効果と攻略サイトの記述から予想しました。自分のデッキを選び、相手の行を押すと理由が開きます。",
-  "en": "How the 12 S and A decks fare against each other. There's no win-rate data for this pack yet, so these are our expectations from card effects and strategy sites. Pick your deck, then tap a row to see why.",
-  "ko": "S·A티어 12덱끼리의 상성입니다. 아직 5탄 환경의 승률 자료가 없어, 카드 효과와 공략 사이트의 설명으로 예상했습니다. 내 덱을 고르고 상대 줄을 누르면 이유가 나옵니다."
+  "ja": "S・Aティアのデッキ同士の相性です。まだ対戦の勝率データがないため、カードの効果と攻略サイトの記述から予想しました。自分のデッキを選び、相手の行を押すと理由が開きます。",
+  "en": "How the S and A decks fare against each other. There's no win-rate data for this pack yet, so these are our expectations from card effects and strategy sites. Pick your deck, then tap a row to see why.",
+  "ko": "S·A티어 덱끼리의 상성입니다. 아직 5탄 환경의 승률 자료가 없어, 카드 효과와 공략 사이트의 설명으로 예상했습니다. 내 덱을 고르고 상대 줄을 누르면 이유가 나옵니다."
  },
  "mu_corner": {
   "ja": "自分 ＼ 相手",
@@ -1540,9 +1540,9 @@
   "ko": "이전 변동 더 보기"
  },
  "mu_lede_m": {
-  "ja": "S・Aティア12デッキ同士の相性です。まだ対戦の勝率データがないため、カードの効果と攻略サイトの記述から予想しました。自分のデッキを選び、相手の行を押すと理由が開きます。",
-  "en": "How the 12 S and A decks fare against each other. There's no win-rate data for this pack yet, so these are our expectations from card effects and strategy sites. Pick your deck, then tap a row to see why.",
-  "ko": "S·A티어 12덱끼리의 상성입니다. 아직 5탄 환경의 승률 자료가 없어, 카드 효과와 공략 사이트의 설명으로 예상했습니다. 내 덱을 고르고 상대 줄을 누르면 이유가 나옵니다."
+  "ja": "S・Aティアのデッキ同士の相性です。まだ対戦の勝率データがないため、カードの効果と攻略サイトの記述から予想しました。自分のデッキを選び、相手の行を押すと理由が開きます。",
+  "en": "How the S and A decks fare against each other. There's no win-rate data for this pack yet, so these are our expectations from card effects and strategy sites. Pick your deck, then tap a row to see why.",
+  "ko": "S·A티어 덱끼리의 상성입니다. 아직 5탄 환경의 승률 자료가 없어, 카드 효과와 공략 사이트의 설명으로 예상했습니다. 내 덱을 고르고 상대 줄을 누르면 이유가 나옵니다."
  },
  "tz": {
   "ja": "JST",
