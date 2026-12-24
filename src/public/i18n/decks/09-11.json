@@ -11,7 +11,6 @@
 "decks/9/variants/0/name": ["CardNexus Season 2 Master list (12/24)","CardNexus シーズン2マスターデッキ（12/24）"],
 "decks/9/variants/0/cp": ["Not listed","記載なし"],
 "decks/9/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/9/votes/1/2": ["4 of 598 Season 2 Master lists (tied #20)","シーズン2のマスターデッキ598個中4個（同率20位）"],
 "decks/9/plain": ["You keep attacking with Level 4 Greymon and skip the big Digimon. Greymon (P-010) checks 1 extra security card while \"Agumon\" is in its digivolution cards. The rest of the deck is removal Options that clear blockers from your hand and catch attackers from security.","大型を使わず、Lv4のグレイモンで攻め続けるデッキです。グレイモン（P-010）は、進化元に「アグモン」があるとセキュリティを1枚多く削ります。残りの枠には除去オプションを入れ、手札からはブロッカーをどかし、セキュリティからはアタックしてきた相手を倒します。"],
 "decks/9/mulligan": ["<b>Must keep:</b> One \"Agumon\", Greymon (P-010) and Marcus Damon. <b>Nice to have:</b> Agumon (BT5-007), Atomic Blaster. <b>Not urgent:</b> Magnadramon, Gaia Force. <b>Mulligan if:</b> you have no Level 3, or only Options.","<b>必ずキープ：</b>「アグモン」1枚とグレイモン（P-010）、大門大。<b>あると良い：</b>アグモン（BT5-007）、アトミックブラスター。<b>急がない：</b>ホーリードラモン、ガイアフォース。<b>引き直す手札：</b>Lv3が1枚もない手札、オプションばかりの手札。"],
 "decks/9/early": ["<b>Goal:</b> Get your Tamer in play and set up the first Greymon. <b>Do this:</b> Hatch Koromon and digivolve into an Agumon for 0. Play Marcus Damon (cost 4). He sets your memory to 3 at the start of your turn if it's 2 or less. If you have memory left, play Agumon (BT5-007) (cost 3) to find a Digimon with \"Greymon\" in its name in your top 3 cards. <b>Tip:</b> The deck runs four different Agumon. Agumon (P-009) gives +2000 DP on your turn once it's a Greymon. Agumon (ST7-02) gives +2000 DP when attacking the player. <b>Watch out:</b> Agumon Expert isn't named exactly \"Agumon\", so it doesn't count for Greymon (P-010).","<b>目標：</b>テイマーを出し、最初のグレイモンでアタックする準備をします。<b>やること：</b>コロモンを孵化させ、アグモンへ0コストで進化します。大門大（コスト4）を出します。自分のターン開始時、メモリーが2以下なら3にしてくれます。メモリーが残ればアグモン（BT5-007）（コスト3）を出し、デッキの上3枚から名称に「グレイモン」を含むデジモンを1枚探します。<b>コツ：</b>アグモンは4種類います。アグモン（P-009）はグレイモンになると自分のターンにDP+2000、アグモン（ST7-02）はプレイヤーへのアタック時にDP+2000を与えます。<b>注意：</b>アグモン博士は「アグモン」と同じ名称ではないので、グレイモン（P-010）の条件を満たしません。"],
@@ -36,7 +35,7 @@
 "decks/10/name": ["Blue UlforceVeedramon","青アルフォースブイドラモン"],
 "decks/10/type": ["Hand size / multi-attack","手札管理・連続アタック"],
 "decks/10/cp": ["Not listed","記載なし"],
-"decks/10/trustNote": ["The main recipe is Game8's post-BD-05 version (checked 12/24), now built around ST-08 cards. The previous recipe, which relied on several Tamers, is in the samples. Few Season 2 Master lists use it so far (3 of 598 on CardNexus).","基本レシピは、Game8の第5弾以降の版（12/24確認）です。ST-08のカードを中心とした形に変わりました。テイマーを何枚も並べる以前のレシピは見本に入れています。シーズン2のマスターデッキは、まだ少数です（CardNexusの598個中3個）。"],
+"decks/10/trustNote": ["The main recipe is Game8's post-BD-05 version (checked 12/24), now built around ST-08 cards. The previous recipe, which relied on several Tamers, is in the samples. Few Season 2 Master lists use it so far.","基本レシピは、Game8の第5弾以降の版（12/24確認）です。ST-08のカードを中心とした形に変わりました。テイマーを何枚も並べる以前のレシピは見本に入れています。シーズン2のマスターデッキは、まだ少数です。"],
 "decks/10/summary": ["A blue deck that gets stronger with 8 or more cards in hand. The ST-08 UlforceVeedramon attacks twice and takes up to 4 security.","手札を8枚以上に保つと強くなる青デッキ。ST-08のアルフォースブイドラモンが2回アタックし、セキュリティを最大4枚削ります。"],
 "decks/10/src/0/0": ["Game8 deck recipe","Game8 デッキレシピ"],
 "decks/10/mulligan": ["<b>Must keep:</b> Veemon (ST8-04) or Gabumon, plus Gorillamon. <b>Nice to have:</b> Davis Motomiya, Blue Memory Boost!. <b>Not urgent:</b> Omnimon, a second UlforceVeedramon. <b>Mulligan if:</b> you have no Level 3.","<b>必ずキープ：</b>ブイモン（ST8-04）かガブモン、ゴリモン。<b>あると良い：</b>本宮大輔、ブルー・メモリーブースト！！。<b>急がない：</b>オメガモン、2枚目のアルフォースブイドラモン。<b>引き直す手札：</b>Lv3が1枚もない手札。"],
@@ -69,11 +68,10 @@
 "decks/10/variants/1/name": ["Previous main recipe (before pack 5)","以前の基本レシピ（第5弾の前）"],
 "decks/10/variants/1/src/0": ["Game8 deck recipe","Game8 デッキレシピ"],
 "decks/10/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/10/votes/1/2": ["3 of 598 Season 2 Master lists (#22)","シーズン2のマスターデッキ598個中3個（22位）"],
 "decks/11/name": ["Black Diaboromon","黒ディアボロモン"],
 "decks/11/type": ["Token / Rush combo","トークン・速攻コンボ"],
 "decks/11/cp": ["Not listed","記載なし"],
-"decks/11/trustNote": ["The main recipe is a Season 2 Master list from CardNexus (12/24). The previous recipe is in the samples. Game8's tier list leaves it out, but counting the Armageddemon builds, it's the 6th most common deck among Season 2 Master lists (26). We rewrote the guide from the card effects.","基本レシピは、CardNexusに載ったシーズン2のマスターデッキ（12/24）です。以前のレシピは見本に入れています。Game8のティア表にはありませんが、アーマゲモン型も合わせると、シーズン2のマスターデッキで6番目に多いデッキです（26個）。回し方は、カードの効果をもとに当サイトが書き直しました。"],
+"decks/11/trustNote": ["The main recipe is a Season 2 Master list from CardNexus (12/24). The previous recipe is in the samples. Game8's tier list leaves it out, but counting the Armageddemon builds, it's the 6th most common deck among Season 2 Master lists. We rewrote the guide from the card effects.","基本レシピは、CardNexusに載ったシーズン2のマスターデッキ（12/24）です。以前のレシピは見本に入れています。Game8のティア表にはありませんが、アーマゲモン型も合わせると、シーズン2のマスターデッキで6番目に多いデッキです。回し方は、カードの効果をもとに当サイトが書き直しました。"],
 "decks/11/summary": ["Build up Diaboromon Tokens, then finish with a Rush attack from Armageddemon at a play cost of just 3, or one huge hit from Diaboromon (P-016).","ディアボロモンのトークンを増やし、登場コスト3で出せるアーマゲモンの速攻や、P-016のディアボロモンの一撃で決めるデッキ。"],
 "decks/11/src/0/0": ["CardNexus Season 2 Master list","CardNexus シーズン2マスターデッキ"],
 "decks/11/mulligan": ["<b>Must keep:</b> Keramon (BT5-059) or Keramon (P-013), plus Kurisarimon (BT5-063). <b>Nice to have:</b> Arata Sanada, Infermon (BT5-067). <b>Not urgent:</b> Armageddemon, Diaboromon (P-016). <b>Mulligan if:</b> you have no Keramon.","<b>必ずキープ：</b>ケラモン（BT5-059）かケラモン（P-013）、クリサリモン（BT5-063）。<b>あると良い：</b>真田アラタ、インフェルモン（BT5-067）。<b>急がない：</b>アーマゲモン、ディアボロモン（P-016）。<b>引き直す手札：</b>ケラモンが1枚もない手札。"],
@@ -104,5 +102,7 @@
 "decks/11/variants/0/src/0": ["Game8 deck recipe","Game8 デッキレシピ"],
 "decks/11/votes/0/2": ["Not on the list","表に未掲載"],
 "decks/11/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/11/votes/1/2": ["26 of 598 Season 2 Master lists (#6)","シーズン2のマスターデッキ598個中26個（6位）"]
+"decks/9/votes/1/2": ["7 of 693 Season 2 Master lists (tied #13)","シーズン2のマスターデッキ693個中7個（同率13位）"],
+"decks/10/votes/1/2": ["5 of 693 Season 2 Master lists (tied #19)","シーズン2のマスターデッキ693個中5個（同率19位）"],
+"decks/11/votes/1/2": ["29 of 693 Season 2 Master lists (#6)","シーズン2のマスターデッキ693個中29個（6位）"]
 }
