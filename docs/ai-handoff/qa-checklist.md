@@ -30,6 +30,8 @@ node src/qa/conditions.js
 node src/qa/cells.js                  # 덱 칸 크기가 모두 같은지(화면 15종, 약 8분)
 L=ko W=360,390 SHOT=1 node src/qa/lint.js
 L=ko.html node src/qa/ft.js            # 언어 하나에 3~8분
+L=ko.html SHOT=1 node src/qa/simplay.js  # 대전 연습: 29덱을 한 판씩 화면에서 끝까지(약 15초). 대전 연습이나 덱 레시피를 고친 날
+node src/board/sim-src/tests/rules.test.js && node src/board/sim-src/tests/bd05.test.js && node src/board/sim-src/tests/stress.js 1 400  # 규칙·카드 효과 시험, 자동 대전
 # 파이어폭스·사파리 계열
 python3 src/qa/browsers/serve.py       # 8101번, 저장소 맨 위에서
 FIREFOX=... GECKODRIVER=... python3 src/qa/browsers/run.py ff ko.html 390,1280 1

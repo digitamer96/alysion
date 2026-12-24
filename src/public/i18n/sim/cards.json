@@ -1234,5 +1234,709 @@
  "≪속공≫": [
   "≪Rush≫",
   "≪速攻≫"
+ ],
+ "소멸시킬 다른 내 디지몬(이 디지몬을 액티브로)": [
+  "Another of your Digimon to delete (unsuspends this Digimon)",
+  "消滅させる他の自分のデジモン(このデジモンをアクティブに)"
+ ],
+ "소멸시킬 다른 내 디지몬(Lv5 이하 상대 디지몬 소멸)": [
+  "Another of your Digimon to delete (deletes an opponent's Lv.5 or lower Digimon)",
+  "消滅させる他の自分のデジモン(相手のLv.5以下のデジモンを消滅)"
+ ],
+ "소멸시킬 Lv5 이하 상대 디지몬": [
+  "Opponent's Lv.5 or lower Digimon to delete",
+  "消滅させる相手のLv.5以下のデジモン"
+ ],
+ "코스트 없이 등장시킬 디지몬": [
+  "Digimon to play without paying the cost",
+  "コストなしで登場させるデジモン"
+ ],
+ ": 상대 디지몬 1체 선택": [
+  ": choose 1 opponent's Digimon",
+  ": 相手のデジモン1体を選択"
+ ],
+ "패로 되돌릴 아구몬": [
+  "Agumon to return to your hand",
+  "手札に戻すアグモン"
+ ],
+ "이름에 그레이몬이 들어간 디지몬": [
+  "Digimon with “Greymon” in its name",
+  "名称に「グレイモン」を含むデジモン"
+ ],
+ "이름에 오메가몬이 들어간 디지몬": [
+  "Digimon with “Omnimon” in its name",
+  "名称に「オメガモン」を含むデジモン"
+ ],
+ "이름에 샤우트몬이 들어간 디지몬": [
+  "Digimon with “Shoutmon” in its name",
+  "名称に「シャウトモン」を含むデジモン"
+ ],
+ "진격을 가진 디지몬": [
+  "Digimon with ≪Blitz≫",
+  "≪進撃≫を持つデジモン"
+ ],
+ "진화원 맨 위에 둘 빨강 디지몬": [
+  "Red Digimon to place on top of the digivolution cards",
+  "進化元の一番上に置く赤のデジモン"
+ ],
+ "레스트: 메모리 +1 할까요?": [
+  "— suspend it for Memory +1?",
+  "をレストして、メモリー+1しますか?"
+ ],
+ "소멸시킬 DP 13000 이상 상대 디지몬": [
+  "Opponent's Digimon with 13000 DP or more to delete",
+  "消滅させるDP13000以上の相手のデジモン"
+ ],
+ "소멸시킬 DP 6000 이하 상대 디지몬": [
+  "Opponent's Digimon with 6000 DP or less to delete",
+  "消滅させるDP6000以下の相手のデジモン"
+ ],
+ "소멸시킬 DP": [
+  "Delete an opponent's Digimon: DP",
+  "消滅させる相手のデジモン: DP"
+ ],
+ "이하 상대 디지몬": [
+  "or less",
+  "以下"
+ ],
+ "소멸시킬 상대 디지몬(남은 DP 합계": [
+  "Opponent's Digimon to delete (DP left:",
+  "消滅させる相手のデジモン(残りDP合計"
+ ],
+ "재밍 획득": [
+  "gains Jamming",
+  "ジャミングを得る"
+ ],
+ "레스트: 상대 진화원을 2장까지 폐기할까요?": [
+  "— suspend it to trash up to 2 of the opponent's digivolution cards?",
+  "をレストして、相手の進化元を2枚まで破棄しますか?"
+ ],
+ "코스트 없이 등장시킬 노랑 Lv3이나 전사형 디지몬": [
+  "Yellow Lv.3 or Warrior Digimon to play without paying the cost",
+  "コストなしで登場させる黄のLv.3か戦士型デジモン"
+ ],
+ "이번 턴 DP +2000을 줄 내 디지몬": [
+  "Your Digimon to get +2000 DP this turn",
+  "このターンDP+2000する自分のデジモン"
+ ],
+ "재밍을 줄 내 디지몬": [
+  "Your Digimon to gain Jamming",
+  "ジャミングを与える自分のデジモン"
+ ],
+ "식물형이나 요정형 디지몬": [
+  "Vegetation or Fairy Digimon",
+  "植物型か妖精型のデジモン"
+ ],
+ "시큐리티 어택 +1을 줄 내 디지몬": [
+  "Your Digimon to get Security Attack +1",
+  "セキュリティアタック+1を与える自分のデジモン"
+ ],
+ "내 디지몬 전부 DP +2000": [
+  "All of your Digimon get +2000 DP",
+  "自分のデジモン全てをDP+2000"
+ ],
+ "다음 상대 턴까지 공격과 블록을 못 하게 할 상대 디지몬": [
+  "Opponent's Digimon that can't attack or block until the end of their next turn",
+  "次の相手のターン終了までアタック・ブロックできなくする相手のデジモン"
+ ],
+ "다음 상대 턴 종료까지 공격·블록 불가": [
+  "can't attack or block until the end of the opponent's next turn",
+  "は次の相手のターン終了までアタック・ブロック不可"
+ ],
+ "덱 위로 되돌릴 D-브리가드 디지몬(최대 5, 1장마다 메모리 +2)": [
+  "D-Brigade Digimon to return to the top of your deck (up to 5, Memory +2 each)",
+  "デッキの上に戻すD-ブリガードのデジモン(5枚まで、1枚ごとにメモリー+2)"
+ ],
+ "덱 위로": [
+  "to the top of the deck",
+  "をデッキの上へ"
+ ],
+ "이 디지몬을 액티브로": [
+  "Unsuspend this Digimon",
+  "このデジモンをアクティブに"
+ ],
+ "종족불명 디지몬": [
+  "Unidentified Digimon",
+  "種族不明のデジモン"
+ ],
+ "사나다 아라타": [
+  "Arata Sanada",
+  "真田アラタ"
+ ],
+ "코스트 없이 등장시킬 사나다 아라타": [
+  "Arata Sanada to play without paying the cost",
+  "コストなしで登場させる真田アラタ"
+ ],
+ "레스트: 디아블로몬 토큰을 등장시킬까요?": [
+  "— suspend it to play a Diaboromon Token?",
+  "をレストして、ディアボロモントークンを登場させますか?"
+ ],
+ "소멸시킬 등장 코스트": [
+  "Delete an opponent's Digimon: play cost",
+  "消滅させる相手のデジモン: 登場コスト"
+ ],
+ "소멸시킬 등장 코스트 7 이하 상대 디지몬": [
+  "Opponent's Digimon with a play cost of 7 or less to delete",
+  "消滅させる登場コスト7以下の相手のデジモン"
+ ],
+ "카스카베 무쿠로": [
+  "Mukuro Kasukabe",
+  "春日部ムクロ"
+ ],
+ "마인형 디지몬": [
+  "Wizard Digimon",
+  "魔人型のデジモン"
+ ],
+ "덱 위 3장 폐기": [
+  "trashes the top 3 cards of the deck",
+  "がデッキの上から3枚破棄"
+ ],
+ "트래시에서 보라 Lv3 등장": [
+  "Play a purple Lv.3 from the trash",
+  "トラッシュから紫のLv.3を登場"
+ ],
+ "소멸시킬 Lv3 상대 디지몬(최대 3)": [
+  "Opponent's Lv.3 Digimon to delete (up to 3)",
+  "消滅させる相手のLv.3デジモン(3体まで)"
+ ],
+ "발동할 효과 1개": [
+  "Choose 1 effect to activate",
+  "発揮する効果を1つ選択"
+ ],
+ "메모리 +1": [
+  "Memory +1",
+  "メモリー+1"
+ ],
+ "메모리 +2": [
+  "Memory +2",
+  "メモリー+2"
+ ],
+ "이번 턴 DP +2000": [
+  "+2000 DP this turn",
+  "このターンDP+2000"
+ ],
+ "Lv3 상대 디지몬 최대 3체 소멸": [
+  "Delete up to 3 of the opponent's Lv.3 Digimon",
+  "相手のLv.3デジモンを3体まで消滅"
+ ],
+ "패로 되돌릴 보라 옵션(최대 2)": [
+  "Purple Options to return to your hand (up to 2)",
+  "手札に戻す紫のオプション(2枚まで)"
+ ],
+ "소멸시킬 Lv이 가장 낮은 상대 디지몬": [
+  "Opponent's lowest-level Digimon to delete",
+  "消滅させる一番Lv.の低い相手のデジモン"
+ ],
+ "소멸시킬 내 디지몬": [
+  "Your Digimon to delete",
+  "消滅させる自分のデジモン"
+ ],
+ "액티브로 할 보라 내 디지몬": [
+  "Your purple Digimon to unsuspend",
+  "アクティブにする紫の自分のデジモン"
+ ],
+ "디아블로몬": [
+  "Diaboromon",
+  "ディアボロモン"
+ ],
+ "트래시에서 등장시킬 코스트 8 이하 검정·보라 디지몬": [
+  "Black or purple Digimon (cost 8 or less) to play from the trash",
+  "トラッシュから登場させるコスト8以下の黒・紫のデジモン"
+ ],
+ "패로 되돌릴 진화원 Lv6 카드(액티브 상대 디지몬 1체 소멸)": [
+  "Lv.6 digivolution card to return to your hand (deletes 1 unsuspended opponent's Digimon)",
+  "手札に戻す進化元のLv.6カード(アクティブの相手のデジモン1体を消滅)"
+ ],
+ "소멸시킬 액티브 상태 상대 디지몬(코스트 12 이하)": [
+  "Opponent's unsuspended Digimon to delete (cost 12 or less)",
+  "消滅させるアクティブ状態の相手のデジモン(コスト12以下)"
+ ],
+ "소멸시킬 상대 테이머": [
+  "Opponent's Tamer to delete",
+  "消滅させる相手のテイマー"
+ ],
+ "레스트: 1드로우 할까요?": [
+  "— suspend it to draw 1?",
+  "をレストして、1枚ドローしますか?"
+ ],
+ "이번 턴 다음 Lv6 → Lv7 진화 코스트 -6": [
+  "Your next Lv.6 → Lv.7 digivolution this turn costs 6 less",
+  "このターン次のLv.6→Lv.7の進化コスト-6"
+ ],
+ "빨강 디지몬": [
+  "Red Digimon",
+  "赤のデジモン"
+ ],
+ "노랑 디지몬": [
+  "Yellow Digimon",
+  "黄のデジモン"
+ ],
+ "보라 디지몬": [
+  "Purple Digimon",
+  "紫のデジモン"
+ ],
+ "[내 턴] 다른 내 디지몬이 없는 동안, 특징 「마인형」을 가진 이 디지몬의 DP +2000.": [
+  "[Your Turn] While you have no other Digimon, this Digimon gets +2000 DP if it has the “Wizard” trait.",
+  "[自分のターン] 他の自分のデジモンがいない間、特徴「魔人型」を持つこのデジモンをDP+2000。"
+ ],
+ "[진화시] ≪진격≫.": [
+  "[When Digivolving] ≪Blitz≫.",
+  "[進化時] ≪進撃≫。"
+ ],
+ "[내 턴] ≪진격≫이 적힌 이 디지몬은 ≪관통≫을 얻음.": [
+  "[Your Turn] While this Digimon has ≪Blitz≫ in its text, it gains ≪Piercing≫.",
+  "[自分のターン] ≪進撃≫の記述があるこのデジモンは≪貫通≫を得る。"
+ ],
+ "[진화시] 덱 위 3장 공개 → 특징 「식물형」/「요정형」 디지몬 1장을 패에. 나머지는 덱 아래. [내 턴] 이 디지몬이 「라플레시몬」으로 진화할 때 진화 코스트 -1.": [
+  "[When Digivolving] Reveal the top 3 cards of your deck. Add 1 Digimon card with the “Vegetation” or “Fairy” trait among them to your hand. Return the rest to the bottom of the deck. [Your Turn] When this Digimon digivolves into “Rafflesimon”, reduce the digivolution cost by 1.",
+  "[進化時] デッキの上から3枚オープンし、特徴「植物型」/「妖精型」を持つデジモンカード1枚を手札に加える。残りはデッキの下に戻す。[自分のターン] このデジモンが「ラフレシモン」に進化するとき、進化コスト-1。"
+ ],
+ "이 카드가 ≪디지버스트≫로 폐기되면, 턴 종료까지 내 디지몬 1체의 시큐리티 어택 +1.": [
+  "When this card is trashed by ≪Digi-Burst≫, 1 of your Digimon gets Security Attack +1 until the end of the turn.",
+  "このカードが≪デジバースト≫で破棄されたとき、ターン終了まで、自分のデジモン1体はセキュリティアタック+1。"
+ ],
+ "[소멸시] 덱 위 5장 공개 → 「카스카베 무쿠로」 1장과 특징 「마인형」 디지몬 1장을 패에. 나머지는 덱 아래.": [
+  "[On Deletion] Reveal the top 5 cards of your deck. Add 1 “Mukuro Kasukabe” and 1 Digimon card with the “Wizard” trait among them to your hand. Return the rest to the bottom of the deck.",
+  "[消滅時] デッキの上から5枚オープンし、「春日部ムクロ」1枚と特徴「魔人型」を持つデジモンカード1枚を手札に加える。残りはデッキの下に戻す。"
+ ],
+ "≪길동무≫.": [
+  "≪Retaliation≫.",
+  "≪道連れ≫。"
+ ],
+ "[공격시][턴 1회] 다른 내 디지몬 1체를 소멸시키면 이 디지몬을 액티브로.": [
+  "[When Attacking][Once Per Turn] By deleting 1 of your other Digimon, unsuspend this Digimon.",
+  "[アタック時][ターンに1回] 他の自分のデジモン1体を消滅させることで、このデジモンをアクティブにする。"
+ ],
+ "[진화시] 이 디지몬을 액티브로. [공격시][턴 1회] Lv4 이하 상대 디지몬 1체를 소멸. 그 후 다른 내 디지몬이 없으면, 트래시에서 보라 Lv3 디지몬 1장을 코스트 없이 등장시킬 수 있음. 이 효과로 등장한 디지몬의 [등장시] 효과는 발동하지 않음.": [
+  "[When Digivolving] Unsuspend this Digimon. [When Attacking][Once Per Turn] Delete 1 of your opponent's Lv.4 or lower Digimon. Then, if you have no other Digimon, you may play 1 purple Lv.3 Digimon card from your trash without paying the cost. The [On Play] effects of a Digimon played this way don't activate.",
+  "[進化時] このデジモンをアクティブにする。[アタック時][ターンに1回] Lv.4以下の相手のデジモン1体を消滅させる。その後、他の自分のデジモンがいないなら、トラッシュから紫のLv.3デジモンカード1枚をコストを支払わずに登場できる。この効果で登場したデジモンの[登場時]効果は発揮しない。"
+ ],
+ "[내 메인 페이즈 시작시] 특징에 「마인형」이 들어간 보라 내 디지몬이 있으면 메모리 +1. [내 턴] 내 디지몬이 1체뿐인 동안, 특징 「마인형」 내 디지몬 전부 DP +2000. [시큐리티] 코스트 없이 등장.": [
+  "[Start of Your Main Phase] If you have a purple Digimon with “Wizard” in its traits, Memory +1. [Your Turn] While you have only 1 Digimon, all of your Digimon with the “Wizard” trait get +2000 DP. [Security] Play this card without paying the cost.",
+  "[自分のメインフェイズ開始時] 特徴に「魔人型」を含む紫の自分のデジモンがいるなら、メモリー+1。[自分のターン] 自分のデジモンが1体だけの間、特徴「魔人型」を持つ自分のデジモン全てをDP+2000。[セキュリティ] このカードをコストを支払わずに登場させる。"
+ ],
+ "사용할 때 내 디지몬이 특징 「마인형」 1체뿐이면 사용 코스트 -3. [메인] Lv이 가장 낮은 상대 디지몬 1체를 소멸. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "When using this card, if your only Digimon is 1 with the “Wizard” trait, reduce the use cost by 3. [Main] Delete 1 of your opponent's lowest-level Digimon. [Security] Activate this card's [Main] effect.",
+  "使用するとき、自分のデジモンが特徴「魔人型」を持つ1体だけなら、使用コスト-3。[メイン] 最もLv.の低い相手のデジモン1体を消滅させる。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[등장시] 덱 위 5장 공개 → 그중 테이머 1장을 패에. 나머지는 원하는 순서로 덱 아래.": [
+  "[On Play] Reveal the top 5 cards of your deck. Add 1 Tamer card among them to your hand. Return the rest to the bottom of the deck in any order.",
+  "[登場時] デッキの上から5枚オープンする。その中のテイマーカード1枚を手札に加える。残りは好きな順番でデッキの下に戻す。"
+ ],
+ "[등장시] 트래시에서 이름에 「아구몬」이 들어간 디지몬 1장을 패로.": [
+  "[On Play] Return 1 Digimon card with “Agumon” in its name from your trash to your hand.",
+  "[登場時] トラッシュから、名称に「アグモン」を含むデジモンカード1枚を手札に戻す。"
+ ],
+ "[공격시] 내 패가 4장 이하면 1드로우.": [
+  "[When Attacking] If you have 4 or fewer cards in your hand, draw 1.",
+  "[アタック時] 手札が4枚以下のとき、1枚ドロー。"
+ ],
+ "[등장시] ≪리커버리 +1(덱)≫.": [
+  "[On Play] ≪Recovery +1 (Deck)≫.",
+  "[登場時] ≪リカバリー+1《デッキ》≫。"
+ ],
+ "[내 턴] 내 시큐리티 3장마다 이 디지몬의 DP +1000.": [
+  "[Your Turn] This Digimon gets +1000 DP for every 3 of your security cards.",
+  "[自分のターン] 自分のセキュリティ3枚ごとに、このデジモンをDP+1000。"
+ ],
+ "≪블로커≫. [공격시] 메모리 -2.": [
+  "≪Blocker≫. [When Attacking] Memory -2.",
+  "≪ブロッカー≫。[アタック時] メモリー-2。"
+ ],
+ "[내 턴 시작시] 메모리가 2 이하이면 3으로 맞춤. [내 턴] 진화원이 4장 이상인 빨강 내 디지몬 전부 시큐리티 어택 +1. [시큐리티] 코스트 없이 등장.": [
+  "[Start of Your Turn] If you have 2 or less memory, set it to 3. [Your Turn] All of your red Digimon with 4 or more digivolution cards get Security Attack +1. [Security] Play this card without paying the cost.",
+  "[自分のターン開始時] メモリーが2以下のとき、3にする。[自分のターン] 進化元を4枚以上持つ赤の自分のデジモン全てはセキュリティアタック+1。[セキュリティ] このカードをコストを支払わずに登場させる。"
+ ],
+ "[진화시] 빨강 내 테이머가 있으면 DP 6000 이하 상대 디지몬 1체를 소멸. [공격시] 상대 트래시 10장마다 상대 시큐리티를 1장 폐기.": [
+  "[When Digivolving] If you have a red Tamer, delete 1 of your opponent's Digimon with 6000 DP or less. [When Attacking] For every 10 cards in your opponent's trash, trash 1 of their security cards.",
+  "[進化時] 赤の自分のテイマーがいるとき、DP6000以下の相手のデジモン1体を消滅させる。[アタック時] 相手のトラッシュ10枚ごとに、相手のセキュリティを1枚破棄する。"
+ ],
+ "[소멸시] 내 덱을 위에서 3장 폐기.": [
+  "[On Deletion] Trash the top 3 cards of your deck.",
+  "[消滅時] デッキの上から3枚破棄する。"
+ ],
+ "[등장시] 다른 내 디지몬 1체를 소멸시키면 Lv5 이하 상대 디지몬 1체를 소멸.": [
+  "[On Play] By deleting 1 of your other Digimon, delete 1 of your opponent's Lv.5 or lower Digimon.",
+  "[登場時] 他の自分のデジモン1体を消滅させることで、Lv.5以下の相手のデジモン1体を消滅させる。"
+ ],
+ "[공격시] 상대 디지몬 1체의 진화원을 아래에서 1장 폐기.": [
+  "[When Attacking] Trash 1 digivolution card from the bottom of 1 of your opponent's Digimon.",
+  "[アタック時] 相手のデジモン1体の進化元を、下から1枚破棄する。"
+ ],
+ "[서로의 턴] 상대는 테이머 효과로만 메모리를 늘릴 수 있음.": [
+  "[All Turns] Your opponent can't gain memory except through Tamer effects.",
+  "[お互いのターン] 相手はテイマーの効果以外でメモリーをプラスできない。"
+ ],
+ "[진화시] 내 트래시가 10장 이상이면 트래시에서 보라 옵션 카드를 최대 2장 패로 되돌릴 수 있음. [내 턴][턴 1회] 내가 옵션 카드를 썼을 때 메모리 +2.": [
+  "[When Digivolving] If you have 10 or more cards in your trash, you may return up to 2 purple Option cards from your trash to your hand. [Your Turn][Once Per Turn] When you use an Option card, Memory +2.",
+  "[進化時] トラッシュが10枚以上のとき、トラッシュから、紫のオプションカード2枚までを手札に戻せる。[自分のターン][ターンに1回] 自分がオプションカードを使用したとき、メモリー+2。"
+ ],
+ "[메인] DP 13000 이상 상대 디지몬 1체를 소멸. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] Delete 1 of your opponent's Digimon with 13000 DP or more. [Security] Activate this card's [Main] effect.",
+  "[メイン] DP13000以上の相手のデジモン1体を消滅させる。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "내 「파일드라몬」이나 「다이노몬」이 패의 이 카드로 진화할 때 진화 코스트 -2. ≪관통≫. [내 턴][턴 1회] 이 디지몬이 배틀에서 상대 디지몬만 소멸시켰을 때 이 디지몬을 액티브로.": [
+  "When your “Paildramon” or “Dinobeemon” digivolves into this card in your hand, reduce the digivolution cost by 2. ≪Piercing≫. [Your Turn][Once Per Turn] When this Digimon deletes an opponent's Digimon in battle and survives, unsuspend it.",
+  "自分の「パイルドラモン」か「ディノビーモン」が手札のこのカードに進化するとき、進化コスト-2。 ≪貫通≫。[自分のターン][ターンに1回] このデジモンがバトルで相手のデジモンだけを消滅させたとき、このデジモンをアクティブにする。"
+ ],
+ "[내 턴] 이 디지몬이 ≪디지버스트≫를 가진 동안 DP +1000.": [
+  "[Your Turn] While this Digimon has ≪Digi-Burst≫, it gets +1000 DP.",
+  "[自分のターン] このデジモンが≪デジバースト≫を持つ間、このデジモンをDP+1000。"
+ ],
+ "[내 턴] 이 디지몬이 특징 「D-브리가드」를 가진 동안 DP +1000.": [
+  "[Your Turn] While this Digimon has the “D-Brigade” trait, it gets +1000 DP.",
+  "[自分のターン] このデジモンが特徴に「D-ブリガード」を持つ間、このデジモンをDP+1000。"
+ ],
+ "[시큐리티 어택 +1]": [
+  "[Security Attack +1]",
+  "[セキュリティアタック+1]"
+ ],
+ "[내 턴] 이 디지몬의 DP +3000.": [
+  "[Your Turn] This Digimon gets +3000 DP.",
+  "[自分のターン] このデジモンをDP+3000。"
+ ],
+ "[소멸시] 덱 위 3장 공개 → 그중 「코만드라몬」 1장을 코스트 없이 등장시킬 수 있음. 나머지는 원하는 순서로 덱 아래.": [
+  "[On Deletion] Reveal the top 3 cards of your deck. You may play 1 “Commandramon” among them without paying the cost. Return the rest to the bottom of the deck in any order.",
+  "[消滅時] デッキの上から3枚オープンする。その中の「コマンドラモン」1枚をコストを支払わずに登場できる。残りは好きな順番でデッキの下に戻す。"
+ ],
+ "[내 턴] 특징 「D-브리가드」를 가진 다른 내 디지몬이 소멸했을 때 덱 위 2장 공개 → 그중 「코만드라몬」 1장을 코스트 없이 등장시킬 수 있음. 나머지는 원하는 순서로 덱 아래.": [
+  "[Your Turn] When one of your other Digimon with the “D-Brigade” trait is deleted, reveal the top 2 cards of your deck. You may play 1 “Commandramon” among them without paying the cost. Return the rest to the bottom of the deck in any order.",
+  "[自分のターン] 特徴に「D-ブリガード」を持つ他の自分のデジモンが消滅したとき、デッキの上から2枚オープンする。その中の「コマンドラモン」1枚をコストを支払わずに登場できる。残りは好きな順番でデッキの下に戻す。"
+ ],
+ "≪블로커≫. [상대 턴] 상대 디지몬이 3체 이상인 동안 이 디지몬의 DP +3000.": [
+  "≪Blocker≫. [Opponent's Turn] While your opponent has 3 or more Digimon, this Digimon gets +3000 DP.",
+  "≪ブロッカー≫。[相手のターン] 相手のデジモンが3体以上いる間、このデジモンをDP+3000。"
+ ],
+ "≪속공≫. [등장시] 트래시에서 특징 「D-브리가드」를 가진 디지몬을 최대 5장 원하는 순서로 덱 위에 되돌리면, 되돌린 카드 1장마다 메모리 +2.": [
+  "≪Rush≫. [On Play] By returning up to 5 Digimon cards with the “D-Brigade” trait from your trash to the top of your deck in any order, Memory +2 for each card returned.",
+  "≪速攻≫。[登場時] トラッシュから、特徴に「D-ブリガード」を持つデジモンカード5枚までを、好きな順番でデッキの上に戻すことで、戻したカード1枚ごとにメモリー+2。"
+ ],
+ "[등장시] 1드로우. 그 후 패 1장 버림.": [
+  "[On Play] Draw 1. Then, trash 1 card from your hand.",
+  "[登場時] 1枚ドロー。その後、手札を1枚破棄する。"
+ ],
+ "[내 턴 시작시] 메모리가 2 이하이면 3으로 맞춤. [내 턴] 이름에 「그레이몬」이 들어간 내 디지몬이 공격했을 때 이 테이머를 레스트 → 메모리 +1. [시큐리티] 코스트 없이 등장.": [
+  "[Start of Your Turn] If you have 2 or less memory, set it to 3. [Your Turn] When one of your Digimon with “Greymon” in its name attacks, by suspending this Tamer, Memory +1. [Security] Play this card without paying the cost.",
+  "[自分のターン開始時] メモリーが2以下のとき、3にする。[自分のターン] 名称に「グレイモン」を含む自分のデジモンがアタックしたとき、このテイマーをレストさせることで、メモリー+1。[セキュリティ] このカードをコストを支払わずに登場させる。"
+ ],
+ "[메인] DP 6000 이하 상대 디지몬 1체를 소멸. 그 후 패에서 등장 코스트 4 이하 테이머 1장을 코스트 없이 등장시킬 수 있음. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] Delete 1 of your opponent's Digimon with 6000 DP or less. Then, you may play 1 Tamer card with a play cost of 4 or less from your hand without paying the cost. [Security] Activate this card's [Main] effect.",
+  "[メイン] DP6000以下の相手のデジモン1体を消滅させる。その後、手札から、登場コスト4以下のテイマーカード1枚をコストを支払わずに登場できる。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[메인] 등장 코스트 3 이하 상대 디지몬 1체를 소멸. 특징 「D-브리가드」를 가진 내 디지몬 1체마다 이 효과로 고를 수 있는 등장 코스트 +1. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] Delete 1 of your opponent's Digimon with a play cost of 3 or less. For each of your Digimon with the “D-Brigade” trait, add 1 to the play cost you can choose with this effect. [Security] Activate this card's [Main] effect.",
+  "[メイン] 登場コスト3以下の相手のデジモン1体を消滅させる。特徴に「D-ブリガード」を持つ自分のデジモン1体ごとに、この効果で選べる登場コスト+1。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[메인] 내 트래시 10장마다 메모리 +1. [시큐리티] 메모리 +2.": [
+  "[Main] Memory +1 for every 10 cards in your trash. [Security] Memory +2.",
+  "[メイン] トラッシュ10枚ごとに、メモリー+1。[セキュリティ] メモリー+2。"
+ ],
+ "[공격시][턴 1회] 이 디지몬 이름에 「그레이몬」이나 「오메가몬」이 들어가면 1드로우.": [
+  "[When Attacking][Once Per Turn] If this Digimon has “Greymon” or “Omnimon” in its name, draw 1.",
+  "[アタック時][ターンに1回] このデジモンが名称に「グレイモン」か「オメガモン」を含むなら1枚ドロー。"
+ ],
+ "[공격시] 내 디지몬이 3체 이상이면 이번 턴 상대 디지몬 1체의 DP -1000.": [
+  "[When Attacking] If you have 3 or more Digimon, 1 of your opponent's Digimon gets -1000 DP for the turn.",
+  "[アタック時] 自分のデジモンが3体以上いるなら、このターンの間、相手のデジモン1体をDP-1000。"
+ ],
+ "[내 턴] 이 디지몬의 ≪디지버스트≫로 이 카드가 폐기되면, 이번 턴 내 디지몬 1체의 DP +2000.": [
+  "[Your Turn] When this card is trashed by this Digimon's ≪Digi-Burst≫, 1 of your Digimon gets +2000 DP for the turn.",
+  "[自分のターン] このデジモンの≪デジバースト≫でこのカードが破棄されたとき、このターンの間、自分のデジモン1体をDP+2000。"
+ ],
+ "[공격시][턴 1회] 이 디지몬이 특징 「종족불명」을 가지면 1드로우.": [
+  "[When Attacking][Once Per Turn] If this Digimon has the “Unidentified” trait, draw 1.",
+  "[アタック時][ターンに1回] このデジモンが特徴「種族不明」を持つなら1枚ドロー。"
+ ],
+ "[내 턴][턴 1회] 다른 내 디지몬이 소멸했을 때, 이번 턴 이 디지몬의 DP +2000.": [
+  "[Your Turn][Once Per Turn] When one of your other Digimon is deleted, this Digimon gets +2000 DP for the turn.",
+  "[自分のターン][ターンに1回] 他の自分のデジモンが消滅したとき、このターンの間、このデジモンをDP+2000。"
+ ],
+ "[등장시] 덱 위 3장 공개 → 이름에 「그레이몬」이 들어간 디지몬과 「오메가몬」이 들어간 디지몬을 1장씩 패에. 나머지는 원하는 순서로 덱 아래.": [
+  "[On Play] Reveal the top 3 cards of your deck. Add 1 Digimon card with “Greymon” in its name and 1 with “Omnimon” in its name among them to your hand. Return the rest to the bottom of the deck in any order.",
+  "[登場時] デッキの上から3枚オープンし、名称に「グレイモン」を含むデジモンカードと「オメガモン」を含むデジモンカードを1枚ずつ手札に加える。残りは好きな順番でデッキの下に戻す。"
+ ],
+ "[등장시] 덱 위 5장 공개 → 이름에 「샤우트몬」이 들어간 디지몬과 ≪진격≫을 가진 디지몬을 1장씩 패에. 나머지는 원하는 순서로 덱 아래.": [
+  "[On Play] Reveal the top 5 cards of your deck. Add 1 Digimon card with “Shoutmon” in its name and 1 Digimon card with ≪Blitz≫ among them to your hand. Return the rest to the bottom of the deck in any order.",
+  "[登場時] デッキの上から5枚オープンし、名称に「シャウトモン」を含むデジモンカードと≪進撃≫を持つデジモンカードを1枚ずつ手札に加える。残りは好きな順番でデッキの下に戻す。"
+ ],
+ "[내 턴] 이 디지몬이 ≪진격≫을 가진 동안 DP +2000.": [
+  "[Your Turn] While this Digimon has ≪Blitz≫, it gets +2000 DP.",
+  "[自分のターン] このデジモンが≪進撃≫を持つ間、DP+2000。"
+ ],
+ "[진화시] 진화원에 「아구몬」이 있으면 메모리 +1.": [
+  "[When Digivolving] If “Agumon” is in this Digimon's digivolution cards, Memory +1.",
+  "[進化時] 進化元に「アグモン」があるなら、メモリー+1。"
+ ],
+ "[내 턴] 이 디지몬 이름에 「그레이몬」이나 「오메가몬」이 들어가는 동안 DP +2000.": [
+  "[Your Turn] While this Digimon has “Greymon” or “Omnimon” in its name, it gets +2000 DP.",
+  "[自分のターン] このデジモンが名称に「グレイモン」か「オメガモン」を含む間、DP+2000。"
+ ],
+ "내 「샤우트몬」은 진화 조건을 무시하고 코스트 4로 패의 이 카드로 진화할 수 있음.": [
+  "Your “Shoutmon” can digivolve into this card in your hand for a cost of 4, ignoring digivolution requirements.",
+  "自分の「シャウトモン」は、進化条件を無視して進化コスト4で手札のこのカードに進化できる。"
+ ],
+ "[내 턴] 이 디지몬이 ≪진격≫을 가진 동안 시큐리티 어택 +1.": [
+  "[Your Turn] While this Digimon has ≪Blitz≫, it gets Security Attack +1.",
+  "[自分のターン] このデジモンが≪進撃≫を持つ間、セキュリティアタック+1。"
+ ],
+ "[내 턴] 이 디지몬이 ≪진격≫으로 공격할 때 액티브 상태인 상대 디지몬도 공격할 수 있음.": [
+  "[Your Turn] When this Digimon attacks with ≪Blitz≫, it can also attack your opponent's unsuspended Digimon.",
+  "[自分のターン] このデジモンが≪進撃≫でアタックするとき、アクティブ状態の相手のデジモンにもアタックできる。"
+ ],
+ "[진화시] ≪진격≫. [진화시] 패의 빨강 디지몬 1장을 이 디지몬의 진화원 맨 위에 둘 수 있음. 그 후 진화원의 「오메가샤우트몬」이나 「지크그레이몬」 1장마다 DP 5000 이하 상대 디지몬 1체를 소멸.": [
+  "[When Digivolving] ≪Blitz≫. [When Digivolving] You may place 1 red Digimon card from your hand on top of this Digimon's digivolution cards. Then, for each “OmniShoutmon” or “ZeigGreymon” in its digivolution cards, delete 1 of your opponent's Digimon with 5000 DP or less.",
+  "[進化時] ≪進撃≫。[進化時] 手札の赤のデジモンカード1枚をこのデジモンの進化元の1番上に置ける。その後、進化元の「オメガシャウトモン」か「ジークグレイモン」1枚ごとに、DP5000以下の相手のデジモン1体を消滅させる。"
+ ],
+ "[진화시] 상대 디지몬 전부의 진화원을 아래에서 1장씩 폐기.": [
+  "[When Digivolving] Trash the bottom digivolution card of all of your opponent's Digimon.",
+  "[進化時] 相手のデジモン全ての進化元を下から1枚ずつ破棄する。"
+ ],
+ "[내 턴] 진화원이 없는 상대 디지몬이 있는 동안 이 디지몬은 시큐리티 어택 +1.": [
+  "[Your Turn] While your opponent has a Digimon with no digivolution cards, this Digimon gets Security Attack +1.",
+  "[自分のターン] 進化元を持たない相手のデジモンがいる間、このデジモンはセキュリティアタック+1。"
+ ],
+ "[공격시] 상대 디지몬 1체의 진화원을 아래에서 최대 2장 폐기. 그 후 진화원이 없는 상대 디지몬이 있으면 이번 턴 이 디지몬은 ≪재밍≫을 얻음. [서로의 턴] 진화원이 없는 상대 디지몬 전부는 공격과 블록을 할 수 없음.": [
+  "[When Attacking] Trash up to 2 digivolution cards from the bottom of 1 of your opponent's Digimon. Then, if your opponent has a Digimon with no digivolution cards, this Digimon gains ≪Jamming≫ for the turn. [All Turns] Your opponent's Digimon with no digivolution cards can't attack or block.",
+  "[アタック時] 相手のデジモン1体の進化元を下から2枚まで破棄する。その後、進化元を持たない相手のデジモンがいるなら、このターンの間、このデジモンは≪ジャミング≫を得る。[お互いのターン] 進化元を持たない相手のデジモン全てはアタックとブロックができない。"
+ ],
+ "[상대 턴] 상대는 진화 코스트를 줄일 수 없음.": [
+  "[Opponent's Turn] Your opponent can't reduce digivolution costs.",
+  "[相手のターン] 相手は進化コストをマイナスできない。"
+ ],
+ "[등장시] 이번 턴 상대 디지몬 1체의 DP를 내 디지몬 1체마다 -1000.": [
+  "[On Play] 1 of your opponent's Digimon gets -1000 DP for the turn for each of your Digimon.",
+  "[登場時] このターンの間、自分のデジモン1体ごとに、相手のデジモン1体をDP-1000。"
+ ],
+ "[등장시] 이번 턴 상대 디지몬 1체의 DP -4000.": [
+  "[On Play] 1 of your opponent's Digimon gets -4000 DP for the turn.",
+  "[登場時] このターンの間、相手のデジモン1体をDP-4000。"
+ ],
+ "[공격시] 패에서 노랑 Lv3 디지몬이나 특징 「전사형」 노랑 디지몬 1장을 코스트 없이 등장시킬 수 있음. [서로의 턴] 다른 내 디지몬 1체마다 이 디지몬의 DP +1000.": [
+  "[When Attacking] You may play 1 yellow Lv.3 Digimon card or 1 yellow Digimon card with the “Warrior” trait from your hand without paying the cost. [All Turns] This Digimon gets +1000 DP for each of your other Digimon.",
+  "[アタック時] 手札から黄のLv.3デジモンカードか特徴「戦士型」を持つ黄のデジモンカード1枚をコストを支払わずに登場できる。[お互いのターン] 他の自分のデジモン1体ごとに、このデジモンをDP+1000。"
+ ],
+ "[내 턴] 이 디지몬의 ≪디지버스트≫로 이 카드가 폐기되면 메모리 +1.": [
+  "[Your Turn] When this card is trashed by this Digimon's ≪Digi-Burst≫, Memory +1.",
+  "[自分のターン] このデジモンの≪デジバースト≫でこのカードが破棄されたとき、メモリー+1。"
+ ],
+ "[메인] ≪디지버스트2≫: 이번 턴 내 디지몬 전부 DP +2000. [내 턴][턴 1회] 내 디지몬이 ≪디지버스트≫를 썼을 때, 다음 상대 턴 종료까지 상대 디지몬 1체는 공격과 블록을 할 수 없음.": [
+  "[Main] ≪Digi-Burst 2≫: All of your Digimon get +2000 DP for the turn. [Your Turn][Once Per Turn] When one of your Digimon activates ≪Digi-Burst≫, 1 of your opponent's Digimon can't attack or block until the end of your opponent's next turn.",
+  "[メイン] ≪デジバースト2≫: このターンの間、自分のデジモン全てをDP+2000。[自分のターン][ターンに1回] 自分のデジモンが≪デジバースト≫を発揮したとき、次の相手のターン終了まで、相手のデジモン1体はアタックとブロックができない。"
+ ],
+ "[등장시] 덱 위 5장 공개 → 특징 「종족불명」 디지몬과 「사나다 아라타」를 1장씩 패에. 나머지는 원하는 순서로 덱 아래.": [
+  "[On Play] Reveal the top 5 cards of your deck. Add 1 Digimon card with the “Unidentified” trait and 1 “Arata Sanada” among them to your hand. Return the rest to the bottom of the deck in any order.",
+  "[登場時] デッキの上から5枚オープンし、特徴「種族不明」を持つデジモンカードと「真田アラタ」を1枚ずつ手札に加える。残りは好きな順番でデッキの下に戻す。"
+ ],
+ "[진화시] 내 「사나다 아라타」가 없으면 패에서 「사나다 아라타」 1장을 코스트 없이 등장시킬 수 있음.": [
+  "[When Digivolving] If you don't have an “Arata Sanada” in play, you may play 1 from your hand without paying the cost.",
+  "[進化時] 自分の「真田アラタ」がいないなら、手札から「真田アラタ」1枚をコストを支払わずに登場できる。"
+ ],
+ "[내 턴] 이 디지몬과 이름이 같은 다른 내 디지몬 전부 ≪속공≫을 얻음.": [
+  "[Your Turn] All of your other Digimon with the same name as this Digimon gain ≪Rush≫.",
+  "[自分のターン] このデジモンと同じ名称の他の自分のデジモン全ては≪速攻≫を得る。"
+ ],
+ "[시큐리티] 배틀이 끝나면 이 카드를 코스트 없이 등장. ≪블로커≫. [내 턴] 이 디지몬은 공격할 수 없음.": [
+  "[Security] At the end of the battle, play this card without paying the cost. ≪Blocker≫. [Your Turn] This Digimon can't attack.",
+  "[セキュリティ] バトル終了時、このカードをコストを支払わずに登場させる。≪ブロッカー≫。[自分のターン] このデジモンはアタックできない。"
+ ],
+ "내 「케라몬」은 진화 조건을 무시하고 코스트 4로 패의 이 카드로 진화할 수 있음.": [
+  "Your “Keramon” can digivolve into this card in your hand for a cost of 4, ignoring digivolution requirements.",
+  "自分の「ケラモン」は、進化条件を無視して進化コスト4で手札のこのカードに進化できる。"
+ ],
+ "[소멸시] 디아블로몬 토큰(Lv6·DP3000) 1체를 코스트 없이 등장시킬 수 있음.": [
+  "[On Deletion] You may play 1 Diaboromon Token (Lv.6, 3000 DP) without paying the cost.",
+  "[消滅時] ディアボロモントークン(Lv.6・DP3000)1体をコストを支払わずに登場できる。"
+ ],
+ "[소멸시] 효과로 소멸했으면 메모리 +1.": [
+  "[On Deletion] If this Digimon was deleted by an effect, Memory +1.",
+  "[消滅時] 効果で消滅したなら、メモリー+1。"
+ ],
+ "[내 턴][턴 1회] 다른 내 디지몬이 소멸했을 때, 이번 턴 이 디지몬은 시큐리티 어택 +1.": [
+  "[Your Turn][Once Per Turn] When one of your other Digimon is deleted, this Digimon gets Security Attack +1 for the turn.",
+  "[自分のターン][ターンに1回] 他の自分のデジモンが消滅したとき、このターンの間、このデジモンはセキュリティアタック+1。"
+ ],
+ "[메인] ≪디지버스트3≫: 트래시에서 보라 Lv3 디지몬 1장을 코스트 없이 등장시킬 수 있음. 이 효과로 등장한 디지몬의 [등장시] 효과는 발동하지 않음.": [
+  "[Main] ≪Digi-Burst 3≫: You may play 1 purple Lv.3 Digimon card from your trash without paying the cost. The [On Play] effects of a Digimon played this way don't activate.",
+  "[メイン] ≪デジバースト3≫: トラッシュから紫のLv.3デジモンカード1枚をコストを支払わずに登場できる。この効果で登場したデジモンの[登場時]効果は発揮しない。"
+ ],
+ "[진화시] 다른 내 디지몬 1체를 소멸시키면 Lv5 이하 상대 디지몬 1체를 소멸. [내 턴][턴 1회] 다른 내 디지몬이 소멸했을 때, 트래시에서 보라 Lv3 디지몬 1장을 코스트 없이 등장시킬 수 있음. 이 효과로 등장한 디지몬의 [등장시] 효과는 발동하지 않음.": [
+  "[When Digivolving] By deleting 1 of your other Digimon, delete 1 of your opponent's Lv.5 or lower Digimon. [Your Turn][Once Per Turn] When one of your other Digimon is deleted, you may play 1 purple Lv.3 Digimon card from your trash without paying the cost. The [On Play] effects of a Digimon played this way don't activate.",
+  "[進化時] 他の自分のデジモン1体を消滅させることで、Lv.5以下の相手のデジモン1体を消滅させる。[自分のターン][ターンに1回] 他の自分のデジモンが消滅したとき、トラッシュから紫のLv.3デジモンカード1枚をコストを支払わずに登場できる。この効果で登場したデジモンの[登場時]効果は発揮しない。"
+ ],
+ "[공격시] 아래에서 1개를 발동. 다른 내 디지몬이 없으면 대신 전부 발동. ①메모리 +1 ②이번 턴 이 디지몬의 DP +2000 ③Lv3 상대 디지몬을 최대 3체 소멸.": [
+  "[When Attacking] Activate 1 of these. If you have no other Digimon, activate all of them instead: (1) Memory +1. (2) This Digimon gets +2000 DP for the turn. (3) Delete up to 3 of your opponent's Lv.3 Digimon.",
+  "[アタック時] 次から1つを発揮する。他の自分のデジモンがいないなら、代わりに全て発揮する。①メモリー+1 ②このターンの間、このデジモンをDP+2000 ③Lv.3の相手のデジモン3体までを消滅させる。"
+ ],
+ "[진화시] 디아블로몬 토큰(Lv6·DP3000) 1체를 코스트 없이 등장시킬 수 있음.": [
+  "[When Digivolving] You may play 1 Diaboromon Token (Lv.6, 3000 DP) without paying the cost.",
+  "[進化時] ディアボロモントークン(Lv.6・DP3000)1体をコストを支払わずに登場できる。"
+ ],
+ "패에서 등장시킬 때 내 「디아블로몬」 1체를 소멸시키면 등장 코스트 -12. ≪속공≫. [서로의 턴] Lv7 디지몬 전부의 [진화시] 효과는 발동하지 않음.": [
+  "When playing this card from your hand, by deleting 1 of your “Diaboromon”, reduce the play cost by 12. ≪Rush≫. [All Turns] The [When Digivolving] effects of all Lv.7 Digimon don't activate.",
+  "手札から登場させるとき、自分の「ディアボロモン」1体を消滅させることで、登場コスト-12。≪速攻≫。[お互いのターン] Lv.7のデジモン全ての[進化時]効果は発揮しない。"
+ ],
+ "[진화시] ≪진격≫. [진화시] 이 디지몬을 액티브로. [서로의 턴] 이 디지몬이 상대 효과로 소멸하거나 패·덱으로 돌아갈 때, 진화원의 Lv6 디지몬 1장을 폐기하면 필드에 남음.": [
+  "[When Digivolving] ≪Blitz≫. [When Digivolving] Unsuspend this Digimon. [All Turns] When an opponent's effect would delete this Digimon or return it to the hand or deck, by trashing 1 Lv.6 Digimon card from its digivolution cards, it stays in play.",
+  "[進化時] ≪進撃≫。[進化時] このデジモンをアクティブにする。[お互いのターン] このデジモンが相手の効果で消滅するか手札・デッキに戻るとき、進化元のLv.6デジモンカード1枚を破棄することで、場に残る。"
+ ],
+ "[진화시] 내 덱을 위에서 3장 폐기. 그 후 트래시에서 등장 코스트 8 이하 검정·보라 디지몬을 최대 2장 코스트 없이 등장시킬 수 있음. [공격시] 진화원의 Lv6 디지몬 1장을 패로 되돌리면 등장 코스트 12 이하이고 액티브 상태인 상대 디지몬 1체를 소멸.": [
+  "[When Digivolving] Trash the top 3 cards of your deck. Then, you may play up to 2 black or purple Digimon cards with play costs of 8 or less from your trash without paying the costs. [When Attacking] By returning 1 Lv.6 Digimon card from this Digimon's digivolution cards to your hand, delete 1 of your opponent's unsuspended Digimon with a play cost of 12 or less.",
+  "[進化時] 自分のデッキを上から3枚破棄する。その後、トラッシュから登場コスト8以下の黒か紫のデジモンカード2枚までをコストを支払わずに登場できる。[アタック時] 進化元のLv.6デジモンカード1枚を手札に戻すことで、登場コスト12以下のアクティブ状態の相手のデジモン1体を消滅させる。"
+ ],
+ "[내 턴 시작시] 진화원이 없는 상대 디지몬이 있으면 메모리 +2. [내 턴] 파랑 내 디지몬이 공격했을 때 이 테이머를 레스트 → 상대 디지몬 1체의 진화원을 아래에서 최대 2장 폐기. [시큐리티] 코스트 없이 등장.": [
+  "[Start of Your Turn] If your opponent has a Digimon with no digivolution cards, Memory +2. [Your Turn] When one of your blue Digimon attacks, by suspending this Tamer, trash up to 2 digivolution cards from the bottom of 1 of your opponent's Digimon. [Security] Play this card without paying the cost.",
+  "[自分のターン開始時] 進化元を持たない相手のデジモンがいるなら、メモリー+2。[自分のターン] 青の自分のデジモンがアタックしたとき、このテイマーをレストさせることで、相手のデジモン1体の進化元を下から2枚まで破棄する。[セキュリティ] このカードをコストを支払わずに登場させる。"
+ ],
+ "[내 턴 시작시] 트래시에 특징 「종족불명」 디지몬이 있으면 메모리 +1. [내 턴] 내 디지몬이 「디아블로몬」으로 진화했을 때 이 테이머를 레스트 → 디아블로몬 토큰(Lv6·DP3000) 1체를 코스트 없이 등장. [시큐리티] 코스트 없이 등장.": [
+  "[Start of Your Turn] If you have a Digimon card with the “Unidentified” trait in your trash, Memory +1. [Your Turn] When one of your Digimon digivolves into “Diaboromon”, by suspending this Tamer, play 1 Diaboromon Token (Lv.6, 3000 DP) without paying the cost. [Security] Play this card without paying the cost.",
+  "[自分のターン開始時] トラッシュに特徴「種族不明」を持つデジモンカードがあるなら、メモリー+1。[自分のターン] 自分のデジモンが「ディアボロモン」に進化したとき、このテイマーをレストさせることで、ディアボロモントークン(Lv.6・DP3000)1体をコストを支払わずに登場させる。[セキュリティ] このカードをコストを支払わずに登場させる。"
+ ],
+ "[내 턴] 내 디지몬이 진화했을 때 이 테이머를 레스트 → 1드로우. [서로의 턴] Lv3 디지몬 전부에 「[공격시] 메모리 -1」 효과 부여. [시큐리티] 코스트 없이 등장.": [
+  "[Your Turn] When one of your Digimon digivolves, by suspending this Tamer, draw 1. [All Turns] All Lv.3 Digimon gain “[When Attacking] Memory -1.” [Security] Play this card without paying the cost.",
+  "[自分のターン] 自分のデジモンが進化したとき、このテイマーをレストさせることで、1枚ドロー。[お互いのターン] Lv.3のデジモン全てに「[アタック時] メモリー-1」の効果を与える。[セキュリティ] このカードをコストを支払わずに登場させる。"
+ ],
+ "[내 턴 시작시] Lv6 이상 상대 디지몬이 있으면 메모리 +2. [내 턴] 이름에 「오메가몬」이 들어간 내 디지몬 전부 시큐리티 어택 +1. [시큐리티] 코스트 없이 등장.": [
+  "[Start of Your Turn] If your opponent has a Lv.6 or higher Digimon, Memory +2. [Your Turn] All of your Digimon with “Omnimon” in their names get Security Attack +1. [Security] Play this card without paying the cost.",
+  "[自分のターン開始時] Lv.6以上の相手のデジモンがいるなら、メモリー+2。[自分のターン] 名称に「オメガモン」を含む自分のデジモン全てはセキュリティアタック+1。[セキュリティ] このカードをコストを支払わずに登場させる。"
+ ],
+ "[메인] DP 11000 이하 상대 디지몬 1체를 소멸. 이름에 「그레이몬」이나 「오메가몬」이 들어간 내 디지몬이 있으면 대신 DP 15000 이하 1체를 소멸. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] Delete 1 of your opponent's Digimon with 11000 DP or less. If you have a Digimon with “Greymon” or “Omnimon” in its name, delete 1 with 15000 DP or less instead. [Security] Activate this card's [Main] effect.",
+  "[メイン] DP11000以下の相手のデジモン1体を消滅させる。名称に「グレイモン」か「オメガモン」を含む自分のデジモンがいるなら、代わりにDP15000以下の相手のデジモン1体を消滅させる。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[메인] 내 디지몬 1체마다 1번씩: 이번 턴 상대 디지몬 1체의 DP -3000. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] Once for each of your Digimon: 1 of your opponent's Digimon gets -3000 DP for the turn. [Security] Activate this card's [Main] effect.",
+  "[メイン] 自分のデジモン1体ごとに1回ずつ: このターンの間、相手のデジモン1体をDP-3000。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[메인] 상대 디지몬 1체에 ≪퇴화2≫. 그 후 내 「디아블로몬」이 있으면 디아블로몬 토큰(Lv6·DP3000) 1체를 코스트 없이 등장시킬 수 있음. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] ≪De-Digivolve 2≫ 1 of your opponent's Digimon. Then, if you have a “Diaboromon”, you may play 1 Diaboromon Token (Lv.6, 3000 DP) without paying the cost. [Security] Activate this card's [Main] effect.",
+  "[メイン] 相手のデジモン1体を≪退化2≫する。その後、自分の「ディアボロモン」がいるなら、ディアボロモントークン(Lv.6・DP3000)1体をコストを支払わずに登場できる。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[메인] 상대 디지몬 1체에 ≪퇴화3≫. 그 후 등장 코스트 3 이하 상대 디지몬 전부 소멸. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] ≪De-Digivolve 3≫ 1 of your opponent's Digimon. Then, delete all of your opponent's Digimon with play costs of 3 or less. [Security] Activate this card's [Main] effect.",
+  "[メイン] 相手のデジモン1体を≪退化3≫する。その後、登場コスト3以下の相手のデジモン全てを消滅させる。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[메인] 내 디지몬 1체를 소멸시키면 보라 내 디지몬 1체를 액티브로. [시큐리티] 트래시에서 보라 Lv3 디지몬 1장을 코스트 없이 등장시킬 수 있음. 이 효과로 등장한 디지몬의 [등장시] 효과는 발동하지 않음.": [
+  "[Main] By deleting 1 of your Digimon, unsuspend 1 of your purple Digimon. [Security] You may play 1 purple Lv.3 Digimon card from your trash without paying the cost. The [On Play] effects of a Digimon played this way don't activate.",
+  "[メイン] 自分のデジモン1体を消滅させることで、紫の自分のデジモン1体をアクティブにする。[セキュリティ] トラッシュから紫のLv.3デジモンカード1枚をコストを支払わずに登場できる。この効果で登場したデジモンの[登場時]効果は発揮しない。"
+ ],
+ "[메인] 이번 턴 다음에 내 디지몬이 Lv6에서 Lv7로 진화할 때 진화 코스트 -6. 이 효과로 진화한 디지몬은 턴 종료 시 덱 아래로. 그 디지몬의 진화원은 폐기. [시큐리티] 이 카드를 패에.": [
+  "[Main] The next time one of your Digimon would digivolve from Lv.6 to Lv.7 this turn, reduce the digivolution cost by 6. At the end of the turn, return that Digimon to the bottom of the deck. Trash its digivolution cards. [Security] Add this card to your hand.",
+  "[メイン] このターンの間、次に自分のデジモンがLv.6からLv.7に進化するとき、進化コスト-6。この効果で進化したデジモンは、ターン終了時にデッキの下に戻す。そのデジモンの進化元は破棄する。[セキュリティ] このカードを手札に加える。"
+ ],
+ "[시큐리티] 배틀 없이 이 카드를 코스트 없이 등장. [진화시] 상대 테이머 1장을 소멸. [소멸시] 상대 디지몬 1체를 소멸.": [
+  "[Security] Play this card without battling and without paying the cost. [When Digivolving] Delete 1 of your opponent's Tamers. [On Deletion] Delete 1 of your opponent's Digimon.",
+  "[セキュリティ] バトルを行わずに、このカードをコストを支払わずに登場させる。[進化時] 相手のテイマー1体を消滅させる。[消滅時] 相手のデジモン1体を消滅させる。"
+ ],
+ "[내 턴] 이 디지몬 이름에 「그레이몬」이 들어가는 동안 DP +2000.": [
+  "[Your Turn] While this Digimon has “Greymon” in its name, it gets +2000 DP.",
+  "[自分のターン] このデジモンが名称に「グレイモン」を含む間、このデジモンをDP+2000。"
+ ],
+ "[내 턴] 진화원에 「아구몬」이 있는 동안 이 디지몬은 시큐리티 어택 +1.": [
+  "[Your Turn] While “Agumon” is in this Digimon's digivolution cards, it gets Security Attack +1.",
+  "[自分のターン] このデジモンの進化元に「アグモン」がある間、このデジモンはセキュリティアタック+1。"
+ ],
+ "[메인] ≪디지버스트2≫: 이번 턴 내 디지몬 1체의 시큐리티 어택 +1.": [
+  "[Main] ≪Digi-Burst 2≫: 1 of your Digimon gets Security Attack +1 for the turn.",
+  "[メイン] ≪デジバースト2≫: このターンの間、自分のデジモン1体はセキュリティアタック+1。"
+ ],
+ "[메인] ≪디지버스트2≫: 이 디지몬을 액티브로.": [
+  "[Main] ≪Digi-Burst 2≫: Unsuspend this Digimon.",
+  "[メイン] ≪デジバースト2≫: このデジモンをアクティブにする。"
+ ],
+ "[등장시] 내 시큐리티가 3장 이상이면 1드로우. 내 시큐리티가 3장 이하이면 메모리 +1.": [
+  "[On Play] If you have 3 or more security cards, draw 1. If you have 3 or fewer security cards, Memory +1.",
+  "[登場時] 自分のセキュリティが3枚以上のとき、1枚ドロー。自分のセキュリティが3枚以下のとき、メモリー+1。"
+ ],
+ "[내 턴] 이 디지몬의 ≪디지버스트≫로 이 카드가 폐기되면 이번 턴 내 디지몬 1체는 ≪재밍≫을 얻음.": [
+  "[Your Turn] When this card is trashed by this Digimon's ≪Digi-Burst≫, 1 of your Digimon gains ≪Jamming≫ for the turn.",
+  "[自分のターン] このデジモンが発揮した≪デジバースト≫でこのカードが破棄されたとき、このターンの間、自分のデジモン1体は≪ジャミング≫を得る。"
+ ],
+ "[메인] 덱 위 4장 공개 → 그중 빨강 디지몬 1장을 패에. 나머지는 원하는 순서로 덱 아래. 그 후 이 카드를 배틀 에어리어에 둠. [메인] ≪딜레이≫: 메모리 +2. [시큐리티] 이 카드를 배틀 에어리어에 둠.": [
+  "[Main] Reveal the top 4 cards of your deck. Add 1 red Digimon card among them to your hand. Return the rest to the bottom of the deck in any order. Then, place this card in the battle area. [Main] ≪Delay≫: Memory +2. [Security] Place this card in the battle area.",
+  "[メイン] デッキの上から4枚オープンする。その中の赤のデジモンカード1枚を手札に加える。残りは好きな順番でデッキの下に戻す。その後、このカードをバトルエリアに置く。[メイン] ≪ディレイ≫: メモリー+2。[セキュリティ] このカードをバトルエリアに置く。"
+ ],
+ "[메인] 덱 위 4장 공개 → 그중 파랑 디지몬 1장을 패에. 나머지는 원하는 순서로 덱 아래. 그 후 이 카드를 배틀 에어리어에 둠. [메인] ≪딜레이≫: 메모리 +2. [시큐리티] 이 카드를 배틀 에어리어에 둠.": [
+  "[Main] Reveal the top 4 cards of your deck. Add 1 blue Digimon card among them to your hand. Return the rest to the bottom of the deck in any order. Then, place this card in the battle area. [Main] ≪Delay≫: Memory +2. [Security] Place this card in the battle area.",
+  "[メイン] デッキの上から4枚オープンする。その中の青のデジモンカード1枚を手札に加える。残りは好きな順番でデッキの下に戻す。その後、このカードをバトルエリアに置く。[メイン] ≪ディレイ≫: メモリー+2。[セキュリティ] このカードをバトルエリアに置く。"
+ ],
+ "[메인] 덱 위 4장 공개 → 그중 노랑 디지몬 1장을 패에. 나머지는 원하는 순서로 덱 아래. 그 후 이 카드를 배틀 에어리어에 둠. [메인] ≪딜레이≫: 메모리 +2. [시큐리티] 이 카드를 배틀 에어리어에 둠.": [
+  "[Main] Reveal the top 4 cards of your deck. Add 1 yellow Digimon card among them to your hand. Return the rest to the bottom of the deck in any order. Then, place this card in the battle area. [Main] ≪Delay≫: Memory +2. [Security] Place this card in the battle area.",
+  "[メイン] デッキの上から4枚オープンする。その中の黄のデジモンカード1枚を手札に加える。残りは好きな順番でデッキの下に戻す。その後、このカードをバトルエリアに置く。[メイン] ≪ディレイ≫: メモリー+2。[セキュリティ] このカードをバトルエリアに置く。"
+ ],
+ "[메인] 덱 위 4장 공개 → 그중 초록 디지몬 1장을 패에. 나머지는 원하는 순서로 덱 아래. 그 후 이 카드를 배틀 에어리어에 둠. [메인] ≪딜레이≫: 메모리 +2. [시큐리티] 이 카드를 배틀 에어리어에 둠.": [
+  "[Main] Reveal the top 4 cards of your deck. Add 1 green Digimon card among them to your hand. Return the rest to the bottom of the deck in any order. Then, place this card in the battle area. [Main] ≪Delay≫: Memory +2. [Security] Place this card in the battle area.",
+  "[メイン] デッキの上から4枚オープンする。その中の緑のデジモンカード1枚を手札に加える。残りは好きな順番でデッキの下に戻す。その後、このカードをバトルエリアに置く。[メイン] ≪ディレイ≫: メモリー+2。[セキュリティ] このカードをバトルエリアに置く。"
+ ],
+ "[메인] 덱 위 4장 공개 → 그중 보라 디지몬 1장을 패에. 나머지는 원하는 순서로 덱 아래. 그 후 이 카드를 배틀 에어리어에 둠. [메인] ≪딜레이≫: 메모리 +2. [시큐리티] 이 카드를 배틀 에어리어에 둠.": [
+  "[Main] Reveal the top 4 cards of your deck. Add 1 purple Digimon card among them to your hand. Return the rest to the bottom of the deck in any order. Then, place this card in the battle area. [Main] ≪Delay≫: Memory +2. [Security] Place this card in the battle area.",
+  "[メイン] デッキの上から4枚オープンする。その中の紫のデジモンカード1枚を手札に加える。残りは好きな順番でデッキの下に戻す。その後、このカードをバトルエリアに置く。[メイン] ≪ディレイ≫: メモリー+2。[セキュリティ] このカードをバトルエリアに置く。"
+ ],
+ "[메인] Lv4 이하 상대 디지몬 1체를 패로. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] Return 1 of your opponent's Lv.4 or lower Digimon to the hand. [Security] Activate this card's [Main] effect.",
+  "[メイン] Lv.4以下の相手のデジモン1体を手札に戻す。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[내 턴] 이 디지몬의 진화원이 4장 이상인 동안 DP +1000.": [
+  "[Your Turn] While this Digimon has 4 or more digivolution cards, it gets +1000 DP.",
+  "[自分のターン] このデジモンが進化元を4枚以上持つ間、このデジモンをDP+1000。"
+ ],
+ "[상대 턴 종료시] 이번 턴 상대 디지몬이 한 번도 공격하지 않았으면 1드로우.": [
+  "[End of Opponent's Turn] If none of your opponent's Digimon attacked this turn, draw 1.",
+  "[相手のターン終了時] このターンに相手のデジモンが一度もアタックしていないなら、1枚ドロー。"
+ ],
+ "[메인] 등장 코스트 7 이하 상대 디지몬 1체를 소멸. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] Delete 1 of your opponent's Digimon with a play cost of 7 or less. [Security] Activate this card's [Main] effect.",
+  "[メイン] 登場コスト7以下の相手のデジモン1体を消滅させる。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[공격시] 플레이어를 공격했으면 이번 턴 이 디지몬의 DP +2000.": [
+  "[When Attacking] When this Digimon attacks a player, it gets +2000 DP for the turn.",
+  "[アタック時] プレイヤーにアタックしたとき、このターンの間、このデジモンをDP+2000。"
+ ],
+ "[내 턴] Lv6 이상 상대 디지몬이 있으면, 이 디지몬은 진화 조건을 무시하고 코스트 4로 패의 「듀크몬」으로 진화할 수 있음.": [
+  "[Your Turn] If your opponent has a Lv.6 or higher Digimon, this Digimon can digivolve into a “Gallantmon” in your hand for a cost of 4, ignoring digivolution requirements.",
+  "[自分のターン] Lv.6以上の相手のデジモンがいるなら、このデジモンは進化条件を無視して進化コスト4で手札の「デュークモン」に進化できる。"
+ ],
+ "[내 턴][턴 1회] 상대 디지몬이 소멸했을 때 1드로우.": [
+  "[Your Turn][Once Per Turn] When an opponent's Digimon is deleted, draw 1.",
+  "[自分のターン][ターンに1回] 相手のデジモンが消滅したとき、1枚ドロー。"
+ ],
+ "[시큐리티] 배틀이 끝나면 이 카드를 코스트 없이 등장. [등장시] DP 4000 이하 상대 디지몬 1체를 소멸.": [
+  "[Security] At the end of the battle, play this card without paying the cost. [On Play] Delete 1 of your opponent's Digimon with 4000 DP or less.",
+  "[セキュリティ] バトル終了時、このカードをコストを支払わずに登場させる。[登場時] DP4000以下の相手のデジモン1体を消滅させる。"
+ ],
+ "[메인] DP 합계가 8000 이하가 되도록 상대 디지몬을 골라 전부 소멸. [시큐리티] 이 카드의 [메인] 효과를 발동.": [
+  "[Main] Choose any of your opponent's Digimon whose DP adds up to 8000 or less and delete them all. [Security] Activate this card's [Main] effect.",
+  "[メイン] DPの合計が8000以下になるように相手のデジモンを選び、全て消滅させる。[セキュリティ] このカードの[メイン]効果を発揮する。"
+ ],
+ "[내 턴] 내 패가 8장 이상인 동안 이 디지몬의 DP +1000.": [
+  "[Your Turn] While you have 8 or more cards in your hand, this Digimon gets +1000 DP.",
+  "[自分のターン] 自分の手札が8枚以上の間、このデジモンをDP+1000。"
+ ],
+ "[서로의 턴] 내 패가 8장 이상인 동안 이 디지몬의 DP +1000.": [
+  "[All Turns] While you have 8 or more cards in your hand, this Digimon gets +1000 DP.",
+  "[お互いのターン] 自分の手札が8枚以上の間、このデジモンをDP+1000。"
+ ],
+ "[내 턴] Lv6 이상 상대 디지몬이 있으면, 이 디지몬은 진화 조건을 무시하고 코스트 4로 패의 「알포스브이드라몬」으로 진화할 수 있음.": [
+  "[Your Turn] If your opponent has a Lv.6 or higher Digimon, this Digimon can digivolve into an “UlforceVeedramon” in your hand for a cost of 4, ignoring digivolution requirements.",
+  "[自分のターン] Lv.6以上の相手のデジモンがいるなら、このデジモンは進化条件を無視して進化コスト4で手札の「アルフォースブイドラモン」に進化できる。"
+ ],
+ "[공격시] 내 패가 7장 이하면 1드로우.": [
+  "[When Attacking] If you have 7 or fewer cards in your hand, draw 1.",
+  "[アタック時] 自分の手札が7枚以下なら1枚ドロー。"
+ ],
+ "[시큐리티] 배틀이 끝나면 이 카드를 코스트 없이 등장. [등장시] 2드로우.": [
+  "[Security] At the end of the battle, play this card without paying the cost. [On Play] Draw 2.",
+  "[セキュリティ] バトル終了時、このカードをコストを支払わずに登場させる。[登場時] 2枚ドロー。"
+ ],
+ "≪재밍≫.": [
+  "≪Jamming≫.",
+  "≪ジャミング≫。"
+ ],
+ "[내 턴] 내 패가 8장 이상인 동안 이 디지몬은 시큐리티 어택 +1.": [
+  "[Your Turn] While you have 8 or more cards in your hand, this Digimon gets Security Attack +1.",
+  "[自分のターン] 自分の手札が8枚以上の間、このデジモンはセキュリティアタック+1。"
+ ],
+ "[진화시] Lv4 이하 상대 디지몬 1체를 패로. 그 디지몬의 진화원은 폐기. [공격시][턴 1회] 내 패가 8장 이상이면 이 디지몬을 액티브로.": [
+  "[When Digivolving] Return 1 of your opponent's Lv.4 or lower Digimon to the hand. Trash its digivolution cards. [When Attacking][Once Per Turn] If you have 8 or more cards in your hand, unsuspend this Digimon.",
+  "[進化時] Lv.4以下の相手のデジモン1体を手札に戻す。そのデジモンの進化元は破棄する。[アタック時][ターンに1回] 自分の手札が8枚以上なら、このデジモンをアクティブにする。"
  ]
 }

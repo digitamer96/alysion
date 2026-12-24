@@ -28,7 +28,7 @@ function expand(list, idx, owner, G) {
 function newGame(deckA, deckB, opt = {}) {
   const G = { uid: 1, turn: 0, cur: 0, mem: 0, phase: "setup", winner: null, endReason: "", log: [], hist: [], players: [], first: 0, hint: null, ui: null, aiSide: opt.aiSide ?? 1, turnLog: [], silent: !!opt.silent, sim: !!opt.sim, events: [] };
   [deckA, deckB].forEach((d, i) => {
-    const P = { id: i, deckId: d.id, deckName: d.name, deck: shuffle(expand(d.main.map(c => [c[1], c[2]]), 1, i, G)), eggs: shuffle(expand(d.eggs.map(e => [e[0], e[1]]), 1, i, G)), hand: [], sec: [], trash: [], raise: null, field: [], tamers: [], mull: false, eot: [] };
+    const P = { id: i, deckId: d.id, deckName: d.name, deck: shuffle(expand(d.main.map(c => [c[1], c[2]]), 1, i, G)), eggs: shuffle(expand(d.eggs.map(e => [e[0], e[1]]), 1, i, G)), hand: [], sec: [], trash: [], raise: null, field: [], tamers: [], opts: [], mull: false, eot: [] };
     G.players.push(P);
   });
   G.first = opt.first ?? (Math.random() < 0.5 ? 0 : 1);
@@ -49,7 +49,7 @@ function log(G, text, kind = "", p = null) {
   if (G.ui && G.ui.onLog) G.ui.onLog(e);
 }
 function allStacks(G) { return [...G.players[0].field, ...G.players[1].field]; }
-function findStack(G, uid) { for (const P of G.players) { for (const s of P.field) if (s.uid === uid) return s; if (P.raise && P.raise.uid === uid) return P.raise; for (const t of P.tamers) if (t.uid === uid) return t; } return null; }
+function findStack(G, uid) { for (const P of G.players) { for (const s of P.field) if (s.uid === uid) return s; if (P.raise && P.raise.uid === uid) return P.raise; for (const t of [...P.tamers, ...P.opts]) if (t.uid === uid) return t; } return null; }
 function inField(G, st) { return G.players[st.owner].field.includes(st); }
 const myTurn = (G, p) => G.cur === p;
 const nextOppTurn = (G, p) => G.cur === p ? G.turn + 1 : G.turn + 2; // p 기준 '다음 상대 턴' 번호
@@ -73,6 +73,7 @@ function kwOf(G, st) {
   const t = top(st), dt = D(t), c0 = ctxOf(G, st, t);
   Object.assign(k, dt.kw || {}); if (dt.kwf) Object.assign(k, dt.kwf(c0) || {});
   for (const s of srcs(st)) { const ds = D(s); const cs = ctxOf(G, st, s); if (ds.ikw) Object.assign(k, ds.ikw); if (ds.ikwf) Object.assign(k, ds.ikwf(cs) || {}); }
+  for (const x of G.players[st.owner].field) if (x !== st) for (const s of srcs(x)) { const ds = D(s); if (ds.kwAura) Object.assign(k, ds.kwAura(ctxOf(G, x, s), st) || {}); } // 크리사리몬 BT5-063
   for (const b of liveBuffs(G, st)) if (b.kw) Object.assign(k, b.kw);
   return k;
 }
@@ -90,6 +91,7 @@ function saOf(G, st) {
   const dt = D(t), c0 = ctxOf(G, st, t); if (dt.sa) v += dt.sa(c0) || 0;
   for (const s of srcs(st)) { const ds = D(s); if (ds.isa) v += ds.isa(ctxOf(G, st, s)) || 0; }
   for (const b of liveBuffs(G, st)) v += b.sa || 0;
+  for (const t2 of G.players[st.owner].tamers) { const d2 = D(t2.card); if (d2.saAura) v += d2.saAura({ G, p: t2.owner, o: opp(t2.owner), self: t2, card: t2.card }, st) || 0; }
   return Math.max(0, v);
 }
 function capOf(G, st) { // 알리시온: DP 소멸 효과 상한 보너스
@@ -164,9 +166,9 @@ function draw(G, p, n = 1, why = "") {
 function who(G, p) { return p === G.aiSide ? "Claude" : "나"; }
 async function memAdd(G, p, n, srcKind = "") {
   if (n > 0) {
-    // 테리어몬: 상대는 테이머 효과 외에는 메모리를 플러스할 수 없음
-    const block = G.players[opp(p)].field.some(s => top(s).no === "BT3-046");
-    if (block && srcKind !== "tamer") { log(G, `테리어몬 효과로 ${who(G, p)} 메모리 +${n} 무효`, "eff", p); return; }
+    // 테리어몬·가지몬: 상대는 테이머 효과 외에는 메모리를 플러스할 수 없음
+    const block = G.players[opp(p)].field.find(s => top(s).no === "BT3-046" || top(s).no === "BT3-077");
+    if (block && srcKind !== "tamer") { log(G, `${krName(top(block))} 효과로 ${who(G, p)} 메모리 +${n} 무효`, "eff", p); return; }
   }
   setMem(G, p, memOf(G, p) + n);
   log(G, `${who(G, p)} 메모리 ${n > 0 ? "+" : ""}${n} → ${memOf(G, p)}`, "mem", p);
@@ -201,13 +203,22 @@ async function activate(G, st, why = "") {
 }
 function trashCards(G, p, cards) { for (const c of cards) if (!C(c).token) G.players[p].trash.push(c); }
 function leaveField(G, st) { const P = G.players[st.owner]; const i = P.field.indexOf(st); if (i >= 0) P.field.splice(i, 1); }
+// 오메가몬 BT5-086: 상대 효과로 소멸하거나 패·덱으로 돌아갈 때, 진화원의 Lv6 1장을 폐기하고 필드에 남음
+async function stayInPlay(G, st, by) {
+  if (by === undefined || by === st.owner || top(st).no !== "BT5-086") return false;
+  const lv6 = srcs(st).filter(c => isType(c, "digimon") && C(c).lv === 6); if (!lv6.length) return false;
+  const c = await choose(G, st.owner, { title: "폐기할 진화원 Lv6 카드(오메가몬이 필드에 남음)", optional: true, items: lv6.map(c => ({ label: krName(c), val: c, card: c, score: 10 })) });
+  if (!c) return false;
+  st.cards.splice(st.cards.indexOf(c), 1); trashCards(G, st.owner, [c]);
+  log(G, `${krName(top(st))} 효과: ${krName(c)} 폐기, 필드에 남음`, "eff", st.owner); return true;
+}
 async function bounce(ctx, st) {
-  const { G } = ctx; leaveField(G, st); const t = top(st);
+  const { G } = ctx; if (await stayInPlay(G, st, ctx.p)) return; leaveField(G, st); const t = top(st);
   trashCards(G, st.owner, srcs(st)); if (!C(t).token) G.players[st.owner].hand.push(t);
   log(G, `${krName(t)} 패로 되돌림 (진화원 ${srcs(st).length}장 폐기)`, "eff", ctx.p);
 }
 async function toDeckBottom(ctx, st) {
-  const { G } = ctx; leaveField(G, st); const t = top(st);
+  const { G } = ctx; if (await stayInPlay(G, st, ctx.p)) return; leaveField(G, st); const t = top(st);
   trashCards(G, st.owner, srcs(st)); if (!C(t).token) G.players[st.owner].deck.push(t);
   log(G, `${krName(t)} 덱 아래로 (진화원 폐기)`, "eff", ctx.p);
 }
@@ -228,7 +239,7 @@ async function discard(G, p, n) {
   const P = G.players[p];
   for (let i = 0; i < n; i++) {
     if (!P.hand.length) return;
-    const c = await choose(G, p, { title: `패에서 버릴 카드를 고르세요 (${i + 1}/${n})`, items: P.hand.map(h => ({ label: krName(h), val: h, card: h, score: 20 - (C(h).lv || 3) - (C(h).cost || 0) / 3 })) });
+    const c = await choose(G, p, { title: `패에서 버릴 카드를 고르세요 (${i + 1}/${n})`, items: P.hand.map(h => ({ label: krName(h), val: h, card: h, score: 20 - (C(h).lv || 3) - (C(h).cost || 0) / 3 - (D(h).aiKeep || 0) })) });
     const k = P.hand.indexOf(c); if (k >= 0) { P.hand.splice(k, 1); P.trash.push(c); log(G, `${who(G, p)} ${krName(c)} 버림`, "eff", p); }
   }
 }
@@ -270,6 +281,11 @@ async function putTamer(G, p, card, o = {}) {
   if (!o.noOnPlay) { const d = D(card); if (d.onPlay) await d.onPlay({ G, p, o: opp(p), self: t, card }); }
   return t;
 }
+function putOption(G, p, card) { // 메모리 부스트: 옵션을 배틀 에어리어에 두고, 다음 턴부터 ≪딜레이≫로 폐기해 효과 사용
+  G.players[p].opts.push({ uid: "o" + (G.uid++), kind: "opt", owner: p, card, sus: false, entered: G.turn, once: {}, buffs: [] });
+  log(G, `${who(G, p)} ${krName(card)} 배틀 에어리어에 둠`, "eff", p);
+}
+const inPlayOpt = (G, p, card) => G.players[p].opts.some(t => t.card === card);
 async function playFromTrash(ctx, filter, title, o = {}) {
   const { G, p } = ctx; const P = G.players[p];
   const cand = P.trash.filter(c => isType(c, "digimon") && filter(c));
@@ -296,7 +312,7 @@ async function useOptionFree(ctx, filter, title) {
   P.hand.splice(P.hand.indexOf(c), 1);
   log(G, `${who(G, p)} 옵션 ${krName(c)} 코스트 없이 사용`, "opt", p);
   await D(c).use({ G, p, o: opp(p), self: null, card: c });
-  P.trash.push(c);
+  if (!P.hand.includes(c) && !inPlayOpt(G, p, c)) P.trash.push(c);
   await emit(G, "optionUsed", { p });
   await checkDP(G, G.cur);
 }
@@ -310,6 +326,7 @@ function protectedFromEffect(G, st, by) {
 async function destroy(G, st, o = {}) {
   if (!inField(G, st)) return false;
   if (o.effect && protectedFromEffect(G, st, o.by)) { log(G, `크레니엄몬 효과로 ${krName(top(st))}는 소멸하지 않음`, "eff", st.owner); return false; }
+  if (o.effect && await stayInPlay(G, st, o.by)) return false;
   const P = G.players[st.owner]; leaveField(G, st);
   const t = top(st), ss = srcs(st), hadSrc = ss.length > 0;
   trashCards(G, st.owner, st.cards);
@@ -331,21 +348,28 @@ function evoOptions(G, p, card) {
   const c = C(card); const P = G.players[p]; const out = [];
   if (c.type !== "digimon" || !c.evo) return out;
   const targets = [...P.field, ...(P.raise ? [P.raise] : [])];
+  const noCut = G.players[opp(p)].field.some(s => top(s).no === "BT5-033"); // 큐트몬: 상대는 진화 코스트를 줄일 수 없음
   for (const st of targets) {
     const t = top(st); const tc = C(t);
     if (tc.token) continue;
     if (t.no === "BT4-115" && !hasName(card, "ルーチェモン")) continue; // 루체몬
     let best = null;
     for (const e of c.evo) if (tc.lv === e.lv && colorsOf(G, st).includes(e.color)) { if (!best || e.cost < best.cost) best = e; }
+    const dc = D(card), dt = D(t), inF = P.field.includes(st);
+    // 진화 조건을 무시하는 진화(오메가샤우트몬·인펠몬 / 길몬·브이몬). 육성 에어리어에서는 쓸 수 없음(공식 Q&A)
+    const alt = inF ? (dc.altEvo ? dc.altEvo(st) : null) ?? (dt.altEvoTo ? dt.altEvoTo(ctxOf(G, st, t), card) : null) : null;
+    if (alt !== null && alt !== undefined && (!best || alt < best.cost)) best = { cost: alt };
     if (!best) continue;
-    let cost = best.cost;
-    const dc = D(card); if (dc.evoMod) cost += dc.evoMod({ G, p, card }, st) || 0;
-    const dt = D(t); if (dt.evoFromMod) cost += dt.evoFromMod({ G, p, self: st, card: t }, card) || 0;
-    out.push({ st, cost: Math.max(0, cost) });
+    let mod = 0, fused = false;
+    if (dc.evoMod) mod += dc.evoMod({ G, p, card }, st) || 0;
+    if (dt.evoFromMod) mod += dt.evoFromMod({ G, p, self: st, card: t }, card) || 0;
+    if (inF && P.fusion === G.turn && tc.lv === 6 && c.lv === 7 && !noCut) { mod -= 6; fused = true; } // 궁극합체 디지몬으로 융합!
+    if (noCut && mod < 0) mod = 0;
+    out.push({ st, cost: Math.max(0, best.cost + mod), fused, noCut });
   }
   // 테이머를 Lv3 디지몬으로 취급하는 진화(아그니몬·볼프몬)
   const dc = D(card); if (dc.fromTamer) for (const tm of P.tamers) if (C(tm.card).colors.includes(dc.fromTamer)) {
-    const e = c.evo.find(e => e.lv === 3); if (e) out.push({ st: tm, cost: e.cost, tamer: true });
+    const e = c.evo.find(e => e.lv === 3); if (e) out.push({ st: tm, cost: e.cost, tamer: true, noCut });
   }
   return out;
 }
@@ -358,17 +382,21 @@ function optionColorOK(G, p, card) {
   for (const t of P.tamers) for (const c of C(t.card).colors) have.add(c);
   return cols.every(c => have.has(c));
 }
+// 공격·블록을 할 수 없는 상태: 라플레시몬 BT5-056의 효과, 헥세블라우몬 BT5-032(진화원 없는 상대 디지몬 전부)
+function cantAct(G, st) { return (st.cantAct || 0) >= G.turn || (!srcs(st).length && G.players[opp(st.owner)].field.some(s => top(s).no === "BT5-032")); }
 function canAttack(G, st) {
   if (st.kind !== "digi" || st.sus) return false;
   if (G.turn === 1) return false; // 알리시온: 선공 첫 턴은 드로우·공격 모두 불가(Game8 対戦のルール)
   const k = kwOf(G, st);
   if (st.entered === G.turn && !k.rush) return false;
+  if (cantAct(G, st)) return false;
   const d = D(top(st)); if (d.cantAttack && d.cantAttack(ctxOf(G, st, top(st)))) return false;
   return true;
 }
-function attackTargets(G, st) {
+function attackTargets(G, st, blitz = false) {
   const p = st.owner, O = G.players[opp(p)]; const out = [];
   const k = kwOf(G, st);
+  if (blitz && srcs(st).some(s => D(s).blitzActive)) k.attackActive = true; // 지크그레이몬 진화원 효과
   // 반쵸레오몬: 레스트 상태인 동안, 상대의 가장 DP 높은 디지몬은 레스트 디지몬만 공격 가능
   let onlySus = false;
   for (const s of O.field) if (top(s).no === "BD4-006" && s.sus && !myTurn(G, opp(p))) {
@@ -396,16 +424,17 @@ function legalActions(G, p) {
   }
   for (const c of P.hand) {
     const cc = C(c);
-    if (cc.type === "digimon" || cc.type === "tamer") { const cost = playCost(G, p, c); acts.push({ id: "play:" + c.uid, type: "play", card: c, cost, label: `${krName(c)} 등장 (코스트 ${cost} → 메모리 ${m - cost})` }); }
+    if (cc.type === "digimon" || cc.type === "tamer") { const cost = playCost(G, p, c); acts.push({ id: "play:" + c.uid, type: "play", card: c, cost, label: `${krName(c)} 등장 (코스트 ${cost} → 메모리 ${m - cost})` });
+      const sp = D(c).sacPlay; if (sp && P.field.some(s => nameOf(top(s)) === sp.jp)) { const cs = Math.max(0, cost - sp.minus); acts.push({ id: "playS:" + c.uid, type: "play", sac: sp, card: c, cost: cs, label: `${krName(c)} 등장 (${sp.kr} 1체 소멸, 코스트 ${cs} → 메모리 ${m - cs})` }); } }
     if (cc.type === "option" && D(c).use && optionColorOK(G, p, c)) { const cost = playCost(G, p, c); acts.push({ id: "opt:" + c.uid, type: "opt", card: c, cost, label: `옵션 ${krName(c)} 사용 (코스트 ${cost} → 메모리 ${m - cost})` }); }
     for (const e of evoOptions(G, p, c)) {
       const where = P.raise === e.st ? "육성" : (e.tamer ? "테이머" : "배틀");
       const fromName = e.tamer ? krName(e.st.card) : krName(top(e.st));
-      acts.push({ id: `evo:${c.uid}>${e.st.uid}`, type: "evo", card: c, st: e.st, cost: e.cost, tamer: !!e.tamer, label: `${fromName}(${where}) → ${krName(c)} 진화 (코스트 ${e.cost} → 메모리 ${m - e.cost})` });
+      acts.push({ id: `evo:${c.uid}>${e.st.uid}`, type: "evo", card: c, st: e.st, cost: e.cost, fused: e.fused, tamer: !!e.tamer, label: `${fromName}(${where}) → ${krName(c)} 진화 (코스트 ${e.cost} → 메모리 ${m - e.cost})` });
       const dc = D(c);
       const others = P.field.filter(s => s !== e.st && !s.sus);
-      if (dc.absorb && others.length && e.cost > 0) { const cost = Math.max(0, e.cost - dc.absorb); acts.push({ id: `evoA:${c.uid}>${e.st.uid}`, type: "evo", absorb: dc.absorb, card: c, st: e.st, cost, label: `${fromName} → ${krName(c)} 흡수 진화 (디지몬 1체 레스트, 코스트 ${cost})` }); }
-      if (P.hidden === G.turn && cc.colors.includes("green") && others.length && e.cost > 0) { const cost = Math.max(0, e.cost - 5); acts.push({ id: `evoH:${c.uid}>${e.st.uid}`, type: "evo", hidden: true, card: c, st: e.st, cost, label: `${fromName} → ${krName(c)} 진화 (숨겨진 힘: 디지몬 1체 레스트, 코스트 ${cost})` }); }
+      if (dc.absorb && !e.noCut && others.length && e.cost > 0) { const cost = Math.max(0, e.cost - dc.absorb); acts.push({ id: `evoA:${c.uid}>${e.st.uid}`, type: "evo", absorb: dc.absorb, card: c, st: e.st, cost, label: `${fromName} → ${krName(c)} 흡수 진화 (디지몬 1체 레스트, 코스트 ${cost})` }); }
+      if (P.hidden === G.turn && !e.noCut && cc.colors.includes("green") && others.length && e.cost > 0) { const cost = Math.max(0, e.cost - 5); acts.push({ id: `evoH:${c.uid}>${e.st.uid}`, type: "evo", hidden: true, card: c, st: e.st, cost, label: `${fromName} → ${krName(c)} 진화 (숨겨진 힘: 디지몬 1체 레스트, 코스트 ${cost})` }); }
     }
   }
   for (const st of P.field) {
@@ -419,6 +448,7 @@ function legalActions(G, p) {
     if (dt.mainAct && dt.mainAct.cond(ctxOf(G, st, t))) acts.push({ id: `main:${st.uid}`, type: "main", st, label: `${krName(t)} ${dt.mainAct.label}` });
   }
   for (const tm of P.tamers) { const d = D(tm.card); if (d.mainAct && !tm.sus && d.mainAct.cond({ G, p, o: opp(p), self: tm, card: tm.card })) acts.push({ id: `main:${tm.uid}`, type: "main", st: tm, label: `${krName(tm.card)} ${d.mainAct.label}` }); }
+  for (const op of P.opts) if (op.entered !== G.turn && D(op.card).delay) acts.push({ id: `delay:${op.uid}`, type: "delay", st: op, label: `${krName(op.card)} ≪딜레이≫ (${D(op.card).delay.label})` });
   acts.push({ id: "end", type: "end", label: "턴 종료 (패스: 상대 메모리 3에서 시작)" });
   return acts;
 }
@@ -428,6 +458,29 @@ async function startMain(G, p) {
   if (G.phase !== "breed") return;
   G.phase = "main";
   for (const tm of [...G.players[p].tamers]) { const d = D(tm.card); if (d.startMain) await d.startMain({ G, p, o: opp(p), self: tm, card: tm.card }); }
+}
+/* ---------- 디지버스트 ---------- */
+async function payBurst(ctx, n) { // 진화원 n장을 골라 폐기
+  const { G, p, self: st } = ctx, P = G.players[p], ss = srcs(st);
+  const picked = await choose(G, p, { title: `디지버스트: 폐기할 진화원 ${n}장`, multi: true, max: n, min: n, items: ss.map((c, i) => ({ label: `${krName(c)} Lv${C(c).lv ?? "-"}`, val: c, card: c, score: 10 - i + (D(c).burstBack ? 20 : 0) + (D(c).onBurstTrash ? 15 : 0) })) });
+  const ch = (picked && picked.length === n) ? picked : ss.slice(0, n);
+  for (const c of ch) { st.cards.splice(st.cards.indexOf(c), 1); if (D(c).burstBack && myTurn(G, p)) { P.hand.push(c); log(G, `${krName(c)} 패로 돌아옴`, "eff", p); } else P.trash.push(c); }
+  log(G, `${who(G, p)} ${krName(top(st))} 디지버스트${n}`, "eff", p);
+  return ch;
+}
+async function burstDone(ctx, ch) { // 디지버스트 효과를 처리한 뒤: 폐기된 카드의 효과 → '디지버스트를 발휘했을 때' 효과
+  const { G, p } = ctx;
+  for (const c of ch) { const d = D(c); if (d.onBurstTrash) await d.onBurstTrash({ ...ctx, card: c }); }
+  await emit(G, "burst", { st: ctx.self, p });
+}
+/* ---------- 진격: 메모리가 상대 쪽 1 이상이면 이 디지몬으로 공격할 수 있음 ---------- */
+async function blitz(ctx) {
+  const { G, p, self: st } = ctx;
+  if (G.winner !== null || memOf(G, p) > -1 || !inField(G, st) || !canAttack(G, st)) return;
+  const O = G.players[opp(p)], dp = dpOf(G, st);
+  const score = t => { if (t === "player") return !O.sec.length ? 1000 : 18 + saOf(G, st) * 6 - (dp < 5000 ? 8 : 0); const d = dpOf(G, t); return dp > d ? 20 + threat(G, t) / 2 : -5; };
+  const t = await choose(G, p, { title: `진격: ${krName(top(st))}(으)로 공격할 대상`, optional: true, items: attackTargets(G, st, true).map(t => t === "player" ? { label: `상대 시큐리티 공격 (체크 ${saOf(G, st)})`, val: t, score: score(t) } : stackItem(G, t, score(t))) });
+  if (t) { log(G, `${krName(top(st))} 진격`, "eff", p); await attack(G, p, st, t); }
 }
 async function doAction(G, p, act, hint = null) {
   if (G.winner !== null) return;
@@ -439,13 +492,18 @@ async function doAction(G, p, act, hint = null) {
   await startMain(G, p);
   if (act.type === "end") { log(G, `${who(G, p)} 턴 종료(패스)`, "turn", p); if (memOf(G, p) > -3) setMem(G, opp(p), 3); return await endTurn(G); }
   if (act.type === "play") {
-    const c = act.card; P.hand.splice(P.hand.indexOf(c), 1); setMem(G, p, memOf(G, p) - act.cost);
+    const c = act.card;
+    if (act.sac) {
+      const r = await choose(G, p, { title: "코스트를 줄이려고 소멸시킬 내 디지몬", items: P.field.filter(s => nameOf(top(s)) === act.sac.jp).map(s => stackItem(G, s, 200 - threat(G, s))) });
+      if (!r || !(await destroy(G, r, { effect: true, by: p }))) return finishAction(G, p);
+    }
+    P.hand.splice(P.hand.indexOf(c), 1); setMem(G, p, memOf(G, p) - act.cost);
     if (isType(c, "tamer")) await putTamer(G, p, c); else await putDigimon(G, p, c);
   } else if (act.type === "opt") {
     const c = act.card; P.hand.splice(P.hand.indexOf(c), 1); setMem(G, p, memOf(G, p) - act.cost);
     log(G, `${who(G, p)} 옵션 ${krName(c)} 사용 (메모리 ${memOf(G, p)})`, "opt", p);
     await D(c).use({ G, p, o: opp(p), self: null, card: c });
-    if (!P.hand.includes(c)) P.trash.push(c);
+    if (!P.hand.includes(c) && !inPlayOpt(G, p, c)) P.trash.push(c);
     await emit(G, "optionUsed", { p });
   } else if (act.type === "evo") {
     const c = act.card; let st = act.st;
@@ -462,18 +520,26 @@ async function doAction(G, p, act, hint = null) {
       log(G, `${who(G, p)} 테이머 ${krName(ns.cards[0])}를 ${krName(c)}(으)로 진화`, "evo", p);
     } else { st.cards.push(c); log(G, `${who(G, p)} ${krName(st.cards[st.cards.length - 2])} → ${krName(c)} 진화 (메모리 ${memOf(G, p)})`, "evo", p); }
     draw(G, p, 1, "진화 보너스");
-    const d = D(c); if (d.onEvo && (P.field.includes(st) || P.raise === st)) await d.onEvo(ctxOf(G, st, c));
+    if (act.fused) { P.fusion = -1; P.eot.push(async () => { if (P.field.includes(st) && top(st) === c) await toDeckBottom(ctxOf(G, st, c), st); }); }
+    // 육성 에어리어의 디지몬은 효과를 발휘하지 않음(종합 규칙 3-4-7-3). 진화 보너스 드로우만 함
+    if (P.field.includes(st)) {
+      const d = D(c), arma = C(c).lv === 7 && allStacks(G).some(s => top(s).no === "BT5-085"); // 아마게몬: Lv7의 [진화시] 효과 없음
+      if (d.onEvo && arma) log(G, `아마게몬 효과로 ${krName(c)}의 [진화시] 효과는 발동하지 않음`, "eff", p);
+      else if (d.onEvo) await d.onEvo(ctxOf(G, st, c));
+      if (P.field.includes(st)) await emit(G, "evolved", { st, p, card: c });
+    }
   } else if (act.type === "atk") {
     await attack(G, p, act.st, act.target);
   } else if (act.type === "burst") {
-    const st = act.st, t = top(st), d = D(t); const n = d.burst.n;
+    const st = act.st, t = top(st), d = D(t), n = d.burst.n;
     const ctx = ctxOf(G, st, t); if (d.burst.once) once(ctx, "burst");
-    const ss = srcs(st);
-    const picked = await choose(G, p, { title: `디지버스트: 폐기할 진화원 ${n}장`, multi: true, max: n, min: n, items: ss.map((c, i) => ({ label: `${krName(c)} Lv${C(c).lv ?? "-"}`, val: c, card: c, score: 10 - i + ((D(c).burstBack) ? 20 : 0) })) });
-    const ch = (picked && picked.length === n) ? picked : ss.slice(0, n);
-    for (const c of ch) { st.cards.splice(st.cards.indexOf(c), 1); if (D(c).burstBack && myTurn(G, p)) { P.hand.push(c); log(G, `${krName(c)} 패로 돌아옴`, "eff", p); } else P.trash.push(c); }
-    log(G, `${who(G, p)} ${krName(t)} 디지버스트${n}`, "eff", p);
+    const ch = await payBurst(ctx, n);
     await d.burst.run(ctx);
+    await burstDone(ctx, ch);
+  } else if (act.type === "delay") {
+    const op = act.st; P.opts.splice(P.opts.indexOf(op), 1); P.trash.push(op.card);
+    log(G, `${who(G, p)} ${krName(op.card)} ≪딜레이≫ 사용`, "opt", p);
+    await D(op.card).delay.run({ G, p, o: opp(p), self: null, card: op.card });
   } else if (act.type === "main") {
     const st = act.st; const card = st.kind === "tamer" ? st.card : top(st);
     await D(card).mainAct.run({ G, p, o: opp(p), self: st, card });
@@ -491,7 +557,10 @@ async function attack(G, p, st, target) {
   const o = opp(p), O = G.players[o];
   suspend(G, st);
   log(G, `${who(G, p)} ${krName(top(st))}(DP ${dpOf(G, st)})로 ${target === "player" ? "시큐리티" : krName(top(target)) + "(DP " + dpOf(G, target) + ")"} 공격`, "atk", p);
+  G.atkTurn = G.turn;
   await emit(G, "suspended", { st });
+  if (levelOf(st) === 3) for (const Q of G.players) for (const tm of Q.tamers) if (tm.card.no === "BT5-091") await memAdd(G, p, -1); // 아이바 타쿠미
+  await emit(G, "attacks", { st, p, target });
   // 공격시 효과
   const t = top(st); const dt = D(t);
   const ctx = ctxOf(G, st, t); ctx.target = target;
@@ -502,7 +571,7 @@ async function attack(G, p, st, target) {
   if (target !== "player" && !inField(G, target)) { log(G, "공격 대상이 사라져 공격 종료", "atk", p); return; }
   // 블록
   const k = kwOf(G, st);
-  const blockers = k.unblockable ? [] : O.field.filter(b => b !== target && !b.sus && kwOf(G, b).blocker);
+  const blockers = k.unblockable ? [] : O.field.filter(b => b !== target && !b.sus && !cantAct(G, b) && kwOf(G, b).blocker);
   if (blockers.length) {
     const b = await chooseBlock(G, o, st, target, blockers);
     if (b) {
@@ -549,8 +618,8 @@ async function battle(G, p, atk, def) {
   if (atkDies) atkGone = await battleDestroy(G, atk, p);
   if (G.winner !== null) return;
   // 길동무
-  if (defGone && !atkDies && kD.retaliation && inField(G, atk)) { log(G, `${krName(top(def))} 길동무 발동`, "eff", def.owner); atkGone = await destroy(G, atk, { battle: true, by: def.owner }); }
-  if (atkGone && !defDies && kA.retaliation && inField(G, def)) { log(G, `${krName(top(atk))} 길동무 발동`, "eff", p); await destroy(G, def, { battle: true, by: p }); }
+  if (defGone && !atkDies && kD.retaliation && inField(G, atk)) { log(G, `${krName(top(def))} 길동무 발동`, "eff", def.owner); atkGone = await destroy(G, atk, { effect: true, by: def.owner }); }
+  if (atkGone && !defDies && kA.retaliation && inField(G, def)) { log(G, `${krName(top(atk))} 길동무 발동`, "eff", p); await destroy(G, def, { effect: true, by: p }); }
   if (defGone && !atkGone && inField(G, atk)) {
     await emit(G, "battleKO", { winner: atk, p });
     if (kA.pierce && G.winner === null && inField(G, atk)) { log(G, `${krName(top(atk))} 관통! 시큐리티 체크`, "eff", p); await securityCheck(G, p, atk, saOf(G, atk)); }
@@ -562,7 +631,7 @@ async function battleDestroy(G, st, byP) {
     const alt = G.players[st.owner].field.filter(s => s !== st && hasName(top(s), "ディアボロモン"));
     if (alt.length) {
       const a = await choose(G, st.owner, { title: "대신 소멸시킬 디아블로몬", optional: true, items: alt.map(s => stackItem(G, s, 50 - threat(G, s))) });
-      if (a) { log(G, `디아블로몬 효과: ${krName(top(a))}를 대신 소멸`, "eff", st.owner); await destroy(G, a, { by: st.owner }); return false; }
+      if (a) { log(G, `디아블로몬 효과: ${krName(top(a))}를 대신 소멸`, "eff", st.owner); await destroy(G, a, { effect: true, by: st.owner }); return false; }
     }
   }
   return await destroy(G, st, { battle: true, by: byP });
@@ -575,22 +644,28 @@ async function securityCheck(G, p, st, n) {
     const c = O.sec.shift(); const cc = C(c);
     log(G, `시큐리티 체크 ${i + 1}/${n}: ${krName(c)}${cc.type === "digimon" ? " (DP " + cc.dp + ")" : ""}`, "sec", p);
     if (G.ui && G.ui.flash) await G.ui.flash({ kind: "sec", card: c, p });
-    if (cc.type === "digimon") {
+    if (cc.type === "digimon" && D(c).secNoBattle) { // 오메가몬 즈왈트 DEFEAT: 배틀 없이 등장
+      log(G, `${krName(c)} 시큐리티 효과 발동`, "eff", o); await putDigimon(G, o, c, { free: true });
+    } else if (cc.type === "digimon") {
+      const after = !!D(c).secAfterBattle; // 배틀이 끝나면 등장(코어드라몬·지오그레이몬·셰이드몬)
       let sdp = cc.dp;
       // 야옹몬: 상대 턴, 레스트 상태인 동안 내 시큐리티 디지몬 DP+1000
       for (const s of O.field) for (const x of srcs(s)) if (x.no === "BT2-003" && s.sus && !myTurn(G, o)) sdp += 1000;
       const adp = dpOf(G, st);
       log(G, `시큐리티 배틀: ${krName(top(st))} ${adp} vs ${krName(c)} ${sdp}`, "battle", p);
-      O.trash.push(c);
+      if (!after) O.trash.push(c);
+      let dead = false;
       if (adp <= sdp) {
         if (kwOf(G, st).jamming) log(G, `${krName(top(st))} 재밍으로 살아남음`, "eff", p);
-        else { await destroy(G, st, { battle: true, by: o, security: true }); break; }
+        else { await destroy(G, st, { battle: true, by: o, security: true }); dead = true; }
       }
+      if (after) { log(G, `${krName(c)} 시큐리티 효과 발동`, "eff", o); await putDigimon(G, o, c, { free: true }); }
+      if (dead) break;
     } else {
       const d = D(c);
       if (d.security) { log(G, `${krName(c)} 시큐리티 효과 발동`, "eff", o); await d.security({ G, p: o, o: p, self: null, card: c, sec: true }); }
       else O.trash.push(c);
-      if (cc.type === "option" && !O.hand.includes(c) && !O.trash.includes(c)) O.trash.push(c);
+      if (cc.type === "option" && !O.hand.includes(c) && !O.trash.includes(c) && !inPlayOpt(G, o, c)) O.trash.push(c);
       if (cc.type === "tamer" && !O.tamers.some(t => t.card === c) && !O.trash.includes(c) && !O.hand.includes(c)) O.trash.push(c);
       await checkDP(G, G.cur);
     }
@@ -625,6 +700,7 @@ async function endTurn(G) {
   const p = G.cur, P = G.players[p];
   G.phase = "end";
   for (const tm of [...P.tamers]) { const d = D(tm.card); if (d.endTurn) await d.endTurn({ G, p, o: opp(p), self: tm, card: tm.card }); }
+  if (G.atkTurn !== G.turn) for (const st of [...G.players[opp(p)].field]) for (const s of srcs(st)) { const ds = D(s); if (ds.iQuietTurn) await ds.iQuietTurn(ctxOf(G, st, s)); } // 토이아구몬: 상대가 공격하지 않은 턴
   for (const f of P.eot.splice(0)) await f();
   await checkDP(G, p);
   // 버프 만료
@@ -633,10 +709,10 @@ async function endTurn(G) {
   G.phase = "between";
 }
 function snapshot(G) {
-  const s = p => { const P = G.players[p]; return { sec: P.sec.length, hand: P.hand.map(krName), deck: P.deck.length, trash: P.trash.length, raise: P.raise ? `${krName(top(P.raise))} Lv${levelOf(P.raise)}` : "", field: P.field.map(x => `${krName(top(x))}(Lv${levelOf(x)} DP${dpOf(G, x)}${x.sus ? " 레스트" : ""} 진화원${srcs(x).length})`), tamers: P.tamers.map(t => krName(t.card) + (t.sus ? "(레스트)" : "")) }; };
+  const s = p => { const P = G.players[p]; return { sec: P.sec.length, hand: P.hand.map(krName), deck: P.deck.length, trash: P.trash.length, raise: P.raise ? `${krName(top(P.raise))} Lv${levelOf(P.raise)}` : "", field: P.field.map(x => `${krName(top(x))}(Lv${levelOf(x)} DP${dpOf(G, x)}${x.sus ? " 레스트" : ""} 진화원${srcs(x).length})`), tamers: [...P.tamers, ...P.opts].map(t => krName(t.card) + (t.sus ? "(레스트)" : "")) }; };
   return { turn: G.turn, cur: G.cur, mem: memOf(G, G.cur), me: s(0), ai: s(1) };
 }
 
 /* ---------- 내보내기 ---------- */
-const CORE = { DB, C, D, krName, top, srcs, nameOf, hasName, traitOf, isType, newGame, setupSecurity, mulligan, opp, memOf, setMem, log, allStacks, findStack, inField, myTurn, setDefs, colorsOf, kwOf, dpOf, saOf, capOf, levelOf, emit, once, usedOnce, choose, confirm, threat, stackItem, pickOpp, pickOwn, draw, who, memAdd, memTo3, addBuff, dpMinus, checkDP, suspend, suspendEff, activate, trashCards, bounce, toDeckBottom, trashSrcBottom, dedigi, recover, mill, discard, revealPick, putDigimon, putTamer, playFromTrash, playFromHand, useOptionFree, destroy, evoOptions, playCost, optionColorOK, canAttack, attackTargets, legalActions, doAction, attack, battle, securityCheck, startTurn, endTurn, snapshot, nextOppTurn, sleep, shuffle, COLOR_KR, ctxOf, newStack };
+const CORE = { DB, C, D, krName, top, srcs, nameOf, hasName, traitOf, isType, newGame, setupSecurity, mulligan, opp, memOf, setMem, log, allStacks, findStack, inField, myTurn, setDefs, colorsOf, kwOf, dpOf, saOf, capOf, levelOf, emit, once, usedOnce, choose, confirm, threat, stackItem, pickOpp, pickOwn, draw, who, memAdd, memTo3, addBuff, dpMinus, checkDP, suspend, suspendEff, activate, trashCards, bounce, toDeckBottom, trashSrcBottom, dedigi, recover, mill, discard, revealPick, putDigimon, putTamer, playFromTrash, playFromHand, useOptionFree, destroy, evoOptions, playCost, optionColorOK, canAttack, attackTargets, legalActions, doAction, attack, battle, securityCheck, startTurn, endTurn, snapshot, cantAct, putOption, payBurst, burstDone, blitz, nextOppTurn, sleep, shuffle, COLOR_KR, ctxOf, newStack };
 if (typeof module !== "undefined") module.exports = CORE;

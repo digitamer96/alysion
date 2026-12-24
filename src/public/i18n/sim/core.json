@@ -402,5 +402,65 @@
 "(레스트)": [
 "(suspended)",
 "(レスト)"
+],
+"효과로": [
+"effect:",
+"の効果:"
+],
+"폐기할 진화원 Lv6 카드(오메가몬이 필드에 남음)": [
+"Lv.6 digivolution card to trash (Omnimon stays in play)",
+"破棄する進化元のLv.6カード(オメガモンが場に残る)"
+],
+"폐기, 필드에 남음": [
+"trashed, stays in play",
+"を破棄して場に残る"
+],
+"배틀 에어리어에 둠": [
+"placed in the battle area",
+"をバトルエリアに置く"
+],
+"등장 (": [
+"play (",
+"登場 ("
+],
+"1체 소멸, 코스트": [
+"×1 deleted, cost",
+"1体を消滅、コスト"
+],
+"≪딜레이≫ (": [
+"≪Delay≫ (",
+"≪ディレイ≫ ("
+],
+"진격:": [
+"Blitz:",
+"進撃:"
+],
+"(으)로 공격할 대상": [
+": choose what to attack",
+"でアタックする対象"
+],
+"상대 시큐리티 공격 (체크": [
+"Attack the opponent's security (checks",
+"相手のセキュリティにアタック (チェック"
+],
+"코스트를 줄이려고 소멸시킬 내 디지몬": [
+"Your Digimon to delete to reduce the cost",
+"コストを減らすために消滅させる自分のデジモン"
+],
+"아마게몬 효과로": [
+"Armageddemon's effect:",
+"アーマゲモンの効果:"
+],
+"의 [진화시] 효과는 발동하지 않음": [
+"'s [When Digivolving] effect doesn't activate",
+"の[進化時]効果は発揮しない"
+],
+"≪딜레이≫ 사용": [
+"uses ≪Delay≫",
+"の≪ディレイ≫を使用"
+],
+"진격": [
+"Blitz",
+"進撃"
 ]
 }

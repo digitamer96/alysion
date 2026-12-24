@@ -1,5 +1,5 @@
 // 규칙 단위 시나리오 테스트
-const path = '/mnt/project-files/alysion/board/sim-src/';
+const path = require('path').join(__dirname, '..') + '/';
 global.SIM_DB = require(path + 'db.json'); const X = require(path + 'core.js'); X.setDefs(require(path + 'cards.js')(X));
 const { newGame, setupSecurity, startTurn, doAction, legalActions, memOf, setMem, top, dpOf } = X;
 let pass = 0, fail = 0;

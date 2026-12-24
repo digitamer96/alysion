@@ -18,3 +18,11 @@
 - 영어 카드명 확인: `curl -sL "https://digimoncard.io/api-public/search.php?card=번호"`. 알리시온 신규(BD) 카드는 https://game8.co/games/Digimon-Alysion/archives/638381 (List of New Cards).
 - 표기 통일: ja DCinside·"N件中M件"·Lv5(점 없음), ko "디지타마"·"급하지 않음", en suspend(rest 아님).
 - `대체 카드 이름 없음: <일본어명> <번호>` 로 빌드가 멈추면: `public/pool.json` 에서 그 번호의 en 이름을 찾아 `i18n/swapnames.json` 에 `"일본어명": ["English", "日本語"]` 를 추가(카드풀 표기 기준, 예: 暗闇の冥罰 = Dark Retribution). 일본어 덱 문구의 카드명도 카드풀 표기와 맞출 것.
+
+## 대전 연습에 새 카드 효과 넣기 (2026-12-24)
+덱 레시피에 `src/board/sim-src/db.json` 에 없는 카드가 들어가면 그 덱은 '이전 레시피'로 나오거나 고를 수 없게 됩니다.
+1. `db.json` 에 카드를 넣습니다(코스트·DP·진화 조건은 카드 그림으로 확인. Game8 에는 두 번째 진화 조건이 빠진 카드가 있음. 예: BT5-056).
+2. `cards.js` 에 효과(`D["번호"]`)와 효과 글(`TX`)을 넣습니다. 비슷한 효과의 카드를 찾아 같은 함수를 씁니다. 육성 에어리어에서는 [진화시] 효과가 발동하지 않습니다.
+3. `site-src/card-effects.json` 에서 그 카드를 빼고, 그 안의 일·영 글은 `i18n/sim/cards.json` 으로 옮깁니다.
+4. `ui.js` 규칙 도움말의 '카드 327장' 숫자와 번역을 고칩니다.
+5. 시험(`qa-checklist.md` 의 rules·bd05·stress·simplay) → `node src/board/sim-src/build-sim.js` → 빌드.
