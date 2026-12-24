@@ -1,4 +1,5 @@
 {
+"decks/3/variants/1/name": ["Game8 12/24 version","Game8 12/24版"],
 "decks/3/name": ["Green Nidhoggmon","緑ニーズヘッグモン"],
 "decks/3/type": ["Digi-Burst control","デジバーストコントロール"],
 "decks/3/cp": ["Not listed","記載なし"],
@@ -32,13 +33,12 @@
 "decks/3/vs/2/1": ["That's fuel for Digisorption. Delete it first to slow them down a turn.","吸収進化の材料です。先に倒せば1ターン遅らせられます。"],
 "decks/3/variants/0/name": ["CardNexus Season 2 Master list (12/23)","CardNexus シーズン2マスターデッキ（12/23）"],
 "decks/3/variants/0/cp": ["Not listed","記載なし"],
-"decks/3/variants/1/name": ["Previous main recipe (before pack 5)","以前の基本レシピ（第5弾の前）"],
-"decks/3/variants/1/src/0": ["Game8 deck recipe","Game8 デッキレシピ"],
 "decks/3/variants/2/name": ["Gamerch sample","Gamerch 見本"],
 "decks/3/variants/3/name": ["elpisoul sample (same as Game8's 11/27 version)","elpisoul 見本（Game8の11/27版と同じ）"],
 "decks/3/variants/4/name": ["DCinside Master-rank sample","DCinside マスター到達見本"],
 "decks/3/variants/4/src/0": ["DCinside Digimon TCG gallery","DCinside デジモンTCGギャラリー"],
 "decks/3/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/3/votes/1/2": ["27 of 598 Season 2 Master lists (tied #4)","シーズン2のマスターデッキ598個中27個（同率4位）"],
 "decks/3/votes/2/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/3/votes/2/2": ["1 Season 2 Master post found (for reference, not scored)","シーズン2のマスター到達投稿を1件確認（参考。点数には含めません）"],
 "decks/3/votes/3/2": ["Tier1 (rated before pack 5, not scored)","Tier1（第5弾より前の評価なので、点数に含めません）"],
@@ -57,6 +57,7 @@
 "decks/4/variants/0/name": ["CardNexus Season 2 Master list (12/23)","CardNexus シーズン2マスターデッキ（12/23）"],
 "decks/4/variants/0/cp": ["Not listed","記載なし"],
 "decks/4/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/4/votes/1/2": ["27 of 598 Season 2 Master lists (tied #4)","シーズン2のマスターデッキ598個中27個（同率4位）"],
 "decks/4/votes/2/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/4/votes/2/2": ["1 Season 2 Master post found (for reference, not scored)","シーズン2のマスター到達投稿を1件確認（参考。点数には含めません）"],
 "decks/4/plain": ["You raise one Digimon in the safe breeding area, then cash it in all at once. Blitz lets a Digimon attack even after digivolving has passed memory to the opponent. Attack with Shoutmon DX, digivolve into Omnimon to unsuspend, and attack again.","安全な育成エリアで1体を育て、一気に爆発させるデッキです。進撃は、進化してメモリーが相手側に渡ってもアタックできる能力です。シャウトモンDXでアタックし、オメガモンに進化して起き上がり、もう一度アタックします。"],
@@ -117,12 +118,10 @@
 "decks/5/variants/1/src/0": ["CardNexus Master-rank deck (ピライ)","CardNexus マスター到達デッキ（ピライ）"],
 "decks/5/variants/2/name": ["Game8 12/23 version (with new cards from BD-05 on)","Game8 12/23版（BD-05以降の新カード入り）"],
 "decks/5/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/5/votes/1/2": ["16 of 598 Season 2 Master lists (#8)","シーズン2のマスターデッキ598個中16個（8位）"],
 "decks/5/votes/2/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/5/votes/2/2": ["2 Season 2 Master posts found (for reference, not scored)","シーズン2のマスター到達投稿を2件確認（参考。点数には含めません）"],
 "decks/5/votes/3/2": ["Tier1 (rated before pack 5, not scored)","Tier1（第5弾より前の評価なので、点数に含めません）"],
 "decks/5/votes/4/0": ["Digimon Card Guide","デジモンカードガイド"],
-"decks/5/votes/4/2": ["Tier2 (rated before pack 5, not scored)","Tier2（第5弾より前の評価なので、点数に含めません）"],
-"decks/3/votes/1/2": ["27 of 598 Season 2 Master lists (tied #4)","シーズン2のマスターデッキ598個中27個（同率4位）"],
-"decks/4/votes/1/2": ["27 of 598 Season 2 Master lists (tied #4)","シーズン2のマスターデッキ598個中27個（同率4位）"],
-"decks/5/votes/1/2": ["16 of 598 Season 2 Master lists (#8)","シーズン2のマスターデッキ598個中16個（8位）"]
+"decks/5/votes/4/2": ["Tier2 (rated before pack 5, not scored)","Tier2（第5弾より前の評価なので、点数に含めません）"]
 }
