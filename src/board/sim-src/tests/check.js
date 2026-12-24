@@ -1,4 +1,4 @@
-const path='/mnt/project-files/alysion/board/sim-src/';
+const path = require('path').join(__dirname, '..') + '/';
 global.SIM_DB=require(path+'db.json');const X=require(path+'core.js');const D=require(path+'cards.js')(X);X.setDefs(D);
 const db=X.DB; const out=[];
 const has=(d,...ks)=>ks.some(k=>d[k]!==undefined);

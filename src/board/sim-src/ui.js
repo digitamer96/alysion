@@ -143,6 +143,7 @@
 .sim .ci .meta{font-size:12.5px;color:var(--muted);line-height:1.5}
 .sim .ci .meta b{color:var(--fg);font-size:15px;display:block}
 .sim .eff{font-size:14.5px;line-height:1.65;background:var(--surface-2);border-radius:11px;padding:10px 12px;margin:8px 0;word-break:keep-all;overflow-wrap:anywhere}
+:lang(ja) .sim :is(.eff,.help p,.help li,.bub,.rev){word-break:normal}
 .sim .eff em{font-style:normal;font-weight:700;font-size:12px;color:var(--muted);display:block;margin-bottom:5px}
 .sim .eff p{margin:0}.sim .eff p+p{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
 .sim .eff b{font-weight:700}
@@ -305,8 +306,8 @@
 <div class="lab">Claude 생각 깊이</div><div class="seg2" data-seg="tier">${[["quick", "빠르게 (턴당 수 초)"], ["default", "신중하게 (턴당 수십 초)"]].map(([v, l]) => `<button type="button" data-v="${v}" class="${S.tier === v ? "on" : ""}">${l}</button>`).join("")}</div>
 ${conn}
 <details class="scope"><summary>구현 범위와 한계</summary><ul>
-<li>규칙: Game8 「対戦のルールと流れ」(알리시온)과 디지몬 카드게임 종합 규칙 기준. 메인 50장·디지타마, 멀리건 1회, 시큐리티 5장, 선공 첫 턴 드로우·공격 없음, 메모리 게이지(상대 쪽으로 넘어가면 턴 종료, 패스 시 상대 3), 육성 에어리어(부화·이동), 진화 보너스 드로우, 블로커·재밍·관통·속공·재기동·길동무, 시큐리티 체크·시큐리티 효과, 덱 아웃 패배.</li>
-<li>카드 효과: 덱 레시피에 쓰이는 카드 213장을 Game8 카드 페이지 원문 기준으로 넣었습니다. 아직 넣지 않은 카드가 있는 덱은 고를 수 없습니다. 카오스몬 계열·페닉스몬은 Game8 표기 오류라 평가문 기준으로 진화 조건을 고쳤고, 카오스몬(BT4-090)의 진화 색은 추정입니다.</li>
+<li>규칙: Game8 「対戦のルールと流れ」(알리시온)과 디지몬 카드게임 종합 규칙 기준. 메인 50장·디지타마, 멀리건 1회, 시큐리티 5장, 선공 첫 턴 드로우·공격 없음, 메모리 게이지(상대 쪽으로 넘어가면 턴 종료, 패스 시 상대 3), 육성 에어리어(부화·이동), 진화 보너스 드로우, 블로커·재밍·관통·속공·재기동·길동무·진격·딜레이, 시큐리티 체크·시큐리티 효과, 덱 아웃 패배.</li>
+<li>카드 효과: 덱 레시피에 쓰이는 카드 327장을 Game8 카드 페이지 원문 기준으로 넣었습니다. 아직 넣지 않은 카드가 있는 덱은 고를 수 없습니다. 카오스몬 계열·페닉스몬은 Game8 표기 오류라 평가문 기준으로 진화 조건을 고쳤고, 카오스몬(BT4-090)의 진화 색은 추정입니다.</li>
 <li>단순화: 덱 위 공개 후 나머지 순서는 자동, 같은 타이밍 효과 순서는 자동, 카운터 타이밍(블라스트 진화)은 없습니다. 실제 게임과 결과가 다를 수 있어요.</li>
 <li>Claude는 상대 턴마다 행동을 고르고, 블록·효과 대상은 빠른 진행을 위해 규칙 AI가 정합니다. Claude 사용량이 쓰입니다.</li></ul></details>
 </div></div>
@@ -348,6 +349,9 @@ ${conn}
     "속공": "나온 턴에도 바로 공격할 수 있어요.",
     "디지버스트": "이 디지몬 밑에 깔린 진화원 카드를 숫자만큼 버리고 쓰는 효과예요.",
     "흡수 진화": "진화할 때 내 다른 디지몬 1체를 레스트하면 진화 코스트가 숫자만큼 줄어요.",
+    "진격": "진화한 뒤 메모리가 상대 쪽 1 이상이면, 턴이 끝나기 전에 이 디지몬으로 바로 공격할 수 있어요.",
+    "딜레이": "배틀 에어리어에 놓아 둔 이 옵션을 버리고 쓰는 효과예요. 놓은 턴에는 쓸 수 없고 다음 턴부터 쓸 수 있어요.",
+    "리커버리": "내 덱 맨 위 카드를 숫자만큼 시큐리티 위에 올려요.",
     "퇴화": "상대 디지몬의 맨 위 카드를 숫자만큼 버려서 레벨을 낮춰요."
   };
   const TERMS = {
@@ -372,7 +376,7 @@ ${conn}
   function fmtEff(text) {
     const s = String(text || "");
     if (!s || s === "효과 없음") return `<p>효과 없음 (능력치만 있는 카드)</p>`;
-    return s.replace(/([.。)」])\s+(?=\[)/g, "$1\n").split("\n").map(l => `<p>${inlEff(l)}</p>`).join("");
+    return s.replace(/([.。)」])\s+(?=\[)|(。)(?=\[)/g, "$1$2\n").split("\n").map(l => `<p>${inlEff(l)}</p>`).join("");
   }
   function termsHtml(card) {
     const d = D(card); const all = [d.k, d.ki].filter(Boolean).join(" ");
@@ -406,7 +410,7 @@ ${conn}
     if (!el) return;
     if (el.dataset.hand && G) { const c = G.players[HUMAN].hand.find(q => q.uid === el.dataset.hand); if (c) showZoom(c); return; }
     const sid = el.dataset.st || el.dataset.zst;
-    if (sid && G) { const s = X.findStack(G, sid); if (s) { if (s.kind === "tamer") showZoom(s.card); else showZoom(top(s), s); } return; }
+    if (sid && G) { const s = X.findStack(G, sid); if (s) { if (s.card) showZoom(s.card); else showZoom(top(s), s); } return; }
     if (el.dataset.cno && C({ no: el.dataset.cno })) showZoom({ no: el.dataset.cno });
   }
   let lp = null, lpFired = false;
@@ -585,7 +589,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
     const zone = (P, mine) => {
       const fieldH = P.field.length ? P.field.map(s => stackHtml(s, mine && canIds.has(s.uid))).join("") : `<span class="empty">배틀 에어리어 비어 있음</span>`;
       const raise = P.raise ? stackHtml(P.raise, mine && canIds.has(P.raise.uid), "raise") : `<span class="slot raise"><span class="empty" style="font-size:10px">육성<br>비어 있음</span></span>`;
-      const tam = P.tamers.map(t => tamerHtml(t, mine && canIds.has(t.uid))).join("");
+      const tam = [...P.tamers, ...P.opts].map(t => tamerHtml(t, mine && canIds.has(t.uid))).join("");
       const who = `<div class="who"><span class="dot" style="background:var(${mine ? "--mine" : "--claude"})"></span><b>${mine ? "나" : "Claude"}</b><span>${esc(P.deckName)}</span>${mine ? "" : `<span class="cnt">패 ${P.hand.length}</span>`}<span class="cnt">덱 ${P.deck.length}</span><button type="button" class="cnt" data-x="trash" data-p="${P.id}">트래시 ${P.trash.length}</button><span class="cnt">타마 ${P.eggs.length}</span>${secPips(P.sec.length)}</div>`;
       const sub = `<div class="sub">${raise}${tam}</div>`;
       const field = `<div class="row field">${fieldH}</div>`;
@@ -634,6 +638,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
           : G.turn === 1 ? "선공 첫 턴에는 공격할 수 없어요(알리시온 규칙)."
           : st.sus ? "레스트(눕힌) 상태라 이번 턴엔 공격할 수 없어요."
           : (st.entered === G.turn && !k.rush) ? "이번 턴에 새로 나와서 공격할 수 없어요. 진화로 올라온 건 공격할 수 있어요."
+          : !X.canAttack(G, st) ? "카드 효과 때문에 지금은 공격할 수 없어요."
           : "";
         if (why) h += `<div class="why">${why}</div>`;
       }
@@ -641,7 +646,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
     return h;
   }
   function showCardSheet({ card, st, acts }) {
-    const btns = (acts || []).map((a, i) => `<button type="button" class="${a.type === "atk" || a.type === "play" || a.type === "evo" || a.type === "opt" ? "pri" : ""}" data-ai="${i}">${esc(a.label)}</button>`).join("");
+    const btns = (acts || []).map((a, i) => `<button type="button" class="${a.type === "atk" || a.type === "play" || a.type === "evo" || a.type === "opt" || a.type === "delay" ? "pri" : ""}" data-ai="${i}">${esc(a.label)}</button>`).join("");
     const sc = openSheet(`${cardInfo(card, st)}<div class="acts">${btns}<button type="button" class="ghost" data-close>닫기</button></div>`, closeSheet);
     sc.addEventListener("click", async e => { if (e.target.closest("[data-close]")) { closeSheet(); return; } const b = e.target.closest("[data-ai]"); if (!b) return; const a = acts[+b.dataset.ai]; closeSheet(); await humanAct(a); });
   }
@@ -846,7 +851,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
       const s = X.findStack(G, sb.dataset.st); if (!s) return;
       const mine = s.owner === HUMAN;
       const acts = mine ? actsBy(HUMAN).filter(a => a.st === s && a.type !== "evo") : [];
-      if (s.kind === "tamer") showCardSheet({ card: s.card, acts }); else showCardSheet({ card: top(s), st: s, acts });
+      if (s.card) showCardSheet({ card: s.card, acts }); else showCardSheet({ card: top(s), st: s, acts });
     }
   });
   function whyNot(c) {

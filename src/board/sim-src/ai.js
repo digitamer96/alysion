@@ -21,8 +21,11 @@ function makeAI(X) {
       }
       case "evo": {
         const c = C(a.card); let s = (c.lv || 3) * 7 + 8 + (D(a.card).onEvo ? 12 : 0) + (c.dp || 0) / 2000;
-        if (a.st === P.raise) s -= 4;
+        // 육성 에어리어에서는 [진화시] 효과가 발동하지 않으므로, 효과가 있는 Lv6 이상은 나와서 진화하기를 기다림
+        if (a.st === P.raise) { s -= 4; if (D(a.card).onEvo) s -= (c.lv || 3) >= 6 ? 72 : 12; }
         if (a.tamer) s -= 6;
+        // 진격: 메모리를 넘겨도 바로 공격할 수 있음
+        if (D(a.card).blitz && P.field.includes(a.st) && m - a.cost < 0 && (a.st.entered !== G.turn || kwOf(G, a.st).rush) && G.turn > 1) s += O.sec.length ? 20 : 400;
         return s - over(a.cost) * 5 - a.cost * 0.6;
       }
       case "opt": {
@@ -35,8 +38,10 @@ function makeAI(X) {
         if (no === "BD2-010") s = 20;
         if (no === "BD4-009" || no === "SD1-07" || no === "BT3-106") s = 6;
         if (no === "ST6-16") s = P.trash.some(c => C(c).colors.includes("purple") && C(c).type === "digimon") ? 18 : -10;
+        const ao = D(a.card).aiOpt; if (ao) s = ao({ G, p, o: opp(p) });
         return s - over(a.cost) * 6;
       }
+      case "delay": return m > 8 || O.field.some(x => top(x).no === "BT3-046" || top(x).no === "BT3-077") ? -5 : 45;
       case "atk": {
         const st = a.st, k = kwOf(G, st), dp = dpOf(G, st);
         if (k.blocker && oppAttackers >= 1 && levelOf(st) <= 4 && O.field.some(s => !s.sus)) { /* 블로커는 집 지키기 선호 */ }
@@ -55,7 +60,7 @@ function makeAI(X) {
         if (dp === tdp) return threat(G, t) > threat(G, st) + 10 ? 10 : -10;
         return -30;
       }
-      case "burst": return 16;
+      case "burst": { const ab = D(top(a.st)).aiBurst; return ab ? ab(X.ctxOf(G, a.st, top(a.st))) : 16; }
       case "main": return 12;
     }
     return 0;
@@ -88,6 +93,7 @@ function makeAI(X) {
       mine ? `패: ${Q.hand.map(c => c.uid + " " + cardLine(c)).join(" ; ") || "없음"}` : "",
       `육성 에어리어: ${Q.raise ? stLine(G, Q.raise) : "비어 있음"}`,
       `테이머: ${Q.tamers.map(t => `${t.uid} ${krName(t.card)}${t.sus ? "(레스트)" : ""} - ${D(t.card).k || ""}`).join(" ; ") || "없음"}`,
+      Q.opts.length ? `놓아 둔 옵션: ${Q.opts.map(t => `${t.uid} ${krName(t.card)}`).join(" ; ")}` : "",
       `배틀 에어리어: ${Q.field.length ? "\n  " + Q.field.map(s => stLine(G, s)).join("\n  ") : "없음"}`
     ].filter(Boolean).join("\n");
     return `턴 ${G.turn} · 단계: ${G.phase === "breed" ? "육성 단계(부화/이동/넘기기 중 하나 먼저)" : "메인 단계"} · 내 메모리 ${memOf(G, p)} (0 미만이 되면 턴이 끝남)\n\n[나 = Claude · ${P.deckName}]\n${side(P, true)}\n\n[상대 = 사용자 · ${O.deckName}]\n${side(O, false)}`;
