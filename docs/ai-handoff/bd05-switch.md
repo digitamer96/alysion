@@ -8,19 +8,19 @@
   1. Game8 JP 티어표 https://game8.jp/digimonalysion/727884 : Tier1/2/3 = 3/2/1, 없음 = 0
   2. CardNexus 시즌 2 마스터 집계 https://cardnexus.app/digimon/blog/best-decks-master-rank 의 'Season 2 Master lists by deck' 표: 묶은 뒤 순위 1~4위 = 3, 5~10위 = 2, 11위 이하 = 1, 없음 = 0. 시즌 1 표는 쓰지 않습니다.
 - **평균**: 2.5 이상 S, 1.5 이상 A, 0.75 이상 B, 그 아래 C.
-- **CardNexus 덱 묶는 법**(맨 위 카드 이름으로 나뉘어 있어 카드 구성을 보고 묶음. 숫자는 12/24, 505덱):
-  - 노랑 로드나이트몬 219 → 1위 / 시큐컨(Security Control) 48 → 2위
-  - 황녹 어그로 = Yellow Turuiemon 31 + Yellow-Green Rookie Rush 7 = 38 → 3위
-  - 디아블로몬 = Diaboromon 13 + Armageddemon 11 = 24 → 4위
-  - 초록 니즈헤그몬 = Nidhoggmon + Rafflesimon 23 → 5위
-  - 샤우트몬 DX = ZeigGreymon 17 + Shoutmon DX 5 = 22 → 6위
-  - 다색 궁극체 컨트롤 = RagnaLoardmon 15 → 7위 / 황제드라몬 14 → 8위
-  - Omnimon Zwart(보라) 16은 카드 구성을 읽어 나눔: 리리스몬 8, 카오스듀크몬 3, 기타 1(4개는 못 읽음)
-  - 설녀몬 8, 택티몬 7, 제퍼가몬 6, 헥세블라우몬 6, D브리가드 5, 플루토몬 4, 루베우스드라몬 4
-  - 그레이몬 어그로 = Red Magnadramon 3 + Red Greymon Aggro 1 / 청록 어그로 = Blue Puppetmon 2 + Blue-Green Rookie Rush 1
+- **CardNexus 덱 묶는 법**(맨 위 카드 이름으로 나뉘어 있어 카드 구성을 보고 묶음. 숫자는 12/24 21:40, 598덱):
+  - 노랑 로드나이트몬 261 → 1위 / 시큐컨(Security Control) 58 → 2위
+  - 황녹 어그로 = Yellow Turuiemon 36 + Yellow/Green Rookie Rush 7 = 43 → 3위
+  - 디아블로몬 = Diaboromon 13 + Armageddemon 13 = 26 → 6위
+  - 초록 니즈헤그몬 = Nidhoggmon + Rafflesimon 27 → 공동 4위
+  - 샤우트몬 DX = ZeigGreymon 22 + Shoutmon DX 5 = 27 → 공동 4위
+  - 다색 궁극체 컨트롤 = RagnaLoardmon 16 → 8위 / 황제드라몬 18 → 7위
+  - Omnimon(BT3-091, 보라 즈왈트) 23은 12개만 카드 구성을 읽음: 리리스몬 8, 카오스듀크몬 3, 기타 1. 순위에는 그 비율로 어림한 값(리리스몬 15 → 9위)을 씀
+  - 설녀몬 9(10위), 제퍼가몬 8(11위), 택티몬 7, 헥세블라우몬 6, D브리가드 6, 루베우스드라몬 5, 플루토몬 4
+  - 그레이몬 어그로 = Red Magnadramon 3 + Red Greymon Aggro 1 / 청록 어그로 = Blue Puppetmon 4 + Blue/Green Puppetmon 1
   - Red WarGreymon 6은 사이트에 없는 덱이라 순위에서만 셉니다.
 - **다시 넣을 출처**: Gamerch, 디지몬 카드 가이드, Game8 영문(557342), stashgg, dtcg.app 은 5탄 카드가 든 티어표로 갱신되는 날부터 같은 비중으로 더합니다. 디시 시즌 2 마스터 글은 30개가 넘기 전에는 참고만 합니다.
-- **12/26 밤까지** 3시간마다 순위 변동을 확인합니다. 순위 경계에 걸린 덱(4위 디아블로몬 24개와 5위 니즈헤그몬 23개처럼 차이가 작은 덱)은 티어가 쉽게 바뀌니, 한 번 바뀌면 다음 확인에서도 같은지 본 뒤 적용합니다.
+- **12/26 밤까지** 3시간마다 순위 변동을 확인합니다. 순위 경계에 걸린 덱(공동 4위 니즈헤그몬·샤우트몬 DX 27개와 6위 디아블로몬 26개처럼 차이가 작은 덱)은 티어가 쉽게 바뀌니, 한 번 바뀌면 다음 확인에서도 같은지 본 뒤 적용합니다.
 - 티어가 바뀌면 `decks.json`(tier·votes·배열 순서), `meta.json`(updated·tierBasis·tierSources·log)과 번역을 고칩니다. S·A에 새 덱이 들어오면 `matchups.json` 에도 넣습니다(S·A 덱 전부, 승률 자료가 나오기 전까지 '예상' 표시).
 
 운영자 결정(2026-12-23): 5탄 실전 표본이 충분히 쌓이면 **묻지 말고** 메인 티어표를 5탄 환경 기준으로 전체 갱신하고, '미래시' 탭의 5탄 예상 티어 덱은 내립니다. 4탄까지의 덱을 지우는 것이 아니라, 그 덱들도 5탄 환경에 맞춰 다시 평가하는 '업데이트'입니다.

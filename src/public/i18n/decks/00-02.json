@@ -14,7 +14,6 @@
 "decks/0/variants/1/src/0": ["DCinside Digimon TCG gallery","DCinside デジモンTCGギャラリー"],
 "decks/0/variants/1/cp": ["Not listed","記載なし"],
 "decks/0/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/0/votes/1/2": ["219 of 505 Season 2 Master lists (#1)","シーズン2のマスターデッキ505個中219個（1位）"],
 "decks/0/votes/2/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/0/votes/2/2": ["5 Season 2 Master posts found (for reference, not scored)","シーズン2のマスター到達投稿を5件確認（参考。点数には含めません）"],
 "decks/0/plain": ["One attack turns into a full board clear. When LordKnightmon attacks, it plays Knightmon from your hand for free. Knightmon lowers an opposing Digimon's DP, then digivolves into SlashAngemon and Chaosmon: Valdur Arm to lower it even more. A Digimon at 0 DP is deleted. Your board grows while theirs shrinks.","1回のアタックが、そのまま相手の盤面処理につながるデッキです。ロードナイトモンのアタック時、手札のナイトモンを無料で出します。ナイトモンが相手のDPを下げ、さらにスラッシュエンジェモン、カオスモン：ヴァロドゥルアームへ進化して下げ続けます。DPが0になった相手は消滅します。自分のデジモンは増え、相手のデジモンは減るのが強みです。"],
@@ -52,7 +51,6 @@
 "decks/1/variants/2/name": ["DCinside Tamers Cup Final Group A winner sample (12/20)","DCinside テイマーズカップ決勝Aグループ優勝見本（12/20）"],
 "decks/1/variants/2/src/0": ["DCinside Digimon TCG gallery","DCinside デジモンTCGギャラリー"],
 "decks/1/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/1/votes/1/2": ["48 of 505 Season 2 Master lists (#2)","シーズン2のマスターデッキ505個中48個（2位）"],
 "decks/1/votes/2/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/1/votes/2/2": ["2 Season 2 Master posts found (for reference, not scored)","シーズン2のマスター到達投稿を2件確認（参考。点数には含めません）"],
 "decks/1/mulligan": ["<b>Must keep:</b> Izzy Izumi, Atomic Blaster. <b>Nice to have:</b> Guilmon, Trident Revolver. <b>Not urgent:</b> Omnimon Zwart Defeat and Magnadramon (not useful until your security is low). <b>Mulligan if:</b> you have only cards that cost 11 or more.","<b>必ずキープ：</b>泉光子郎、アトミックブラスター。<b>あると良い：</b>ギルモン、トライデントリボルバー。<b>急がない：</b>オメガモン ズワルトDEFEAT、ホーリードラモン（セキュリティが減るまで使えません）。<b>引き直す手札：</b>コスト11以上のカードばかりの手札。"],
@@ -93,7 +91,6 @@
 "decks/2/variants/0/name": ["CardNexus Season 2 Master list (12/23)","CardNexus シーズン2マスターデッキ（12/23）"],
 "decks/2/variants/0/cp": ["Not listed","記載なし"],
 "decks/2/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/2/votes/1/2": ["38 of 505 Season 2 Master lists (#3)","シーズン2のマスターデッキ505個中38個（3位）"],
 "decks/2/votes/2/0": ["DCinside gallery","DCinside ギャラリー"],
 "decks/2/votes/2/2": ["2 Season 2 Master posts found (for reference, not scored)","シーズン2のマスター到達投稿を2件確認（参考。点数には含めません）"],
 "decks/2/plain": ["Play two cheap, sturdy Level 3s a turn and win before the opponent is ready. Spiral Masquerade takes 3000 DP off an opposing Digimon for each Digimon you have, so a wide board makes it stronger. You rarely digivolve, which keeps the deck easy to play.","軽くて頑丈なLv3を毎ターン2体ずつ出し、相手の準備が整う前に決めるデッキです。スパイラルマスカレードは、自分のデジモン1体につき相手のDPを3000下げます。並べるほど強くなります。進化をほとんどしないので、操作も簡単です。"],
@@ -117,5 +114,8 @@
 "decks/2/vs/2/1": ["Your suspended Digimon won't unsuspend next turn. Play a new Blocker to hold on.","次の自分のターン、レストしたデジモンは起き上がりません。新しいブロッカーを出して守りましょう。"],
 "decks/2/counter/0": ["Use cards that clear several Digimon at once, such as Atomic Blaster, Ultimate Flare and Nidhoggmon.","アトミックブラスター、アルティメットフレア、ニーズヘッグモンのように、複数をまとめて処理するカードを使います。"],
 "decks/2/counter/1": ["Put cheap Blockers like Mekanorimon in play early.","メカノリモンのような軽いブロッカーを早めに立てます。"],
-"decks/2/counter/2": ["Pass only 1–2 memory to slow them down.","渡すメモリーを1〜2に抑え、展開を遅らせます。"]
+"decks/2/counter/2": ["Pass only 1–2 memory to slow them down.","渡すメモリーを1〜2に抑え、展開を遅らせます。"],
+"decks/0/votes/1/2": ["261 of 598 Season 2 Master lists (#1)","シーズン2のマスターデッキ598個中261個（1位）"],
+"decks/1/votes/1/2": ["58 of 598 Season 2 Master lists (#2)","シーズン2のマスターデッキ598個中58個（2位）"],
+"decks/2/votes/1/2": ["43 of 598 Season 2 Master lists (#3)","シーズン2のマスターデッキ598個中43個（3位）"]
 }
