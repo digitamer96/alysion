@@ -11,6 +11,7 @@
 "decks/9/variants/0/name": ["CardNexus Season 2 Master list (12/24)","CardNexus シーズン2マスターデッキ（12/24）"],
 "decks/9/variants/0/cp": ["Not listed","記載なし"],
 "decks/9/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/9/votes/1/2": ["4 of 598 Season 2 Master lists (tied #20)","シーズン2のマスターデッキ598個中4個（同率20位）"],
 "decks/9/plain": ["You keep attacking with Level 4 Greymon and skip the big Digimon. Greymon (P-010) checks 1 extra security card while \"Agumon\" is in its digivolution cards. The rest of the deck is removal Options that clear blockers from your hand and catch attackers from security.","大型を使わず、Lv4のグレイモンで攻め続けるデッキです。グレイモン（P-010）は、進化元に「アグモン」があるとセキュリティを1枚多く削ります。残りの枠には除去オプションを入れ、手札からはブロッカーをどかし、セキュリティからはアタックしてきた相手を倒します。"],
 "decks/9/mulligan": ["<b>Must keep:</b> One \"Agumon\", Greymon (P-010) and Marcus Damon. <b>Nice to have:</b> Agumon (BT5-007), Atomic Blaster. <b>Not urgent:</b> Magnadramon, Gaia Force. <b>Mulligan if:</b> you have no Level 3, or only Options.","<b>必ずキープ：</b>「アグモン」1枚とグレイモン（P-010）、大門大。<b>あると良い：</b>アグモン（BT5-007）、アトミックブラスター。<b>急がない：</b>ホーリードラモン、ガイアフォース。<b>引き直す手札：</b>Lv3が1枚もない手札、オプションばかりの手札。"],
 "decks/9/early": ["<b>Goal:</b> Get your Tamer in play and set up the first Greymon. <b>Do this:</b> Hatch Koromon and digivolve into an Agumon for 0. Play Marcus Damon (cost 4). He sets your memory to 3 at the start of your turn if it's 2 or less. If you have memory left, play Agumon (BT5-007) (cost 3) to find a Digimon with \"Greymon\" in its name in your top 3 cards. <b>Tip:</b> The deck runs four different Agumon. Agumon (P-009) gives +2000 DP on your turn once it's a Greymon. Agumon (ST7-02) gives +2000 DP when attacking the player. <b>Watch out:</b> Agumon Expert isn't named exactly \"Agumon\", so it doesn't count for Greymon (P-010).","<b>目標：</b>テイマーを出し、最初のグレイモンでアタックする準備をします。<b>やること：</b>コロモンを孵化させ、アグモンへ0コストで進化します。大門大（コスト4）を出します。自分のターン開始時、メモリーが2以下なら3にしてくれます。メモリーが残ればアグモン（BT5-007）（コスト3）を出し、デッキの上3枚から名称に「グレイモン」を含むデジモンを1枚探します。<b>コツ：</b>アグモンは4種類います。アグモン（P-009）はグレイモンになると自分のターンにDP+2000、アグモン（ST7-02）はプレイヤーへのアタック時にDP+2000を与えます。<b>注意：</b>アグモン博士は「アグモン」と同じ名称ではないので、グレイモン（P-010）の条件を満たしません。"],
@@ -68,6 +69,7 @@
 "decks/10/variants/1/name": ["Previous main recipe (before pack 5)","以前の基本レシピ（第5弾の前）"],
 "decks/10/variants/1/src/0": ["Game8 deck recipe","Game8 デッキレシピ"],
 "decks/10/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
+"decks/10/votes/1/2": ["3 of 598 Season 2 Master lists (#22)","シーズン2のマスターデッキ598個中3個（22位）"],
 "decks/11/name": ["Black Diaboromon","黒ディアボロモン"],
 "decks/11/type": ["Token / Rush combo","トークン・速攻コンボ"],
 "decks/11/cp": ["Not listed","記載なし"],
@@ -102,7 +104,5 @@
 "decks/11/variants/0/src/0": ["Game8 deck recipe","Game8 デッキレシピ"],
 "decks/11/votes/0/2": ["Not on the list","表に未掲載"],
 "decks/11/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/9/votes/1/2": ["4 of 598 Season 2 Master lists (tied #20)","シーズン2のマスターデッキ598個中4個（同率20位）"],
-"decks/10/votes/1/2": ["3 of 598 Season 2 Master lists (#22)","シーズン2のマスターデッキ598個中3個（22位）"],
 "decks/11/votes/1/2": ["26 of 598 Season 2 Master lists (#6)","シーズン2のマスターデッキ598個中26個（6位）"]
 }

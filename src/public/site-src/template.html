@@ -155,7 +155,6 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
   .hcta :is(button,a){flex:1 1 auto;min-width:0;justify-content:center;min-height:44px;padding:4px 8px;font-size:14px;line-height:1.25;white-space:normal;text-align:center}
   .hcta button{gap:6px}
   .season{grid-template-columns:auto 1fr;margin-top:12px}
-  #t-tier-upd{display:none}
   .season em{justify-self:end}
   .hstats span:nth-child(n+3){display:none}
   .snav{position:fixed;top:auto;left:0;right:0;bottom:0;padding-bottom:env(safe-area-inset-bottom,0px);border-top:1px solid var(--ink-line)}
@@ -249,7 +248,7 @@ section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;m
 .tile:hover{border-color:var(--faint)}
 .tile:hover .nm{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
 .tile .art{position:relative;display:block;flex:none;aspect-ratio:2/1;overflow:hidden;background:var(--surface-2)}
-.tile .art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 26%;transform:scale(1.18);transform-origin:50% 30%}
+.tile .art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 26%;transform:scale(1.34);transform-origin:80% 30%}
 .tile .noart{display:grid;place-items:center;color:#fff;font:700 15px/1 var(--f-disp);letter-spacing:.04em}
 .tile .noart i{font-style:normal;background:rgba(5,8,15,.78);border-radius:4px;padding:5px 8px}
 .tile .on{position:absolute;z-index:1;top:5px;right:5px;left:5px;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:4px}
@@ -304,11 +303,17 @@ html:lang(ja) .v-grid{--nm:13px}html:lang(en) .v-grid{--nm:13px}
 .hist time,.log time{font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .hist .chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:6px}
 .hist .ch{display:flex;align-items:center;gap:8px;min-height:42px;font-size:14px;line-height:1.4;background:var(--surface-2);border-radius:var(--r-s);padding:4px 10px;min-width:0}
+.chs-more>summary{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--accent);cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:3px}
+.chs-more>summary::-webkit-details-marker{display:none}
+.chs-more[open]>summary{display:none}
+.chs-more[open]{margin-top:6px}
 .hist .ch b{font-weight:600;min-width:0;overflow-wrap:anywhere}
 .hist .ch .mv{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+@media (max-width:300px){.hist .ch{flex-wrap:wrap;gap:4px 8px}.hist .ch b{flex:1}.hist .ch .mv{flex-basis:100%;justify-content:flex-end}}
 @media (max-width:640px){.hist li,.log li{grid-template-columns:minmax(0,1fr)!important;overflow-wrap:anywhere;gap:5px!important}}
 
 /* ---------- opponent finder ---------- */
+.golinks{margin:0;display:flex;flex-wrap:wrap;gap:0 24px}
 .golink{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
 .opp-res{display:flex;flex-direction:column;gap:10px;min-height:212px}
 .opp-emp{flex:1;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:18px 20px;border:1px dashed var(--faint);border-radius:var(--radius);color:var(--muted)}
@@ -345,6 +350,11 @@ html:lang(ja) .v-grid{--nm:13px}html:lang(en) .v-grid{--nm:13px}
 @media (max-width:759px){.opp-dock{top:8px}.cres.opp-pick{grid-template-columns:repeat(4,minmax(0,1fr))}#opp .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:2px 18px}#opp .filters::-webkit-scrollbar{display:none}#opp .filters .chip{flex:none}}
 
 /* ---------- win-loss log ---------- */
+.rc-in{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;max-width:460px;margin:12px 0}
+.rc-in label{display:flex;flex-direction:column;justify-content:flex-end;gap:5px;font-size:13.5px;font-weight:600;color:var(--muted);min-width:0}
+.rc-in input{width:100%;min-width:0;min-height:48px;font-size:16px;font-weight:600;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--surface);color:var(--fg)}
+.rc-out{margin:0 0 6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;font-size:15px;line-height:1.6}
+.rc-out b{font-size:22px;font-weight:700}
 .wl-new{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
 .wl-new label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:600;color:var(--muted);min-width:0}
 .wl-new select,.wl-f select,.wl-bk textarea{width:100%;min-width:0;min-height:48px;font-size:16px;font-weight:600;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--surface);color:var(--fg)}
@@ -452,6 +462,8 @@ table.cp{width:100%;border-collapse:collapse}
 .cp td.n{font-weight:600;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .cp tr:last-child td{border-bottom:0}
 .cp .lnk{color:var(--fg)}
+@media (max-width:640px){.cp .dots{flex-wrap:wrap;max-width:36px}}
+@media (max-width:360px){.cp .lnk{flex-direction:column;align-items:flex-start;gap:3px}.cp .dots{max-width:none}}
 .bar{height:8px;background:var(--surface-2);overflow:hidden;min-width:60px;border-radius:2px}
 .bar i{display:block;height:100%;background:var(--accent-f)}
 @media (max-width:640px){.hide-m{display:none}.cp th,.cp td{padding-left:4px;padding-right:4px}.panel,.card{padding:16px}}
@@ -853,7 +865,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 
   <section class="sec" id="tier" data-view="tier">
     <div class="nbar" id="nbar"__SNBAR__</div>
-    <div class="sh"><h2 id="t-tier">__STIER__</h2><small id="t-tier-upd"></small></div>
+    <div class="sh"><h2 id="t-tier">__STIER__</h2></div>
     <div class="tctl"><div class="filters" role="group" id="filters">__SFILTERS__</div><div class="tfind"><label class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="tq" autocomplete="off" enterkeyhint="search"><button type="button" id="tq-x" hidden>×</button></label><div class="seg2" role="group" id="tview"></div></div></div>
     <div class="tiers v-grid" id="tiers">__TIERSTATIC__</div>
     <div class="tbot"><p class="hint"><span id="t-tier-hint"></span> <span id="t-fav-note"></span></p><a class="btn" id="xshare" href="__XSHARE__" target="_blank" rel="noopener"></a></div>
@@ -867,7 +879,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
   <section class="sec" id="matchup" data-view="matchup">
     <div class="sh"><h2 id="t-mu"></h2><span class="est" id="mu-est"></span><small id="t-mu-chk"></small></div>
     <p class="lede" id="t-mu-lede"></p>
-    <a class="golink" href="#opp" id="mu-golink"></a>
+    <p class="golinks"><a class="golink" href="#opp" id="mu-golink"></a><a class="golink" href="#record" id="mu-wllink"></a></p>
     <div class="mu-list" id="mu-list"></div>
   </section>
 
@@ -890,6 +902,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
     <p class="lede" id="t-wl-lede"></p>
     <div class="panel wl-new" id="wl-new"></div>
     <div id="wl-body" class="wl-body"></div>
+    <div class="panel rcalc" id="rcalc"></div>
   </section>
 
   <section class="sec" id="start" data-view="start">
@@ -974,7 +987,7 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
     <details class="fold"><summary><span id="t-log"></span><small id="logcount"></small></summary><div class="fold-b"><ul class="log" id="log"></ul></div></details>
   </section>
 
-  <nav class="dlinks" aria-labelledby="dl-h">__DECKLINKS__</nav>
+  <nav class="dlinks" data-view="tier" aria-labelledby="dl-h">__DECKLINKS__</nav>
 
   <footer class="foot" id="foot"></footer>
 </main>
@@ -1003,6 +1016,9 @@ const T=(k,v)=>{let s=UI[k];if(s==null){console.warn("ui?",k);return k;}if(v)for
 const img=no=>IMGS.has(no)?`cards/${no}.webp`:"";
 const byId=id=>DECKS.find(d=>d.id===id);
 const num=s=>{const m=/\d[\d,]*/.exec(String(s||""));const n=m?parseInt(m[0].replace(/,/g,""),10):NaN;return isNaN(n)?null:n;};
+const cpOf=d=>num(d.cp)||d.cpEst||null;
+const cpTxt=d=>num(d.cp)?d.cp:d.cpEst?T("cp_about",{n:fmt(d.cpEst)}):"\u2014";
+const mid=s=>esc(s).replace(/ (?=[\u00b7~\u2013] )/g,"\u00a0");
 const fmt=n=>n==null?"—":n.toLocaleString(LANG==="ja"?"ja-JP":LANG==="ko"?"ko-KR":"en-US");
 const COLORS=["red","blue","yellow","green","black","purple","white"];
 const dot=c=>`<span class="dot" style="background:var(--${c})" title="${esc(T("c_"+c))}"></span>`;
@@ -1269,13 +1285,13 @@ function renderMUList(){
 /* ---------- start / budget ---------- */
 function deckLink(id){const d=byId(id);if(!d)return esc(id);return `<button type="button" class="lnk" data-open="${esc(id)}"><span class="dots">${d.colors.map(dot).join("")}</span>${nb(d.name)}</button>`;}
 function renderStart(){
-  $("#rec-start").innerHTML=X.recs.start.filter(r=>byId(r.deck)).map((r,i)=>{const d=byId(r.deck);const cp=num(d.cp);
-    return `<div class="card"><div class="hd"><span class="rank">${i+1}</span>${img(d.key)?`<img src="${img(d.key)}" alt="${esc(d.name)}" loading="lazy">`:""}<div style="min-width:0"><h3><span class="dots">${d.colors.map(dot).join("")}</span>${nb(d.name)} <span class="badge ${d.tier}">${d.tier}</span></h3>${cp?`<span class="hint">${esc(T("cp_label"))} ${fmt(cp)}</span>`:""}</div></div><p>${linkTerms(esc(r.why))}</p><div class="tbot" style="justify-content:flex-start"><button type="button" class="btn" data-open="${esc(d.id)}">${esc(T("open_guide"))}</button>${firstCode(d)?`<button type="button" class="btn" data-code="${esc(firstCode(d))}">${IC.copy}${esc(T("copy_code"))}</button>`:""}</div></div>`;}).join("");
-  const rows=DECKS.map(d=>({d,cp:num(d.cp)})).filter(x=>x.cp).sort((a,b)=>a.cp-b.cp||TRANK[a.d.tier]-TRANK[b.d.tier]);
+  $("#rec-start").innerHTML=X.recs.start.filter(r=>byId(r.deck)).map((r,i)=>{const d=byId(r.deck);const cp=cpOf(d);
+    return `<div class="card"><div class="hd"><span class="rank">${i+1}</span>${img(d.key)?`<img src="${img(d.key)}" alt="${esc(d.name)}" loading="lazy">`:""}<div style="min-width:0"><h3><span class="dots">${d.colors.map(dot).join("")}</span>${nb(d.name)} <span class="badge ${d.tier}">${d.tier}</span></h3>${cp?`<span class="hint">${esc(T("cp_label"))} ${esc(num(d.cp)?fmt(cp):cpTxt(d))}</span>`:""}</div></div><p>${linkTerms(esc(r.why))}</p><div class="tbot" style="justify-content:flex-start"><button type="button" class="btn" data-open="${esc(d.id)}">${esc(T("open_guide"))}</button>${firstCode(d)?`<button type="button" class="btn" data-code="${esc(firstCode(d))}">${IC.copy}${esc(T("copy_code"))}</button>`:""}</div></div>`;}).join("");
+  const rows=DECKS.map(d=>({d,cp:cpOf(d)})).filter(x=>x.cp).sort((a,b)=>a.cp-b.cp||TRANK[a.d.tier]-TRANK[b.d.tier]);
   const max=Math.max(...rows.map(x=>x.cp));
   $("#budget").innerHTML=`<thead><tr><th>${esc(T("col_deck"))}</th><th>${esc(T("col_tier"))}</th><th style="text-align:right">${esc(T("cp_label"))}</th><th class="hide-m"><span class="vh">${esc(T("col_bar"))}</span></th></tr></thead><tbody>`+
-    rows.map(x=>`<tr><td>${deckLink(x.d.id)}</td><td><span class="badge ${x.d.tier}">${x.d.tier}</span></td><td class="n">${fmt(x.cp)}</td><td class="hide-m" style="width:30%"><div class="bar"><i style="width:${Math.round(x.cp/max*100)}%"></i></div></td></tr>`).join("")+`</tbody>`;
-  const noCp=DECKS.filter(d=>!num(d.cp)).map(d=>d.name);
+    rows.map(x=>`<tr><td>${deckLink(x.d.id)}</td><td><span class="badge ${x.d.tier}">${x.d.tier}</span></td><td class="n">${esc(num(x.d.cp)?fmt(x.cp):cpTxt(x.d))}</td><td class="hide-m" style="width:30%"><div class="bar"><i style="width:${Math.round(x.cp/max*100)}%"></i></div></td></tr>`).join("")+`</tbody>`;
+  const noCp=DECKS.filter(d=>!cpOf(d)).map(d=>d.name);
   $("#t-budget-note").textContent=T("budget_note")+(noCp.length?" "+T("budget_nocp",{list:noCp.join(", ")}):"");
   $("#rec-avoid").innerHTML=X.recs.avoid.filter(r=>byId(r.deck)).map(r=>`<li>${deckLink(r.deck)}<br>${linkTerms(esc(r.why))}</li>`).join("");
   $("#rec-src").innerHTML=T("src_label")+" "+X.recs.src.map(([n,u,d])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a> (${esc(d)})`).join(" · ");
@@ -1321,7 +1337,8 @@ function renderHistory(){
       for(const id of Object.keys(p.tiers))if(!h.tiers[id]){const d=byId(id);chs.push(`<span class="ch"><span class="chg down">${esc(T("chg_out"))}</span><b>${esc(d?d.name:(p.names&&p.names[id])||id)}</b></span>`);}
     }
     if(!chs.length)continue;
-    items.push(`<li><time>${esc(h.date)}</time><div><div class="chs">${chs.join("")}</div>${h.note?`<p class="hint" style="margin-top:6px">${esc(h.note)}</p>`:""}</div></li>`);
+    const CN=6,cut=chs.length>CN+2?CN:chs.length;
+    items.push(`<li><time>${esc(h.date)}</time><div><div class="chs">${chs.slice(0,cut).join("")}</div>${cut<chs.length?`<details class="chs-more"><summary>${esc(T("hist_day_more",{n:chs.length-cut}))}</summary><div class="chs">${chs.slice(cut).join("")}</div></details>`:""}${h.note?`<p class="hint" style="margin-top:6px">${esc(h.note)}</p>`:""}</div></li>`);
   }
   const HN=3;
   $("#hist").innerHTML=items.slice(0,HN).join("")||`<li><span class="hint">${esc(T("hist_none"))}</span></li>`;
@@ -1335,7 +1352,7 @@ function renderRank(){
   const end=new Date(RANK_END).getTime(),now=Date.now();
   let st;
   if(now>end)st=`<p class="rk-st over">${esc(T("rank_over"))}</p>`;
-  else{const days=rankDays();st=`<p class="rk-st"><b>${esc(T("rank_season"))}</b><span class="rk-left">${esc(days<=0?T("rank_left0"):T("rank_left",{n:days}))}</span></p>`;}
+  else{const days=rankDays();st=`<p class="rk-st"><b>${mid(T("rank_season"))}</b><span class="rk-left">${esc(days<=0?T("rank_left0"):T("rank_left",{n:days}))}</span></p>`;}
   box.innerHTML=`<div class="sh"><h2>${esc(T("rank_h"))}</h2><small>${esc(T("checked",{d:"12/23"}))}</small></div>`+
     `<div class="panel rk">${st}<p class="hint">${esc(T("rank_tz"))}</p>`+
     `<h3>${esc(T("rank_rule_h"))}</h3><ul class="ul"><li>${esc(T("rank_rule1"))}</li><li>${esc(T("rank_rule2"))}</li><li>${esc(T("rank_rule3"))}</li></ul>`+
@@ -1429,12 +1446,11 @@ function renderStatic(){
   const set=(id,k,v)=>{const e=$(id);if(e)e.textContent=T(k,v);};
   set("#t-tier","sec_tier");set("#t-mu","sec_mu");set("#mu-est","mu_est");set("#t-start","sec_start");set("#t-com","sec_com");set("#t-hist","sec_hist");set("#t-fut","sec_fut");set("#t-cards","sec_cards");set("#t-patch","sec_patch");set("#t-spend","sec_spend");set("#t-more","sec_more");
   set("#t-mu-lede","mu_lede_m");set("#t-start-lede","start_lede");set("#t-com-lede","com_lede");set("#t-hist-lede","hist_lede");
-  $("#mu-golink").textContent=T("mu_golink")+" \u2192";set("#t-opp","opp_h");set("#t-opp-lede","opp_lede");set("#t-wl","nav_wl");set("#t-wl-lede","wl_lede");
+  $("#mu-golink").textContent=T("mu_golink")+" \u2192";$("#mu-wllink").textContent=T("mu_wllink")+" \u2192";set("#t-opp","opp_h");set("#t-opp-lede","opp_lede");set("#t-wl","nav_wl");set("#t-wl-lede","wl_lede");
   for(const [i,k] of [["#tq","tq_ph"],["#oq","opp_ph"]]){$(i).placeholder=T(k);$(i).setAttribute("aria-label",T(k));}$("#tq-x").setAttribute("aria-label",T("clear"));
   set("#t-budget","budget_h");set("#t-avoid","avoid_h");set("#t-patch-past","patch_past");set("#t-spend-tips","spend_tips");set("#t-spend-src","spend_src");set("#t-gloss","gloss_h");set("#t-src","src_h");set("#t-log","log_h");
-  $("#t-tier-upd").textContent=T("upd_at",{d:String(META.updated).replace(/ KST$/," "+T("tz"))});
   $("#t-tier-basis").textContent=META.tierBasis;$("#t-basis").textContent=T("tier_basis_h");
-  $("#t-tier-hint").innerHTML=T("tier_hint")+(prev?" "+T("chg_legend",{d:prev.date}):"");
+  $("#t-tier-hint").innerHTML=T("tier_hint")+(prev?" "+T("chg_legend",{d:`<span class="nob">${esc(prev.date)}</span>`}):"");
   $("#xshare").innerHTML=IC.x+esc(T("xshare"));
   $("#t-mu-chk").textContent=T("checked",{d:MU.checked});
     $("#q").placeholder=T("q_ph");$("#q").setAttribute("aria-label",T("q_ph"));$("#q-x").setAttribute("aria-label",T("clear"));
@@ -1447,13 +1463,13 @@ function renderStatic(){
   const P=META.patch,SP=META.spend;
   if(P){
     $("#patch-chk").textContent=T("checked",{d:P.checked});$("#patch-note").textContent=P.note||"";
-    $("#patch-now").innerHTML=P.now.map(([k,t,b,s],i)=>`<li class="nw k-${esc(S.patchKind[k]||"base")}"><span class="nk">${esc(k)}</span><details class="nd"${i===0?" open":""}><summary><b>${esc(t)}</b></summary><p>${paras(linkTerms(esc(b)))}</p>${s.length?`<small>${esc(T("src_label"))} ${srcA(s)}</small>`:""}</details></li>`).join("");
+    $("#patch-now").innerHTML=P.now.map(([k,t,b,s],i)=>`<li class="nw k-${esc(S.patchKind[k]||"base")}"><span class="nk">${esc(k)}</span><details class="nd"${i===0?" open":""}><summary><b>${mid(t)}</b></summary><p>${paras(linkTerms(esc(b)))}</p>${s.length?`<small>${esc(T("src_label"))} ${srcA(s)}</small>`:""}</details></li>`).join("");
     $("#t-patch-pastn").textContent=T("n_items",{n:P.log.length});
     $("#patch-log").innerHTML=P.log.map(([d,t,b,s])=>`<li class="nw"><span class="nk">${esc(d)}</span><div><b>${esc(t)}</b><p>${esc(b)}</p>${s.length?`<small>${esc(T("src_label"))} ${srcA(s)}</small>`:""}</div></li>`).join("");
   }else $("#patch").hidden=true;
   if(SP){
     $("#spend-chk").textContent=T("checked_patch",{d:SP.checked});$("#spend-verdict").innerHTML=paras(linkTerms(esc(SP.verdict)),"verdict");
-    $("#spend-rank").innerHTML=SP.rank.map(([n,t,b,g])=>`<li class="by g${esc(n)}"><span class="bn">${esc(n)}</span><div><div class="bt"><b>${esc(t)}</b><span class="bg">${esc(g)}</span></div><p>${linkTerms(esc(b))}</p></div></li>`).join("");
+    $("#spend-rank").innerHTML=SP.rank.map(([n,t,b,g])=>`<li class="by g${esc(n)}"><span class="bn">${esc(n)}</span><div><div class="bt"><b>${mid(t)}</b><span class="bg">${esc(g)}</span></div><p>${linkTerms(esc(b))}</p></div></li>`).join("");
     $("#spend-tips").innerHTML=SP.tips.map(t=>`<li>${linkTerms(t)}</li>`).join("");
     $("#spend-cav").textContent=SP.caveats||"";$("#spend-srcn").textContent=T("n_sites",{n:SP.sources.length});
     $("#spend-src").innerHTML=SP.sources.map(([n,u,d])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a> <span class="hint" style="display:inline">(${esc(d)})</span></li>`).join("");
@@ -1476,7 +1492,7 @@ function cardList(d,noCopy){
   const groups=[[T("g_egg"),d.eggs.map(e=>[e[0],e[1],e[3]])]];
   ["d","t","o"].forEach(k=>{const g=d.main.filter(c=>c[0]===k).map(c=>[c[1],c[2],c[4]]);if(g.length)groups.push([T("type_"+k),g]);});
   const mT=d.main.reduce((a,c)=>a+c[1],0),eT=d.eggs.reduce((a,c)=>a+c[0],0);
-  return `<p class="total">${T("recipe_total",{m:`<b>${mT}</b>`,e:`<b>${eT}</b>`,cp:esc(d.cp||"—")})}${mT!==50?` <span class="trust low">${esc(T("not50"))}</span>`:""}</p>`+
+  return `<p class="total">${T("recipe_total",{m:`<b>${mT}</b>`,e:`<b>${eT}</b>`,cp:esc(cpTxt(d))})}${mT!==50?` <span class="trust low">${esc(T("not50"))}</span>`:""}</p>`+
     (noCopy?"":`<p class="corebar">${d.recipeDate?esc(T("recipe_date",{d:d.recipeDate}))+" · ":""}${core?T(core.n===1?"core_sum1":"core_sum",{c:`<b>${d.main.filter(c=>core.set.has(c[2])).reduce((a,c)=>a+c[1],0)}</b>`,f:`<b>${d.main.filter(c=>!core.set.has(c[2])).reduce((a,c)=>a+c[1],0)}</b>`,n:core.n,k:core.need}):esc(T("core_none"))}</p>`)+
     groups.map(([g,cs])=>`<div class="grp"><h4><span>${esc(g)}</span><span>${cs.reduce((a,c)=>a+c[0],0)}</span></h4><ul class="cgrid">`+
       cs.map(c=>{const fl=core&&g!==T("g_egg")&&!core.set.has(c[1]);return `<li${fl?' class="flex"':""}>${cimg(c[1],c[2],c[0])}<span class="cn">${nb(c[2])}${UNV.has(c[1])?`<sup class="unv" title="${esc(T("unv"))}">＊</sup>`:""}</span><span class="cno">${esc(c[1])}</span>${fl?`<span class="fx">${esc(T("flex_tag"))}</span>`:""}</li>`;}).join("")+`</ul></div>`).join("")+
@@ -1487,7 +1503,7 @@ function variantsHtml(d){
   if(!d.variants||!d.variants.length)return "";
   return `<div class="varis"><p class="sub-h">${esc(T("variants",{n:d.variants.length}))}</p><p class="hint">${esc(T("variants_note"))}</p>`+
     d.variants.map(v=>{const m=v.main.reduce((a,c)=>a+c[1],0),e=v.eggs.reduce((a,c)=>a+c[0],0);
-      return `<details class="vari"><summary><b>${esc(v.name)}</b><span>${esc(v.src[2])} · ${esc(T("me_short",{m,e}))}${v.cp?` · ${esc(v.cp)} CP`:""}</span></summary><div class="vari-b">${v.code?codeRow(v.code,T("code_this_var"),"",""):""}${cardList({id:d.id,eggs:v.eggs,main:v.main,cp:v.cp||"—"},true)}<p class="hint">${esc(T("src_label"))} <a href="${esc(v.src[1])}" target="_blank" rel="noopener">${esc(v.src[1].replace(/^https?:\/\//,""))}</a></p></div></details>`;}).join("")+`</div>`;
+      return `<details class="vari"><summary><b>${esc(v.name)}</b><span>${esc(v.src[2])} · ${esc(T("me_short",{m,e}))}${num(v.cp)?` · ${esc(v.cp)} CP`:""}</span></summary><div class="vari-b">${v.code?codeRow(v.code,T("code_this_var"),"",""):""}${cardList({id:d.id,eggs:v.eggs,main:v.main,cp:num(v.cp)?v.cp:""},true)}<p class="hint">${esc(T("src_label"))} <a href="${esc(v.src[1])}" target="_blank" rel="noopener">${esc(v.src[1].replace(/^https?:\/\//,""))}</a></p></div></details>`;}).join("")+`</div>`;
 }
 function blk(cls,id,ic,title,sub,body){return `<section class="blk ${cls}" id="${id}"><div class="blk-h"><span class="blk-ic">${IC[ic]}</span><div><h3>${esc(title)}</h3>${sub?`<small>${esc(sub)}</small>`:""}</div></div><div class="blk-b">${body}</div></section>`;}
 /*STEPFN*/
@@ -1971,7 +1987,21 @@ function wlForm(){
     `<div class="full"><div class="seg2" role="group" aria-label="${esc(T("wl_turn"))}">${[["1","wl_f1"],["2","wl_f2"]].map(([v,k])=>`<button type="button" data-wlf="${v}" aria-pressed="${wlF===v}">${esc(T(k))}</button>`).join("")}</div></div>`+
     `<div class="full wl-go"><button type="button" class="w" data-wladd="W">${esc(T("wl_win"))}</button><button type="button" class="l" data-wladd="L">${esc(T("wl_loss"))}</button></div>`;
 }
-function renderWL(){wlForm();wlBody();}
+function renderWL(){wlForm();wlBody();renderCalc();}
+/* games needed = stars / (2p - 1): +1 star for a win, -1 for a loss */
+let rcS="",rcP="";
+function renderCalc(){
+  const v=wlView(),w=v.filter(e=>e.r==="W").length,own=v.length>=10?Math.round(w/v.length*100):0;
+  $("#rcalc").innerHTML=`<h3 class="wl-h">${esc(T("rc_h"))}</h3><p class="hint">${esc(T("rc_lede"))}</p><div class="rc-in"><label>${esc(T("rc_stars"))}<input type="number" id="rc-s" inputmode="numeric" min="1" max="200" step="1" value="${esc(rcS||"10")}"></label><label>${esc(T("rc_rate"))}<input type="number" id="rc-p" inputmode="numeric" min="1" max="100" step="1" value="${esc(rcP||String(own||55))}"></label></div><p class="rc-out" id="rc-out" role="status"></p><p class="hint">${esc(own&&!rcP?T("rc_own",{n:v.length}):T("rc_note"))}</p>`;
+  calcOut();
+}
+function calcOut(){
+  const s=Number($("#rc-s").value),p=Number($("#rc-p").value),o=$("#rc-out");
+  if(!(Number.isInteger(s)&&s>=1&&s<=200&&p>=1&&p<=100)){o.textContent=T("rc_bad");return;}
+  if(p<=50){o.textContent=T("rc_low");return;}
+  const n=Math.ceil(s/(2*p/100-1)-1e-9),d=rankDays();
+  o.innerHTML=`<b>${esc(T("rc_games",{n:fmt(n)}))}</b>${d>0?`<span>${esc(T("rc_day",{d,n:fmt(Math.ceil(n/d))}))}</span>`:""}`;
+}
 function wlBody(){
   const all=wlAll(),v=wlView(),box=$("#wl-body");
   const bk=`<details class="fold"${all.length?"":" hidden"}><summary><span>${esc(T("wl_bk"))}</span></summary><div class="fold-b wl-bk"><p class="hint">${esc(T("wl_bk_note"))}</p><div class="wl-act"><button type="button" class="btn" data-wlexp="1">${IC.copy}${esc(T("wl_exp"))}</button><button type="button" class="btn warn" data-wlclear="1">${esc(T("wl_clear"))}</button></div></div></details>`+
@@ -2042,6 +2072,7 @@ document.addEventListener("click",e=>{
 });
 let tqTm=null,oqTm=null;
 document.addEventListener("input",e=>{const t=e.target;
+  if(t.id==="rc-s"||t.id==="rc-p"){if(t.id==="rc-s")rcS=t.value;else rcP=t.value;calcOut();return;}
   if(t.id==="tq"){clearTimeout(tqTm);tqTm=setTimeout(()=>{tq0=t.value.trim();renderTiers();},120);}
   else if(t.id==="oq"){clearTimeout(oqTm);oqTm=setTimeout(()=>{oq=t.value;olim=24;renderOppPick();},120);}
 });

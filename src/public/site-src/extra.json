@@ -680,6 +680,14 @@
   ],
   "avoid": [
    {
+    "deck": "seccon",
+    "why": {
+     "ja": "Sティアですが、最高レアのSECを7枚使うので、必要CPが約28,000とこのサイトのデッキで最も多くかかります。カードがそろってからがおすすめです。",
+     "en": "It's S tier, but it runs seven SEC cards, the rarest kind, so it costs about 28,000 CP, the most of any deck here. Save it for when you own more of the cards.",
+     "ko": "S티어지만 가장 비싼 SEC 카드가 7장이라, 필요 CP가 약 28,000으로 이 사이트 덱 가운데 가장 많습니다. 카드가 모인 뒤에 만드세요."
+    }
+   },
+   {
     "deck": "ultimate",
     "why": {
      "ja": "大型のレアカードを何種類もそろえる必要があり、コスト10〜15を出す順番の判断も難しい上級者向けです。",

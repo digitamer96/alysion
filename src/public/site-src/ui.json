@@ -405,9 +405,9 @@
   "ko": "필요 CP 적은 순"
  },
  "budget_note": {
-  "ja": "必要CPは、攻略サイトに載っているデッキ一式を作るための目安です。持っているカードによって実際の量は減ります。",
-  "en": "CP figures are the strategy sites' estimates for building the full deck. You'll need less for cards you already own.",
-  "ko": "필요 CP는 공략 사이트 레시피대로 한 벌을 만들 때 드는 대략적인 양입니다. 이미 가진 카드가 있으면 그만큼 줄어듭니다."
+  "ja": "デッキ一式を作るのに必要なCPの目安です。持っているカードの分だけ減ります。「約」は、攻略サイトに記載がないため、カードのレアリティから計算した値です（C60・U120・R200・SR800・SEC2,400。BD番号のカードは200、プロモとスタートデッキのC・Uは0で計算）。",
+  "en": "Roughly how much CP the full deck costs. You'll need less for cards you already own. A “~” means no strategy site lists the cost, so we worked it out from card rarity (C 60, U 120, R 200, SR 800, SEC 2,400; BD-numbered cards count as 200, promos and starter-deck C/U cards as 0).",
+  "ko": "덱 한 벌을 만들 때 드는 CP입니다. 이미 가진 카드가 있으면 그만큼 줄어듭니다. '약'이 붙은 값은 공략 사이트에 표기가 없어 카드 등급으로 계산했습니다(C 60·U 120·R 200·SR 800·SEC 2,400, BD 번호 카드는 200, 프로모와 스타트 덱의 C·U 카드는 0으로 계산)."
  },
  "budget_nocp": {
   "ja": "（記載なし：{list}）",
@@ -2288,5 +2288,70 @@
   "ja": "予想",
   "en": "Expected",
   "ko": "예상"
+ },
+ "cp_about": {
+  "ja": "約{n}",
+  "en": "~{n}",
+  "ko": "약 {n}"
+ },
+ "hist_day_more": {
+  "ja": "この日の残り{n}件を見る",
+  "en": "Show {n} more from this day",
+  "ko": "이날 바뀐 덱 {n}개 더 보기"
+ },
+ "mu_wllink": {
+  "ja": "対戦の勝敗を記録する",
+  "en": "Log your own results",
+  "ko": "내 대전 결과 기록하기"
+ },
+ "rc_h": {
+  "ja": "あと何戦で上がれる？",
+  "en": "How many games to rank up?",
+  "ko": "몇 판이면 올라갈까?"
+ },
+ "rc_lede": {
+  "ja": "必要な★の数と勝率を入れると、目安の試合数が出ます。",
+  "en": "Enter the stars you need and your win rate for an estimate.",
+  "ko": "필요한 ★ 수와 승률을 넣으면 예상 판수가 나옵니다."
+ },
+ "rc_stars": {
+  "ja": "必要な★",
+  "en": "Stars needed",
+  "ko": "필요한 ★"
+ },
+ "rc_rate": {
+  "ja": "勝率（%）",
+  "en": "Win rate (%)",
+  "ko": "승률(%)"
+ },
+ "rc_games": {
+  "ja": "約{n}戦",
+  "en": "About {n} games",
+  "ko": "약 {n}판"
+ },
+ "rc_day": {
+  "ja": "シーズン終了まで{d}日、1日あたり約{n}戦",
+  "en": "{d} days left in the season, about {n} a day",
+  "ko": "시즌 종료까지 {d}일, 하루에 약 {n}판"
+ },
+ "rc_low": {
+  "ja": "勝率が50%以下だと、★は平均して増えません。まずは勝率を上げましょう。",
+  "en": "At 50% or below you won't gain stars on average. Work on your win rate first.",
+  "ko": "승률이 50% 이하면 평균적으로 ★이 늘지 않습니다. 승률부터 올려 보세요."
+ },
+ "rc_bad": {
+  "ja": "★は1〜200、勝率は1〜100の数字で入れてください。",
+  "en": "Enter 1–200 stars and a win rate from 1 to 100.",
+  "ko": "★은 1~200, 승률은 1~100 사이 숫자로 넣어 주세요."
+ },
+ "rc_note": {
+  "ja": "勝ちで★+1、負けで★−1として計算した平均です。実際の試合数は運で前後します。",
+  "en": "An average, counting +1★ per win and −1★ per loss. Your actual number will vary.",
+  "ko": "이기면 ★+1, 지면 ★−1로 계산한 평균입니다. 실제 판수는 운에 따라 달라집니다."
+ },
+ "rc_own": {
+  "ja": "勝率には、上の戦績（{n}戦）を使っています。勝ちで★+1、負けで★−1として計算した平均です。",
+  "en": "Using your win rate from the {n} matches above. An average, counting +1★ per win and −1★ per loss.",
+  "ko": "승률은 위의 내 전적({n}판)으로 채웠습니다. 이기면 ★+1, 지면 ★−1로 계산한 평균입니다."
  }
 }
