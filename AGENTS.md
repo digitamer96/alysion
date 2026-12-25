@@ -34,7 +34,7 @@ src/  (원본. 고칠 곳은 여기)
       _base/            마지막 성공 빌드의 원본 사본(재정렬 기준, 빌드가 자동 갱신)
     site-src/         template.html(화면), deck.html(덱 페이지), ui.json(화면 문구 {키:{ja,en,ko}}),
                       extra.json(별칭·공식 덱 코드·커뮤니티 덱 등), matchups.json(상성표), popup.json,
-                      sim-matrix.json, tier-history.json, pool.json(카드풀 790장), card-effects.json(대전 연습 자료 db.json 에 없는 카드 463장의 효과 요약 일·영·한. 새 팩 카드도 여기에 추가. 빌드 때 공개용 pool.json 에 붙음), 404.html, og.jpg
+                      sim-matrix.json, tier-history.json, pool.json(카드풀 790장), card-effects.json(대전 연습 자료 db.json 에 없는 카드 457장의 효과 요약 일·영·한. 새 팩 카드도 여기에 추가. 빌드 때 공개용 pool.json 에 붙음), 404.html, og.jpg
     pool-build.js, pool-src/  카드풀 만들기(digimoncard.io API·Game8)
   userdecks/        Supabase 게시판 SQL (관리 토큰 값은 저장소에 없음)
   stats/gc-fetch.py GoatCounter 방문 통계 읽기

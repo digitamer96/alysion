@@ -1938,5 +1938,37 @@
  "[진화시] Lv4 이하 상대 디지몬 1체를 패로. 그 디지몬의 진화원은 폐기. [공격시][턴 1회] 내 패가 8장 이상이면 이 디지몬을 액티브로.": [
   "[When Digivolving] Return 1 of your opponent's Lv.4 or lower Digimon to the hand. Trash its digivolution cards. [When Attacking][Once Per Turn] If you have 8 or more cards in your hand, unsuspend this Digimon.",
   "[進化時] Lv.4以下の相手のデジモン1体を手札に戻す。そのデジモンの進化元は破棄する。[アタック時][ターンに1回] 自分の手札が8枚以上なら、このデジモンをアクティブにする。"
+ ],
+ "[진화시] 이번 턴 이 디지몬은 시큐리티 어택 +1. [내 턴] 이 디지몬이 체크한 옵션 카드의 [시큐리티] 효과는 발동하지 않음.": [
+  "[When Digivolving] This Digimon gets Security Attack +1 for the turn. [Your Turn] The [Security] effects of Option cards this Digimon checks don't activate.",
+  "[進化時] このターンの間、このデジモンはセキュリティアタック+1。[自分のターン] このデジモンがチェックしたオプションカードの[セキュリティ]効果は発揮しない。"
+ ],
+ "[메인] 메모리 +2. 이번 턴 종료 시 메모리 -2.": [
+  "[Main] Memory +2. At the end of the turn, Memory -2.",
+  "[メイン] メモリー+2。このターン終了時、メモリー-2。"
+ ],
+ "[시큐리티 어택 +2] [공격시] 메모리 -5.": [
+  "[Security Attack +2] [When Attacking] Memory -5.",
+  "[セキュリティアタック+2] [アタック時] メモリー-5。"
+ ],
+ "[진화시] 진화원에 이름에 「메탈그레이몬」이 들어간 디지몬이 있으면 DP 4000 이하 상대 디지몬 1체를 소멸.": [
+  "[When Digivolving] If a Digimon card with “MetalGreymon” in its name is in this Digimon's digivolution cards, delete 1 of your opponent's Digimon with 4000 DP or less.",
+  "[進化時] 進化元に名称に「メタルグレイモン」を含むデジモンカードがあるなら、DP4000以下の相手のデジモン1体を消滅させる。"
+ ],
+ "[등장시] 패에서 「아구몬」이나 「파피몬」 1장을 코스트 없이 등장시킬 수 있음. [메인] 내 디지몬이 이름에 「그레이몬」·「가루몬」·「오메가몬」이 들어간 패의 디지몬으로 진화할 때 이 테이머를 레스트 → 진화 코스트 -1. [시큐리티] 코스트 없이 등장.": [
+  "[On Play] You may play 1 “Agumon” or “Gabumon” from your hand without paying the cost. [Main] When one of your Digimon would digivolve into a Digimon card in your hand with “Greymon”, “Garurumon” or “Omnimon” in its name, by suspending this Tamer, reduce the digivolution cost by 1. [Security] Play this card without paying the cost.",
+  "[登場時] 手札から「アグモン」か「ガブモン」1枚をコストを支払わずに登場できる。[メイン] 自分のデジモンが、名称に「グレイモン」「ガルルモン」「オメガモン」のどれかを含む手札のデジモンカードに進化するとき、このテイマーをレストさせることで、進化コスト-1。[セキュリティ] このカードをコストを支払わずに登場させる。"
+ ],
+ "[내 턴] 진화원 2장마다 이 디지몬은 시큐리티 어택 +1.": [
+  "[Your Turn] This Digimon gets Security Attack +1 for every 2 of its digivolution cards.",
+  "[自分のターン] このデジモンが持つ進化元2枚ごとに、このデジモンはセキュリティアタック+1。"
+ ],
+ "소멸시킬 DP 4000 이하 상대 디지몬": [
+  "Opponent's Digimon with 4000 DP or less to delete",
+  "消滅させるDP4000以下の相手のデジモン"
+ ],
+ "코스트 없이 등장시킬 아구몬이나 파피몬": [
+  "Agumon or Gabumon to play without paying the cost",
+  "コストなしで登場させるアグモンかガブモン"
  ]
 }
