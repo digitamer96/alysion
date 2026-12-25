@@ -24,5 +24,5 @@
 1. `db.json` 에 카드를 넣습니다(코스트·DP·진화 조건은 카드 그림으로 확인. Game8 에는 두 번째 진화 조건이 빠진 카드가 있음. 예: BT5-056).
 2. `cards.js` 에 효과(`D["번호"]`)와 효과 글(`TX`)을 넣습니다. 비슷한 효과의 카드를 찾아 같은 함수를 씁니다. 육성 에어리어에서는 [진화시] 효과가 발동하지 않습니다.
 3. `site-src/card-effects.json` 에서 그 카드를 빼고, 그 안의 일·영 글은 `i18n/sim/cards.json` 으로 옮깁니다.
-4. `ui.js` 규칙 도움말의 '카드 327장' 숫자와 번역을 고칩니다.
+4. `ui.js` 규칙 도움말의 '카드 333장' 숫자와 번역을 고칩니다.
 5. 시험(`qa-checklist.md` 의 rules·bd05·stress·simplay) → `node src/board/sim-src/build-sim.js` → 빌드.

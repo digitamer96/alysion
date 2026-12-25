@@ -494,6 +494,17 @@ function makeDefs(X) {
     D[no] = { use: async ctx => { await revealPick(ctx, 4, [{ test: c => isType(c, "digimon") && C(c).colors.includes(color), title: name }]); X.putOption(ctx.G, ctx.p, ctx.card); }, security: async ctx => { X.putOption(ctx.G, ctx.p, ctx.card); },
       delay: { label: "메모리 +2", run: async ctx => memAdd(ctx.G, ctx.p, 2) }, aiOpt: () => 16 };
 
+  /* 2026-12-25 빨강 워그레이몬 덱 */
+  D["BT1-114"] = { sa: () => 2, onAttack: async ctx => memAdd(ctx.G, ctx.p, -5), idp: ctx => T(ctx) ? 3000 : 0 };
+  D["BT5-015"] = { onEvo: async ctx => { if (srcs(ctx.self).some(c => isType(c, "digimon") && hasName(c, "メタルグレイモン"))) await delOpp(ctx, s => dpOf(ctx.G, s) <= 4000, "소멸시킬 DP 4000 이하 상대 디지몬"); }, idp: ctx => T(ctx) && greyOmega(top(ctx.self)) ? 2000 : 0 };
+  D["BT1-025"] = { onEvo: async ctx => buff(ctx, ctx.self, { sa: 1 }, "시큐리티 어택 +1"), noOptSec: true }; // 체크한 옵션의 [시큐리티] 무효 → core.js securityCheck
+  D["ST1-11"] = { sa: ctx => T(ctx) ? Math.floor(srcs(ctx.self).length / 2) : 0 };
+  // 노키아: 이름은 일본어 이름으로 확인(공식 Q&A). 배틀 에어리어의 디지몬이 진화할 때만
+  D["BT5-092"] = { ...secPlay, evoCut: card => ["グレイモン", "ガルルモン", "オメガモン"].some(n => hasName(card, n)),
+    onPlay: async ctx => { await playFromHand(ctx, c => isJp(c, "アグモン", "ガブモン"), "코스트 없이 등장시킬 아구몬이나 파피몬"); } };
+  D["BT1-090"] = { use: async ctx => { await memAdd(ctx.G, ctx.p, 2); P(ctx).eot.push(async () => { await memAdd(ctx.G, ctx.p, -2); }); },
+    // 메모리 2가 있어야 상대에게 넘기지 않고 진화할 수 있을 때만
+    aiOpt: ({ G, p }) => { const m = memOf(G, p); return X.legalActions(G, p).some(a => a.type === "evo" && C(a.card).lv >= 5 && a.cost > m && a.cost <= m + 2) ? 60 : -20; } };
   // 효과 글(k 본문, ki 진화원). 카드 그림의 일본어 원문을 보고 정리한 것
   const TX = {
     "BD5-001": ["", "[내 턴] 다른 내 디지몬이 없는 동안, 특징 「마인형」을 가진 이 디지몬의 DP +2000."],
@@ -610,6 +621,12 @@ function makeDefs(X) {
     "ST8-06": ["[시큐리티] 배틀이 끝나면 이 카드를 코스트 없이 등장. [등장시] 2드로우.", ""],
     "ST8-08": ["≪재밍≫.", "[내 턴] 내 패가 8장 이상인 동안 이 디지몬은 시큐리티 어택 +1."],
     "ST8-10": ["[진화시] Lv4 이하 상대 디지몬 1체를 패로. 그 디지몬의 진화원은 폐기. [공격시][턴 1회] 내 패가 8장 이상이면 이 디지몬을 액티브로.", ""],
+    "BT1-025": ["[진화시] 이번 턴 이 디지몬은 시큐리티 어택 +1. [내 턴] 이 디지몬이 체크한 옵션 카드의 [시큐리티] 효과는 발동하지 않음.", ""],
+    "BT1-090": ["[메인] 메모리 +2. 이번 턴 종료 시 메모리 -2.", ""],
+    "BT1-114": ["[시큐리티 어택 +2] [공격시] 메모리 -5.", "[내 턴] 이 디지몬의 DP +3000."],
+    "BT5-015": ["[진화시] 진화원에 이름에 「메탈그레이몬」이 들어간 디지몬이 있으면 DP 4000 이하 상대 디지몬 1체를 소멸.", "[내 턴] 이 디지몬 이름에 「그레이몬」이나 「오메가몬」이 들어가는 동안 DP +2000."],
+    "BT5-092": ["[등장시] 패에서 「아구몬」이나 「파피몬」 1장을 코스트 없이 등장시킬 수 있음. [메인] 내 디지몬이 이름에 「그레이몬」·「가루몬」·「오메가몬」이 들어간 패의 디지몬으로 진화할 때 이 테이머를 레스트 → 진화 코스트 -1. [시큐리티] 코스트 없이 등장.", ""],
+    "ST1-11": ["[내 턴] 진화원 2장마다 이 디지몬은 시큐리티 어택 +1.", ""],
   };
   for (const [no, [k, ki]] of Object.entries(TX)) D[no] = { ...D[no], ...(k || !ki ? { k: k || "효과 없음" } : {}), ...(ki ? { ki } : {}) };
 

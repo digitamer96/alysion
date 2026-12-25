@@ -1139,10 +1139,6 @@
   "Rules: based on Game8's \"対戦のルールと流れ\" (battle rules and flow, Alysion) and the Digimon Card Game comprehensive rules. 50-card main deck and Digi-Eggs, 1 mulligan, 5 security cards, no draw or attack on the first player's first turn, memory gauge (the turn ends when it moves to the opponent's side; passing gives the opponent 3), breeding area (hatch, move), digivolve bonus draw, Blocker, Jamming, Piercing, Rush, Reboot, Retaliation, Blitz, Delay, security checks and security effects, and losing by deck-out.",
   "ルール: Game8「対戦のルールと流れ」(アリシオン)とデジモンカードゲーム総合ルール準拠。メイン50枚・デジタマ、マリガン1回、セキュリティ5枚、先攻1ターン目はドロー・アタックなし、メモリーゲージ(相手側に移るとターン終了、パス時は相手3)、育成エリア(孵化・移動)、進化ボーナスドロー、ブロッカー・ジャミング・貫通・速攻・再起動・道連れ・進撃・ディレイ、セキュリティチェック・セキュリティ効果、デッキ切れ敗北。"
  ],
- "카드 효과: 덱 레시피에 쓰이는 카드 327장을 Game8 카드 페이지 원문 기준으로 넣었습니다. 아직 넣지 않은 카드가 있는 덱은 고를 수 없습니다. 카오스몬 계열·페닉스몬은 Game8 표기 오류라 평가문 기준으로 진화 조건을 고쳤고, 카오스몬(BT4-090)의 진화 색은 추정입니다.": [
-  "Card effects: 327 cards used in the deck recipes are implemented from the card text on Game8's card pages. Decks with cards we haven't added yet can't be picked. The Chaosmon line and Phoenixmon have errors on Game8, so their digivolution requirements were corrected from the review text; Chaosmon (BT4-090)'s digivolution color is a guess.",
-  "カード効果: デッキレシピで使うカード327枚を、Game8のカードページの原文をもとに実装しました。まだ入っていないカードがあるデッキは選べません。カオスモン系・ホウオウモンはGame8の表記ミスのため評価文をもとに進化条件を直しており、カオスモン(BT4-090)の進化色は推定です。"
- ],
  "진화한 뒤 메모리가 상대 쪽 1 이상이면, 턴이 끝나기 전에 이 디지몬으로 바로 공격할 수 있어요.": [
   "After digivolving, if the memory is at 1 or more on your opponent's side, this Digimon can attack right away before your turn ends.",
   "進化した後、メモリーが相手側の1以上なら、ターンが終わる前にこのデジモンですぐアタックできます。"
@@ -1166,5 +1162,9 @@
  "카드 효과 때문에 지금은 공격할 수 없어요.": [
   "A card effect stops this Digimon from attacking right now.",
   "カードの効果で、今はアタックできません。"
+ ],
+ "카드 효과: 덱 레시피에 쓰이는 카드 333장을 Game8 카드 페이지 원문 기준으로 넣었습니다. 아직 넣지 않은 카드가 있는 덱은 고를 수 없습니다. 카오스몬 계열·페닉스몬은 Game8 표기 오류라 평가문 기준으로 진화 조건을 고쳤고, 카오스몬(BT4-090)의 진화 색은 추정입니다.": [
+  "Card effects: 333 cards used in the deck recipes are implemented from the card text on Game8's card pages. Decks with cards we haven't added yet can't be picked. The Chaosmon line and Phoenixmon have errors on Game8, so their digivolution requirements were corrected from the review text; Chaosmon (BT4-090)'s digivolution color is a guess.",
+  "カード効果: デッキレシピで使うカード333枚を、Game8のカードページの原文をもとに実装しました。まだ入っていないカードがあるデッキは選べません。カオスモン系・ホウオウモンはGame8の表記ミスのため評価文をもとに進化条件を直しており、カオスモン(BT4-090)の進化色は推定です。"
  ]
 }

@@ -431,6 +431,9 @@ function legalActions(G, p) {
       const where = P.raise === e.st ? "육성" : (e.tamer ? "테이머" : "배틀");
       const fromName = e.tamer ? krName(e.st.card) : krName(top(e.st));
       acts.push({ id: `evo:${c.uid}>${e.st.uid}`, type: "evo", card: c, st: e.st, cost: e.cost, fused: e.fused, tamer: !!e.tamer, label: `${fromName}(${where}) → ${krName(c)} 진화 (코스트 ${e.cost} → 메모리 ${m - e.cost})` });
+      // 노키아: 배틀 에어리어의 디지몬이 진화할 때 테이머를 레스트해 코스트를 1씩 줄임
+      const cut = !e.tamer && !e.noCut && P.field.includes(e.st) ? P.tamers.filter(t => !t.sus && D(t.card).evoCut && D(t.card).evoCut(c)) : [];
+      for (let n = 1; n <= cut.length && n <= e.cost; n++) acts.push({ id: `evoC${n}:${c.uid}>${e.st.uid}`, type: "evo", cut: cut.slice(0, n), card: c, st: e.st, cost: e.cost - n, fused: e.fused, label: `${fromName}(${where}) → ${krName(c)} 진화 (${krName(cut[0].card)}${n > 1 ? " ×" + n : ""} 레스트, 코스트 ${e.cost - n} → 메모리 ${m - e.cost + n})` });
       const dc = D(c);
       const others = P.field.filter(s => s !== e.st && !s.sus);
       if (dc.absorb && !e.noCut && others.length && e.cost > 0) { const cost = Math.max(0, e.cost - dc.absorb); acts.push({ id: `evoA:${c.uid}>${e.st.uid}`, type: "evo", absorb: dc.absorb, card: c, st: e.st, cost, label: `${fromName} → ${krName(c)} 흡수 진화 (디지몬 1체 레스트, 코스트 ${cost})` }); }
@@ -513,6 +516,7 @@ async function doAction(G, p, act, hint = null) {
       if (r) { suspend(G, r, act.hidden ? "숨겨진 힘" : "흡수 진화"); await emit(G, "suspended", { st: r }); }
       if (act.hidden) P.hidden = -1;
     }
+    for (const tm of act.cut || []) suspend(G, tm, "진화 코스트 -1");
     P.hand.splice(P.hand.indexOf(c), 1); setMem(G, p, memOf(G, p) - act.cost);
     if (act.tamer) { // 테이머 → 디지몬
       P.tamers.splice(P.tamers.indexOf(st), 1);
@@ -662,8 +666,9 @@ async function securityCheck(G, p, st, n) {
       if (after) { log(G, `${krName(c)} 시큐리티 효과 발동`, "eff", o); await putDigimon(G, o, c, { free: true }); }
       if (dead) break;
     } else {
-      const d = D(c);
-      if (d.security) { log(G, `${krName(c)} 시큐리티 효과 발동`, "eff", o); await d.security({ G, p: o, o: p, self: null, card: c, sec: true }); }
+      const d = D(c), mute = cc.type === "option" && myTurn(G, p) && inField(G, st) && !!D(top(st)).noOptSec; // 워그레이몬 BT1-025
+      if (mute) { log(G, `${krName(top(st))} 효과로 ${krName(c)}의 [시큐리티] 효과는 발동하지 않음`, "eff", p); O.trash.push(c); }
+      else if (d.security) { log(G, `${krName(c)} 시큐리티 효과 발동`, "eff", o); await d.security({ G, p: o, o: p, self: null, card: c, sec: true }); }
       else O.trash.push(c);
       if (cc.type === "option" && !O.hand.includes(c) && !O.trash.includes(c) && !inPlayOpt(G, o, c)) O.trash.push(c);
       if (cc.type === "tamer" && !O.tamers.some(t => t.card === c) && !O.trash.includes(c) && !O.hand.includes(c)) O.trash.push(c);
