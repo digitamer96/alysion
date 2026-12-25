@@ -1510,11 +1510,12 @@
     "greymon-aggro": "A",
     "alphorce": "A",
     "diaboromon": "B",
-    "yukinamon": "B",
     "tactimon": "B",
     "zephagamon": "B",
     "ancientgaruru": "B",
     "wargreymon": "B",
+    "wargreymon-red": "B",
+    "yukinamon": "C",
     "hexeblaumon": "C",
     "dbrigade": "C",
     "rubius": "C",
@@ -1673,6 +1674,11 @@
      "ja": "青オメガモン",
      "en": "Blue Omnimon",
      "ko": "파랑 오메가몬"
+    },
+    "wargreymon-red": {
+     "ja": "赤ウォーグレイモン",
+     "en": "Red WarGreymon",
+     "ko": "빨강 워그레이몬"
     }
    }
   }

@@ -352,33 +352,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/diaboromon.html"/>
   </url>
   <url>
-    <loc>https://digitamer96.github.io/alysion/deck/yukinamon.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/yukinamon-en.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/yukinamon-ko.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
-  </url>
-  <url>
-    <loc>https://digitamer96.github.io/alysion/deck/yukinamon-en.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/yukinamon-en.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/yukinamon-ko.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
-  </url>
-  <url>
-    <loc>https://digitamer96.github.io/alysion/deck/yukinamon-ko.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/yukinamon-en.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/yukinamon-ko.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
-  </url>
-  <url>
     <loc>https://digitamer96.github.io/alysion/deck/tactimon.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
@@ -485,6 +458,60 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-en.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-ko.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/wargreymon-red.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/yukinamon.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/yukinamon-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/yukinamon-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/yukinamon-en.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/yukinamon-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/yukinamon-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/yukinamon-ko.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/yukinamon-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/yukinamon-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/yukinamon.html"/>
   </url>
   <url>
     <loc>https://digitamer96.github.io/alysion/deck/hexeblaumon.html</loc>
