@@ -12,6 +12,7 @@
   - 로드나이트몬 416(1위), 시큐컨 127(2위), 황녹 어그로 = Yellow/Green Rookie Rush 72(3위), 초록 니즈헤그몬 55(4위), 샤우트몬 DX 50(5위), 디아블로몬 35(6위), 황제드라몬 33(7위), 다색 궁극체 컨트롤 = RagnaLoardmon 23(8위), 리리스몬 21(9위), 설녀몬 18(11위)
   - 카오스듀크몬 15(12위): 'Omnimon' 23에 다른 즈왈트 덱과 섞여 있어, 카드 페이지 https://cardnexus.app/digimon/cards/BT5-081 의 시즌 2 마스터 목록에서 직접 셈(주소가 `omnimon-zwart` 이고 제목이 Purple Lilithmon 이 아닌 덱 14 + Purple ChaosGallantmon 1). 'Omnimon' 줄 자체는 순위에 넣지 않음
   - 그레이몬 어그로 = Red Magnadramon 10 + Red Greymon Aggro 1, 청록 어그로 = Blue Puppetmon 8 + Blue/Green Puppetmon 2, 노랑 워그레이몬 9
+  - **12/25 낮부터 CardNexus가 몇 덱을 한 줄로 합침**: 로드나이트몬+노랑 워그레이몬, 설녀몬+헥세블라우몬, 'Purple Omnimon Zwart'(리리스몬+카오스듀크몬). 카드 페이지(헥세블라우몬 BT5-032, 카오스듀크몬 BT5-081)에서 세어 빼고, 10위 경계에서 1~3개 차이면 보류
   - Red WarGreymon·Red ShineGreymon 등 사이트에 없는 덱은 순위에서만 셉니다.
   - 숫자 갱신 도구(Claude 공유 폴더): `tools/tier-update.py`, `tools/tier-meta.py`, 배포 뒤 `tools/sync-to-shared.py`
 - **다시 넣을 출처**: Gamerch, 디지몬 카드 가이드, Game8 영문(557342), stashgg, dtcg.app 은 5탄 카드가 든 티어표로 갱신되는 날부터 같은 비중으로 더합니다. 디시 시즌 2 마스터 글은 30개가 넘기 전에는 참고만 합니다.
