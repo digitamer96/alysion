@@ -71,7 +71,7 @@
 "decks/11/name": ["Black Diaboromon","黒ディアボロモン"],
 "decks/11/type": ["Token / Rush combo","トークン・速攻コンボ"],
 "decks/11/cp": ["Not listed","記載なし"],
-"decks/11/trustNote": ["The main recipe is a Season 2 Master list from CardNexus (12/24). The previous recipe is in the samples. Game8 puts it in Tier 3 (12/25). Counting the Armageddemon builds, it's the 7th most common deck among Season 2 Master lists. We rewrote the guide from the card effects.","基本レシピは、CardNexusに載ったシーズン2のマスターデッキ（12/24）です。以前のレシピは見本に入れています。Game8の評価はTier3です（12/25）。アーマゲモン型も合わせると、シーズン2のマスターデッキで7番目に多いデッキです。回し方は、カードの効果をもとに当サイトが書き直しました。"],
+"decks/11/trustNote": ["The main recipe is a Season 2 Master list from CardNexus (12/24). The samples include the new pack 5 recipe Game8 posted on 12/25. Game8 puts it in Tier 3 (12/26). Counting the Armageddemon builds, it's the 7th most common deck among Season 2 Master lists. We rewrote the guide from the card effects.","基本レシピは、CardNexusに載ったシーズン2のマスターデッキ（12/24）です。見本には、Game8が12/25に載せた第5弾のレシピを入れています。Game8の評価はTier3です（12/26）。アーマゲモン型も合わせると、シーズン2のマスターデッキで7番目に多いデッキです。回し方は、カードの効果をもとに当サイトが書き直しました。"],
 "decks/11/summary": ["Build up Diaboromon Tokens, then finish with a Rush attack from Armageddemon at a play cost of just 3, or one huge hit from Diaboromon (P-016).","ディアボロモンのトークンを増やし、登場コスト3で出せるアーマゲモンの速攻や、P-016のディアボロモンの一撃で決めるデッキ。"],
 "decks/11/src/0/0": ["CardNexus Season 2 Master list","CardNexus シーズン2マスターデッキ"],
 "decks/11/mulligan": ["<b>Must keep:</b> Keramon (BT5-059) or Keramon (P-013), plus Kurisarimon (BT5-063). <b>Nice to have:</b> Arata Sanada, Infermon (BT5-067). <b>Not urgent:</b> Armageddemon, Diaboromon (P-016). <b>Mulligan if:</b> you have no Keramon.","<b>必ずキープ：</b>ケラモン（BT5-059）かケラモン（P-013）、クリサリモン（BT5-063）。<b>あると良い：</b>真田アラタ、インフェルモン（BT5-067）。<b>急がない：</b>アーマゲモン、ディアボロモン（P-016）。<b>引き直す手札：</b>ケラモンが1枚もない手札。"],
@@ -98,10 +98,9 @@
 "decks/11/vs/1/1": ["Each digivolution into Diaboromon makes 2 Tokens. If you can remove a Tamer, do it now.","ディアボロモンに進化するたび、トークンが2体ずつ出ます。テイマーを倒せるカードがあれば、すぐ使いましょう。"],
 "decks/11/vs/2/0": ["You want to digivolve into a Level 7","自分がLv7へ進化したいとき"],
 "decks/11/vs/2/1": ["With Armageddemon in play, its When Digivolving effect won't work. Remove Armageddemon first.","アーマゲモンがいると、進化時効果は発揮されません。先にアーマゲモンをどかしましょう。"],
-"decks/11/variants/0/name": ["Previous main recipe (before pack 5)","以前の基本レシピ（第5弾の前）"],
-"decks/11/variants/0/src/0": ["Game8 deck recipe","Game8 デッキレシピ"],
+"decks/11/variants/0/name": ["Game8 12/25 version","Game8 12/25版"],
 "decks/11/votes/1/0": ["CardNexus Master-rank tally","CardNexus マスター集計"],
-"decks/9/votes/1/2": ["21 of 1900 Season 2 Master lists (#16)","シーズン2のマスターデッキ1900個中21個（16位）"],
-"decks/10/votes/1/2": ["12 of 1900 Season 2 Master lists (tied #21)","シーズン2のマスターデッキ1900個中12個（同率21位）"],
-"decks/11/votes/1/2": ["65 of 1900 Season 2 Master lists (#7)","シーズン2のマスターデッキ1900個中65個（7位）"]
+"decks/9/votes/1/2": ["22 of 1972 Season 2 Master lists (#16)","シーズン2のマスターデッキ1972個中22個（16位）"],
+"decks/10/votes/1/2": ["12 of 1972 Season 2 Master lists (#22)","シーズン2のマスターデッキ1972個中12個（22位）"],
+"decks/11/votes/1/2": ["66 of 1972 Season 2 Master lists (#7)","シーズン2のマスターデッキ1972個中66個（7位）"]
 }
