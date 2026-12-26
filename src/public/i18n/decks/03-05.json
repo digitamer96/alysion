@@ -2,7 +2,6 @@
 "decks/3/name": ["Green Nidhoggmon","緑ニーズヘッグモン"],
 "decks/3/type": ["Digi-Burst control","デジバーストコントロール"],
 "decks/3/cp": ["Not listed","記載なし"],
-"decks/3/trustNote": ["The main recipe is Game8's post-BD-05 version (checked 12/24). The previous recipe is in the samples. We rewrote the guide for pack 5 from Game8's article and the card effects.","基本レシピは、Game8の第5弾以降の版（12/24確認）です。以前のレシピは見本に入れています。回し方は、Game8の攻略とカードの効果をもとに、第5弾に合わせて書き直しました。"],
 "decks/3/summary": ["A green deck that races to Level 6 with Digisorption, then sends the opponent's whole board to the bottom of the deck or locks it down.","吸収進化で素早くLv6まで上がり、相手の盤面をまとめてデッキの下へ戻したり、動けなくしたりする緑デッキ。"],
 "decks/3/src/0/0": ["Game8 deck recipe","Game8 デッキレシピ"],
 "decks/3/mulligan": ["<b>Must keep:</b> A green Level 3, plus Weedmon or Vegiemon. <b>Nice to have:</b> Blossomon, Mimi Tachikawa. <b>Not urgent:</b> Chaosmon, a second Nidhoggmon. <b>Mulligan if:</b> you have no Level 3, or only Level 5s and up.","<b>必ずキープ：</b>緑のLv3、ザッソーモンかベジーモン。<b>あると良い：</b>ブロッサモン、太刀川ミミ。<b>急がない：</b>カオスモン、2枚目のニーズヘッグモン。<b>引き直す手札：</b>Lv3が1枚もない手札、Lv5以上ばかりの手札。"],
@@ -32,7 +31,7 @@
 "decks/3/vs/2/1": ["That's fuel for Digisorption. Delete it first to slow them down a turn.","吸収進化の材料です。先に倒せば1ターン遅らせられます。"],
 "decks/3/variants/0/name": ["CardNexus Season 2 Master list (12/23)","CardNexus シーズン2マスターデッキ（12/23）"],
 "decks/3/variants/0/cp": ["Not listed","記載なし"],
-"decks/3/variants/1/name": ["Game8 12/24 version","Game8 12/24版"],
+"decks/3/variants/1/cp": ["Not listed","記載なし"],
 "decks/3/variants/2/name": ["Gamerch sample","Gamerch 見本"],
 "decks/3/variants/3/name": ["elpisoul sample (same as Game8's 11/27 version)","elpisoul 見本（Game8の11/27版と同じ）"],
 "decks/3/variants/4/name": ["DCinside Master-rank sample","DCinside マスター到達見本"],
@@ -121,7 +120,9 @@
 "decks/5/votes/3/2": ["Tier1 (rated before pack 5, not scored)","Tier1（第5弾より前の評価なので、点数に含めません）"],
 "decks/5/votes/4/0": ["Digimon Card Guide","デジモンカードガイド"],
 "decks/5/votes/4/2": ["Tier2 (rated before pack 5, not scored)","Tier2（第5弾より前の評価なので、点数に含めません）"],
-"decks/3/votes/1/2": ["147 of 2490 Season 2 Master lists (#4)","シーズン2のマスターデッキ2490個中147個（4位）"],
-"decks/4/votes/1/2": ["135 of 2490 Season 2 Master lists (#5)","シーズン2のマスターデッキ2490個中135個（5位）"],
-"decks/5/votes/1/2": ["55 of 2490 Season 2 Master lists (#9)","シーズン2のマスターデッキ2490個中55個（9位）"]
+"decks/3/votes/1/2": ["184 of 3146 Season 2 Master lists (#4)","シーズン2のマスターデッキ3146個中184個（4位）"],
+"decks/4/votes/1/2": ["170 of 3146 Season 2 Master lists (#5)","シーズン2のマスターデッキ3146個中170個（5位）"],
+"decks/5/votes/1/2": ["64 of 3146 Season 2 Master lists (tied #8)","シーズン2のマスターデッキ3146個中64個（同率8位）"],
+"decks/3/trustNote": ["The main recipe is Game8's 12/24 evening version. It hasn't changed for over two days, and recent Season 2 Master lists also run more Lotosmon and Rafflesimon, so we made it the main recipe on 12/27. It differs from the previous one by 4 cards, and the previous one is in the samples. The play guide is based on Game8's guide and the card effects.","基本レシピはGame8の12/24夜の版です。2日以上変わらず、最近のシーズン2マスターデッキもロトスモンとラフレシモンを増やしているため、12/27に基本レシピにしました。前のレシピとの違いは4枚で、前のレシピは見本にあります。回し方はGame8の攻略とカード効果をもとにまとめました。"],
+"decks/3/variants/1/name": ["Previous main recipe (Game8 12/24, first version)","以前の基本レシピ（Game8 12/24最初の版）"]
 }
