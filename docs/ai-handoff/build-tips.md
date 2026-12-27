@@ -4,7 +4,7 @@
 - 덱 i 의 번역 파일: `i18n/decks/00-02 · 03-05 · 06-08 · 09-11 · 12-28`. meta 키는 `meta.tr.json`.
 - 숫자만 바뀐 문구(마스터 집계 303→323덱, 날짜)는 어제 공개본(`en.html`·`index.html`)에서 같은 문장을 찾아 숫자만 고치면 빠름. 형식: "N of 323 Master-rank decks (#R)" / "マスター到達デッキ323個中N個（R位）", 공동 = tied #R / 同率R位.
 - 원문 끝에 문장이 덧붙으면 기존 번역 키가 사라짐 → 어제 공개본에서 그 문장 번역을 가져와 뒤에 새 번역만 이어 붙이기.
-- 한국어 문구를 직접 고칠 땐 `board/decks.json` 과 `public/i18n/_base/decks.json` 을 같이 고치고, `i18n/decks/*.json` 의 같은 키 `[en, ja]` 도 바꿔야 번역 키가 안 날아감. 매일 바뀌는 원문 다듬기는 `i18n/ko-fix.json` 사용.
+- 한국어 문구를 직접 고칠 땐 `board/decks.json` 과 `public/i18n/_base/decks.json` 을 같이 고치고, `i18n/decks/*.json` 의 같은 키 `[en, ja]` 도 바꿔야 번역 키가 안 날아감. 갱신 때마다 바뀌는 원문 다듬기는 `i18n/ko-fix.json` 사용.
 - 빌드가 실패해도 `site-src/tier-history.json` 에 새 덱 이름이 한국어로 ja/en 에 저장될 수 있음 → 번역 후 그 names 항목을 지우고 다시 빌드.
 - 원본 배열(덱·log)에 항목이 끼어들면 번호 키 번역이 밀림 → `i18n-remap.js` 가 `_base` 와 비교해 자동 재정렬. 이상하면 어제 공개본의 data-meta/data-decks 에서 번역을 다시 뽑아 복원.
 - 문구 자동 검사: `board/verify-decks.js` 의 BANNED(금지 문구), 본문 '이름(번호)' 일치, 레시피 밖 카드 경고. 새 오기 유형을 찾으면 BANNED에 추가.

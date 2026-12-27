@@ -1,9 +1,9 @@
-# 매일 08:44 (KST) — 유저 자작덱 게시판 1차 관리
+# 3일마다 08:44 (KST) — 유저 자작덱 게시판 1차 관리
 
 > Claude 예약 작업 "알리시온 유저 자작덱 게시판 매일 1차 관리"를 옮긴 것입니다(2026-12-18).
 > **관리 토큰은 저장소에 없습니다.** 운영자에게 받아 그 AI의 비밀 저장소(예: GitHub Actions secret `UD_MOD_TOKEN`)에만 두고, 요약·글·커밋 어디에도 적지 마세요.
 
-역할(운영자와 정함, 2026-12-11): AI는 매일 새 글을 보고 욕설·광고·장난 글 등 문제 글을 **숨기기까지만** 합니다. 최종 삭제는 운영자가 합니다. AI는 절대 삭제하지 않습니다. Supabase secret 키는 요구·사용하지 않습니다.
+역할(운영자와 정함, 2026-12-11): AI는 3일마다(2026-12-27부터, 매달 3·6·9…30일) 지난 점검 뒤 올라온 새 글을 보고 욕설·광고·장난 글 등 문제 글을 **숨기기까지만** 합니다. 최종 삭제는 운영자가 합니다. AI는 절대 삭제하지 않습니다. Supabase secret 키는 요구·사용하지 않습니다.
 
 준비: 진행 위치. Claude 쪽은 공유 폴더 `userdecks/moderation-state.json` 의 last_id(마지막으로 본 글 번호)를 씁니다. 저장할 곳이 없는 AI(Codex 등)는 `p_after: 0` 으로 전부 받고 `created_at` 이 최근 26시간 안인 글만 새 글로 봅니다.
 API 주소 https://znjueouphadmucakmaal.supabase.co , 헤더 `apikey: sb_publishable_Elsg5ooPeUE_4pVFAS8G1g_SjyxLPlb` (공개 키), `Content-Type: application/json`.
