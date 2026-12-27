@@ -4,7 +4,7 @@
 name: Daily update (Gemini)
 on:
   schedule:
-    - cron: '43 22 * * *'   # 매일 07:43 KST (= 22:43 UTC 전날)
+    - cron: '43 22 2-29/3 * *'   # 매달 3·6·9…30일 07:43 KST (= 22:43 UTC 전날)
   workflow_dispatch: {}
 permissions:
   contents: write

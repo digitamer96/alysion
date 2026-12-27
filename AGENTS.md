@@ -17,7 +17,7 @@
   index.html en.html ko.html  deck/  sim.js sim-en.js sim-ko.js  cards/(카드 이미지 790장)
   pool.json sitemap.xml 404.html og.jpg .nojekyll README.md
 src/  (원본. 고칠 곳은 여기)
-  board/            한국어 원본 데이터 (매일 갱신 대상)
+  board/            한국어 원본 데이터 (3일마다 갱신 대상)
     decks.json        덱 데이터: tier, votes(출처별 평가), eggs/main 레시피, variants(견본), code(덱 코드), 설명 필드
     meta.json         갱신 시각·환경 메모·log(변동 기록)·tierSources·tierBasis·patch(패치노트)·spend(과금)
     glossary.json     용어 사전            kr-official-names.json  카드 번호→한국어판 공식 이름
@@ -30,7 +30,7 @@ src/  (원본. 고칠 곳은 여기)
     i18n/             번역 사전. 형식 { "한국어 원문 또는 경로": ["영어", "일본어"] }  ← 배열 순서 주의 [en, ja]
       decks/*.json      덱 문구(00-02 … 12-28 = 덱 번호 구간)   meta.tr.json  메타·패치·과금
       glossary.tr.json  ui-template.tr.json  cardnames-en.json  swapnames.json  sim/*.json
-      ko-fix.json       한국어 문장 다듬기 {경로: [원문, 새 문장]} (원문은 매일 바뀌므로 직접 안 고침)
+      ko-fix.json       한국어 문장 다듬기 {경로: [원문, 새 문장]} (원문은 갱신 때마다 바뀌므로 직접 안 고침)
       _base/            마지막 성공 빌드의 원본 사본(재정렬 기준, 빌드가 자동 갱신)
     site-src/         template.html(화면), deck.html(덱 페이지), ui.json(화면 문구 {키:{ja,en,ko}}),
                       extra.json(별칭·공식 덱 코드·커뮤니티 덱 등), matchups.json(상성표), popup.json,
@@ -103,7 +103,9 @@ sh src/build-site.sh
 - 공개해도 되는 것: Supabase 주소와 publishable 키(`make-public.js` 의 `UD`), Google 인증 meta 태그.
 - 저장소에 없는 것(운영자에게 따로 받을 것): 게시판 관리 토큰(`mod-token.txt`), Supabase secret 키(받지 않는 것이 원칙), X·레딧 계정.
 
-## 6. 매일 자동 갱신 (현재 Claude 예약 작업이 수행)
+## 6. 자동 갱신: 3일마다 (현재 Claude 예약 작업이 수행)
+
+2026-12-27 운영자 결정으로 매일에서 **3일에 한 번**으로 바꿨습니다. 매달 3·6·9…27·30일에 아래 순서대로 돕니다(월말에서 다음 달 3일까지만 간격이 3~4일). 아래 다섯 작업 모두 같습니다. 문서 파일 이름의 `daily-` 는 링크가 끊기지 않게 그대로 둡니다.
 
 | 시각(KST) | 작업 | 자세한 절차 |
 |---|---|---|
@@ -113,8 +115,8 @@ sh src/build-site.sh
 | 08:44 | 유저 자작덱 게시판 1차 관리(문제 글 숨기기만, 삭제는 운영자) | `docs/ai-handoff/daily-3-moderation.md` |
 | 09:13 | 방문 통계(GoatCounter) 수집 | `docs/ai-handoff/daily-4-stats.md` |
 
-- **충돌 주의**: 지금은 Claude 쪽 공유 폴더가 원본이고, 매일 08:27에 저장소를 그 내용으로 맞춥니다. 다른 AI가 `src/` 를 고쳐 `main` 에 올리면, 다음 날 07:43·08:27 작업이 `import-from-repo.py` 로 먼저 가져옵니다(양쪽 다 바뀐 파일은 충돌로 남기고 손대지 않음). 그러니 **같은 날 같은 파일(특히 decks.json·meta.json)을 양쪽에서 고치지 마세요.** 다른 AI는 `src/` 만 고치고, 맨 위 빌드 결과물은 빌드로만 바꾸세요.
-- 매일 갱신을 다른 AI로 옮기는 방법·비용: `docs/ai-handoff/run-without-claude.md`.
+- **충돌 주의**: 지금은 Claude 쪽 공유 폴더가 원본이고, 갱신하는 날 08:27에 저장소를 그 내용으로 맞춥니다. 다른 AI가 `src/` 를 고쳐 `main` 에 올리면, 다음 갱신 날 07:43·08:27 작업이 `import-from-repo.py` 로 먼저 가져옵니다(양쪽 다 바뀐 파일은 충돌로 남기고 손대지 않음). 그러니 **같은 날 같은 파일(특히 decks.json·meta.json)을 양쪽에서 고치지 마세요.** 다른 AI는 `src/` 만 고치고, 맨 위 빌드 결과물은 빌드로만 바꾸세요.
+- 자동 갱신을 다른 AI로 옮기는 방법·비용: `docs/ai-handoff/run-without-claude.md`.
 
 ## 7. 작업 순서 체크리스트
 
