@@ -1796,8 +1796,30 @@ const SIM_MAKE_AI=makeAI;
     show();
   }
   function show() { root.hidden = false; document.body.style.overflow = "hidden"; if (G && G.phase !== "over") renderGame(); else if (G && G.phase === "over") renderOver(); else renderSetup(); }
-  function hide() { root.hidden = true; document.body.style.overflow = ""; closeSheet(); }
-  function leave() { if (pushed) { pushed = false; history.back(); setTimeout(() => { if (!root.hidden) hide(); }, 350); } else { hide(); try { history.replaceState(null, "", location.pathname + location.search); } catch (_) { } } }
+  function hide() { root.hidden = true; document.body.style.overflow = ""; closeZoom(); if (root.querySelector(".sc[data-back]")) closeSheet(); }
+  function leave() { const n = layN; layN = 0; if (pushed) { pushed = false; history.go(-1 - n); setTimeout(() => { if (!root.hidden) hide(); }, 350); } else { hide(); const clr = () => { try { history.replaceState(null, "", location.pathname + location.search); } catch (_) { } }; if (n) { window.addEventListener("popstate", clr, { once: true }); history.go(-n); } else clr(); } }
+
+
+
+  let layHold = false;
+  root.addEventListener("pointerdown", e => { layHold = e.pointerType !== "mouse"; }, true);
+  for (const ev of ["touchend", "touchcancel", "click"]) root.addEventListener(ev, () => { if (layHold) { layHold = false; laySync(); } }, true);
+  let layN = (history.state && history.state.simLay) || 0, layBusy = null;
+  const layOpen = () => root.hidden ? 0 : root.querySelectorAll(":scope>.zoom,:scope>.sc[data-back]").length;
+  function laySync() {
+    if (layBusy || layHold || location.hash !== "#sim" || root.hidden) return;
+    const n = layOpen();
+    try {
+      if (n > layN) while (layN < n) { history.pushState({ simLay: layN + 1 }, "", location.href); layN++; }
+      else if (n < layN) { const d = n - layN; layN = n; layBusy = setTimeout(() => { layBusy = null; laySync(); }, 400); history.go(d); }
+    } catch (_) { }
+  }
+  window.addEventListener("popstate", e => {
+    const own = !!layBusy; clearTimeout(layBusy); layBusy = null; layN = (e.state && e.state.simLay) || 0;
+    if (!own && location.hash === "#sim") while (layOpen() > layN) { if (root.querySelector(".zoom")) closeZoom(); else closeSheet(); }
+    laySync();
+  });
+  new MutationObserver(laySync).observe(root, { childList: true, attributes: true, attributeFilter: ["hidden"] });
   window.addEventListener("hashchange", () => { if (location.hash === "#sim") show(); else if (!root.hidden) { pushed = false; hide(); } });
   document.addEventListener("click", e => { const b = e.target.closest("[data-sim]"); if (b && !root.contains(b)) { e.preventDefault(); e.stopPropagation(); open(b.dataset.sim); } }, true);
   if (location.hash === "#sim") setTimeout(show, 0);
@@ -2140,7 +2162,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
 
   
   let sheetResolve = null;
-  function openSheet(html, onClose) { closeSheet(); const sc = document.createElement("div"); sc.className = "sc"; sc.innerHTML = `<div class="sh" role="dialog" aria-modal="true">${html}</div>`; root.appendChild(sc); sc.addEventListener("click", e => { if (e.target === sc && onClose) onClose(); }); return sc; }
+  function openSheet(html, onClose) { closeSheet(); const sc = document.createElement("div"); sc.className = "sc"; if (onClose) sc.dataset.back = ""; sc.innerHTML = `<div class="sh" role="dialog" aria-modal="true">${html}</div>`; root.appendChild(sc); sc.addEventListener("click", e => { if (e.target === sc && onClose) onClose(); }); return sc; }
   function closeSheet() { const s = root.querySelector(".sc"); if (s) s.remove(); }
   function cardInfo(card, st, big) {
     const c = C(card), d = D(card);
@@ -2382,7 +2404,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
     if (cc.type === "egg") return "デジタマは手札から使えません。";
     return "進化できるデジモン(レベル・色が合う)がいません。登場はいつでもできますが、メモリーが相手に渡ることがあります。";
   }
-  document.addEventListener("keydown", e => { if (e.key === "Escape" && !root.hidden) { if (root.querySelector(".zoom")) closeZoom(); else if (root.querySelector(".sc")) closeSheet(); } });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !root.hidden) { if (root.querySelector(".zoom")) closeZoom(); else if (root.querySelector(".sc[data-back]")) closeSheet(); } });
 })();
 
 })();

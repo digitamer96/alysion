@@ -1658,6 +1658,7 @@ function hideSheet(){$("#scrim").hidden=true;document.body.style.overflow="";hid
 function clearHash(){try{history.replaceState(null,"",location.pathname+location.search+(view==="tier"?"":"#"+view));}catch(_){}}
 let closeTm=null;
 function closeDeck(){
+  if(lbBusy)return;
   if(pushed){pushed=false;history.back();clearTimeout(closeTm);closeTm=setTimeout(()=>{if(!$("#scrim").hidden){hideSheet();clearHash();}},350);}
   else{hideSheet();clearHash();}
 }
@@ -1687,18 +1688,32 @@ function lbInfo(no,name){
   }
   return h;
 }
+/* the viewer owns one history entry (same address, state {lb,n}), so Back closes only the viewer.
+   Closing it any other way steps back over that entry; lbBusy = that step is still on its way */
+let lbPushed=false,lbBusy=false;
 function openLb(btn){
-  const no=btn.dataset.cardno;
-  if(!img(no)&&!CARDS.some(x=>x.no===no))return;
+  const no=btn.dataset.cardno,name=btn.dataset.name||"";
+  if(lbBusy||!showLb(no,name,btn))return;
+  /* "manual" until we are back: with an address like #cards the browser would jump to the top of the page */
+  try{history.scrollRestoration="manual";history.pushState({lb:no,n:name},"",location.href);lbPushed=true;}catch(_){lbPushed=false;}
+}
+function showLb(no,name,from){
+  if(!img(no)&&!CARDS.some(x=>x.no===no))return false;
   const lb=$("#lb");const im=lb.querySelector("img");
   if(img(no)){im.src=img(no);im.hidden=false;}else{im.removeAttribute("src");im.hidden=true;}
-  im.alt=btn.dataset.name||no;
-  lb.dataset.no=no;lb.querySelector(".info").innerHTML=lbInfo(no,btn.dataset.name);
+  im.alt=name||no;
+  lb.dataset.no=no;lb.querySelector(".info").innerHTML=lbInfo(no,name);
   /* a card outside the shipped list: fetch the pool, then fill in its text if the viewer still shows it */
-  if(!CARDS.some(x=>x.no===no))fullCards().then(()=>{if(!lb.hidden&&lb.dataset.no===no)lb.querySelector(".info").innerHTML=lbInfo(no,btn.dataset.name);});
-  lb.hidden=false;lbFrom=btn;$("#lb-x").focus({preventScroll:true});
+  if(!CARDS.some(x=>x.no===no))fullCards().then(()=>{if(!lb.hidden&&lb.dataset.no===no)lb.querySelector(".info").innerHTML=lbInfo(no,name);});
+  lb.hidden=false;lb.scrollTop=0;lbFrom=from;$("#lb-x").focus({preventScroll:true});
+  return true;
 }
-function closeLb(){$("#lb").hidden=true;if(lbFrom&&document.contains(lbFrom))lbFrom.focus({preventScroll:true});lbFrom=null;}
+function closeLb(){hideLb();if(lbPushed){lbPushed=false;lbBusy=true;history.back();setTimeout(()=>{lbBusy=false;},400);}}
+/* Back closes the viewer; Forward (or a reload while it was open) shows the same card again */
+window.addEventListener("popstate",e=>{const s=e.state;lbBusy=false;
+  setTimeout(()=>{if(!(history.state&&history.state.lb))history.scrollRestoration="auto";},50);
+  if(s&&s.lb){lbPushed=showLb(s.lb,s.n,null);}else{lbPushed=false;if(!$("#lb").hidden)hideLb();}});
+function hideLb(){$("#lb").hidden=true;if(lbFrom&&document.contains(lbFrom))lbFrom.focus({preventScroll:true});lbFrom=null;}
 let toastTm=null;
 function toast(msg){let t=$(".toast");if(!t){t=document.createElement("div");t.className="toast";t.setAttribute("role","status");document.body.appendChild(t);}t.textContent=msg;t.hidden=false;clearTimeout(toastTm);toastTm=setTimeout(()=>{t.hidden=true;},msg.length>40?5000:1800);}
 function copyText(txt,okMsg){
@@ -2178,7 +2193,9 @@ document.addEventListener("change",e=>{const t=e.target;
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
   const t=e.target;
-  if(t.closest("#lb")){if(t.closest("[data-open]")){const id=t.closest("[data-open]").dataset.open;closeLb();showDeck(id);return;}if(t.closest(".info")&&!t.closest("#lb-x"))return;closeLb();return;}
+  if(t.closest("#lb")){if(t.closest("[data-open]")){const id=t.closest("[data-open]").dataset.open;
+    /* the deck takes over the viewer's history entry, so Back from it returns to where the card was opened */
+    if(lbPushed&&location.hash!=="#"+id){hideLb();lbPushed=false;pushed=true;location.replace("#"+id);}else{closeLb();showDeck(id);}return;}if(t.closest(".info")&&!t.closest("#lb-x"))return;closeLb();return;}
   const na=t.closest("#snav a,[data-tab]");if(na&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();const v=na.dataset.nav||na.dataset.tab;if(v!==view){try{history.pushState(null,"",location.pathname+location.search+(v==="tier"?"":"#"+v));}catch(_){}}setView(v);if(v===view)window.scrollTo(0,0);return;}
   const ci=t.closest("[data-cardno]");if(ci){openLb(ci);return;}
   const term=t.closest(".term");if(term){e.stopPropagation();popFor===term?hidePop():showPop(term);return;}
@@ -2249,6 +2266,7 @@ document.addEventListener("keydown",e=>{if($("#pu").hidden)return;if(e.key==="Es
 
 $("#skip").addEventListener("click",e=>{e.preventDefault();e.stopPropagation();const m=$("#app");m.setAttribute("tabindex","-1");m.focus();});
 route(true);
+if(history.state&&history.state.lb)lbPushed=showLb(history.state.lb,history.state.n,null);
 booted=true;
 snEnd();
 renderNbar();
