@@ -17,6 +17,7 @@ cp pool-src/*.json "$S/public/pool-src/"
 cp "$A/userdecks/supabase-setup.sql" "$S/userdecks/"
 # 관리 토큰의 해시 줄은 빼고 올린다(토큰 자체는 절대 올리지 않음)
 grep -v "ud_secret values ('mod'" "$A/userdecks/supabase-update-1.sql" > "$S/userdecks/supabase-update-1.sql"
+cp "$A/userdecks/supabase-update-2.sql" "$S/userdecks/"
 cp "$A/stats/gc-fetch.py" "$S/stats/"
 cp -r "$A/repo-tools/." "$S/"
 cp "$A/research-notes.md" "$A/publish.sh" "$A/export-src.sh" "$S/"

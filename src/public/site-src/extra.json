@@ -726,7 +726,7 @@
   ]
  },
  "future": {
-  "checked": "12/27",
+  "checked": "12/30",
   "basis": {
    "ja": "まだアリシオンに来ていないパックのデッキを予想しています。アリシオンのパックは、これまで紙のデジモンカードと同じ順番で出ています。そこで、2021年の紙の環境（遊々亭の記事）をもとに、今の5弾環境も考えて並べました。公式の発表ではないので、カードの内容や順番は変わる可能性があります。",
    "en": "This is a forecast of decks from packs that haven't reached Alysion yet. So far, Alysion packs have followed the order of the paper Digimon Card Game, so it's based on the 2021 paper meta (articles by Yuyu-tei) with today's Pack 5 meta in mind. None of it is official, and cards or order may change.",
@@ -753,9 +753,9 @@
      "ko": "6탄"
     },
     "when": {
-     "ja": "未発表",
-     "en": "Not announced",
-     "ko": "발표 전"
+     "ja": "1/27 予想",
+     "en": "Likely 1/27",
+     "ko": "1/27 예상"
     }
    },
    {
@@ -783,9 +783,9 @@
    {
     "sure": false,
     "t": {
-     "ja": "BD-05はシーズン2と同じ日に出ました。6弾も、次のシーズンが始まる1月末ごろに来る可能性があります。",
-     "en": "BD-05 arrived the same day as Season 2, so Pack 6 may also come with the next season, around the end of January.",
-     "ko": "BD-05는 시즌 2와 같은 날 나왔습니다. 6탄도 다음 시즌이 시작되는 1월 말쯤 나올 수 있습니다."
+     "ja": "6弾「BD-06」は1/27（水）に実装予定と、Game8が掲載しています。シーズン2が終わる日と同じです。公式の発表はまだ確認できていないので、日付は変わる可能性があります。収録カードも未発表です。",
+     "en": "Game8 lists Pack 6 (BD-06) for Wed, Jan 27, the same day Season 2 ends. We haven't found an official announcement yet, so the date may change. The card list hasn't been announced either.",
+     "ko": "Game8은 6탄 'BD-06'이 1/27(수)에 나올 예정이라고 적었습니다. 시즌 2가 끝나는 날과 같습니다. 공식 발표는 아직 확인하지 못했으니 날짜가 바뀔 수 있습니다. 수록 카드도 아직 발표되지 않았습니다."
     }
    },
    {
@@ -1121,7 +1121,7 @@
    [
     "Game8 新弾（新パック）はいつ？",
     "https://game8.jp/digimonalysion/857749",
-    "2026/12/18"
+    "2026/12/28"
    ],
    [
     "DCinside（ゲーム内のお知らせ）",

@@ -46,7 +46,7 @@ const S={
  '내덱3 설명':async p=>{await p.locator('#tview button').nth(1).click()},
  '내덱+빨강':async p=>{await p.click('#filters [data-c="red"]')},
  '필터 보라':async p=>{await p.click('#filters [data-c="purple"]')},
- '변동 펼침':async p=>{await go(p,'');const d=p.locator('.chs-more>summary').first();if(await d.count())await d.click()},'티어 펼침':async p=>{await p.click('#filters [data-c=""]');await p.locator('#tview button').nth(0).click();await fav(p,[]);await go(p,'');await p.evaluate(()=>document.querySelectorAll('main details').forEach(d=>d.open=true))},
+ '변동 펼침':async p=>{await go(p,'');await p.evaluate(()=>{const h=document.querySelector('#hist-more');if(h)h.open=true});const d=p.locator('.chs-more>summary').first();if(await d.count())await d.click()},'티어 펼침':async p=>{await p.click('#filters [data-c=""]');await p.locator('#tview button').nth(0).click();await fav(p,[]);await go(p,'');await p.evaluate(()=>document.querySelectorAll('main details').forEach(d=>d.open=true))},
  '팝업':async p=>{await go(p,'');if(await p.locator('#nb-m').count())await p.click('#nb-m')},
  '상성':async p=>go(p,'#matchup'),
  '상성 선택':async p=>{if(await p.isVisible('[data-mume]')){await p.locator('[data-mume]').nth(7).click();await p.evaluate(()=>document.querySelectorAll('#mu-list details').forEach(d=>d.open=true))}else{await p.selectOption('#mu-me',{index:9});await p.evaluate(()=>document.querySelectorAll('#mu-list details').forEach(d=>d.open=true))}},
