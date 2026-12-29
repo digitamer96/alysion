@@ -138,7 +138,7 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
 .subnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:var(--r-s);border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:14.5px;font-weight:600;text-decoration:none;white-space:nowrap}
 .subnav a:hover{color:var(--fg);border-color:var(--faint)}
 .subnav a.on{background:var(--fg);border-color:var(--fg);color:var(--bg)}
-.totop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(var(--nav-h) + max(16px,env(safe-area-inset-bottom,0px)));z-index:29;width:46px;height:46px;border-radius:var(--r-s);border:1px solid var(--line);background:var(--surface);color:var(--fg);box-shadow:var(--shadow);display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .2s}
+.totop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(var(--nav-h) + max(16px,env(safe-area-inset-bottom,0px)));z-index:29;width:46px;height:46px;border-radius:var(--r-s);border:1px solid var(--line);background:var(--surface);color:var(--fg);box-shadow:var(--shadow);display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden}
 .totop.show{opacity:1;visibility:visible}
 .totop svg{width:20px;height:20px}
 @media (min-width:760px) and (max-width:900px){.snav a{padding:0 12px}.snav a:first-child{margin-left:-12px}.snav a.on::after{left:12px;right:12px}}
@@ -172,7 +172,7 @@ h1,h2,h3,h4,summary b{text-wrap:balance}
 @media (max-width:300px){.hbar{flex-wrap:wrap}main time,main time span{white-space:normal}#sheet a,#mu-list,.golink{overflow-wrap:anywhere}#sheet .tag,#sheet .trust{white-space:normal}#sheet .d-top{flex-direction:column}#sheet div.mrow:not(.na){grid-template-columns:minmax(0,1fr)}#sheet .mrow .rl{justify-self:start}.mu-me{flex-wrap:wrap}.mu-me select{flex:1 1 100%}:is(summary.mrow,div.mrow.na){flex-wrap:wrap}}
 
 /* ---------- page frame ---------- */
-main.wrap{display:flex;flex-direction:column;gap:44px;padding-top:18px;padding-bottom:56px}
+main.wrap{overflow-x:clip;display:flex;flex-direction:column;gap:44px;padding-top:18px;padding-bottom:56px}
 main.wrap>.subnav{margin-bottom:-20px}
 section.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:68px;min-width:0}
 /* class names below are also used inside the practice game (.sim), so keep these rules out of it */
@@ -595,9 +595,7 @@ html[lang="en"] .nw{grid-template-columns:104px minmax(0,1fr)}
 
 /* ---------- deck sheet ---------- */
 .scrim{position:fixed;inset:0;background:rgba(5,8,15,.68);z-index:60;display:flex;justify-content:center}
-.sheet{background:var(--bg);width:min(1140px,100%);height:100%;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;animation:rise .2s ease}
-@keyframes rise{from{transform:translateY(12px);opacity:.6}to{transform:none;opacity:1}}
-@media (prefers-reduced-motion:reduce){.sheet{animation:none}.totop{transition:none}}
+.sheet{background:var(--bg);width:min(1140px,100%);height:100%;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .sbar{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;padding-top:env(safe-area-inset-top,0px)}
 .sbar :focus-visible{outline-color:#fff}
 .sbar-in{display:flex;align-items:center;gap:12px;height:54px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}
@@ -791,13 +789,23 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 .udth>*+*{margin-left:-24px}
 .udb{display:flex;flex-direction:column;gap:5px;min-width:0}
 .udb .nm{font-weight:700;font-size:16px;line-height:1.4;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.udx{font-size:14px;line-height:1.55;color:var(--muted);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
 .udm span{overflow-wrap:anywhere;min-width:0}
 .udm{font-size:13.5px;color:var(--faint);display:flex;flex-wrap:wrap;gap:4px 9px;align-items:center}
 .udtier{font-weight:700;font-size:13px;line-height:1.5;border-radius:5px;padding:1px 8px}
 .udtier.S{background:var(--s-soft);color:var(--s)}.udtier.A{background:var(--a-soft);color:var(--a)}.udtier.B{background:var(--b-soft);color:var(--b)}.udtier.C{background:var(--c-soft);color:var(--c)}
 .udc{display:flex;align-items:center;gap:9px;padding:9px 16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);flex-wrap:wrap}
 .udc b{font-size:16.5px;letter-spacing:.04em;font-variant-numeric:tabular-nums;color:var(--fg)}
-.udc .btn{margin-left:auto}
+.udc>.btn{margin-left:auto}
+.udlike{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;min-width:62px;min-height:44px;padding:6px 13px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--surface);color:var(--muted);font-size:14.5px;font-weight:700;line-height:1.35;font-variant-numeric:tabular-nums;cursor:pointer}
+.udlike b{font:inherit;letter-spacing:0;color:inherit}
+.udlike svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.udlike:hover{border-color:var(--faint)}
+.udlike[aria-pressed="true"]{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var(--line));background:var(--bad-soft)}
+.udlike[aria-pressed="true"] svg{fill:currentColor}
+.uddesc{display:flex;flex-direction:column;gap:8px;border-left:4px solid var(--flame);padding-left:16px}
+.uddesc h4{margin:0;font-size:15px;line-height:1.45}
+.uddesc .udact{justify-content:flex-start}
 .uddet{display:flex;flex-direction:column;gap:16px}
 .uddet h3{margin:0;font-size:23px;line-height:1.35;overflow-wrap:anywhere}
 .udbody{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}
@@ -807,7 +815,8 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 .udstat b{font:700 20px/1 var(--f-disp)}
 .udstat .ok{color:var(--good);font-weight:700}.udstat .ng{color:var(--bad);font-weight:700}
 .udstat .btn{margin-left:auto}
-@media (max-width:759px){.udstat{top:8px;gap:2px 12px;padding-left:14px;font-size:14px}}
+[data-udclear]{align-self:flex-start}
+@media (max-width:759px){#ud-body .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:2px 18px}#ud-body .filters::-webkit-scrollbar{display:none}#ud-body .filters .chip{flex:none}.udstat{top:8px;gap:2px 12px;padding-left:14px;font-size:14px}}
 .uderr{margin:0;padding:0 0 0 20px;color:var(--bad);font-size:14.5px;display:flex;flex-direction:column;gap:3px}
 .uddeck .cgrid{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
 .udpm{display:flex;gap:4px;margin-top:5px}
@@ -817,13 +826,47 @@ div.mrow:not(.na){display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 
 .udform{display:grid;gap:16px}
 .udform label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600}
 .udform label small{font-weight:400;color:var(--faint);font-size:13.5px}
-:is(.udform :is(input,select,textarea),.udpaste textarea){font-size:16px;font-weight:400;color:var(--fg);background:var(--surface);border:1px solid var(--faint);border-radius:var(--r-s);padding:11px 13px;width:100%;min-height:48px}
-.udform textarea{min-height:120px;resize:vertical}
+:is(.udform :is(input,select,textarea),.udpaste textarea,.uddesc textarea){font-size:16px;font-weight:400;color:var(--fg);background:var(--surface);border:1px solid var(--faint);border-radius:var(--r-s);padding:11px 13px;width:100%;min-height:48px}
+.udform textarea,.uddesc textarea{min-height:168px;line-height:1.65;resize:vertical}
+.udcnt{font-size:13px;font-weight:400;color:var(--faint);font-variant-numeric:tabular-nums;text-align:right}
+#ud-form{scroll-margin-top:130px}
 .udform [aria-invalid="true"]{border-color:var(--bad);box-shadow:0 0 0 1px var(--bad)}
 .udpaste{display:flex;flex-direction:column;gap:10px}
 .udpaste textarea{min-height:150px;font-family:ui-monospace,Menlo,monospace}
 .udsub{min-height:52px;font-size:16px}
 @media (min-width:900px){.udform{grid-template-columns:1fr 1fr}.udform .wide{grid-column:1/-1}}
+
+/* ---------- motion ----------
+   Only opacity, transform, translate and scale move, so the browser never has to lay the page out again.
+   Everything sits behind prefers-reduced-motion and stays out of the practice game (.sim). fx() below does the view changes. */
+:is(button,a,summary,select,label):where(:not(.sim *)){touch-action:manipulation}
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
+  :is(.btn,.chip,.back,.home,.udlike,.simbtn,.totop,.nb-m,.seg2 button,.seg button,.udpm button,.hcta a,.hcta button,.subnav a,.wl-go button,.pu-a button,.uses button,.kcard,.cimg,.cres button,.udpick button,.opp-s,.tile,.udo):where(:not(.sim *)){-webkit-tap-highlight-color:transparent;transition:scale .2s cubic-bezier(.2,.8,.3,1)}
+  :is(.btn,.chip,.back,.home,.udlike,.totop,.nb-m,.seg2 button,.seg button,.udpm button,.hcta a,.hcta button,.subnav a,.wl-go button,.pu-a button,.uses button,.kcard,.cimg,.cres button,.udpick button,.opp-s):where(:not(.sim *)):active{scale:.95;transition-duration:.06s}
+  :is(.tile,.udo,.simbtn):where(:not(.sim *)):active{scale:.975;transition-duration:.06s}
+  .totop{transition:opacity .2s,scale .2s}
+  .snav a{-webkit-tap-highlight-color:transparent}
+  .snav a svg{transition:scale .2s cubic-bezier(.2,.8,.3,1)}
+  .snav a:active svg{scale:.84;transition-duration:.06s}
+  .snav a.go::after{animation:navline .24s cubic-bezier(.2,.8,.3,1)}
+  .udlike.pop svg{animation:heart .34s cubic-bezier(.2,.8,.3,1)}
+  details.dz[open]>:not(summary){animation:drop .2s ease-out}
+  :is(details.fold>summary,.dlinks summary,.nd>summary,summary.mrow,.crow>summary,.vari>summary)::after{transition:transform .2s}
+  /* these close with the hidden attribute; display waits for the fade where the browser supports it, and closes at once where it does not */
+  :is(.scrim,.lb,.pu,.toast):where(:not(.sim *)){transition:opacity .16s ease-out,display .16s allow-discrete}
+  :is(.scrim,.lb,.pu,.toast):where(:not(.sim *))[hidden]{opacity:0;pointer-events:none}
+  @starting-style{:is(.scrim,.lb,.pu,.toast):where(:not(.sim *)):not([hidden]){opacity:0}}
+  .sheet{animation:rise .22s cubic-bezier(.2,.8,.3,1)}
+  .pu-c,.lb img{animation:zoom .2s cubic-bezier(.2,.8,.3,1)}
+  .pop{animation:zoom .14s ease-out}
+}
+@keyframes rise{from{transform:translateY(28px)}to{transform:none}}
+@keyframes zoom{from{scale:.95;opacity:0}to{scale:1;opacity:1}}
+@keyframes drop{from{translate:0 -6px;opacity:0}to{translate:0 0;opacity:1}}
+@keyframes navline{from{scale:.2 1}to{scale:1 1}}
+@keyframes heart{0%{scale:.7}45%{scale:1.3}to{scale:1}}
 
 /* ---------- footer ---------- */
 .dlinks{border-top:1px solid var(--line);padding-top:8px;margin-bottom:-28px}
@@ -1112,14 +1155,20 @@ const GRP=[["tier",["tier"],"nav_tier"],["matchup",["matchup","opp","record"],"n
 const grpOf=v=>GRP.find(g=>g[1].includes(v))||GRP[0];
 const SEC2V={};document.querySelectorAll("[data-view]").forEach(s=>{if(s.id)SEC2V[s.id]=s.dataset.view;});SEC2V["fut-0"]=SEC2V["fut-1"]=SEC2V["fut-2"]="future";
 let view="tier";
+/* short entrance on transform/opacity only; skipped on first paint and when the visitor asks for less motion */
+const CALM=matchMedia("(prefers-reduced-motion: reduce)");let booted=false;
+const fx=(el,from,ms)=>{if(!booted||CALM.matches||!el||!el.animate)return;el.animate([Object.assign({opacity:0},from),{opacity:1,transform:"none"}],{duration:ms||200,easing:"cubic-bezier(.2,.8,.3,1)"});};
+document.addEventListener("touchstart",()=>{},{passive:true});/* iOS Safari shows :active only when a touch listener exists */
+document.addEventListener("click",e=>{const m=e.target.closest&&e.target.closest("summary");if(m&&!m.closest(".sim"))m.parentElement.classList.add("dz");},true);
+document.addEventListener("animationend",e=>{const c=e.target.classList;if(!c)return;if(e.animationName==="drop")e.target.parentElement.classList.remove("dz");else if(e.animationName==="navline")c.remove("go");else if(e.animationName==="heart"&&e.target.parentElement)e.target.parentElement.classList.remove("pop");});
 const langBase=[...document.querySelectorAll(".langs a")].map(a=>[a,a.getAttribute("href").split("#")[0]]);
 function setView(v,scroll){
   if(!VIEWS.includes(v))v="tier";
-  const ch=v!==view;view=v;
+  const ch=v!==view,dir=VIEWS.indexOf(v)<VIEWS.indexOf(view)?-18:18;view=v;
   document.querySelectorAll("[data-view]").forEach(s=>s.classList.toggle("vhide",s.dataset.view!==v));
   $(".hero").classList.toggle("slim",v!=="tier");
   const G=grpOf(v);const sb=$("#subnav");if(G[1].length>1&&G[0]!=="matchup"){sb.hidden=false;sb.setAttribute("aria-label",T(G[2]));sb.innerHTML=G[1].map(x=>`<a href="#${x}" data-tab="${x}"${x===v?' aria-current="page" class="on"':""}>${esc(T(VNAV[x]))}</a>`).join("");const on=sb.querySelector(".on");if(on)sb.scrollLeft=on.offsetLeft-(sb.clientWidth-on.offsetWidth)/2;}else{sb.hidden=true;sb.innerHTML="";}
-  document.querySelectorAll("#snav a").forEach(a=>{const on=a.dataset.nav===G[0];a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");if(on){const w=a.parentElement;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.clientWidth/2});}});
+  document.querySelectorAll("#snav a").forEach(a=>{const on=a.dataset.nav===G[0];a.classList.toggle("on",on);a.classList.toggle("go",on&&ch&&booted);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");if(on){const w=a.parentElement;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.clientWidth/2});}});
   langBase.forEach(([a,b])=>a.setAttribute("href",b+(v==="tier"?"":"#"+v)));
   if(scroll!==false&&ch)window.scrollTo(0,0);
   if(v==="cards")fullCards();
@@ -1128,6 +1177,8 @@ function setView(v,scroll){
   if(v==="matchup")renderMUList();
   if(v==="tier"||v==="future")eqTiles();
   if(v==="ud"){udInit();if(!/^#ud-\d+$/.test(location.hash)&&udCur){udCur=null;if(POOL){udRender();if(udMode==="list"&&!udList.length&&!udBusy)udLoad(true);}}}
+  /* only what is on screen moves; long sections further down stay still */
+  if(ch&&booted&&!CALM.matches)document.querySelectorAll("[data-view]:not(.vhide)").forEach(x=>{if(x.getBoundingClientRect().top<innerHeight)fx(x,{transform:`translateX(${dir}px)`},220);});
 }
 const TI=(()=>{const s=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;return{
  tier:s('<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>'),
@@ -1656,6 +1707,7 @@ function copyText(txt,okMsg){
 }
 
 /* ---------- user decks (board on Supabase) ---------- */
+const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5.5 16 3 12.6 3 8.9A4.9 4.9 0 0 1 7.9 4c1.7 0 3.2.9 4.1 2.3C12.9 4.9 14.4 4 16.1 4A4.9 4.9 0 0 1 21 8.9c0 3.7-2.5 7.1-9 11.6z"/></svg>';
 const UD=S.ud,RESTR={"BT2-047":1,"BT3-103":1},UDCOLS="id,created_at,nick,title,body,tier,code,eggs,main,colors,lang",UDPAGE=24;
 const TORD={egg:0,digimon:1,tamer:2,option:3};
 let POOL=null,PBY={},PNAME={},udInited=false,udMode="list",udList=[],udOff=0,udMore=false,udBusy=false,udErr="",udF={tier:"",c:"",q:""},udCur=null,udRep=null,udSending=false,udPasteBad=[];
@@ -1677,7 +1729,7 @@ async function udApi(path,opt){
   return j;
 }
 const udRpc=(fn,body)=>udApi("rpc/"+fn,{method:"POST",body:JSON.stringify(body)});
-const udErrMsg=e=>{const m=String(e&&e.message||"");return ["too_fast","too_many","busy","dup","bad_count","bad_cards","bad_code","bad_text"].includes(m)?T("ud_e_"+m):T("ud_e_net");};
+const udErrMsg=e=>{const m=String(e&&e.message||"");return ["too_fast","too_many","busy","dup","bad_count","bad_cards","bad_code","bad_text","like_limit"].includes(m)?T("ud_e_"+m):T("ud_e_net");};
 function udLoadPool(){
   if(POOL)return Promise.resolve();
   return fetch("pool.json").then(r=>r.json()).then(a=>{POOL=a;a.forEach(c=>{PBY[c.no]=c;c._s=norm([c.no,c.ja,c.en,c.ko].join(" "));[c.ja,c.en,c.ko].forEach(n=>{const k=norm(n);if(k&&!PNAME[k])PNAME[k]=c.no;});});});
@@ -1697,17 +1749,41 @@ function udRender(){
   if(udMode==="new")return udRenderNew();
   udRenderList();
 }
+/* likes: one per browser. udLk turns false when the board has no like column yet (supabase-update-2.sql not run) and the hearts stay hidden */
+let udLk=true,udSort="new",udDesc=null,udLikeKey=null;const udLikeBusy=new Set();
+async function udGet(rest){
+  if(udLk)try{return await udApi(`ud_decks?select=${UDCOLS},like_count${udSort==="top"?rest.replace("order=created_at.desc","order=like_count.desc,created_at.desc"):rest}`);}
+    catch(e){if(!/like_count|permission denied/.test(String(e&&e.message)))throw e;udLk=false;udSort="new";}
+  return udApi(`ud_decks?select=${UDCOLS}${rest}`);
+}
+const udLiked=()=>{const a=lsGet("ud-like",[]);return Array.isArray(a)?a:[];};
+const udRnd=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,"0")).join("");
+function udVoter(){if(!udLikeKey){const k=lsGet("ud-voter",null);udLikeKey=typeof k==="string"&&k.length>=16&&k.length<=100?k:udRnd();lsSet("ud-voter",udLikeKey);}return udLikeKey;}
+const udLikeBtn=d=>{if(!udLk)return "";const on=udLiked().includes(d.id),n=Math.max(+d.like_count||0,on?1:0);return `<button type="button" class="udlike" data-udlike="${d.id}" aria-pressed="${on}" aria-label="${esc(T("ud_like_n",{n}))}">${HEART}<b>${n}</b></button>`;};
+function udLikeSet(id,on,n,pop){
+  [udCur,...udList].forEach(d=>{if(d&&d.id===id)d.like_count=n;});
+  document.querySelectorAll(`[data-udlike="${id}"]`).forEach(b=>{b.setAttribute("aria-pressed",String(on));b.setAttribute("aria-label",T("ud_like_n",{n}));b.querySelector("b").textContent=n;b.classList.toggle("pop",!!pop);});
+}
+function udLike(id){
+  if(udLikeBusy.has(id))return;
+  const d=udCur&&udCur.id===id?udCur:udList.find(x=>x.id===id);if(!d)return;
+  const on=!udLiked().includes(id),n0=Math.max(+d.like_count||0,on?0:1);
+  const keep=v=>{const a=udLiked().filter(x=>x!==id);if(v)a.push(id);lsSet("ud-like",a.slice(-1000));};
+  udLikeBusy.add(id);keep(on);udLikeSet(id,on,Math.max(0,n0+(on?1:-1)),on);
+  udRpc("ud_like",{p_id:id,p_key:udVoter(),p_on:on}).then(n=>{if(typeof n==="number")udLikeSet(id,on,n);else{keep(false);udLikeSet(id,false,0);toast(T("ud_gone"));}})
+    .catch(e=>{keep(!on);udLikeSet(id,!on,n0);toast(udErrMsg(e));}).then(()=>udLikeBusy.delete(id));
+}
 /* list */
 async function udLoad(reset){
   if(udBusy)return;udBusy=true;if(reset){udOff=0;udList=[];}
-  let q=`ud_decks?select=${UDCOLS}&order=created_at.desc&limit=${UDPAGE+1}&offset=${udOff}`;
+  let q=`&order=created_at.desc&limit=${UDPAGE+1}&offset=${udOff}`;
   if(udF.tier==="none")q+="&tier=is.null";else if(udF.tier)q+="&tier=eq."+udF.tier;
   if(udF.c)q+="&colors=cs.%7B"+udF.c+"%7D";
   const s=udF.q.replace(/[,()*%\\"]/g," ").trim();
   if(s)q+="&or="+encodeURIComponent(`(title.ilike."*${s}*",nick.ilike."*${s}*")`);
   if(udMode==="list"&&!udCur)udRenderList(true);
-  try{const a=await udApi(q);udMore=a.length>UDPAGE;udList=udList.concat(a.slice(0,UDPAGE));udOff+=UDPAGE;udErr="";}catch(e){udErr=T("ud_e_load");}
-  udBusy=false;if(udMode==="list"&&!udCur)udRenderList();
+  try{const a=await udGet(q);udMore=a.length>UDPAGE;udList=udList.concat(a.slice(0,UDPAGE));udOff+=UDPAGE;udErr="";}catch(e){udErr=T("ud_e_load");}
+  udBusy=false;if(udMode==="list"&&!udCur){udRenderList();if(reset)fx($(".udlist"),{transform:"translateY(8px)"});}
 }
 function udThumbs(d){
   const ns=d.main.map(c=>c[0]).filter(no=>PBY[no]&&PBY[no].t==="digimon").sort((a,b)=>(PBY[b].lv||0)-(PBY[a].lv||0)).slice(0,3);
@@ -1716,27 +1792,30 @@ function udThumbs(d){
 }
 const udTier=t=>t?`<span class="udtier ${esc(t)}">${esc(T("ud_tier_x",{t}))}</span>`:"";
 const udCodeBtn=c=>c?`<button type="button" class="btn pri" data-code="${esc(c)}">${IC.copy}${esc(T("copy_code"))}</button>`:"";
+/* filter rows scroll sideways on phones: keep the chosen chip in view after a redraw */
+const udChips=()=>document.querySelectorAll("#ud-body .filters").forEach(f=>{const o=f.querySelector('[aria-pressed="true"]');if(o&&f.scrollWidth>f.clientWidth)f.scrollLeft+=o.getBoundingClientRect().left-f.getBoundingClientRect().left-(f.clientWidth-o.offsetWidth)/2;});
 function udRenderList(loading){
   const tiers=[["",T("all")],["S","S"],["A","A"],["B","B"],["C","C"],["none",T("ud_tier_none")]];
   let h=`<div class="search"><label class="sbox">${IC.search}<input type="search" id="ud-q" autocomplete="off" enterkeyhint="search" placeholder="${esc(T("ud_q_ph"))}" aria-label="${esc(T("ud_q_ph"))}" value="${esc(udF.q)}"></label>`+
     `<div class="filters" role="group" aria-label="${esc(T("ud_f_tier"))}">${tiers.map(([k,l])=>`<button class="chip" type="button" data-udtier="${k}" aria-pressed="${udF.tier===k}">${esc(k&&k!=="none"?T("ud_tier_x",{t:l}):l)}</button>`).join("")}</div>`+
-    `<div class="filters" role="group" aria-label="${esc(T("filter_label"))}"><button class="chip" type="button" data-udcol="" aria-pressed="${!udF.c}">${esc(T("all"))}</button>${COLORS.map(c=>`<button class="chip" type="button" data-udcol="${c}" aria-pressed="${udF.c===c}">${dot(c)}${esc(T("c_"+c))}</button>`).join("")}</div></div>`;
+    `<div class="filters" role="group" aria-label="${esc(T("filter_label"))}"><button class="chip" type="button" data-udcol="" aria-pressed="${!udF.c}">${esc(T("all"))}</button>${COLORS.map(c=>`<button class="chip" type="button" data-udcol="${c}" aria-pressed="${udF.c===c}">${dot(c)}${esc(T("c_"+c))}</button>`).join("")}</div>`+
+    (udLk?`<div><div class="seg2" role="group" aria-label="${esc(T("ud_sort"))}">${[["new","ud_sort_new"],["top","ud_sort_top"]].map(([k,l])=>`<button type="button" data-udsort="${k}" aria-pressed="${udSort===k}">${esc(T(l))}</button>`).join("")}</div></div>`:"")+`</div>`;
   if(udErr)h+=`<p class="udempty">${esc(udErr)} <button type="button" class="btn" data-udretry>${esc(T("ud_retry"))}</button></p>`;
   else if(!udList.length)h+=(loading||udBusy||udF.tier||udF.c||udF.q)?`<p class="udempty">${esc(loading||udBusy?T("ud_loading"):T("ud_none_f"))}</p>`:`<div class="udempty"><p>${esc(T("ud_none"))}</p><button type="button" class="btn pri" data-udmode="new">${esc(T("ud_none_go"))}</button></div>`;
-  h+=`<div class="udlist">`+udList.map(d=>`<article class="udi"><button type="button" class="udo" data-udopen="${d.id}"><span class="udth">${udThumbs(d)}</span><span class="udb"><span class="nm">${esc(d.title)}</span><span class="udm"><span class="dots">${(d.colors||[]).filter(c=>COLORS.includes(c)).map(dot).join("")}</span>${udTier(d.tier)}<span>${esc(d.nick)}</span><span>${esc(udDate(d.created_at))}</span></span></span></button>`+
-    `<div class="udc">${d.code?`<span>${esc(T("ud_code"))}</span><b>${esc(d.code)}</b>${udCodeBtn(d.code)}`:`<span>${esc(T("ud_nocode_s"))}</span><button type="button" class="btn" data-udcopy="${d.id}">${IC.copy}${esc(T("ud_copy_list_s"))}</button>`}</div></article>`).join("")+`</div>`;
+  h+=`<div class="udlist">`+udList.map(d=>`<article class="udi"><button type="button" class="udo" data-udopen="${d.id}"><span class="udth">${udThumbs(d)}</span><span class="udb"><span class="nm">${esc(d.title)}</span>${d.body?`<span class="udx">${esc(d.body.replace(/\s+/g," "))}</span>`:""}<span class="udm"><span class="dots">${(d.colors||[]).filter(c=>COLORS.includes(c)).map(dot).join("")}</span>${udTier(d.tier)}<span>${esc(d.nick)}</span><span>${esc(udDate(d.created_at))}</span></span></span></button>`+
+    `<div class="udc">${udLikeBtn(d)}${d.code?`<span class="vh">${esc(T("ud_code"))}</span><b>${esc(d.code)}</b>${udCodeBtn(d.code)}`:`<span>${esc(T("ud_nocode_s"))}</span><button type="button" class="btn" data-udcopy="${d.id}">${IC.copy}${esc(T("ud_copy_list_s"))}</button>`}</div></article>`).join("")+`</div>`;
   if(udMore&&!udErr)h+=`<button type="button" class="btn" data-udmore style="align-self:center"${udBusy?" disabled":""}>${esc(T(udBusy?"ud_loading":"ud_more"))}</button>`;
   const had=document.activeElement&&document.activeElement.id==="ud-q",pos=had?document.activeElement.selectionStart:0;
-  $("#ud-body").innerHTML=`<div class="search" style="gap:14px">${h}</div>`;
+  $("#ud-body").innerHTML=`<div class="search" style="gap:14px">${h}</div>`;udChips();
   if(had){const i=$("#ud-q");i.focus({preventScroll:true});try{i.setSelectionRange(pos,pos);}catch(_){}}
 }
 /* detail */
 async function udOpen(id){
   udCur={id,loading:true};udRender();
   let d=udList.find(x=>x.id===id);
-  if(!d){try{const a=await udApi(`ud_decks?select=${UDCOLS}&id=eq.${id}`);d=a&&a[0];}catch(e){udCur={id,err:T("ud_e_load")};udRender();return;}}
+  if(!d){try{const a=await udGet(`&id=eq.${id}`);d=a&&a[0];}catch(e){udCur={id,err:T("ud_e_load")};udRender();return;}}
   if(!udCur||udCur.id!==id)return;
-  udCur=d?Object.assign({},d):{id,err:T("ud_gone")};udRep=null;udRender();
+  udCur=d?Object.assign({},d):{id,err:T("ud_gone")};udRep=null;udDesc=null;udRender();fx($(".uddet"),{transform:"translateY(10px)"});
 }
 function udListText(d){
   const L=[`${d.title} / ${d.nick}`];if(d.code)L.push(`${T("ud_code")} ${d.code}`);
@@ -1748,6 +1827,12 @@ function udGroups(eggs,main){
   [["digimon","type_d"],["tamer","type_t"],["option","type_o"]].forEach(([t,k])=>{const g=main.filter(c=>(PBY[c[0]]||{}).t===t);if(g.length)gs.push([T(k),g]);});
   const other=main.filter(c=>!PBY[c[0]]||PBY[c[0]].t==="egg");if(other.length)gs.push(["?",other]);
   return gs;
+}
+/* the poster can write or change the description later from the same browser (udDesc = text being edited) */
+function udDescHtml(d,mine){
+  if(udDesc!==null&&mine)return `<div class="uddesc"><h4><label for="ud-desc">${esc(T("ud_f_body"))}</label></h4><textarea id="ud-desc" maxlength="1000" placeholder="${esc(T("ud_f_body_ph"))}">${esc(udDesc)}</textarea><span class="udcnt" id="ud-desc-n">${udDesc.length} / 1000</span><div class="udact"><button type="button" class="btn pri" data-uddesc="save">${esc(T("ud_desc_save"))}</button><button type="button" class="btn" data-uddesc="no">${esc(T("ud_cancel"))}</button></div></div>`;
+  const ed=mine&&udLk?`<div class="udact"><button type="button" class="btn" data-uddesc="edit">${esc(T(d.body?"ud_desc_edit":"ud_desc_add"))}</button></div>`:"";
+  return d.body||ed?`<div class="uddesc"><h4>${esc(T("ud_f_body"))}</h4>${d.body?`<p class="udbody">${esc(d.body)}</p>`:""}${ed}</div>`:"";
 }
 function udRenderDet(){
   const d=udCur,back=`<div><button type="button" class="btn" data-udback>${IC.back}${esc(T("ud_back"))}</button></div>`;
@@ -1763,9 +1848,9 @@ function udRenderDet(){
   let del="";
   if(mine)del=udRep==="del"?`<span>${esc(T("ud_del_ask"))}</span><button type="button" class="btn warn" data-uddel="yes">${esc(T("ud_del_yes"))}</button><button type="button" class="btn" data-uddel="no">${esc(T("ud_cancel"))}</button>`:`<button type="button" class="btn warn" data-uddel="ask">${esc(T("ud_del"))}</button>`;
   $("#ud-body").innerHTML=back+`<article class="uddet panel"><div><h3>${esc(d.title)}</h3><p class="udm" style="margin:6px 0 0"><span class="dots">${(d.colors||[]).filter(c=>COLORS.includes(c)).map(dot).join("")}</span>${udTier(d.tier)}<span>${esc(d.nick)}</span><span>${esc(udDate(d.created_at))}</span></p></div>`+
-    (d.body?`<p class="udbody">${esc(d.body)}</p>`:"")+
+    udDescHtml(d,mine)+
     `<div class="codebox">${d.code?codeRow(d.code,T("ud_code_note")):`<small class="hint">${esc(T("ud_nocode"))}</small>`}</div>`+
-    `<div class="udact"><button type="button" class="btn" data-udcopy="${d.id}">${IC.copy}${esc(T("copy_list"))}</button><button type="button" class="btn" data-udshare="${d.id}">${esc(T("ud_share"))}</button><button type="button" class="btn" data-udedit="${d.id}">${esc(T("ud_remix"))}</button></div>`+
+    `<div class="udact">${udLikeBtn(d)}<button type="button" class="btn" data-udcopy="${d.id}">${IC.copy}${esc(T("copy_list"))}</button><button type="button" class="btn" data-udshare="${d.id}">${esc(T("ud_share"))}</button><button type="button" class="btn" data-udedit="${d.id}">${esc(T("ud_remix"))}</button></div>`+
     `<p class="total">${T("ud_total",{m:`<b>${sumv(Object.fromEntries(d.main))}</b>`,e:`<b>${sumv(Object.fromEntries(d.eggs))}</b>`})}</p>${grid}<p class="hint">${esc(T("tap_zoom"))}</p>`+
     `<div class="udrep">${rep}</div>${del?`<div class="udrep">${del}</div>`:""}</article>`;
 }
@@ -1787,13 +1872,13 @@ function udCheck(){
 }
 function udStat(){
   const e=sumv(DR.eggs),m=sumv(DR.main),errs=udCheck();
-  return `<div class="udstat" id="ud-stat"><span>${esc(T("g_main"))} <b class="${m===50?"ok":""}">${m}</b>/50</span><span>${esc(T("type_egg"))} <b class="${e>5?"ng":""}">${e}</b>/5</span><span class="${errs.length?"ng":"ok"}">${esc(errs.length?T("ud_ng"):T("ud_ok"))}</span>${m+e?`<button type="button" class="btn" data-udclear>${esc(T("ud_clear"))}</button>`:""}</div>`;
+  return `<div class="udstat" id="ud-stat"><span>${esc(T("g_main"))} <b class="${m===50?"ok":""}">${m}</b>/50</span><span>${esc(T("type_egg"))} <b class="${e>5?"ng":""}">${e}</b>/5</span><span class="${errs.length?"ng":"ok"}">${esc(errs.length?T("ud_ng"):T("ud_ok"))}</span><button type="button" class="btn" data-udgoform>${esc(T("ud_goform"))} \u2193</button></div>`;
 }
 function udDeckHtml(){
   const all=[...Object.entries(DR.eggs),...Object.entries(DR.main)].sort((a,b)=>byOrd(a[0],b[0]));
   if(!all.length)return `<p class="hint">${esc(T("ud_empty_deck"))}</p>`;
   const gs=udGroups(Object.entries(DR.eggs),Object.entries(DR.main).sort((a,b)=>byOrd(a[0],b[0])));
-  return gs.filter(g=>g[1].length).map(([g,cs])=>`<div class="grp"><h4><span>${esc(g)}</span><span>${cs.reduce((a,c)=>a+c[1],0)}</span></h4><ul class="cgrid">${cs.map(([no,n])=>`<li>${cimg(no,pn(no),n)}<span class="udpm"><button type="button" data-udsub="${esc(no)}" aria-label="${esc(T("ud_minus",{n:pn(no)}))}">−</button><button type="button" data-udadd="${esc(no)}" aria-label="${esc(T("ud_plus",{n:pn(no)}))}">+</button></span><span class="cn">${nb(pn(no))}</span></li>`).join("")}</ul></div>`).join("");
+  return gs.filter(g=>g[1].length).map(([g,cs])=>`<div class="grp"><h4><span>${esc(g)}</span><span>${cs.reduce((a,c)=>a+c[1],0)}</span></h4><ul class="cgrid">${cs.map(([no,n])=>`<li>${cimg(no,pn(no),n)}<span class="udpm"><button type="button" data-udsub="${esc(no)}" aria-label="${esc(T("ud_minus",{n:pn(no)}))}">−</button><button type="button" data-udadd="${esc(no)}" aria-label="${esc(T("ud_plus",{n:pn(no)}))}">+</button></span><span class="cn">${nb(pn(no))}</span></li>`).join("")}</ul></div>`).join("")+`<button type="button" class="btn" data-udclear>${esc(T("ud_clear"))}</button>`;
 }
 function udHits(){const q=norm(bq);return POOL.filter(c=>(!bc||c.c.includes(bc))&&(!bt||c.t===bt)&&(!q||c._s.includes(q)));}
 function udPickHtml(){
@@ -1822,15 +1907,15 @@ function udRenderNew(){
     `<div class="filters" role="group">${types.map(([k,l])=>`<button class="chip" type="button" data-udbt="${k}" aria-pressed="${bt===k}">${esc(l)}</button>`).join("")}</div>`+
     `<div class="filters" role="group"><button class="chip" type="button" data-udbc="" aria-pressed="${!bc}">${esc(T("all"))}</button>${COLORS.map(c=>`<button class="chip" type="button" data-udbc="${c}" aria-pressed="${bc===c}">${dot(c)}${esc(T("c_"+c))}</button>`).join("")}</div>`+
     `<div id="ud-pick" style="display:flex;flex-direction:column;gap:10px">${udPickHtml()}</div></div>`+
-    `<div class="panel"><h3 style="margin:0 0 12px;font-size:16px">${esc(T("ud_post_h"))}</h3><div class="udform">`+
+    `<div class="panel" id="ud-form"><h3 style="margin:0 0 12px;font-size:16px">${esc(T("ud_post_h"))}</h3><div class="udform">`+
     `<label>${esc(T("ud_f_nick"))}<input id="ud-nick" maxlength="20" autocomplete="nickname" value="${esc(DR.nick)}"></label>`+
     `<label>${esc(T("ud_f_title"))}<input id="ud-title" maxlength="40" value="${esc(DR.title)}"></label>`+
     `<label>${esc(T("ud_f_code"))} <small>${esc(T("ud_f_code_s"))}</small><input id="ud-code" inputmode="numeric" maxlength="14" value="${esc(DR.code)}"></label>`+
     `<label>${esc(T("ud_f_tier"))} <small>${esc(T("ud_f_tier_s"))}</small><select id="ud-tier"><option value="">${esc(T("ud_tier_none"))}</option>${["S","A","B","C"].map(t=>`<option value="${t}"${DR.tier===t?" selected":""}>${esc(T("ud_tier_x",{t}))}</option>`).join("")}</select></label>`+
-    `<label class="wide">${esc(T("ud_f_body"))} <small>${esc(T("ud_f_body_s"))}</small><textarea id="ud-body-t" maxlength="1000">${esc(DR.body)}</textarea></label>`+
+    `<label class="wide">${esc(T("ud_f_body"))} <small>${esc(T("ud_f_body_s"))}</small><textarea id="ud-body-t" maxlength="1000" placeholder="${esc(T("ud_f_body_ph"))}">${esc(DR.body)}</textarea><span class="udcnt" id="ud-body-n">${DR.body.length} / 1000</span></label>`+
     `<ul class="uderr wide" id="ud-errs" role="alert" hidden></ul>`+
     `<p class="hint wide">${esc(T("ud_rules"))}</p>`+
-    `<button type="button" class="btn pri udsub wide" data-udpost${udSending?" disabled":""}>${esc(T(udSending?"ud_sending":"ud_post"))}</button></div></div>`;
+    `<button type="button" class="btn pri udsub wide" data-udpost${udSending?" disabled":""}>${esc(T(udSending?"ud_sending":"ud_post"))}</button></div></div>`;udChips();
 }
 function udParse(txt){
   const out={eggs:{},main:{}},bad=[];let n0=0;
@@ -1850,7 +1935,7 @@ function udParse(txt){
 }
 function udDoPost(){
   const errs=udFormErrs();if(errs.length){udErrsShow(true);const bf=udBadFields()[0];if(bf){const el=document.getElementById(bf);el.scrollIntoView({block:"center",behavior:"smooth"});el.focus({preventScroll:true});}else $("#ud-errs").scrollIntoView({block:"center",behavior:"smooth"});return;}
-  const key=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,"0")).join("");
+  const key=udRnd();
   const eggs=Object.entries(DR.eggs).sort((a,b)=>byOrd(a[0],b[0])),main=Object.entries(DR.main).sort((a,b)=>byOrd(a[0],b[0]));
   const cnt={};[...eggs,...main].forEach(([no,n])=>{(PBY[no]&&PBY[no].c||[]).forEach(c=>{if(PBY[no].t!=="option"&&PBY[no].t!=="tamer")cnt[c]=(cnt[c]||0)+n;});});
   const colors=COLORS.filter(c=>cnt[c]>=4).sort((a,b)=>cnt[b]-cnt[a]);
@@ -1866,6 +1951,14 @@ document.addEventListener("click",e=>{
   if(b=q("[data-udmode]")){if(udCur&&location.hash.startsWith("#ud-")){udMode=b.dataset.udmode;history.pushState(null,"",location.pathname+location.search+"#ud");}udSetMode(b.dataset.udmode);return;}
   if(b=q("[data-udtier]")){udF.tier=b.dataset.udtier;udLoad(true);return;}
   if(b=q("[data-udcol]")){udF.c=b.dataset.udcol;udLoad(true);return;}
+  if(b=q("[data-udlike]")){udLike(+b.dataset.udlike);return;}
+  if(b=q("[data-udsort]")){if(udSort!==b.dataset.udsort&&!udBusy){udSort=b.dataset.udsort;udLoad(true);}return;}
+  if(q("[data-udgoform]")){$("#ud-form").scrollIntoView({behavior:CALM.matches?"auto":"smooth",block:"start"});return;}
+  if(b=q("[data-uddesc]")){const v=b.dataset.uddesc;
+    if(v!=="save"){udDesc=v==="edit"?udCur.body||"":null;udRenderDet();const f=v==="edit"?$("#ud-desc"):$('[data-uddesc="edit"]');if(f)f.focus();return;}
+    const id=udCur.id,body=$("#ud-desc").value.trim();b.disabled=true;
+    udRpc("ud_edit",{p_id:id,p_key:lsGet("ud-mine",{})[id],p_body:body}).then(ok=>{if(!ok)throw new Error("net");[udCur,...udList].forEach(d=>{if(d&&d.id===id)d.body=body;});toast(T("ud_desc_ok"));if(udCur&&udCur.id===id){udDesc=null;udRenderDet();const f=$('[data-uddesc="edit"]');if(f)f.focus({preventScroll:true});}})
+      .catch(er=>{b.disabled=false;toast(udErrMsg(er));});return;}
   if(q("[data-udretry]")){udErr="";udLoad(udList.length===0);return;}
   if(q("[data-udmore]")){udLoad(false);return;}
   if(b=q("[data-udopen]")){location.hash="ud-"+b.dataset.udopen;return;}
@@ -1892,6 +1985,8 @@ document.addEventListener("click",e=>{if(udCur&&e.target.closest&&e.target.close
 let udqTm=null,udbTm=null;
 document.addEventListener("input",e=>{
   const t=e.target;
+  if(t.id==="ud-desc"){udDesc=t.value;$("#ud-desc-n").textContent=t.value.length+" / 1000";return;}
+  if(t.id==="ud-body-t")$("#ud-body-n").textContent=t.value.length+" / 1000";
   if(t.id==="ud-q"){clearTimeout(udqTm);udqTm=setTimeout(()=>{udF.q=t.value;udLoad(true);},400);return;}
   if(t.id==="ud-bq"){clearTimeout(udbTm);udbTm=setTimeout(()=>{bq=t.value;blim=60;$("#ud-pick").innerHTML=udPickHtml();},150);return;}
   const F={"ud-nick":"nick","ud-title":"title","ud-code":"code","ud-tier":"tier","ud-body-t":"body"}[t.id];
@@ -2088,12 +2183,12 @@ document.addEventListener("click",e=>{
   const ci=t.closest("[data-cardno]");if(ci){openLb(ci);return;}
   const term=t.closest(".term");if(term){e.stopPropagation();popFor===term?hidePop():showPop(term);return;}
   if(!t.closest("#pop"))hidePop();
-  const chip=t.closest("[data-c]");if(chip&&chip.classList.contains("chip")){filter=chip.dataset.c||null;renderFilters();renderTiers();return;}
-  const ccb=t.closest("[data-cc]");if(ccb){cc=ccb.dataset.cc||null;climit=30;renderCF();renderCards();return;}
+  const chip=t.closest("[data-c]");if(chip&&chip.classList.contains("chip")){filter=chip.dataset.c||null;renderFilters();renderTiers();fx($("#tiers"),{opacity:.2},180);return;}
+  const ccb=t.closest("[data-cc]");if(ccb){cc=ccb.dataset.cc||null;climit=30;renderCF();renderCards();fx($("#cres"),{opacity:.2},180);return;}
   const fb=t.closest("[data-fav]");if(fb){const on=toggleFav(fb.dataset.fav);fb.setAttribute("aria-pressed",String(on));fb.innerHTML=favBtnTxt(fb.dataset.fav);renderTiers();toast(T(on?"fav_added":"fav_removed"));return;}
   const csq=t.closest("[data-csq]");if(csq){cq=csq.dataset.csq;$("#q").value=cq;climit=30;renderCards();return;}
   const uf=t.closest("[data-udfrom]");if(uf){const d=byId(uf.dataset.udfrom);if(d){const had=Object.keys(DR.main).length+Object.keys(DR.eggs).length>0;DR.eggs={};DR.main={};d.eggs.forEach(c=>{DR.eggs[c[1]]=(DR.eggs[c[1]]||0)+c[0];});d.main.forEach(c=>{DR.main[c[2]]=(DR.main[c[2]]||0)+c[1];});saveDR();udMode="new";hideSheet();pushed=false;location.hash="ud";toast(T("ud_from_ok",{n:d.name})+(had?" "+T("ud_from_rep"):""));}return;}
-  const tv=t.closest("[data-tview]");if(tv){tview=tv.dataset.tview;try{localStorage.setItem("tview",tview);}catch(_){}renderTview();eqTiles();return;}
+  const tv=t.closest("[data-tview]");if(tv){tview=tv.dataset.tview;try{localStorage.setItem("tview",tview);}catch(_){}renderTview();eqTiles();fx($("#tiers"),{opacity:.2},180);return;}
   const fct=t.closest("[data-fc]");if(fct){pushed=true;location.hash=fct.dataset.fc;return;}
   const tile=t.closest(".tile");if(tile){showDeck(tile.dataset.id);return;}
   const op=t.closest("[data-open]");if(op){showDeck(op.dataset.open);return;}
@@ -2154,6 +2249,7 @@ document.addEventListener("keydown",e=>{if($("#pu").hidden)return;if(e.key==="Es
 
 $("#skip").addEventListener("click",e=>{e.preventDefault();e.stopPropagation();const m=$("#app");m.setAttribute("tabindex","-1");m.focus();});
 route(true);
+booted=true;
 snEnd();
 renderNbar();
 })();

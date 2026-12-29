@@ -35,7 +35,7 @@ const LINT=()=>{const out=new Set(),W=document.documentElement.clientWidth;
  return [...out].slice(0,14);};
 (async()=>{const b=await chromium.launch();let n=0,bad=0;const seen={};
 const DJ=JSON.parse(/<script[^>]*id="data-decks"[^>]*>([\s\S]*?)<\/script>/.exec(fs.readFileSync((process.env.ROOT||process.cwd())+'/ko.html','utf8'))[1]);
-const post=(id,i,t,ni,body,code)=>({id,created_at:'2026-12-22T10:00:00Z',nick:ni,title:t,body,tier:['S',null,'B','A'][id%4],code,eggs:DJ[i].eggs.map(c=>[c[1],c[0]]),main:DJ[i].main.map(c=>[c[2],c[1]]),colors:DJ[i].colors,lang:'ko'});
+const post=(id,i,t,ni,body,code)=>({id,created_at:'2026-12-22T10:00:00Z',nick:ni,title:t,body,tier:['S',null,'B','A'][id%4],code,eggs:DJ[i].eggs.map(c=>[c[1],c[0]]),main:DJ[i].main.map(c=>[c[2],c[1]]),colors:DJ[i].colors,lang:'ko',like_count:[3,0,1284,12][id%4]});
 const POSTS=[post(5,0,'노랑 워그레이몬 마스터 달성 덱 최종판 정말 긴 제목 시험용입니다 아주아주 길게','닉네임이아주긴사람입니다열여섯','설명 첫 줄\n둘째 줄 '.repeat(12),'100151258'),post(6,11,'a','b','',''),post(7,4,'WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW','WWWWWWWWWWWWWWWW','http://example.com/'+'x'.repeat(90),'100151259'),post(8,2,'青緑アグロ','たろう','よろしく','')];
 const go=(p,h)=>p.goto('about:blank').then(()=>p.goto(BASE+(L==='ja'?'index':L)+'.html'+h)).then(()=>p.waitForTimeout(250));
 const fav=(p,a)=>p.evaluate(a=>localStorage.setItem('fav',JSON.stringify(a)),a);
@@ -64,6 +64,7 @@ const S={
  '자작덱 목록':async p=>{p.__m='';await go(p,'#ud');await p.waitForSelector('.udi')},
  '자작덱 상세':async p=>{await p.locator('[data-udopen]').first().click();await p.waitForSelector('.uddet')},
  '자작덱 신고':async p=>{await p.click('[data-udrep="ask"]')},
+ '자작덱 내 글 설명':async p=>{await p.evaluate(()=>{localStorage.setItem('ud-mine','{"5":"aaaaaaaaaaaaaaaaaaaa"}');localStorage.setItem('ud-like','[5]')});await go(p,'#ud-5');await p.click('[data-uddesc="edit"]')},
  '빌더 빈칸':async p=>{await go(p,'#ud');await p.locator('[data-udmode="new"]').first().click();await p.waitForSelector('[data-udpost]')},
  '빌더 오류':async p=>{await p.click('[data-udpost]');await p.evaluate(()=>document.querySelectorAll('main details').forEach(d=>d.open=true))},
  '빌더 덱':async p=>{await go(p,'#lilithmon');await p.click('[data-udfrom]');await p.waitForSelector('#ud-stat .ok')},
@@ -79,7 +80,7 @@ const S={
  '덱페이지2':async p=>{await p.goto(BASE+'deck/aggro'+(L==='ja'?'':'-'+L)+'.html')},
  '404':async p=>p.goto(BASE+'404.html')};
 const only=process.env.S&&process.env.S.split('|');
-await Promise.all(W.map(async w=>{const c=await b.newContext({viewport:{width:w,height:w<700?800:900},hasTouch:w<900,colorScheme:DARK?'dark':'light'});const p=await c.newPage();p.setDefaultTimeout(9000);const er=[];p.on('pageerror',e=>er.push(e.message));
+await Promise.all(W.map(async w=>{const c=await b.newContext({viewport:{width:w,height:w<700?800:900},hasTouch:w<900,reducedMotion:'reduce',colorScheme:DARK?'dark':'light'});const p=await c.newPage();p.setDefaultTimeout(9000);const er=[];p.on('pageerror',e=>er.push(e.message));
  await p.route('**/*',async r=>{const u=r.request().url();if(u.startsWith(BASE))return r.continue();if(u.includes('supabase')){const h={'access-control-allow-origin':'*','access-control-allow-headers':'*'};if(p.__m==='fail')return r.fulfill({status:500,headers:h,body:'{}'});return r.fulfill({status:200,headers:h,contentType:'application/json',body:JSON.stringify(r.request().method()==='GET'?(p.__m==='zero'?[]:POSTS):true)})}
   if(/fonts\.g/.test(u)){const f=FD+'/'+crypto.createHash('md5').update(u).digest('hex');if(!fs.existsSync(f)){try{const x=await r.fetch();fs.writeFileSync(f+'.t'+w,await x.body());fs.writeFileSync(f+'.h',x.headers()['content-type']||'');fs.renameSync(f+'.t'+w,f)}catch(e){return r.abort()}}return r.fulfill({status:200,headers:{'content-type':fs.readFileSync(f+'.h','utf8'),'access-control-allow-origin':'*'},body:fs.readFileSync(f)})}return r.abort()});
  await go(p,'');

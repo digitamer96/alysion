@@ -1355,19 +1355,19 @@
   "ko": "선택 사항"
  },
  "ud_f_body": {
-  "ja": "説明",
-  "en": "Description",
-  "ko": "설명"
+  "ja": "デッキの説明",
+  "en": "Deck description",
+  "ko": "덱 설명"
  },
  "ud_f_body_s": {
-  "ja": "任意・回し方や採用理由など（1000文字まで）",
-  "en": "Optional: how to play it, card choices (up to 1,000 characters)",
-  "ko": "선택 사항 · 운영법, 채용 이유 등(1000자까지)"
+  "ja": "任意・一覧にも表示されます",
+  "en": "Optional, also shown in the list",
+  "ko": "선택 사항 · 목록에도 보입니다"
  },
  "ud_rules": {
-  "ja": "登録不要で誰でも見られます。個人情報・悪口・宣伝は書かないでください。通報が5件たまるか、管理者が確認して不適切と判断すると非表示になります。同じ端末からなら後で削除できます。",
-  "en": "Anyone can see posts, no sign-up needed. Don't include personal info, insults or ads. Posts are hidden after 5 reports or when a moderator finds them inappropriate. You can delete a post later from the same device.",
-  "ko": "가입 없이 누구나 볼 수 있습니다. 개인정보·욕설·광고는 쓰지 마세요. 신고 5건이 쌓이거나 관리자가 확인해 부적절하다고 판단하면 숨겨집니다. 같은 기기에서는 나중에 삭제할 수 있습니다."
+  "ja": "登録不要で誰でも見られます。個人情報・悪口・宣伝は書かないでください。通報が5件たまるか、管理者が確認して不適切と判断すると非表示になります。同じ端末からなら、後で説明の編集や削除ができます。",
+  "en": "Anyone can see posts, no sign-up needed. Don't include personal info, insults or ads. Posts are hidden after 5 reports or when a moderator finds them inappropriate. From the same device, you can edit the description or delete the post later.",
+  "ko": "가입 없이 누구나 볼 수 있습니다. 개인정보·욕설·광고는 쓰지 마세요. 신고 5건이 쌓이거나 관리자가 확인해 부적절하다고 판단하면 숨겨집니다. 같은 기기에서는 나중에 설명을 고치거나 글을 삭제할 수 있습니다."
  },
  "ud_post": {
   "ja": "投稿する",
@@ -2353,5 +2353,60 @@
   "ja": "勝率には、上の戦績（{n}戦）を使っています。勝ちで★+1、負けで★−1として計算した平均です。",
   "en": "Using your win rate from the {n} matches above. An average, counting +1★ per win and −1★ per loss.",
   "ko": "승률은 위의 내 전적({n}판)으로 채웠습니다. 이기면 ★+1, 지면 ★−1로 계산한 평균입니다."
+ },
+ "ud_like_n": {
+  "ja": "いいね {n}件",
+  "en": "Like, {n} so far",
+  "ko": "좋아요 {n}개"
+ },
+ "ud_e_like_limit": {
+  "ja": "いまはこれ以上「いいね」できません。時間をおいて試してください。",
+  "en": "You can't like more decks right now. Please try again later.",
+  "ko": "지금은 좋아요를 더 누를 수 없습니다. 나중에 다시 눌러 주세요."
+ },
+ "ud_sort": {
+  "ja": "並び順",
+  "en": "Sort by",
+  "ko": "정렬"
+ },
+ "ud_sort_new": {
+  "ja": "新着順",
+  "en": "Newest",
+  "ko": "최신순"
+ },
+ "ud_sort_top": {
+  "ja": "いいね順",
+  "en": "Most liked",
+  "ko": "좋아요순"
+ },
+ "ud_goform": {
+  "ja": "説明を書いて投稿",
+  "en": "Describe & post",
+  "ko": "설명 쓰고 올리기"
+ },
+ "ud_f_body_ph": {
+  "ja": "例：序盤は進化元をため、Lv6で一気に攻めます。\n採用理由：\n苦手なデッキ：",
+  "en": "e.g. Build your stack early, then attack hard at Lv.6.\nKey card choices:\nTough matchups:",
+  "ko": "예: 초반에는 진화원을 쌓고 Lv.6부터 몰아칩니다.\n채용 이유:\n약한 상대:"
+ },
+ "ud_desc_add": {
+  "ja": "説明を書く",
+  "en": "Add a description",
+  "ko": "설명 쓰기"
+ },
+ "ud_desc_edit": {
+  "ja": "説明を編集",
+  "en": "Edit description",
+  "ko": "설명 고치기"
+ },
+ "ud_desc_save": {
+  "ja": "保存",
+  "en": "Save",
+  "ko": "저장"
+ },
+ "ud_desc_ok": {
+  "ja": "説明を保存しました。",
+  "en": "Description saved.",
+  "ko": "설명을 저장했습니다."
  }
 }

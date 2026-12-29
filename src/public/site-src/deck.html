@@ -163,6 +163,14 @@ summary{cursor:pointer;font-weight:600;min-height:44px;padding:8px 0}
 @media (max-width:300px){.bar{flex-wrap:wrap}}
 .code~.code{margin-top:12px}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
+/* motion: same rules as template.html */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
+  :is(.btn,.sbtn,.open){-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:scale .2s cubic-bezier(.2,.8,.3,1)}
+  :is(.btn,.sbtn):active{scale:.95;transition-duration:.06s}
+  .open:active{scale:.98;transition-duration:.06s}
+}
 </style>
 </head>
 <body>
