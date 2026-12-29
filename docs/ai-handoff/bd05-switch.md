@@ -17,6 +17,7 @@
   - Red WarGreymon·Red ShineGreymon 등 사이트에 없는 덱은 순위에서만 셉니다.
   - 숫자 갱신 도구(Claude 공유 폴더): `tools/tier-update.py`, `tools/tier-meta.py`, 배포 뒤 `tools/sync-to-shared.py`
 - **다시 넣을 출처**: Gamerch, 디지몬 카드 가이드, Game8 영문(557342), stashgg, dtcg.app 은 5탄 카드가 든 티어표로 갱신되는 날부터 같은 비중으로 더합니다. 디시 시즌 2 마스터 글은 30개가 넘기 전에는 참고만 합니다.
+  - 12/30: Game8 영문 티어표(557342)가 5탄 덱을 넣기 시작했지만 대부분 시즌 1 평가 그대로이고 황녹 어그로·카오스듀크몬·디아블로몬·황제드라몬이 없어 아직 점수에 넣지 않습니다(운영자에게 확인 중). CardNexus 최신 묶음 숫자는 `research-notes.md` 12/30 항목에 있습니다.
 - 3시간 간격 확인은 12/26 21:40에 끝났고, 그 뒤로는 07:43 정기 갱신(12/27부터 3일마다)이 확인합니다. 순위 경계에 걸린 덱(차이가 1~3개인 덱)은 티어가 쉽게 바뀌니, 한 번 바뀌면 다음 정기 갱신에서도 같은지 본 뒤 적용합니다.
 - 티어가 바뀌면 `decks.json`(tier·votes·배열 순서), `meta.json`(updated·tierBasis·tierSources·log)과 번역을 고칩니다. S·A에 새 덱이 들어오면 `matchups.json` 에도 넣습니다(S·A 덱 전부, 승률 자료가 나오기 전까지 '예상' 표시).
 
