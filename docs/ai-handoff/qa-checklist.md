@@ -28,6 +28,7 @@
 python3 -m http.server 8100            # 저장소 맨 위에서 켜 둔다
 node src/qa/conditions.js
 node src/qa/board.js                  # 자작덱 설명·좋아요·정렬, 화면 움직임(약 20초, 진짜 게시판에는 안 보냄)
+node src/qa/back.js                   # 뒤로 가기: 카드 확대만 먼저 닫히는지, 기록 칸이 남지 않는지(약 1분)
 node src/qa/cells.js                  # 덱 칸 크기가 모두 같은지(화면 15종, 약 8분)
 L=ko W=360,390 SHOT=1 node src/qa/lint.js
 L=ko.html node src/qa/ft.js            # 언어 하나에 3~8분
@@ -37,6 +38,7 @@ node src/board/sim-src/tests/rules.test.js && node src/board/sim-src/tests/bd05.
 python3 src/qa/browsers/serve.py       # 8101번, 저장소 맨 위에서
 FIREFOX=... GECKODRIVER=... python3 src/qa/browsers/run.py ff ko.html 390,1280 1
 WEBKIT_DISABLE_COMPOSITING_MODE=1 xvfb-run -a -s "-screen 0 2048x1400x24" python3 src/qa/browsers/run.py wk ko.html 390,1280 1
+FIREFOX=... GECKODRIVER=... python3 src/qa/browsers/back.py ff   # 뒤로 가기(8100번 서버). wk 는 위처럼 xvfb-run 으로
 ```
 Node 쪽은 `playwright`, 파이썬 쪽은 `selenium` 이 필요하다. 시험은 게시판에 글을 올리지 않고 방문 통계도 보내지 않는다.
 

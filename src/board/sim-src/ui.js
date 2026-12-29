@@ -274,8 +274,30 @@
     show();
   }
   function show() { root.hidden = false; document.body.style.overflow = "hidden"; if (G && G.phase !== "over") renderGame(); else if (G && G.phase === "over") renderOver(); else renderSetup(); }
-  function hide() { root.hidden = true; document.body.style.overflow = ""; closeSheet(); }
-  function leave() { if (pushed) { pushed = false; history.back(); setTimeout(() => { if (!root.hidden) hide(); }, 350); } else { hide(); try { history.replaceState(null, "", location.pathname + location.search); } catch (_) { } } }
+  function hide() { root.hidden = true; document.body.style.overflow = ""; closeZoom(); if (root.querySelector(".sc[data-back]")) closeSheet(); } // 답을 기다리는 선택 창은 남겨 둬야 돌아와서 이어 할 수 있다
+  function leave() { const n = layN; layN = 0; if (pushed) { pushed = false; history.go(-1 - n); setTimeout(() => { if (!root.hidden) hide(); }, 350); } else { hide(); const clr = () => { try { history.replaceState(null, "", location.pathname + location.search); } catch (_) { } }; if (n) { window.addEventListener("popstate", clr, { once: true }); history.go(-n); } else clr(); } }
+  // 뒤로 가기: 카드 확대(.zoom)와 닫을 수 있는 창(.sc[data-back])마다 방문 기록을 한 칸 쌓아, 뒤로 가기가 맨 위 창부터 하나씩 닫게 한다.
+  // 창이 다른 길로 닫히거나 화면이 새로 그려져 사라져도 아래 감시가 기록 칸 수(layN)를 열린 창 수에 맞춘다.
+  // 꾹 눌러 연 확대는 손을 뗄 때 쌓는다: 브라우저는 사용자가 누른 순간이 아닌 때 쌓인 칸을 뒤로 가기에서 건너뛴다(사파리·크롬).
+  let layHold = false;
+  root.addEventListener("pointerdown", e => { layHold = e.pointerType !== "mouse"; }, true);
+  for (const ev of ["touchend", "touchcancel", "click"]) root.addEventListener(ev, () => { if (layHold) { layHold = false; laySync(); } }, true);
+  let layN = (history.state && history.state.simLay) || 0, layBusy = null;
+  const layOpen = () => root.hidden ? 0 : root.querySelectorAll(":scope>.zoom,:scope>.sc[data-back]").length;
+  function laySync() {
+    if (layBusy || layHold || location.hash !== "#sim" || root.hidden) return;
+    const n = layOpen();
+    try {
+      if (n > layN) while (layN < n) { history.pushState({ simLay: layN + 1 }, "", location.href); layN++; }
+      else if (n < layN) { const d = n - layN; layN = n; layBusy = setTimeout(() => { layBusy = null; laySync(); }, 400); history.go(d); }
+    } catch (_) { }
+  }
+  window.addEventListener("popstate", e => {
+    const own = !!layBusy; clearTimeout(layBusy); layBusy = null; layN = (e.state && e.state.simLay) || 0;
+    if (!own && location.hash === "#sim") while (layOpen() > layN) { if (root.querySelector(".zoom")) closeZoom(); else closeSheet(); }
+    laySync();
+  });
+  new MutationObserver(laySync).observe(root, { childList: true, attributes: true, attributeFilter: ["hidden"] });
   window.addEventListener("hashchange", () => { if (location.hash === "#sim") show(); else if (!root.hidden) { pushed = false; hide(); } });
   document.addEventListener("click", e => { const b = e.target.closest("[data-sim]"); if (b && !root.contains(b)) { e.preventDefault(); e.stopPropagation(); open(b.dataset.sim); } }, true);
   if (location.hash === "#sim") setTimeout(show, 0);
@@ -619,7 +641,7 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
 
   /* ---------- 시트 ---------- */
   let sheetResolve = null;
-  function openSheet(html, onClose) { closeSheet(); const sc = document.createElement("div"); sc.className = "sc"; sc.innerHTML = `<div class="sh" role="dialog" aria-modal="true">${html}</div>`; root.appendChild(sc); sc.addEventListener("click", e => { if (e.target === sc && onClose) onClose(); }); return sc; }
+  function openSheet(html, onClose) { closeSheet(); const sc = document.createElement("div"); sc.className = "sc"; if (onClose) sc.dataset.back = ""; sc.innerHTML = `<div class="sh" role="dialog" aria-modal="true">${html}</div>`; root.appendChild(sc); sc.addEventListener("click", e => { if (e.target === sc && onClose) onClose(); }); return sc; }
   function closeSheet() { const s = root.querySelector(".sc"); if (s) s.remove(); }
   function cardInfo(card, st, big) {
     const c = C(card), d = D(card);
@@ -862,5 +884,5 @@ ${canChat() ? chatHtml() : ""}<div class="acts"><button type="button" class="gho
     if (cc.type === "egg") return "디지타마는 패에서 쓸 수 없어요.";
     return "진화할 수 있는 디지몬(레벨·색이 맞는)이 없어요. 등장은 언제든 가능하지만 메모리가 상대에게 넘어갈 수 있어요.";
   }
-  document.addEventListener("keydown", e => { if (e.key === "Escape" && !root.hidden) { if (root.querySelector(".zoom")) closeZoom(); else if (root.querySelector(".sc")) closeSheet(); } });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !root.hidden) { if (root.querySelector(".zoom")) closeZoom(); else if (root.querySelector(".sc[data-back]")) closeSheet(); } });
 })();
