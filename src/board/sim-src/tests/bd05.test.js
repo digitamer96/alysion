@@ -1,4 +1,4 @@
-// 5탄 카드 효과 시나리오 테스트(2026-12-24). 사용법: node bd05.test.js
+// 5탄·뒤에 더한 카드 효과 시나리오 테스트(2026-12-24, 2027-01-01). 사용법: node bd05.test.js
 const path = require('path').join(__dirname, '..') + '/';
 global.SIM_DB = require(path + 'db.json'); const X = require(path + 'core.js'); X.setDefs(require(path + 'cards.js')(X));
 const { newGame, setMem, memOf, top, srcs, dpOf, saOf, kwOf, legalActions, doAction, attack, canAttack, ctxOf } = X;
@@ -146,4 +146,67 @@ t('빨강 워그레이몬', async () => {
   G = G0(9); hand(G, 0, 'P-009'); c = hand(G, 0, 'BT5-092')[0]; await doAction(G, 0, act(G, x => x.type === 'play' && x.card === c)); ok(G.players[0].field.length === 1 && memOf(G, 0) === 6, '노키아 등장시 아구몬 무료');
   G = G0(3); st(G, 0, [V]); await opt(G, 'BT1-090'); ok(memOf(G, 0) === 5, '그래비티 +2'); await doAction(G, 0, act(G, x => x.type === 'end')); ok(memOf(G, 0) === -5, '패스(상대 3) 뒤 -2 → 상대 5 ' + memOf(G, 0));
 });
+// 2027-01-01 최신 레시피에 빠져 있던 카드 19장
+const human = (G, pick = {}) => { G.sim = false; G.silent = true; G.aiSide = 9; G.ui = { onLog() { }, confirm: async () => pick.yes ?? true, chooseBlock: async (o, a, t, bl) => pick.block ? bl[0] : null, choose: async (p, o) => { (pick.seen ||= []).push(o); if (o.multi) return o.items.slice(0, o.max).map(i => i.val); return pick.none ? null : (pick.by ? (o.items.find(i => pick.by(i.val)) || o.items[0]).val : o.items[0]?.val ?? null); } }; return G; };
+t('BD1-010·SD1-01', async () => {
+  const G = G0(5), a = st(G, 0, ['SD1-01', 'BD1-002']), n = st(G, 0, [V]), e = st(G, 1, ['BD1-002']); ok(dpOf(G, a) === 3000, '토코몬 +1000 ' + dpOf(G, a)); const k = tm(G, 0, 'BD1-010');
+  ok(dpOf(G, a) === 4000 && dpOf(G, n) === X.C({ no: V }).dp && dpOf(G, e) === 2000, '카나타: 알리시온 빨강 내 디지몬만 +1000');
+  const m = memOf(G, 0); G.phase = 'breed'; await doAction(G, 0, { type: 'skipbreed' }); ok(memOf(G, 0) === m + 1, '메인 시작 메모리 +1'); G.cur = 1; ok(dpOf(G, a) === 2000, '상대 턴에는 둘 다 없음');
+  const G2 = G0(5); tm(G2, 0, 'BD1-010'); st(G2, 0, ['SD2-02']); G2.phase = 'breed'; await doAction(G2, 0, { type: 'skipbreed' }); ok(memOf(G2, 0) === 5, '파랑 알리시온만 있으면 +1 없음');
+  const G3 = G0(5), s = st(G3, 0, ['BT5-017']); secs(G3, 1, 'BD1-010'); await attack(G3, 0, s, 'player'); ok(G3.players[1].tamers.length === 1, '시큐리티 등장');
+});
+t('검정 블로커', async () => {
+  const G = G0(2), a = st(G, 0, ['ST5-01', 'ST5-03']), b = st(G, 0, ['ST5-01', 'BT2-061']), n = st(G, 0, ['ST5-01', V]); ok(kwOf(G, a).blocker && kwOf(G, b).blocker, '블로커'); ok(dpOf(G, a) === 2000 && dpOf(G, b) === 8000 && dpOf(G, n) === X.C({ no: V }).dp, '카프리몬은 블로커일 때만 +1000');
+  tm(G, 0, 'BT2-089'); ok(dpOf(G, a) === 2000, '신태일: 내 턴 없음'); G.cur = 1; ok(dpOf(G, a) === 2000 && dpOf(G, b) === 8000 && dpOf(G, n) === X.C({ no: V }).dp, '신태일: 상대 턴 검정 +1000(카프리몬은 내 턴만)');
+  const G2 = G0(1); tm(G2, 1, 'BT2-089'); setMem(G2, 1, 1); await X.startTurn(G2, 1); ok(memOf(G2, 1) === 3, '메모리 3');
+});
+t('BT5-062', async () => {
+  let G = G0(5), a = st(G, 0, ['BT2-009']), m = st(G, 1, ['BT5-062']); human(G, { block: true }); const n = G.players[1].sec.length; await attack(G, 0, a, 'player'); ok(!G.players[0].field.includes(a) && !m.sus && G.players[1].sec.length === n, '블록으로 이기면 다시 액티브');
+  ok(!canAttack(G, st(G, 0, ['BT5-062'])), '내 턴 공격 불가');
+  G = G0(5); a = st(G, 0, ['BT5-017']); m = st(G, 1, ['BT5-062'], { sus: true }); await attack(G, 0, a, m); ok(!G.players[1].field.includes(m), '지면 소멸');
+  G = G0(5); G.players[0].trash = Array.from({ length: 10 }, () => card(V, 0)); a = st(G, 0, ['BT4-006', 'BT2-009']); m = st(G, 1, ['BT5-062'], { sus: true }); await attack(G, 0, a, m); ok(!G.players[1].field.includes(m), '샤오몬 길동무에는 함께 소멸');
+});
+t('BT4-006', async () => { const G = G0(5), s = st(G, 0, ['BT4-006', V]); G.players[0].trash = Array.from({ length: 9 }, () => card(V, 0)); ok(!kwOf(G, s).retaliation, '9장은 없음'); G.players[0].trash.push(card(V, 0)); ok(kwOf(G, s).retaliation, '10장 길동무'); G.cur = 1; ok(!kwOf(G, s).retaliation, '상대 턴 없음'); });
+t('BT3-097', async () => {
+  let G = G0(5), s = st(G, 0, ['BT5-017']); await opt(G, 'BT3-097'); ok(memOf(G, 0) === 4, '코스트 1'); secs(G, 1, 'ST1-16'); await attack(G, 0, s, 'player'); ok(G.players[0].field.includes(s) && G.players[1].trash.some(c => c.no === 'ST1-16'), '옵션 시큐리티 무효');
+  G = G0(5); s = st(G, 0, ['BT5-017']); await opt(G, 'BT3-097'); secs(G, 1, 'BT1-085'); await attack(G, 0, s, 'player'); ok(G.players[1].tamers.length === 1, '테이머 시큐리티는 그대로');
+  G = G0(5); s = st(G, 0, ['BT5-017']); secs(G, 1, 'BT3-097'); await attack(G, 0, s, 'player'); ok(G.players[1].hand.some(c => c.no === 'BT3-097'), '시큐리티: 패에');
+});
+t('BT4-027', async () => {
+  const G = G0(5), w = tm(G, 0, 'BT1-086'), c = hand(G, 0, 'BT4-027')[0], o3 = st(G, 1, ['BD1-001', V]), o4 = st(G, 1, ['BT2-009', 'BT5-062']); const a = act(G, a => a.type === 'evo' && a.card === c); ok(a && a.tamer && a.cost === 3, '파랑 테이머에서 3'); await doAction(G, 0, a);
+  const s = G.players[0].field[0]; await attack(G, 0, s, 'player'); ok(!G.players[1].field.includes(o3) && G.players[1].field.includes(o4) && G.players[1].hand.some(c => c.no === V), 'Lv3만 패로');
+  const G2 = G0(5); tm(G2, 0, 'BT1-085'); const c2 = hand(G2, 0, 'BT4-027')[0]; ok(!act(G2, a => a.type === 'evo' && a.card === c2), '빨강 테이머는 불가');
+});
+t('BT5-020', async () => { const G = G0(5), P = G.players[0]; P.deck.unshift(card('BT5-111', 0), card('BT4-114', 0), card('BT1-084', 0)); const c = hand(G, 0, 'BT5-020')[0]; await doAction(G, 0, act(G, a => a.card === c)); ok(P.hand.map(c => c.no).sort().join() === 'BT1-084,BT4-114' || P.hand.map(c => c.no).sort().join() === 'BT4-114,BT5-111', '가루몬 1장·오메가몬 1장 ' + P.hand.map(c => c.no)); ok(P.hand.length === 2 && ['BT5-111', 'BT1-084'].includes(P.deck.at(-1).no), '나머지 덱 아래'); });
+t('BT5-022·SD2-01', async () => {
+  let G = G0(2), s = st(G, 0, ['SD2-01', 'BT5-022', 'SD2-04']), o = st(G, 1, [V, V, V]); await attack(G, 0, s, 'player'); ok(srcs(o).length === 1 && memOf(G, 0) === 3, '포코몬 1장 폐기 → 블루코몬 +1'); s.sus = false; await attack(G, 0, s, 'player'); ok(srcs(o).length === 1 && memOf(G, 0) === 3, '턴 1회');
+  G = G0(2); s = st(G, 0, ['SD2-01', V]); o = st(G, 1, [V, V]); await attack(G, 0, s, 'player'); ok(srcs(o).length === 1, '알리시온이 아니면 없음');
+});
+t('BT5-083', async () => {
+  let G = G0(5), s = st(G, 0, ['BT5-014', 'BT4-017']), c = hand(G, 0, 'BT5-083')[0]; const d0 = G.players[0].deck.length, d1 = G.players[1].deck.length; const a = await evo(G, c, s); ok(a.cost === 3 && G.players[0].deck.length === d0 - 6 && G.players[1].deck.length === d1 - 5, '빨강 Lv5에서 3 · 서로 5장 폐기(+드로우 1)');
+  const g = card('ST7-09', 0), h = hand(G, 0, 'ST7-09')[0]; await X.destroy(G, s, { effect: true, by: 1 }); ok(!G.players[0].field.length, '테이머 없으면 등장 없음');
+  for (const from of ['hand', 'trash']) { G = G0(5); s = st(G, 0, ['BT5-083']); tm(G, 0, 'BT1-085'); const c2 = card('ST7-09', 0); G.players[0][from].push(c2, card(V, 0)); await X.destroy(G, s, { effect: true, by: 1 }); ok(G.players[0].field.length === 1 && top(G.players[0].field[0]) === c2 && !G.players[0][from].includes(c2), '듀크몬 등장: ' + from); }
+  G = human(G0(5), { none: true }); s = st(G, 0, ['BT5-083']); tm(G, 0, 'BT1-085'); G.players[0].trash.push(card('ST7-09', 0)); await X.destroy(G, s, { effect: true, by: 1 }); ok(!G.players[0].field.length, '등장은 선택');
+});
+t('BT5-111', async () => {
+  let G = G0(9), s = st(G, 0, ['BT5-017', 'BT5-086']), c = hand(G, 0, 'BT5-111')[0]; ok(act(G, a => a.type === 'evo' && a.card === c && a.st === s)?.cost === 3, '오메가몬에서 3'); await evo(G, c, s); const o = st(G, 1, ['BT5-111']); await attack(G, 0, s, 'player'); ok(!G.players[1].field.includes(o), 'DP 15000 이하 소멸(같아도)');
+  G = G0(9); s = st(G, 0, ['ST7-09']); c = hand(G, 0, 'BT5-111')[0]; ok(act(G, a => a.type === 'evo' && a.card === c)?.cost === 6, 'Lv6 빨강 6'); G.players[0].field = []; G.players[0].raise = st(G, 0, ['BT5-086']); G.players[0].field = []; ok(!act(G, a => a.type === 'evo' && a.card === c), '육성의 오메가몬은 불가');
+  G = human(G0(5)); s = st(G, 0, ['ST7-09']); let x = st(G, 1, [V, V, 'BT5-086', 'BT5-111']); let n = G.players[1].sec.length; await attack(G, 0, s, 'player'); ok(G.players[1].sec.length === n && x.cards.length === 2 && s.sus && G.players[1].trash.length === 2, '진화원 2장 폐기 → 공격 종료'); ok(dpOf(G, s) === 14000, '공격 선언 때 효과는 이미 발동');
+  s.sus = false; await attack(G, 0, s, 'player'); ok(G.players[1].sec.length < n, '진화원 1장이면 못 막음');
+  G = human(G0(5), { yes: false }); s = st(G, 0, ['ST7-09']); x = st(G, 1, [V, V, 'BT5-111']); n = G.players[1].sec.length; await attack(G, 0, s, 'player'); ok(G.players[1].sec.length < n && x.cards.length === 3, '안 쓰기 선택');
+  G = G0(5); s = st(G, 0, ['ST7-09']); x = st(G, 1, [V, V, 'BT5-111']); secs(G, 1); await attack(G, 0, s, 'player'); ok(G.winner === null, 'AI도 마지막 공격은 막음'); G = G0(5); s = st(G, 0, ['ST7-09']); x = st(G, 0, [V, V, 'BT5-111']); n = G.players[1].sec.length; await attack(G, 0, s, 'player'); ok(x.cards.length === 3 && G.players[1].sec.length < n, '내 공격에는 발동 안 함');
+});
+t('P-030', async () => {
+  let G = G0(5), s = st(G, 0, ['SD2-02']), c = hand(G, 0, 'P-030')[0], a6 = hand(G, 0, 'BT4-114')[0]; const a = await evo(G, c, s); ok(a.cost === 2 && top(s) === a6 && memOf(G, 0) === 2, '2 + 1로 에이션트가루몬 ' + memOf(G, 0)); await doAction(G, 0, { type: 'end' }); ok(!G.players[0].field.includes(s) && G.players[0].trash.includes(a6), '턴 종료 시 소멸'); 
+  G = human(G0(5), { none: true }); s = st(G, 0, ['SD2-02']); c = hand(G, 0, 'P-030')[0]; a6 = hand(G, 0, 'BT4-114')[0]; await evo(G, c, s); ok(top(s) === c, '진화는 선택'); await doAction(G, 0, { type: 'end' }); ok(G.players[0].field.includes(s), '진화 안 하면 소멸 없음');
+  G = G0(5); a6 = hand(G, 0, 'BT4-114')[0]; const b = st(G, 0, ['BT3-027']), d = st(G, 0, ['P-030', 'BT3-027']); ok(act(G, a => a.card === a6 && a.st === b)?.cost === 5 && act(G, a => a.card === a6 && a.st === d)?.cost === 3, '진화원 볼프몬: 진화 코스트 -2');
+  G = G0(5); tm(G, 0, 'BT1-086'); c = hand(G, 0, 'P-030')[0]; ok(!act(G, a => a.type === 'evo' && a.card === c), 'P-030은 테이머에서 진화 불가');
+  G = G0(5); s = st(G, 0, ['BD2-001', 'SD2-02']); G.players[0].field = []; G.players[0].raise = s; c = hand(G, 0, 'P-030')[0]; hand(G, 0, 'BT4-114'); await evo(G, c, s); ok(top(s) === c, '육성에서는 발동 안 함');
+  G = G0(2); s = st(G, 0, ['SD2-02']); c = hand(G, 0, 'P-030')[0]; a6 = hand(G, 0, 'BT4-114')[0]; human(G); await evo(G, c, s); ok(G.phase === 'between' && !G.players[0].field.includes(s), '메모리를 넘기면 바로 턴 종료·소멸');
+});
+t('ST7-09·ST4-01', async () => {
+  let G = G0(5), s = st(G, 0, ['ST4-01', 'ST7-09']), o = st(G, 1, [V]); ok(saOf(G, s) === 2 && dpOf(G, s) === 12000, 'SA+1 · 모티몬 Lv6 +1000'); await attack(G, 0, s, 'player'); ok(!G.players[1].field.includes(o) && dpOf(G, s) === 12000, '소멸시키면 +3000 없음'); 
+  G = G0(5); s = st(G, 0, ['ST7-09']); o = st(G, 1, ['BT5-017']); await attack(G, 0, s, 'player'); ok(dpOf(G, s) === 14000 && G.players[1].field.includes(o), '대상 없으면 +3000'); ok(dpOf(G, st(G, 0, ['ST4-01', V])) === X.C({ no: V }).dp, '모티몬: Lv5 이하는 없음');
+});
+t('P-039', async () => { const G = G0(5), P = G.players[0]; st(G, 0, ['ST5-03']); P.deck.unshift(card(V, 0), card('BT5-062', 0), card('BT2-089', 0), card(V, 0)); await opt(G, 'P-039'); ok(P.hand.some(c => c.no === 'BT5-062') && P.hand.length === 1 && P.opts.length === 1 && memOf(G, 0) === 2, '검정 디지몬 1장·배치'); ok(!act(G, a => a.type === 'delay'), '놓은 턴에는 딜레이 불가'); G.turn += 2; await doAction(G, 0, act(G, a => a.type === 'delay')); ok(memOf(G, 0) === 4 && !P.opts.length, '딜레이 +2'); });
 (async () => { for (const [n, f] of T) { try { await f(); } catch (e) { fail++; console.log('ERR', n, e.stack.split('\n').slice(0, 4).join('\n')); } } console.log(`bd05: ${pass} pass, ${fail} fail`); process.exitCode = fail ? 1 : 0; })();
