@@ -136,6 +136,33 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/shoutmon.html"/>
   </url>
   <url>
+    <loc>https://digitamer96.github.io/alysion/deck/chaosgallantmon.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/chaosgallantmon-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/chaosgallantmon-ko.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
+  </url>
+  <url>
     <loc>https://digitamer96.github.io/alysion/deck/nidhogg.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
@@ -215,33 +242,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/lilithmon-en.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/lilithmon-ko.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/lilithmon.html"/>
-  </url>
-  <url>
-    <loc>https://digitamer96.github.io/alysion/deck/chaosgallantmon.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-en.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-ko.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
-  </url>
-  <url>
-    <loc>https://digitamer96.github.io/alysion/deck/chaosgallantmon-en.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-en.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-ko.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
-  </url>
-  <url>
-    <loc>https://digitamer96.github.io/alysion/deck/chaosgallantmon-ko.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-en.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon-ko.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/chaosgallantmon.html"/>
   </url>
   <url>
     <loc>https://digitamer96.github.io/alysion/deck/imperialdramon.html</loc>
@@ -406,33 +406,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon.html"/>
   </url>
   <url>
-    <loc>https://digitamer96.github.io/alysion/deck/wargreymon-red.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
-  </url>
-  <url>
-    <loc>https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
-  </url>
-  <url>
-    <loc>https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>daily</changefreq>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
-  </url>
-  <url>
     <loc>https://digitamer96.github.io/alysion/deck/yukinamon.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
@@ -485,6 +458,33 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/hexeblaumon-en.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/hexeblaumon-ko.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/hexeblaumon.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/wargreymon-red.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/wargreymon-red-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/wargreymon-red.html"/>
   </url>
   <url>
     <loc>https://digitamer96.github.io/alysion/deck/tactimon.html</loc>
@@ -836,5 +836,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/omegamon-blue-en.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/omegamon-blue-ko.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/omegamon-blue.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/omegamon-control.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/omegamon-control.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/omegamon-control-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/omegamon-control-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/omegamon-control.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/omegamon-control-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/omegamon-control.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/omegamon-control-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/omegamon-control-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/omegamon-control.html"/>
+  </url>
+  <url>
+    <loc>https://digitamer96.github.io/alysion/deck/omegamon-control-ko.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://digitamer96.github.io/alysion/deck/omegamon-control.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digitamer96.github.io/alysion/deck/omegamon-control-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://digitamer96.github.io/alysion/deck/omegamon-control-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digitamer96.github.io/alysion/deck/omegamon-control.html"/>
   </url>
 </urlset>
