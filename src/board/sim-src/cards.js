@@ -490,7 +490,7 @@ function makeDefs(X) {
     aiOpt: ({ G, p }) => { const Pl = G.players[p]; return Pl.hand.some(c => C(c).lv === 7 && X.evoOptions(G, p, c).some(e => Pl.field.includes(e.st) && X.canAttack(G, e.st))) ? 30 : -10; } };
 
   /* 메모리 부스트(딜레이) */
-  for (const [no, color, name] of [["P-035", "red", "빨강 디지몬"], ["P-036", "blue", "파랑 디지몬"], ["P-037", "yellow", "노랑 디지몬"], ["P-038", "green", "초록 디지몬"], ["P-040", "purple", "보라 디지몬"]])
+  for (const [no, color, name] of [["P-035", "red", "빨강 디지몬"], ["P-036", "blue", "파랑 디지몬"], ["P-037", "yellow", "노랑 디지몬"], ["P-038", "green", "초록 디지몬"], ["P-039", "black", "검정 디지몬"], ["P-040", "purple", "보라 디지몬"]])
     D[no] = { use: async ctx => { await revealPick(ctx, 4, [{ test: c => isType(c, "digimon") && C(c).colors.includes(color), title: name }]); X.putOption(ctx.G, ctx.p, ctx.card); }, security: async ctx => { X.putOption(ctx.G, ctx.p, ctx.card); },
       delay: { label: "메모리 +2", run: async ctx => memAdd(ctx.G, ctx.p, 2) }, aiOpt: () => 16 };
 
@@ -505,6 +505,35 @@ function makeDefs(X) {
   D["BT1-090"] = { use: async ctx => { await memAdd(ctx.G, ctx.p, 2); P(ctx).eot.push(async () => { await memAdd(ctx.G, ctx.p, -2); }); },
     // 메모리 2가 있어야 상대에게 넘기지 않고 진화할 수 있을 때만
     aiOpt: ({ G, p }) => { const m = memOf(G, p); return X.legalActions(G, p).some(a => a.type === "evo" && C(a.card).lv >= 5 && a.cost > m && a.cost <= m + 2) ? 60 : -20; } };
+  /* 2027-01-01 최신 레시피에 빠져 있던 카드 19장 */
+  const blockerOnly = { kw: { blocker: true } };
+  D["BD1-010"] = { ...secPlay, startMain: async ctx => { if (myField(ctx).some(s => alysSt(s) && X.colorsOf(ctx.G, s).includes("red"))) await memAdd(ctx.G, ctx.p, 1, "tamer"); }, aura: (ctx, st) => T(ctx) && st.owner === ctx.p && alysSt(st) && X.colorsOf(ctx.G, st).includes("red") ? 1000 : 0 };
+  D["BT2-061"] = { ...blockerOnly };
+  D["ST5-03"] = { ...blockerOnly };
+  D["BT2-089"] = { ...memTamer3, aura: (ctx, st) => !T(ctx) && st.owner === ctx.p && X.colorsOf(ctx.G, st).includes("black") ? 1000 : 0 };
+  D["BT3-097"] = { ...secToHand, use: async ctx => { const t = await pickOwn(ctx, () => true, "체크한 옵션의 [시큐리티] 효과를 막을 내 디지몬", false, s => (X.canAttack(ctx.G, s) ? 50 : 0) + saOf(ctx.G, s) * 10 + dpOf(ctx.G, s) / 1000); if (t) buff(ctx, t, { kw: { noOptSec: true } }, "체크한 옵션의 [시큐리티] 효과 무효"); },
+    aiOpt: ({ G, p, o }) => G.players[o].sec.length && G.players[p].field.some(s => levelOf(s) >= 5 && X.canAttack(G, s) && !kwOf(G, s).noOptSec) ? 32 : -20 };
+  D["BT4-006"] = { ikwf: ctx => T(ctx) && P(ctx).trash.length >= 10 ? { retaliation: true } : {} };
+  D["BT4-027"] = { fromTamer: "blue", onAttack: async ctx => { await bounceOpp(ctx, s => levelOf(s) === 3, "패로 되돌릴 Lv3 상대 디지몬"); } };
+  D["BT5-020"] = { onPlay: async ctx => { await revealPick(ctx, 3, [{ test: c => isType(c, "digimon") && hasName(c, "ガルルモン"), title: "이름에 「가루몬」이 들어간 디지몬" }, { test: c => isType(c, "digimon") && hasName(c, "オメガモン"), title: "이름에 「오메가몬」이 들어간 디지몬" }]); } };
+  D["BT5-022"] = { ion: { srcTrashed: async (ctx, ev) => { if (T(ctx) && ev.st.owner === ctx.o && ev.by === ctx.p && once(ctx, "bulco")) await memAdd(ctx.G, ctx.p, 1); } } };
+  D["BT5-062"] = { ...blockerOnly, cantAttack: ctx => T(ctx), on: { battleKO: async (ctx, ev) => { if (!T(ctx) && ev.winner === ctx.self) await activate(ctx.G, ctx.self, "메카노몬"); } } };
+  D["BT5-083"] = { onEvo: async ctx => { mill(ctx.G, ctx.p, 5); mill(ctx.G, ctx.o, 5); log(ctx.G, "서로의 덱을 위에서 5장씩 폐기", "eff", ctx.p); },
+    onDelete: async ctx => { if (!tamerCount(ctx)) return; const Pl = P(ctx), cand = [...Pl.hand, ...Pl.trash].filter(c => isType(c, "digimon") && C(c).lv === 6 && hasName(c, "デュークモン"));
+      const c = await choose(ctx.G, ctx.p, { title: "코스트 없이 등장시킬 Lv6 「듀크몬」(패·트래시)", optional: true, items: cand.map(c => ({ label: Pl.hand.includes(c) ? `${krName(c)} (패)` : `${krName(c)} (트래시)`, val: c, card: c, score: 10 + (Pl.trash.includes(c) ? 1 : 0) + (D[c.no] && D[c.no].onPlay ? 2 : 0) })) }); if (!c) return;
+      const fromTrash = Pl.trash.includes(c), from = fromTrash ? Pl.trash : Pl.hand; from.splice(from.indexOf(c), 1);
+      await putDigimon(ctx.G, ctx.p, c, { free: true, fromTrash, rush: fromTrash && T(ctx) && Pl.field.some(s => top(s).no === "BT4-087") }); } };
+  D["BT5-111"] = { altEvo: st => hasName(top(st), "オメガモン") ? 3 : null, onAttack: async ctx => { const lim = dpOf(ctx.G, ctx.self); await delOpp(ctx, s => dpOf(ctx.G, s) <= lim, `소멸시킬 DP ${lim} 이하 상대 디지몬`); } }; // 공격 끝내기 → core.js endAttackByX
+  const isAncG = c => isJp(c, "エンシェントガルルモン");
+  D["P-030"] = { iEvoMod: (ctx, card) => T(ctx) && isAncG(card) ? -2 : 0,
+    onEvo: async ctx => { const st = ctx.self, list = P(ctx).hand.filter(isAncG); const c = await choose(ctx.G, ctx.p, { title: "코스트 1로 진화할 에이션트가루몬(이번 턴 종료 시 소멸)", optional: true, items: list.map(c => ({ label: krName(c), val: c, card: c, score: X.canAttack(ctx.G, st) && memOf(ctx.G, ctx.p) >= 1 ? 30 : 0 })) }); if (!c) return;
+      P(ctx).eot.push(async () => { if (myField(ctx).includes(st)) { log(ctx.G, "볼프몬 효과: 턴 종료 시 소멸", "eff", ctx.p); await destroy(ctx.G, st, { effect: true, by: ctx.p }); } });
+      await X.evolveByEffect(ctx, c, 1); } };
+  D["SD1-01"] = { idp: ctx => T(ctx) && alysSt(ctx.self) ? 1000 : 0 };
+  D["SD2-01"] = { iOnAttack: async ctx => { if (alysSt(ctx.self) && oppField(ctx).some(s => srcs(s).length) && once(ctx, "poko2")) await trashSrc1(ctx, 1); } };
+  D["ST4-01"] = { idp: ctx => T(ctx) && levelOf(ctx.self) >= 6 ? 1000 : 0 };
+  D["ST5-01"] = { idp: ctx => T(ctx) && kwOf(ctx.G, ctx.self).blocker ? 1000 : 0 };
+  D["ST7-09"] = { sa: () => 1, onAttack: async ctx => { const t = await pickOpp(ctx, s => dpOf(ctx.G, s) <= 4000, "소멸시킬 DP 4000 이하 상대 디지몬"); if (!(t && await destroy(ctx.G, t, { effect: true, by: ctx.p }))) buff(ctx, ctx.self, { dp: 3000 }, "DP +3000"); } };
   // 효과 글(k 본문, ki 진화원). 카드 그림의 일본어 원문을 보고 정리한 것
   const TX = {
     "BD5-001": ["", "[내 턴] 다른 내 디지몬이 없는 동안, 특징 「마인형」을 가진 이 디지몬의 DP +2000."],
@@ -627,6 +656,25 @@ function makeDefs(X) {
     "BT5-015": ["[진화시] 진화원에 이름에 「메탈그레이몬」이 들어간 디지몬이 있으면 DP 4000 이하 상대 디지몬 1체를 소멸.", "[내 턴] 이 디지몬 이름에 「그레이몬」이나 「오메가몬」이 들어가는 동안 DP +2000."],
     "BT5-092": ["[등장시] 패에서 「아구몬」이나 「파피몬」 1장을 코스트 없이 등장시킬 수 있음. [메인] 내 디지몬이 이름에 「그레이몬」·「가루몬」·「오메가몬」이 들어간 패의 디지몬으로 진화할 때 이 테이머를 레스트 → 진화 코스트 -1. [시큐리티] 코스트 없이 등장.", ""],
     "ST1-11": ["[내 턴] 진화원 2장마다 이 디지몬은 시큐리티 어택 +1.", ""],
+    "BD1-010": ["[내 메인 페이즈 시작시] 특징 「알리시온」을 가진 빨강 내 디지몬이 있으면 메모리 +1. [내 턴] 특징 「알리시온」을 가진 빨강 내 디지몬 전부 DP +1000. [시큐리티] 코스트 없이 등장.", ""],
+    "BT2-061": ["≪블로커≫.", ""],
+    "BT2-089": ["[내 턴 시작시] 메모리가 2 이하이면 3으로 맞춤. [상대 턴] 검정 내 디지몬 전부 DP +1000. [시큐리티] 코스트 없이 등장.", ""],
+    "BT3-097": ["[메인] 이번 턴 내 디지몬 1체는 「이 디지몬이 체크한 옵션 카드의 [시큐리티] 효과는 발동하지 않음」 효과를 얻음. [시큐리티] 이 카드를 패에.", ""],
+    "BT4-006": ["", "[내 턴] 내 트래시가 10장 이상인 동안 이 디지몬은 ≪길동무≫를 얻음."],
+    "BT4-027": ["패의 이 카드는 내 파랑 테이머를 파랑 Lv3 디지몬으로 취급해 진화할 수 있음. [공격시] Lv3 상대 디지몬 1체를 패로. 그 디지몬의 진화원은 폐기.", ""],
+    "BT5-020": ["[등장시] 덱 위 3장 공개 → 이름에 「가루몬」이 들어간 디지몬과 「오메가몬」이 들어간 디지몬을 1장씩 패에. 나머지는 원하는 순서로 덱 아래.", ""],
+    "BT5-022": ["", "[내 턴][턴 1회] 상대 디지몬의 진화원을 폐기했을 때 메모리 +1."],
+    "BT5-062": ["≪블로커≫. [내 턴] 이 디지몬은 공격할 수 없음. [상대 턴] 이 디지몬이 배틀에서 상대 디지몬만 소멸시켰을 때 이 디지몬을 액티브로.", ""],
+    "BT5-083": ["[진화시] 서로의 덱을 위에서 5장씩 폐기. [소멸시] 내 테이머가 있으면 패나 트래시에서 이름에 「듀크몬」이 들어간 Lv6 디지몬 1장을 코스트 없이 등장시킬 수 있음.", ""],
+    "BT5-111": ["이름에 「오메가몬」이 들어간 내 디지몬은 진화 조건을 무시하고 코스트 3으로 패의 이 카드로 진화할 수 있음. [공격시] DP가 이 디지몬 이하인 상대 디지몬 1체를 소멸. [상대 턴] 상대 디지몬이 공격했을 때 이 디지몬의 진화원을 골라 2장 폐기하면 그 공격을 끝냄.", ""],
+    "P-030": ["[진화시] 이 디지몬은 진화 조건을 무시하고 코스트 1로 패의 「에이션트가루몬」으로 진화할 수 있음. 그렇게 했으면 이번 턴 종료 시 이 디지몬을 소멸.", "[내 턴] 이 디지몬이 패의 「에이션트가루몬」으로 진화할 때 진화 코스트 -2."],
+    "P-039": ["[메인] 덱 위 4장 공개 → 그중 검정 디지몬 1장을 패에. 나머지는 원하는 순서로 덱 아래. 그 후 이 카드를 배틀 에어리어에 둠. [메인] ≪딜레이≫: 메모리 +2. [시큐리티] 이 카드를 배틀 에어리어에 둠.", ""],
+    "SD1-01": ["", "[내 턴] 특징 「알리시온」을 가진 이 디지몬의 DP +1000."],
+    "SD2-01": ["", "[공격시][턴 1회] 이 디지몬이 특징 「알리시온」을 가지면 상대 디지몬 1체의 진화원을 아래에서 1장 폐기."],
+    "ST4-01": ["", "[내 턴] 이 디지몬이 Lv6 이상인 동안 DP +1000."],
+    "ST5-01": ["", "[내 턴] 이 디지몬이 ≪블로커≫를 가진 동안 DP +1000."],
+    "ST5-03": ["≪블로커≫.", ""],
+    "ST7-09": ["[시큐리티 어택 +1] [공격시] DP 4000 이하 상대 디지몬 1체를 소멸. 이 효과로 소멸한 디지몬이 없으면 이번 턴 이 디지몬의 DP +3000.", ""],
   };
   for (const [no, [k, ki]] of Object.entries(TX)) D[no] = { ...D[no], ...(k || !ki ? { k: k || "효과 없음" } : {}), ...(ki ? { ki } : {}) };
 
