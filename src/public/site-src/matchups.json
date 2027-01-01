@@ -4,11 +4,11 @@
   "lordknightmon",
   "seccon",
   "yg-aggro",
-  "nidhogg",
   "shoutmon",
+  "chaosgallantmon",
+  "nidhogg",
   "ultimate",
   "lilithmon",
-  "chaosgallantmon",
   "imperialdramon",
   "greymon-aggro",
   "alphorce",
@@ -76,7 +76,7 @@
    "ko": "알포스"
   }
  },
- "checked": "2026-12-24",
+ "checked": "2027-01-01",
  "pairs": {
   "lordknightmon|seccon": {
    "r": -1,
@@ -403,9 +403,9 @@
   "ultimate|chaosgallantmon": {
    "r": 1,
    "ev": "SC",
-   "ja": "カオスデュークモンはLv6以上を、オメガモン ズワルトはLv7を倒せません。Lv7を1体立てれば有利です。",
-   "en": "ChaosGallantmon can't delete Level 6s and Omnimon Zwart can't delete Level 7s. One Level 7 in play puts you ahead.",
-   "ko": "카오스듀크몬은 Lv6 이상을 지우지 못하고, 오메가몬 즈왈트는 Lv7을 지우지 못합니다. Lv7 1마리만 세우면 앞섭니다."
+   "ja": "カオスデュークモンの効果はLv6以上を、オメガモン ズワルトはLv7を消滅させられません。2枚入っているヘルズゲートにだけ気をつけて、Lv7を1体立てれば優勢です。",
+   "en": "ChaosGallantmon's effect can't delete a Level 6 or higher, and Omnimon Zwart can't delete a Level 7. Watch for their 2 copies of Hell's Gate, and a single Level 7 puts you ahead.",
+   "ko": "카오스듀크몬의 효과는 Lv6 이상을 지우지 못하고, 오메가몬 즈왈트는 Lv7을 지우지 못합니다. 헬즈 게이트 2장만 조심하면서 Lv7 1마리를 세우면 앞섭니다."
   },
   "ultimate|diaboromon": {
    "r": 1,

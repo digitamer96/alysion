@@ -40,9 +40,9 @@
    "ko": "월드 챌린지 보상: 1/7 13:59까지. 전원 BD-05 티켓 15장"
   },
   {
-   "ja": "シチュエーションバトル：1/17 13:59まで。勝っても負けても報酬あり",
-   "en": "Situation Battle: until 1/17 13:59. Rewards win or lose",
-   "ko": "시추에이션 배틀: 1/17 13:59까지. 이겨도 져도 보상"
+   "ja": "シチュエーションバトル：1/17 13:59まで。負けても進み、330個でS2 SEC確定チケットとBD-05チケット10枚",
+   "en": "Situation Battle: until 1/17 13:59. Losses count too. Reach 330 for a guaranteed S2 SEC ticket and 10 BD-05 tickets",
+   "ko": "시추에이션 배틀: 1/17 13:59까지. 져도 쌓이고, 330개면 S2 SEC 확정 티켓과 BD-05 티켓 10장"
   },
   {
    "ja": "新年のプレゼントメール：3/1 23:59まで。パックチケット合計50枚",
@@ -51,9 +51,9 @@
   }
  ],
  "note": {
-  "ja": "時刻は日本時間（韓国と同じ）。ティア表は12/30の内容のままです。",
-  "en": "Times are Japan/Korea time (UTC+9). The tier list is unchanged from 12/30.",
-  "ko": "시각은 한국 시각(일본과 같음). 티어표는 12/30 내용 그대로입니다."
+  "ja": "時刻は日本時間（韓国と同じ）。ティア表は1/1に更新しました。",
+  "en": "Times are Japan/Korea time (UTC+9). The tier list was updated on 1/1.",
+  "ko": "시각은 한국 시각(일본과 같음). 티어표는 1/1에 갱신했습니다."
  },
  "more": {
   "ja": "パッチノートを見る",
@@ -62,6 +62,14 @@
  },
  "go": "patch",
  "src": [
+  [
+   {
+    "ja": "Game8（シチュエーションバトル）",
+    "en": "Game8 (Situation Battle, Japanese)",
+    "ko": "Game8(시추에이션 배틀)"
+   },
+   "https://game8.jp/digimonalysion/865495"
+  ],
   [
    {
     "ja": "DCinside（ゲーム内のお知らせ）",
