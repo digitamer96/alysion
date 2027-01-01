@@ -10,6 +10,7 @@
      - 덱 문구 `i18n/decks/`, 메타·패치·과금 `meta.tr.json`, 용어 `glossary.tr.json`, 화면 `ui-template.tr.json`, 대전 연습 `i18n/sim/*.json`, 카드 영어명 `cardnames-en.json`, 대체 카드 `swapnames.json`.
      - 형식: 한 줄에 `"키": ["영어", "일본어"]` (순서 주의).
      - 디지몬·카드 이름은 지역 공식명. 지어내지 않음. 오타·띄어쓰기·괄호 짝을 두 번 검수.
+   - 빌드가 'AI 대전 승률 숨김'이라고 알리면 그 덱의 본 레시피가 바뀐 것이다. `matrix.js` 로 승률을 다시 계산한다(`build-tips.md` 마지막 절).
    - 자세한 요령: `build-tips.md`.
    - **올리기 전 검수**: `qa-checklist.md` 의 A(갱신 날 5분)를 한다. 실패가 있으면 고친 뒤 올린다.
 3. `git status` 에 변경이 있을 때만 작성자 `digitamer96 <363517865+digitamer96@users.noreply.github.com>` 로 "Daily update YYYY-MM-DD" 커밋 → `git push origin main` (네트워크 오류 시 최대 4번 재시도). 변경 없으면 커밋 안 함.

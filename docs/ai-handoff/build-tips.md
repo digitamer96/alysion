@@ -26,3 +26,11 @@
 3. `site-src/card-effects.json` 에서 그 카드를 빼고, 그 안의 일·영 글은 `i18n/sim/cards.json` 으로 옮깁니다.
 4. `ui.js` 규칙 도움말의 '카드 N장' 숫자와 번역을 고칩니다.
 5. 시험(`qa-checklist.md` 의 rules·bd05·stress·simplay) → `node src/board/sim-src/build-sim.js` → 빌드.
+
+## 상성표의 'AI 대전 승률' 다시 계산하기 (2027-01-01)
+본 레시피, 카드 효과(`cards.js`·`db.json`), 규칙 AI(`ai.js`)가 바뀌면 다시 계산합니다. 4개 코어로 5~10분 걸립니다.
+```sh
+node src/board/sim-src/tests/matrix.js 1000 2027-01-01   # 조합당 판 수, 오늘 날짜 → site-src/sim-matrix.json 에 저장
+```
+- 계산한 뒤 본 레시피가 바뀐 덱은 빌드가 승률을 화면에서 빼고 'AI 대전 승률 숨김'이라고 알려 줍니다. 카드 효과나 AI 만 바뀐 경우는 알아채지 못하니 직접 다시 돌리세요.
+- 규칙 AI 는 속공 덱을 강하게, 콤보 덱을 약하게 냅니다. 이 승률로 티어나 상성 판정을 고치지 않습니다.

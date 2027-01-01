@@ -285,8 +285,11 @@ function siteData(lang, D, segMiss) {
   }
   // 상성표
   const pairs = {}; for (const [k, v] of Object.entries(MUJ.pairs)) pairs[k] = { r: v.r, ev: v.ev, t: v[lang] };
-  const sim = {}; for (const a of MUJ.decks) for (const b of MUJ.decks) if (a !== b && !(SIMM.stale || []).includes(a) && !(SIMM.stale || []).includes(b) && SIMM.M[a] && SIMM.M[a][b] != null) sim[a + '|' + b] = SIMM.M[a][b];
-  const matchups = { decks: MUJ.decks, short: pick(MUJ.short, lang), checked: MUJ.checked, pairs, sim, simN: SIMM.n };
+  // 승률을 계산한 뒤 본 레시피가 바뀐 덱은 숨긴다(다시 계산: node src/board/sim-src/tests/matrix.js 1000 <날짜>)
+  const simOk = id => { const d = DECKS.find(x => x.id === id); return !!d && SIMM.sig[id] === deckSig(d); };
+  MUJ.decks.filter(id => !simOk(id)).forEach(id => { if (lang === 'ko') console.warn('AI 대전 승률 숨김(레시피가 바뀜, matrix.js 다시 돌리기): ' + id); });
+  const sim = {}; for (const a of MUJ.decks) for (const b of MUJ.decks) if (a !== b && simOk(a) && simOk(b) && SIMM.M[a] && SIMM.M[a][b] != null) sim[a + '|' + b] = SIMM.M[a][b];
+  const matchups = { decks: MUJ.decks, short: pick(MUJ.short, lang), checked: MUJ.checked, pairs, sim, simN: SIMM.n.toLocaleString('en-US') };
   const history = HISTJ.entries.map(e => ({ date: e.date, tiers: e.tiers, names: Object.fromEntries(Object.entries(e.names || {}).map(([id, n]) => [id, n[lang]])), note: e.note ? e.note[lang] : undefined }));
   const patchKind = {}; (META.patch ? META.patch.now : []).forEach((x, i) => { patchKind[D.meta.patch.now[i][0]] = KIND[x[0]] || 'base'; });
   const footer = `<h2>${UI.foot_h}</h2><p>${UI.foot_p1}</p><p>${UI.foot_p2}</p><p>${UI.foot_p3}</p>` +
@@ -433,7 +436,9 @@ const allMissing = [];
 /* 필요 CP 계산값: 공략 사이트에 표기가 없는 덱만. 등급별 합성 CP × 장수(Game8 표기가 있는 14덱과 7% 안쪽으로 맞음, 2026-12-24 확인).
    등급은 pool-src(digimoncard.io). 알리시온 번호(BD)는 등급 자료가 없어 200으로, 프로모(P)·스토리(SD)와 스타트 덱(ST)의 C·U는 0으로 센다. */
 const RARITY = Object.assign({}, ...fs.readdirSync(p.join(__dirname, 'pool-src')).filter(f => /^(BT|ST)\d+\.json$/.test(f)).map(f => Object.fromEntries(JSON.parse(fs.readFileSync(p.join(__dirname, 'pool-src', f), 'utf8')).map(c => [c.id, String(c.rarity || '').toLowerCase()]))));
-const CRAFT = { c: 60, u: 120, r: 200, sr: 800, sec: 2400 };
+/* 레시피 지문: sim-matrix.json 의 sig 와 비교(matrix.js 의 sig 와 같은 식) */
+const deckSig = d => [...d.eggs.map(e => e[1] + 'x' + e[0]), ...d.main.map(c => c[2] + 'x' + c[1])].sort().join(' ');
+const CRAFT = { c: 40, u: 80, r: 200, sr: 800, sec: 2400 };
 function cpEst(d) {
   let t = 0;
   for (const [no, n] of [...d.main.map(c => [c[2], c[1]]), ...d.eggs.map(c => [c[1], c[0]])]) {
