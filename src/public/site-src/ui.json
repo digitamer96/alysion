@@ -405,9 +405,9 @@
   "ko": "필요 CP 적은 순"
  },
  "budget_note": {
-  "ja": "デッキ一式を作るのに必要なCPの目安です。持っているカードの分だけ減ります。「約」は、攻略サイトに記載がないため、カードのレアリティから計算した値です（C60・U120・R200・SR800・SEC2,400。BD番号のカードは200、プロモとスタートデッキのC・Uは0で計算）。",
-  "en": "Roughly how much CP the full deck costs. You'll need less for cards you already own. A “~” means no strategy site lists the cost, so we worked it out from card rarity (C 60, U 120, R 200, SR 800, SEC 2,400; BD-numbered cards count as 200, promos and starter-deck C/U cards as 0).",
-  "ko": "덱 한 벌을 만들 때 드는 CP입니다. 이미 가진 카드가 있으면 그만큼 줄어듭니다. '약'이 붙은 값은 공략 사이트에 표기가 없어 카드 등급으로 계산했습니다(C 60·U 120·R 200·SR 800·SEC 2,400, BD 번호 카드는 200, 프로모와 스타트 덱의 C·U 카드는 0으로 계산)."
+  "ja": "デッキ一式を作るのに必要なCPの目安です。持っているカードの分だけ減ります。「約」は、攻略サイトに記載がないため、カードのレアリティから計算した値です（C40・U80・R200・SR800・SEC2,400。BD番号のカードは200、プロモとスタートデッキのC・Uは0で計算）。",
+  "en": "Roughly how much CP the full deck costs. You'll need less for cards you already own. A “~” means no strategy site lists the cost, so we worked it out from card rarity (C 40, U 80, R 200, SR 800, SEC 2,400; BD-numbered cards count as 200, promos and starter-deck C/U cards as 0).",
+  "ko": "덱 한 벌을 만들 때 드는 CP입니다. 이미 가진 카드가 있으면 그만큼 줄어듭니다. '약'이 붙은 값은 공략 사이트에 표기가 없어 카드 등급으로 계산했습니다(C 40·U 80·R 200·SR 800·SEC 2,400, BD 번호 카드는 200, 프로모와 스타트 덱의 C·U 카드는 0으로 계산)."
  },
  "budget_nocp": {
   "ja": "（記載なし：{list}）",

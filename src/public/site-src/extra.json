@@ -258,9 +258,9 @@
    },
    "status": "listed",
    "desc": {
-    "ja": "リカバリーでセキュリティを積み直し、セキュリティに仕込んだオプションやテイマーで相手の攻撃を返すデッキです。12/09にGame8のTier表に初めて載り、12/11にレシピも公開されました。いまはティア表の「黄赤セキュリティコントロール（セキュコン）」で、レシピと対策を紹介しています。",
-    "en": "Rebuilds security with Recovery and punishes attacks with Options and Tamers hidden in security. It first appeared on Game8's tier list on 12/09, and the recipe followed on 12/11. You'll now find its recipe and counterplay on our tier list under \"Yellow-Red Security Control (SecCon)\".",
-    "ko": "리커버리로 시큐리티를 다시 쌓고, 시큐리티에 숨긴 옵션과 테이머로 상대 공격을 되받아치는 덱입니다. 12/09에 Game8 티어표에 처음 올랐고, 12/11에 레시피도 공개됐습니다. 지금은 티어표의 '노랑·빨강 시큐리티 컨트롤 (시큐컨)'에서 레시피와 대처법을 볼 수 있습니다."
+    "ja": "リカバリーでセキュリティを積み直し、セキュリティに仕込んだオプションやテイマーで相手の攻撃を返すデッキです。今はSティアです。ティア表の「黄赤セキュリティコントロール（セキュコン）」で、レシピと対策を紹介しています。",
+    "en": "Rebuilds security with Recovery and punishes attacks with Options and Tamers hidden in security. It's S tier now. You'll find its recipe and counterplay on our tier list under \"Yellow-Red Security Control (SecCon)\".",
+    "ko": "리커버리로 시큐리티를 다시 쌓고, 시큐리티에 숨긴 옵션과 테이머로 상대 공격을 되받아치는 덱입니다. 지금은 S티어입니다. 티어표의 '노랑·빨강 시큐리티 컨트롤 (시큐컨)'에서 레시피와 대처법을 볼 수 있습니다."
    },
    "keys": [
     "BT2-039",
@@ -405,9 +405,9 @@
     ]
    },
    "desc": {
-    "ja": "Gamerchが12/02に載せた赤のグレイモン系です。育成エリアのLv5からウォーグレイモンに進化し、1回の攻撃でセキュリティを何枚もチェックします。このとき、自身がチェックしたオプションの効果は発動しません。八神太一は、進化元4枚以上の赤デジモンのチェック枚数を1枚増やします。",
-    "en": "A red Greymon list Gamerch posted on 12/02. A Level 5 in the breeding area digivolves into WarGreymon, which checks several security cards in one attack and shuts off the effects of any Options it flips. Tai Kamiya gives a red Digimon with 4 or more digivolution cards an extra check.",
-    "ko": "Gamerch가 12/02에 올린 빨강 그레이몬 계열입니다. 육성 에어리어의 Lv5에서 워그레이몬으로 진화해, 한 번에 시큐리티를 여러 장 깎습니다. 이때 자신이 확인한 옵션의 효과는 발동하지 않습니다. 신태일은 진화원이 4장 이상인 빨강 디지몬이 시큐리티를 1장 더 깎게 해 줍니다."
+    "ja": "Gamerchが12/02に載せた、5弾前の赤のグレイモン系です。今の環境のレシピは、ティア表の「赤ウォーグレイモン」にあります。育成エリアのLv5からウォーグレイモンに進化し、1回の攻撃でセキュリティを何枚もチェックします。このとき、自身がチェックしたオプションの効果は発動しません。八神太一は、進化元4枚以上の赤デジモンのチェック枚数を1枚増やします。",
+    "en": "A red Greymon list from before BD-05, posted by Gamerch on 12/02. For a current recipe, see Red WarGreymon on our tier list. A Level 5 in the breeding area digivolves into WarGreymon, which checks several security cards in one attack and shuts off the effects of any Options it flips. Tai Kamiya gives a red Digimon with 4 or more digivolution cards an extra check.",
+    "ko": "Gamerch가 12/02에 올린, 5탄 전의 빨강 그레이몬 계열입니다. 지금 환경의 레시피는 티어표의 '빨강 워그레이몬'에 있습니다. 육성 에어리어의 Lv5에서 워그레이몬으로 진화해, 한 번에 시큐리티를 여러 장 깎습니다. 이때 자신이 확인한 옵션의 효과는 발동하지 않습니다. 신태일은 진화원이 4장 이상인 빨강 디지몬이 시큐리티를 1장 더 깎게 해 줍니다."
    },
    "src": [
     [
@@ -656,9 +656,9 @@
    {
     "deck": "greymon-aggro",
     "why": {
-     "ja": "必要CPが4,160と最も少なく、しかもAティアです。Lv4のグレイモンに進化して攻める、わかりやすいデッキです。",
-     "en": "The cheapest deck here at 4,160 CP, and it's A tier. The plan is easy to follow: digivolve into a Level 4 Greymon and attack.",
-     "ko": "필요 CP가 4,160으로 가장 적은데도 A티어입니다. Lv4 그레이몬으로 진화해 공격하는, 이해하기 쉬운 덱입니다."
+     "ja": "必要CPが4,160と少なく、しかもAティアです。Lv4のグレイモンに進化して攻める、わかりやすいデッキです。",
+     "en": "One of the cheapest decks here at 4,160 CP, and it's A tier. The plan is easy to follow: digivolve into a Level 4 Greymon and attack.",
+     "ko": "필요 CP가 4,160으로 적은데도 A티어입니다. Lv4 그레이몬으로 진화해 공격하는, 이해하기 쉬운 덱입니다."
     }
    },
    {
@@ -682,9 +682,9 @@
    {
     "deck": "seccon",
     "why": {
-     "ja": "Sティアですが、最高レアのSECを7枚使うので、必要CPが約28,000とこのサイトのデッキで最も多くかかります。カードがそろってからがおすすめです。",
-     "en": "It's S tier, but it runs seven SEC cards, the rarest kind, so it costs about 28,000 CP, the most of any deck here. Save it for when you own more of the cards.",
-     "ko": "S티어지만 가장 비싼 SEC 카드가 7장이라, 필요 CP가 약 28,000으로 이 사이트 덱 가운데 가장 많습니다. 카드가 모인 뒤에 만드세요."
+     "ja": "Sティアですが、最高レアのSECを7枚使うので、必要CPが約27,700と、このサイトでもとくに多くかかります。カードがそろってからがおすすめです。",
+     "en": "It's S tier, but it runs seven SEC cards, the rarest kind, so it costs about 27,700 CP, one of the highest totals here. Save it for when you own more of the cards.",
+     "ko": "S티어지만 가장 비싼 SEC 카드가 7장이라, 필요 CP가 약 27,700으로 이 사이트 덱 가운데 손꼽히게 많습니다. 카드가 모인 뒤에 만드세요."
     }
    },
    {
